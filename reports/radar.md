@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-11-28T08:12:47.983060+00:00
+Generated: 2026-11-28T17:03:15.280907+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 160
+- New this cycle: 180
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): crossref_energy:unavailable_or_invalid
-- Categories: agriculture 665, ai 86, commerce 2, energy 618, robotics 429
+- Feed failures (fail-open for public intake only): none
+- Categories: agriculture 657, ai 88, commerce 2, energy 624, robotics 429
 
 ## Recently encountered signals
+
+### Energy Management System for Solar-Integrated Microgrid with Battery Energy Storage System (BESS)
+- Source: https://doi.org/10.47772/ijriss.2026.101100472
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
 
 ### shubhamsingh09-iq/rootlibrary-soil-health-advisor
 - Source: https://github.com/shubhamsingh09-iq/rootlibrary-soil-health-advisor
@@ -452,12 +458,6 @@ Generated: 2026-11-28T08:12:47.983060+00:00
 
 ### aswithaputchakayala-lab/SmartAgri-Ashuu-Farm
 - Source: https://github.com/aswithaputchakayala-lab/SmartAgri-Ashuu-Farm
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### ravikumara11404-hash/Smart-Farming-System
-- Source: https://github.com/ravikumara11404-hash/Smart-Farming-System
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
