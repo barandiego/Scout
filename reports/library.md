@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-11-29T12:57:19.084396+00:00
+Generated: 2026-11-29T22:28:49.870951+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 245 (0 HQ survivors, 245 watches)
-- Rejected opportunities excluded: 140
+- Rejected opportunities excluded: 142
 - Critic-and-judge reviewed: 106
 - Autonomous execution authorization: 0
 
@@ -1913,16 +1913,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary; https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security/executive-summary
 
-### Critical-mineral recycling feedstock locator focused on discarded electronics [opp_4ac887930a777d12d31b]
-- Status: WATCH_REQUIRES_VALIDATION | physical_distribution | United States
-- Thesis: A small operator can test whether a geographically concentrated stream of discarded electronics or industrial scrap can be aggregated, documented, and routed to an existing licensed processor rather than attempting to build a refinery.
-- Value capture: A documented feedstock-aggregation route: obtain material from one identifiable institutional source, sort and record composition, then sell or transfer it to an existing recycler or processor under its stated acceptance terms. Revenue, price, and acceptance are unknown until verified.
-- Participation hypothesis: Select one material stream—such as discarded electronics from a university, repair network, or municipal program—and obtain written permission for a 30-day collection test. Contact three licensed recyclers or processors and request their current accepted-material specifications, minimum lot size, assay requirements, and purchase terms. Stop if no processor provides written acceptance criteria or if collection permission cannot be obtained without material cost.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.gao.gov/products/gao-26-108687; https://www.iea.org/reports/global-critical-minerals-outlook-2026
-
 ### Domestic-equivalent sourcing for DOE industrial-control components [opp_1c5c5c8315b4b0ca7bb0]
 - Status: WATCH_REQUIRES_VALIDATION | physical_distribution | United States; Oak Ridge, Tennessee
 - Thesis: A small distributor or technically qualified reseller could assemble a compliant domestic-equivalent bill of materials, document substitutions, and monitor similar laboratory or DOE procurements where buyers need non-brand or domestic alternatives.
@@ -2292,6 +2282,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.odepa.gob.cl/publicaciones/boletines/boletin-de-hortalizas-enero-2026; https://www.odepa.gob.cl/publicaciones/boletines/boletin-de-hortalizas-septiembre-2026
+
+### Public-market exposure to verified power-and-cooling backlog rather than speculative AI software [opp_694eafd609a3c4b801d4]
+- Status: WATCH_REQUIRES_VALIDATION | public_markets | United States
+- Thesis: The evidence supports a concrete infrastructure bottleneck trade: data-center expansion is converting into contracted demand for power, cooling and grid construction. The downside is material—orders can be cancelled or deferred, backlog may not convert to revenue, valuations can already discount growth, and customer concentration or capex retrenchment can reverse the signal.
+- Value capture: A small operator can capture this as a rules-based public-equity research and monitoring position, not as an assumed guaranteed return: compare backlog conversion, book-to-bill, free cash flow, valuation and cancellations for Vertiv (VRT) and Quanta Services (PWR), with predefined position sizing and downside limits. The verifiable catalysts are subsequent SEC filings, quarterly backlog updates, guidance changes and evidence of backlog
+- Participation hypothesis: Use only an accessible brokerage vehicle such as listed common shares or a paper portfolio; do not assume short access, options approval or a particular price. Before investing, create a spreadsheet using the latest SEC filings, record entry valuation and define falsification conditions: two consecutive quarters of declining orders or backlog, material cancellation disclosures, guidance cuts, or free-cash-flow deterioration despite backlog growth. Run the strategy first as a paper trade through one earnings cycle; if the backlog does not conver
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm; https://investors.quantaservices.com/news-events/press-releases/detail/390/quanta-services-reports-fourth-quarter-and-full-year-2025-results
 
 ### Rare-earth magnet scrap aggregation for U.S. hydrometallurgical recyclers [opp_c8e6aafdbd5e82e3b4e5]
 - Status: WATCH_REQUIRES_VALIDATION | general | United States

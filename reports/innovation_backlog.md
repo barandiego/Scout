@@ -2344,18 +2344,6 @@ Candidates: 245
 - Possible initial budget:
 - Source URLs: https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary; https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security/executive-summary
 
-## Critical-mineral recycling feedstock locator focused on discarded electronics
-- Status: watch | physical_distribution
-- Current idea: A small operator can test whether a geographically concentrated stream of discarded electronics or industrial scrap can be aggregated, documented, and routed to an existing licensed processor rather than attempting to build a refinery.
-- Potential economic capture: A documented feedstock-aggregation route: obtain material from one identifiable institutional source, sort and record composition, then sell or transfer it to an existing recycler or processor under its stated acceptance terms. Revenue, price, and acceptance are unknown until verified.
-- **Research routes to test (NOT validated claims):**
-  - Compare local product availability to supplier catalogs and independent consumer interest.
-  - Check import, tax, return, certification and delivery economics before estimating margin.
-  - Try a legitimate pre-order/waitlist test with transparent fulfillment conditions.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.gao.gov/products/gao-26-108687; https://www.iea.org/reports/global-critical-minerals-outlook-2026
-
 ## Domestic-equivalent sourcing for DOE industrial-control components
 - Status: watch | physical_distribution
 - Current idea: A small distributor or technically qualified reseller could assemble a compliant domestic-equivalent bill of materials, document substitutions, and monitor similar laboratory or DOE procurements where buyers need non-brand or domestic alternatives.
@@ -2583,6 +2571,18 @@ Candidates: 245
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/866374/000119312526308088/d81863ddefa14a.htm; https://www.sec.gov/Archives/edgar/data/866374/000119312526421059/d147467ddefa14a.htm
+
+## Public-market exposure to verified power-and-cooling backlog rather than speculative AI software
+- Status: watch | public_markets
+- Current idea: The evidence supports a concrete infrastructure bottleneck trade: data-center expansion is converting into contracted demand for power, cooling and grid construction. The downside is material—orders can be cancelled or deferred, backlog may not convert to revenue, valuations can already discount growth, and customer concentration or capex retrenchment can reverse the signal.
+- Potential economic capture: A small operator can capture this as a rules-based public-equity research and monitoring position, not as an assumed guaranteed return: compare backlog conversion, book-to-bill, free cash flow, valuation and cancellations for Vertiv (VRT) and Quanta Services (PWR), with predefined position sizing and downside limits. The verifiable catalysts are subsequent SEC filings, quarterly backlog updates, guidance changes and evidence of backlog conversion into revenue and cash flow.
+- **Research routes to test (NOT validated claims):**
+  - Find overlooked fundamentals and a named accessible security with dated primary filings.
+  - Compare risked intrinsic value, market expectations and specific downside scenarios.
+  - Define catalysts and invalidation thresholds before any governed investment decision.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm; https://investors.quantaservices.com/news-events/press-releases/detail/390/quanta-services-reports-fourth-quarter-and-full-year-2025-results
 
 ## Restructuring-event monitoring and document-based catalyst research around Trinseo
 - Status: watch | public_markets

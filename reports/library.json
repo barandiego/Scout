@@ -14194,60 +14194,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-22T22:58:15.832772+00:00",
-      "discovery_lens": "mining_materials",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "GAO states that available recycling feedstock is often landfilled or exported for processing and examines barriers to deploying substitution and recycling technologies for critical minerals.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Critical Minerals: Reducing U.S. Import Reliance with Substitution and Recycling Technologies",
-          "url": "https://www.gao.gov/products/gao-26-108687"
-        },
-        {
-          "claim": "IEA identifies current market, investment, technology, and supply-chain issues affecting critical minerals, including the role of Latin America and downstream supply security.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Global Critical Minerals Outlook 2026",
-          "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.82,
-      "falsification_conditions": [],
-      "geography": "United States",
-      "id": "opp_4ac887930a777d12d31b",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-22T22:58:15.861775+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Select one material stream—such as discarded electronics from a university, repair network, or municipal program—and obtain written permission for a 30-day collection test. Contact three licensed recyclers or processors and request their current accepted-material specifications, minimum lot size, assay requirements, and purchase terms. Stop if no processor provides written acceptance criteria or if collection permission cannot be obtained without material cost.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A small operator can test whether a geographically concentrated stream of discarded electronics or industrial scrap can be aggregated, documented, and routed to an existing licensed processor rather than attempting to build a refinery.",
-      "title": "Critical-mineral recycling feedstock locator focused on discarded electronics",
-      "type": "physical_supply_chain_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "A documented feedstock-aggregation route: obtain material from one identifiable institutional source, sort and record composition, then sell or transfer it to an existing recycler or processor under its stated acceptance terms. Revenue, price, and acceptance are unknown until verified.",
-      "verified_sales": null,
-      "vertical": "physical_distribution",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-14T17:40:00.482207+00:00",
       "discovery_lens": "physical_commerce",
       "estimated_capital": "",
@@ -16246,6 +16192,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-11-29T22:28:35.650552+00:00",
+      "discovery_lens": "early_adoption_investing",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Vertiv reported $15.0 billion of estimated combined order backlog at December 31, 2025 versus $7.2 billion at December 31, 2024; the filing defines backlog as received purchase orders or commitments and notes that orders may be cancelled or rescheduled.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Vertiv Holdings Co. 2025 Form 10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm"
+        },
+        {
+          "claim": "Quanta reported year-end 2025 remaining performance obligations of $23.76 billion and total backlog of $43.98 billion, with electric-infrastructure backlog at an all-time high.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Quanta Services Reports Fourth Quarter and Full-Year 2025 Results",
+          "url": "https://investors.quantaservices.com/news-events/press-releases/detail/390/quanta-services-reports-fourth-quarter-and-full-year-2025-results"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.87,
+      "falsification_conditions": [],
+      "geography": "United States",
+      "id": "opp_694eafd609a3c4b801d4",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-11-29T22:28:35.724204+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use only an accessible brokerage vehicle such as listed common shares or a paper portfolio; do not assume short access, options approval or a particular price. Before investing, create a spreadsheet using the latest SEC filings, record entry valuation and define falsification conditions: two consecutive quarters of declining orders or backlog, material cancellation disclosures, guidance cuts, or free-cash-flow deterioration despite backlog growth. Run the strategy first as a paper trade through one earnings cycle; if the backlog does not convert or the valuation leaves no acceptable downside case, take no position.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The evidence supports a concrete infrastructure bottleneck trade: data-center expansion is converting into contracted demand for power, cooling and grid construction. The downside is material—orders can be cancelled or deferred, backlog may not convert to revenue, valuations can already discount growth, and customer concentration or capex retrenchment can reverse the signal.",
+      "title": "Public-market exposure to verified power-and-cooling backlog rather than speculative AI software",
+      "type": "public_security_watchlist",
+      "unknowns": [],
+      "value_capture_mechanism": "A small operator can capture this as a rules-based public-equity research and monitoring position, not as an assumed guaranteed return: compare backlog conversion, book-to-bill, free cash flow, valuation and cancellations for Vertiv (VRT) and Quanta Services (PWR), with predefined position sizing and downside limits. The verifiable catalysts are subsequent SEC filings, quarterly backlog updates, guidance changes and evidence of backlog conversion into revenue and cash flow.",
+      "verified_sales": null,
+      "vertical": "public_markets",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-03T11:37:46.258456+00:00",
       "discovery_lens": "mining_materials",
       "estimated_capital": "",
@@ -17163,13 +17163,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-11-29T12:57:19.084396+00:00",
+  "generated_at": "2026-11-29T22:28:49.870951+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 140,
+  "rejected_excluded": 142,
   "reviewed_cards": 106,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 385,
+  "total_distinct_opportunities": 387,
   "watch": 245
 }

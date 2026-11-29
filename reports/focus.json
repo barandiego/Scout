@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-11-29T12:57:19.084396+00:00",
+  "generated_at": "2026-11-29T22:28:49.870951+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -21,7 +21,7 @@
     },
     {
       "opportunity_id": "opp_7ea6a495427da87c8c5c",
-      "other_cards_in_theme": 24,
+      "other_cards_in_theme": 25,
       "reviewed": true,
       "status": "watch",
       "theme": "energy_infrastructure",
@@ -111,7 +111,7 @@
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 102,
+  "theme_count": 101,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -249,9 +249,10 @@
         "opp_2238894712733ab551db",
         "opp_2c199bc3e65ca5181196",
         "opp_5e6b2a2d2d3d586c5432",
-        "opp_72cb7e3a8238e9525cdb"
+        "opp_72cb7e3a8238e9525cdb",
+        "opp_694eafd609a3c4b801d4"
       ],
-      "count": 25,
+      "count": 26,
       "representative_id": "opp_7ea6a495427da87c8c5c",
       "reviewed_count": 10,
       "theme": "energy_infrastructure"
@@ -885,15 +886,6 @@
       "representative_id": "opp_b3bab653bc94d6a65255",
       "reviewed_count": 0,
       "theme": "physical_distribution:copper_supply_risk"
-    },
-    {
-      "all_opportunity_ids": [
-        "opp_4ac887930a777d12d31b"
-      ],
-      "count": 1,
-      "representative_id": "opp_4ac887930a777d12d31b",
-      "reviewed_count": 0,
-      "theme": "physical_distribution:critical_mineral_recycling"
     },
     {
       "all_opportunity_ids": [

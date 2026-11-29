@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-11-29T12:57:18.702062+00:00
+Generated: 2026-11-29T22:28:49.535749+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['underserved_buyers', 'seller_supply_gap', 'chile_technology_import']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['early_adoption_investing', 'market_positioning', 'asset_ownership']
+- raw_candidates: 2
+- parseable_candidates: 2
+- normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 6
+- grounded_sources: 3
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 1
+- judge_attempts: 0
 - critic_reviews: 1
-- judge_reviews: 1
+- judge_reviews: 0
 - survivors: 0
-- watches: 3
-- rejected: 0
+- watches: 1
+- rejected: 2
 - errors_by_stage: {}
-- rejection_reasons: {}
-- cost_usd: 0.0434309
+- rejection_reasons: {'discarded_ungrounded_url': 1, 'insufficient_unique_evidence': 1}
+- cost_usd: 0.0407176
 - cost_uncertain: False
-- budget_remaining_usd: 0.0365691
+- budget_remaining_usd: 0.0392824
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Piloto de autenticidad NFC para botellas de vino chileno: deferred_by_review_cap
 - NFC de reseñas y descubrimiento para negocios con ubicación física: The generic NFC review-card/plate market is structurally crowded and easily substituted by free Google review links/QR codes, so it should not be pursued as a new hardware category or recurring SaaS thesis. However, a narrowly defined distribution experiment remains a plausible, low-capital research wedge: a specific local-business category may pay a modest one-time amount if an installed NFC/QR prompt demonstrably produces incremental, policy-compliant customer actions relative to QR alone. The cited evidence supports the existence of local competitors and free substitutes, but does not establish incremental conversion, willingness to pay, channel access, unit contribution margin, or repeatable sales. This survives only as a tightly bounded falsification study, not as an investable business conclusion.
 - Behind-the-meter solar-plus-storage feasibility and dispatch service for Chilean commercial users: deferred_by_review_cap
 - Processed-vegetable or seed import-substitution screening in Chile: deferred_by_review_cap
@@ -51,12 +50,13 @@ No survivors. Scout does not manufacture a daily winner.
 - Independent integration and after-sales wedge for imported low- and mid-priced robots: deferred_by_review_cap
 - Chile-localized field-robot pilot brokerage rather than robot resale: deferred_by_review_cap
 - Chile SFA sandbox-readiness testing for small fintechs and data-driven financial products: The regulatory catalyst and pre-effective-date testing environment are supported by CMF primary sources in the supplied provenance, so this is not rejected for an unverified or misread regulatory change. A legally plausible narrow wedge exists: third-party implementation-readiness support for a specific consented-data/API flow, without claiming CMF approval or certification. However, the core proposed deliverables substantially overlap with ATENA’s own APIs, directory, consent-management, synthetic-data and integration-testing capabilities. There is no evidence yet that a third-party harness, defect report, or evidence pack is accepted for certification, onboarding, or regulatory purposes, nor that small target firms have budget or urgency to pay. The opportunity survives only as tightly scoped demand and access validation, not as a validated productized-services business.
+- Public-market exposure to verified power-and-cooling backlog rather than speculative AI software: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
+    "deep_review_lane=backlog",
     "research_queue_unreviewed=126"
   ],
   "stages": [
@@ -65,39 +65,68 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 24,
+      "grounded_source_count": 51,
       "search_source_urls": [
-        "https://apnews.com/article/39f2356b9c1e167d0985b821f70079c5",
-        "https://apnews.com/article/7d542b5ee92caa9d79efa28de89afbbe",
-        "https://elpais.com/tecnologia/2025-03-03/los-robots-del-mwc-se-apuntan-a-la-inteligencia-artificial.html",
-        "https://flowstatechile.com/",
-        "https://ihk-exportakademie.de/wp-content/uploads/2026/04/CHL-MEX-Delegationsbroschuere_IHKEA26.pdf",
-        "https://mundos-virtuales.com/en/industrial-automation/",
-        "https://nfctech.cl/politicas/terminos-y-condiciones.html",
-        "https://robusto.cl/industrias/agro/",
-        "https://www.axios.com/local/seattle/2026/10/23/yakima-valley-reservoir-farms-ai-robot-testing-apple-harvest",
-        "https://www.cfiagrotech.cl/descargas/Catalogo-CfiAgrotech2023.pdf",
-        "https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-82778_doc_pdf.pdf",
+        "https://apnews.com/article/b9897fe06f851ffaf92fd304ae69075c",
+        "https://apnews.com/article/d15f7793c6b79444908ca8a7b68f7ef1",
+        "https://apnews.com/article/e5ab261b27bf80d1562a345923bf6a59",
+        "https://en.wikipedia.org/wiki/Galaxy_Digital_%28company%29",
+        "https://en.wikipedia.org/wiki/Georgia_Power",
+        "https://en.wikipedia.org/wiki/Nextpower",
+        "https://en.wikipedia.org/wiki/Quanta_Services",
+        "https://en.wikipedia.org/wiki/Sieyuan_Electric",
+        "https://en.wikipedia.org/wiki/Vertiv",
+        "https://investors.quantaservices.com/_assets/_95becc6ca900e681cb865ad8da479315/quantaservices/db/930/10526/annual_report/0001193125-26-150305.pdf",
+        "https://investors.quantaservices.com/_assets/_a98739c84f20fbb286186ac863cd127f/quantaservices/db/930/10526/annual_report/0001193125-26-150305.pdf",
+        "https://investors.quantaservices.com/news-events/press-releases/detail/390/quanta-services-reports-fourth-quarter-and-full-year-2025-results",
+        "https://investors.vertiv.com/overview/",
+        "https://time.com/article/2026/05/08/ge-vernova-energy-future/",
+        "https://time.com/article/2026/10/22/americas-growth-leaders-2027/",
+        "https://www.axios.com/2026/02/24/ai-data-center-boom-projects-numbers",
+        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa2.php?entidad_web=ALL&enviado=1&hidden_mercado=%25&materia=ALL&numero=514&tiponorma=NCG",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-110411_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-79433_doc_pdf.pdf?ts=1710518028",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
         "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-112955.html?trk=public_post_comment-text",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
         "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-90522.html",
         "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
         "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-77242.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-90547.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48739.html",
         "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=6478dda17297672085fb49eb6ad0fda4VFdwQmVVNXFRVEZOUkUweFQxUmpkMDlCUFQwPQ%3D%3D&secuencia=-1&t=1781887982",
         "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.emb.cl/negociosglobales/pdf/202504nego.pdf",
-        "https://www.indexbox.io/store/chile-industrial-robots-for-multiple-uses-market-analysis-forecast-size-trends-and-insights/",
-        "https://www.recalar.cl/categorias/robots-industriales-otros/",
-        "https://www.robotic-work.com/",
-        "https://www.youtube.com/watch?v=RbL4THIA17k",
-        "https://www.youtube.com/watch?v=jMKNHmRhEt0"
+        "https://www.kiplinger.com/investing/blue-chip-stocks/sleeper-blue-chip-stock-picks-for-steady-long-term-gains",
+        "https://www.kiplinger.com/investing/how-to-manage-risks-inside-every-ai-heavy-portfolio",
+        "https://www.sec.gov/Archives/edgar/data/1674101/000119312526059547/d92394d424b5.htm",
+        "https://www.sec.gov/Archives/edgar/data/1674101/000119312526174909/d27762dars.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1674101/000162828025005905/vrt-20241231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1674101/000162828026050323/q22026exhibit991vrt07292026.htm",
+        "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1674101/000167410125000006/q22025exhibit991vrt7302025.htm",
+        "https://www.sec.gov/Archives/edgar/data/1674101/000167410125000020/q32025exhibit991vrt10222025.htm",
+        "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000006/exhibit991vrt02112026.htm",
+        "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/0001674101-26-000008-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/R1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm",
+        "https://www.techradar.com/pro/a-meaningful-risk-oracles-massive-1-3-gw-wisconsin-ai-campus-faces-severe-power-delays-as-grid-review-restarts-pushing-customer-delivery-past-2027",
+        "https://www.techradar.com/pro/ai-server-giants-including-hpe-dell-and-more-are-reportedly-hiking-prices-by-45-percent-months-after-contracts-have-been-signed-as-memory-shortage-bites",
+        "https://www.techradar.com/pro/hpe-and-dell-both-claim-theyre-a-different-company-as-the-next-phase-of-ai-nears-but-what-will-that-actually-mean-going-forward",
+        "https://www.tomshardware.com/tech-industry/data-centers/texas-lifts-freeze-on-1-800-data-center-projects-in-greg-abbott-u-turn-companies-rush-for-permits-before-gina-hinojosas-january-arrival"
       ]
     },
     {
       "index": 0,
       "stage": "normalization",
       "outcome": "accepted",
-      "reasons": [],
+      "reasons": [
+        "discarded_ungrounded_url"
+      ],
       "changes": [
         "contrary_evidence:list_sanitized",
         "major_risks:list_sanitized",
@@ -105,7 +134,7 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 1,
       "retry_justified": false
     },
     {
@@ -124,68 +153,40 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
-      "index": 2,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
       "stage": "critic",
-      "candidate_id": "opp_622921c1d4d434f9828e",
+      "candidate_id": "opp_4ac887930a777d12d31b",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 23,
       "search_source_urls": [
-        "https://chocale.cl/2026/08/la-cmf-avanza-en-la-implementacion-del-sfa-sandbox-atena-estara-disponible-en-octubre/",
-        "https://chocale.cl/2026/09/cmf-sandbox-atena-implementacion-del-sistema-de-finanzas-abiertas/",
-        "https://cincodias.elpais.com/companias/2025-04-23/nalba-advisors-entra-en-la-fiebre-de-compras-de-consultoras-tecnologicas-al-hacerse-con-deep-payments.html",
-        "https://elpais.com/america/termometro-social/2024-10-07/digitalizacion-financiera-en-america-latina-enfrenta-nueva-era-de-transformacion-y-oportunidades.html",
-        "https://elpais.com/chile/2025-08-14/un-plan-para-robustecer-la-seguridad-bancaria-en-chile-revela-un-viejo-problema-la-brecha-digital.html",
-        "https://es.linkedin.com/posts/fondos-mutuos-chile_sandbox-tecnol%C3%B3gico-atena-activity-7511139226525286401-3X1Z",
-        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-100482_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-112955.html?trk=public_post_comment-text",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48738.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.legal500.com/intelligence/chile/finance-and-banking/cmf-launches-atena-technology-sandbox-to-advance-implementation-of-the-open-finance-system",
-        "https://www.linkedin.com/company/prodigio-chile",
-        "https://www.youtube.com/watch?v=LZ4jF1VLsng",
-        "https://www.youtube.com/watch?v=hSqxTQzY5eo"
+        "https://apnews.com/article/1bf7eb385cdb21227e0e9815d4a2749b",
+        "https://apnews.com/article/6a199810207062b56f75c77e6ec46851",
+        "https://apnews.com/article/849202df96c2c8881dcca05f583c80e5",
+        "https://apnews.com/article/994ef5e8c3776e9b77580d9954eebaeb",
+        "https://en.wikipedia.org/wiki/Electronic_waste",
+        "https://en.wikipedia.org/wiki/Electronic_waste_in_the_United_States",
+        "https://en.wikipedia.org/wiki/Executive_Recycling",
+        "https://time.com/4567397/recycling-electronic-e-waste-us-hong-kong-ban/",
+        "https://www.bakerinstitute.org/research/closing-loop-worlds-fastest-growing-waste-stream-electronics",
+        "https://www.epa.gov/electronics-batteries-management/frequent-questions-about-sustainable-materials-management-smm",
+        "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/durable-goods-product-specific-data",
+        "https://www.epa.gov/hwgenerators/new-international-requirements-electrical-and-electronic-waste",
+        "https://www.epa.gov/land-research/alternatives-disposition-electronics-planning-tool-adept",
+        "https://www.everycrsreport.com/reports/R40850.html",
+        "https://www.gao.gov/assets/gao-26-108687-highlights.pdf",
+        "https://www.gao.gov/assets/gao-26-108687.pdf",
+        "https://www.gao.gov/blog/reliance-imported-critical-minerals-leaves-us-exposed-how-can-emerging-technologies-help",
+        "https://www.gao.gov/podcast/benefits-recycling-consumer-electronics",
+        "https://www.gao.gov/products/gao-20-712sp",
+        "https://www.gao.gov/products/gao-24-106395",
+        "https://www.gao.gov/products/gao-26-108687",
+        "https://www.gao.gov/science-technology",
+        "https://www.itpro.com/infrastructure/the-long-goodnight-what-happens-when-a-supercomputer-becomes-obsolete"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_622921c1d4d434f9828e",
-      "coercions": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_622921c1d4d434f9828e",
-      "response_status": "completed",
-      "incomplete_reason": "",
-      "grounded_source_count": 0,
-      "search_source_urls": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_622921c1d4d434f9828e",
+      "candidate_id": "opp_4ac887930a777d12d31b",
       "coercions": []
     }
   ],
@@ -193,44 +194,30 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 164,
-      "cache_write_tokens": 5189,
+      "reasoning_tokens": 307,
+      "cache_write_tokens": 5453,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01509645,
+      "cumulative_cost_usd": 0.02637365,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13685,
+      "input_tokens": 21649,
       "cached_tokens": 0,
-      "output_tokens": 1750,
-      "web_search_calls": 1,
-      "estimated_cost_usd": 0.01509645
+      "output_tokens": 1476,
+      "web_search_calls": 2,
+      "estimated_cost_usd": 0.02637365
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 121,
-      "cache_write_tokens": 5291,
+      "reasoning_tokens": 161,
+      "cache_write_tokens": 5143,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0294344,
+      "cumulative_cost_usd": 0.0407176,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13731,
+      "input_tokens": 13420,
       "cached_tokens": 0,
-      "output_tokens": 1106,
+      "output_tokens": 1169,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01433795
-    },
-    {
-      "stage": "judge",
-      "available": true,
-      "reasoning_tokens": 0,
-      "cache_write_tokens": 2961,
-      "accounting_notes": [],
-      "cumulative_cost_usd": 0.0434309,
-      "model": "gpt-5.6-terra",
-      "input_tokens": 2964,
-      "cached_tokens": 0,
-      "output_tokens": 549,
-      "web_search_calls": 0,
-      "estimated_cost_usd": 0.0139965
+      "estimated_cost_usd": 0.01434395
     }
   ]
 }
