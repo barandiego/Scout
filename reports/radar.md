@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-11-29T01:27:40.996289+00:00
+Generated: 2026-11-29T13:39:07.171797+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 173
+- New this cycle: 177
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 652, ai 88, commerce 2, energy 631, robotics 427
+- Categories: agriculture 657, ai 90, commerce 2, energy 629, robotics 422
 
 ## Recently encountered signals
+
+### Techno‐Economic Assessment for Solar Photovoltaic Plant and Battery Energy Storage System in Capacity Firming Application: A Malaysian Perspective
+- Source: https://doi.org/10.1002/est2.70582
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Agupta01-afk/KisanVani-Agriculture-Advisor
+- Source: https://github.com/Agupta01-afk/KisanVani-Agriculture-Advisor
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Optimal sizing of a portable hybrid supercapacitor–battery energy storage system using grey wolf optimizer for off-grid photovoltaic in rural areas
 - Source: https://doi.org/10.3934/energy.2026053
@@ -446,18 +458,6 @@ Generated: 2026-11-29T01:27:40.996289+00:00
 
 ### Techno-economic optimization of an off-grid solar-wind-battery energy storage system for sustainable rural electrification in Dibo, Ethiopia
 - Source: https://doi.org/10.1063/5.0357182
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### anshjadhav700-ctrl/Hybrid-Renewable-Energy-Generator
-- Source: https://github.com/anshjadhav700-ctrl/Hybrid-Renewable-Energy-Generator
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Self‐Reliant and Stochastic Design of Microgrid for Greenhouses With Transparent Solar Panels, Battery Storage and Adaptive Heat Pumps
-- Source: https://doi.org/10.1049/gtd2.70482
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
