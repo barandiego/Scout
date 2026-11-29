@@ -10015,6 +10015,128 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-11-29T01:02:47.535356+00:00",
+      "discovery_lens": "open_finance_chile",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF's consultation describes participation requirements, risk-management obligations, data categories, and implementation timelines for the SFA.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF pone en consulta pública la normativa que regula el Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-80365.html"
+        },
+        {
+          "claim": "CMF explains that SFA data exchange is consent-based and uses remote automated interfaces such as APIs.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Sistema de Finanzas Abiertas: ¿en qué consiste?",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/articles-81097_doc_pdf.pdf"
+        },
+        {
+          "claim": "CMF confirms that Law 21.521 created the SFA and that its scope covers institutions, products, services, data types, and services defined by the CMF.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Foro Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48739.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.79,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_fe74ec40585e4bc1a5e9",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-11-29T01:02:47.646459+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use only public CMF documentation and fictitious data. Convert the technical annex into a minimal JSON/OpenAPI-style validator, publish sample test results, and invite publicly identifiable Chilean fintech developers to run their own mock payloads. Offer one fixed-price pilot only after a named organization confirms that the test output addresses an implementation task. Falsification test: if five technically relevant contacts will not run the free validator or none will pay for a limited pilot, stop rather than expanding into consulting.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A small operator can test whether the market will pay for a narrow developer-facing asset: automated schema validation, consent-record checks, endpoint regression tests, and machine-readable conformance reports for SFA integrations. This is more concrete than offering unspecified regulatory advice, but the payer and price are not yet verified.",
+      "title": "Chile open-finance implementation evidence and regression testing as a reusable technical asset",
+      "type": "software_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential revenue mechanisms are a paid developer tool, implementation package, or recurring maintenance subscription sold to a software vendor or regulated participant. No public evidence here verifies a specific buyer, price, or procurement commitment, so the opportunity remains a falsifiable prototype rather than a validated business.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-11-29T01:02:47.534328+00:00",
+      "discovery_lens": "open_finance_chile",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that the June 1, 2026 amendment adds technical specifications, a developer portal, testing/sandbox arrangements, and postpones entry into force until July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF modifica la normativa que regula el Sistema de Finanzas Abiertas e incorpora anexo técnico",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html"
+        },
+        {
+          "claim": "NCG 514 defines APIs and testing areas for fictitious-data testing and conformity certification of SFA connections.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Sección I: Perímetro del Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/normativa/ncg_514_2024.pdf"
+        },
+        {
+          "claim": "CMF describes consent-based data exchange through secure remote automated interfaces and identifies competition, inclusion, and product-access objectives.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "¿Qué son las finanzas abiertas?",
+          "url": "https://www.cmfchile.cl/educa/621/w3-article-85051.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.91,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_ca5f5fb7d21aaf6f5b5a",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-11-29T01:02:47.646169+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Start without assuming regulated status or permission to access production data: download and inspect the CMF NCG 514 technical materials and developer-portal artifacts, build a local mock API using fictitious data, and publish a short compatibility report against the documented endpoints and consent/security requirements. Send the report to 10 identifiable Chilean fintechs, payment providers, or software vendors listed in public registries and ask for a paid 1-week sandbox-readiness assessment. Falsification test: spend no more than one week building 3-5 representative mock flows; if the documentation is insufficient to execute them or no target organization agrees to review a paid pilot, abandon the wedge.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The rule creates a defined pre-production integration and conformance problem for entities that must connect to or consume SFA APIs. A narrowly scoped test harness, consent-flow validator, API-mapping workbook, and evidence package could reduce implementation risk without becoming a generic fintech consultancy. The value is tied to a public regulatory deadline and technical specification rather than an unverified demand claim.",
+      "title": "Chile SFA API-conformance and consent-flow testing wedge before July 2027",
+      "type": "service_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Sell a fixed-scope implementation-readiness package: map one participant's data and payment-initiation flows to the CMF technical annex, run available sandbox tests, identify failures, and deliver reproducible test evidence plus remediation tickets. A second possible asset is a reusable open-source test harness with paid support, but willingness to pay and procurement route remain unverified.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-10-25T03:12:13.882291+00:00",
       "discovery_lens": "open_finance_chile",
       "estimated_capital": "",
@@ -14470,60 +14592,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-22T22:58:15.832071+00:00",
-      "discovery_lens": "energy_industrial",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "DOE materials report approximately 10,300 active U.S. interconnection projects at the end of 2024, including approximately 890 GW of storage and 408 GW with draft or executed interconnection agreements.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Interconnection Queue Data and Analysis",
-          "url": "https://www.energy.gov/documents/craig-order-202-26-31-pios-exhibits-3-01-3-07-july-24-2026"
-        },
-        {
-          "claim": "FERC describes financial-readiness and site-control requirements and publicly available transmission-capacity heatmaps intended to reduce speculative queue participation.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Explainer on the Interconnection Final Rule",
-          "url": "https://www.ferc.gov/explainer-interconnection-final-rule"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.86,
-      "falsification_conditions": [],
-      "geography": "United States",
-      "id": "opp_49a6d20d0f91b3d23a8b",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-22T22:58:15.861687+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Use DOE queue data, ISO/RTO interconnection postings, FERC heatmaps, and county property records to create a sample of 25 projects in one ISO. Publish the methodology and contact project developers, storage integrators, and infrastructure investors with the sample. Falsify if at least 10 relevant organizations do not request the sample, identify errors, or agree to a paid pilot at any stated price.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "Developers, lenders, and equipment providers face a large screening problem: distinguishing projects with credible site control, queue progress, and transmission feasibility from speculative queue inventory.",
-      "title": "Interconnection-queue readiness dataset for battery and hybrid projects",
-      "type": "data_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "A narrowly scoped, regularly updated dataset ranking battery and solar-plus-storage projects by observable readiness indicators, sold as a downloadable project-screening file or paid alert feed. No buyer, price, or conversion rate is assumed.",
-      "verified_sales": null,
-      "vertical": "energy_infrastructure",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-10-20T08:26:16.030729+00:00",
       "discovery_lens": "asset_ownership",
       "estimated_capital": "",
@@ -16899,13 +16967,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-11-28T16:38:35.031039+00:00",
+  "generated_at": "2026-11-29T01:03:03.447492+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 139,
+  "rejected_excluded": 140,
   "reviewed_cards": 105,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 380,
-  "watch": 241
+  "total_distinct_opportunities": 382,
+  "watch": 242
 }

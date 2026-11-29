@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 241
+Candidates: 242
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -567,18 +567,6 @@ Candidates: 241
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.energy.gov/documents/craig-order-202-26-31-pios-exhibits-3-01-3-07-july-24-2026; https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-36
-
-## Interconnection-queue readiness dataset for battery and hybrid projects
-- Status: watch | energy_infrastructure
-- Current idea: Developers, lenders, and equipment providers face a large screening problem: distinguishing projects with credible site control, queue progress, and transmission feasibility from speculative queue inventory.
-- Potential economic capture: A narrowly scoped, regularly updated dataset ranking battery and solar-plus-storage projects by observable readiness indicators, sold as a downloadable project-screening file or paid alert feed. No buyer, price, or conversion rate is assumed.
-- **Research routes to test (NOT validated claims):**
-  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
-  - Compare owned asset, installer/distributor and project-finance participation.
-  - Verify permits and installed net payback under conservative power price scenarios.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.energy.gov/documents/craig-order-202-26-31-pios-exhibits-3-01-3-07-july-24-2026; https://www.ferc.gov/explainer-interconnection-final-rule
 
 ## Regional EV-charging procurement and installation bid-monitoring wedge
 - Status: watch | energy_infrastructure
@@ -1468,6 +1456,18 @@ Candidates: 241
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/w3-article-82752.html
 
+## Chile open-finance implementation evidence and regression testing as a reusable technical asset
+- Status: watch | open_finance_chile
+- Current idea: A small operator can test whether the market will pay for a narrow developer-facing asset: automated schema validation, consent-record checks, endpoint regression tests, and machine-readable conformance reports for SFA integrations. This is more concrete than offering unspecified regulatory advice, but the payer and price are not yet verified.
+- Potential economic capture: Potential revenue mechanisms are a paid developer tool, implementation package, or recurring maintenance subscription sold to a software vendor or regulated participant. No public evidence here verifies a specific buyer, price, or procurement commitment, so the opportunity remains a falsifiable prototype rather than a validated business.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-80365.html; https://www.cmfchile.cl/portal/prensa/625/articles-81097_doc_pdf.pdf; https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48739.html
+
 ## Chile open-finance implementation-readiness test for a consented data-use wedge
 - Status: watch | open_finance_chile
 - Current idea: A narrow compliance/readiness checklist and test-data specification could be useful to software providers preparing consent, data-security, and interoperability workflows. This is an implementation-readiness asset, not evidence that an independent operator may access bank data or act as a regulated participant.
@@ -1539,6 +1539,18 @@ Candidates: 241
 - Critical gaps: Whether ATENA exposes automated conformance results, downloadable evidence, negative-test coverage, CI/CD integration, or only a manual/testing environment.; Whether CMF, auditors, banks, or procurement departments would recognize an independent validator's report as useful evidence.; The number of entities required to implement the full SFA scope versus simplified participation.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html; https://www.cmfchile.cl/portal/principal/613/articles-82744_recurso_1.pdf; https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_cerrada.php?tpl=alt
+
+## Chile SFA API-conformance and consent-flow testing wedge before July 2027
+- Status: watch | open_finance_chile
+- Current idea: The rule creates a defined pre-production integration and conformance problem for entities that must connect to or consume SFA APIs. A narrowly scoped test harness, consent-flow validator, API-mapping workbook, and evidence package could reduce implementation risk without becoming a generic fintech consultancy. The value is tied to a public regulatory deadline and technical specification rather than an unverified demand claim.
+- Potential economic capture: Sell a fixed-scope implementation-readiness package: map one participant's data and payment-initiation flows to the CMF technical annex, run available sandbox tests, identify failures, and deliver reproducible test evidence plus remediation tickets. A second possible asset is a reusable open-source test harness with paid support, but willingness to pay and procurement route remain unverified.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/normativa/ncg_514_2024.pdf; https://www.cmfchile.cl/educa/621/w3-article-85051.html
 
 ## Chile SFA conformance and consent-flow testing for fintech participants before July 2027
 - Status: watch | open_finance_chile

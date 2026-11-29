@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-11-28T16:38:35.031039+00:00
+Generated: 2026-11-29T01:03:03.447492+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 241 (0 HQ survivors, 241 watches)
-- Rejected opportunities excluded: 139
+- Active research: 242 (0 HQ survivors, 242 watches)
+- Rejected opportunities excluded: 140
 - Critic-and-judge reviewed: 105
 - Autonomous execution authorization: 0
 
@@ -1183,6 +1183,26 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640
 
+### Chile open-finance implementation evidence and regression testing as a reusable technical asset [opp_fe74ec40585e4bc1a5e9]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A small operator can test whether the market will pay for a narrow developer-facing asset: automated schema validation, consent-record checks, endpoint regression tests, and machine-readable conformance reports for SFA integrations. This is more concrete than offering unspecified regulatory advice, but the payer and price are not yet verified.
+- Value capture: Potential revenue mechanisms are a paid developer tool, implementation package, or recurring maintenance subscription sold to a software vendor or regulated participant. No public evidence here verifies a specific buyer, price, or procurement commitment, so the opportunity remains a falsifiable prototype rather than a validated business.
+- Participation hypothesis: Use only public CMF documentation and fictitious data. Convert the technical annex into a minimal JSON/OpenAPI-style validator, publish sample test results, and invite publicly identifiable Chilean fintech developers to run their own mock payloads. Offer one fixed-price pilot only after a named organization confirms that the test output addresses an implementation task. Falsification test: if five technically relevant contacts will not run the free validator or none will pay for a limited pilot, stop rather than expanding into consulting.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-80365.html; https://www.cmfchile.cl/portal/prensa/625/articles-81097_doc_pdf.pdf; https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48739.html
+
+### Chile SFA API-conformance and consent-flow testing wedge before July 2027 [opp_ca5f5fb7d21aaf6f5b5a]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: The rule creates a defined pre-production integration and conformance problem for entities that must connect to or consume SFA APIs. A narrowly scoped test harness, consent-flow validator, API-mapping workbook, and evidence package could reduce implementation risk without becoming a generic fintech consultancy. The value is tied to a public regulatory deadline and technical specification rather than an unverified demand claim.
+- Value capture: Sell a fixed-scope implementation-readiness package: map one participant's data and payment-initiation flows to the CMF technical annex, run available sandbox tests, identify failures, and deliver reproducible test evidence plus remediation tickets. A second possible asset is a reusable open-source test harness with paid support, but willingness to pay and procurement route remain unverified.
+- Participation hypothesis: Start without assuming regulated status or permission to access production data: download and inspect the CMF NCG 514 technical materials and developer-portal artifacts, build a local mock API using fictitious data, and publish a short compatibility report against the documented endpoints and consent/security requirements. Send the report to 10 identifiable Chilean fintechs, payment providers, or software vendors listed in public registries and ask for a paid 1-week sandbox-readiness assessment. Falsification test: spend no more than one week b
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/normativa/ncg_514_2024.pdf; https://www.cmfchile.cl/educa/621/w3-article-85051.html
+
 ### Chile SFA consent-and-API conformance test harness for early participants [opp_72a43af466b08d9345bd]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Banks, account providers, fintech participants and other regulated institutions will need to validate consent handling, directory participation, API behavior, security controls and data exchange before or during staged onboarding. A reusable test asset could reduce repeated manual integration and compliance-validation work, but the exact mandatory test requirements remain dependent on technical specifications.
@@ -1972,16 +1992,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/documents/craig-order-202-26-31-pios-exhibits-3-01-3-07-july-24-2026; https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-36
-
-### Interconnection-queue readiness dataset for battery and hybrid projects [opp_49a6d20d0f91b3d23a8b]
-- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
-- Thesis: Developers, lenders, and equipment providers face a large screening problem: distinguishing projects with credible site control, queue progress, and transmission feasibility from speculative queue inventory.
-- Value capture: A narrowly scoped, regularly updated dataset ranking battery and solar-plus-storage projects by observable readiness indicators, sold as a downloadable project-screening file or paid alert feed. No buyer, price, or conversion rate is assumed.
-- Participation hypothesis: Use DOE queue data, ISO/RTO interconnection postings, FERC heatmaps, and county property records to create a sample of 25 projects in one ISO. Publish the methodology and contact project developers, storage integrators, and infrastructure investors with the sample. Falsify if at least 10 relevant organizations do not request the sample, identify errors, or agree to a paid pilot at any stated price.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.energy.gov/documents/craig-order-202-26-31-pios-exhibits-3-01-3-07-july-24-2026; https://www.ferc.gov/explainer-interconnection-final-rule
 
 ### Licensed AI-agent incident dataset with spend-control benchmark [opp_63db3fa3330ccbc1a03e]
 - Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Global
