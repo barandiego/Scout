@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-11-29T01:03:03.447492+00:00
+Generated: 2026-11-29T12:57:19.084396+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 242 (0 HQ survivors, 242 watches)
+- Active research: 245 (0 HQ survivors, 245 watches)
 - Rejected opportunities excluded: 140
-- Critic-and-judge reviewed: 105
+- Critic-and-judge reviewed: 106
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -632,6 +632,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether Chilean SFA participants will buy external testing or readiness services rather than use ATENA, internal teams or incumbent consultancies.; The number of prospective data-consumer fintechs that will actually participate in the initial implementation phases.; Whether ATENA provides sufficient test coverage, reporting, automation and evidence export for regulated production-readiness work.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html; https://www.cmfchile.cl/normativa/ncg_514_2024.pdf
+
+### Chile SFA sandbox-readiness testing for small fintechs and data-driven financial products [opp_622921c1d4d434f9828e]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A narrow productized testing asset could help small fintechs, accounting platforms, payment firms, or lenders validate API integration, consent flows, directory interoperability, and compliance evidence before the mandatory operating phase. This is a time-bounded implementation requirement, not a generic consulting market.
+- Value capture: Sell a fixed-scope sandbox test package: documented API test harness, consent-flow test cases, interoperability logs, defect report, and evidence pack suitable for the client’s own regulatory or partner discussions. A buyer or price is not established by the evidence; payment willingness must be tested before building.
+- Participation hypothesis: Use only the publicly available CMF technical materials and ATENA access process to build a small demonstrator against one documented integration flow. Contact 10 identifiable Chilean fintechs, payment providers, accounting platforms, or lenders that publicly mention API/open-finance implementation; offer a paid or refundable pilot only after confirming that the firm is preparing for SFA participation. Lowest-cost falsification: obtain three discovery calls and request one concrete integration artifact or test requirement; abandon if no prospec
+- Critic/judge: The regulatory catalyst and pre-effective-date testing environment are supported by CMF primary sources in the supplied provenance, so this is not rejected for an unverified or misread regulatory change. A legally plausible narrow wedge exists: third-party implementation-readiness support for a specific consented-data/API flow, without claiming CMF approval or certification. However, the core proposed deliverables substantially overlap
+- Next evidence gaps: Number of Chilean entities that must participate, their implementation maturity and the subset lacking internal API, security or compliance engineering capacity.; Whether ATENA produces machine-readable logs, reports or functional certificates sufficient for clients, partners or CMF processes.; Whether external certification will be mandatory for the specific small fintech segments targeted, and what accredited providers may charge.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
 
 ### Chile SFA/ATENA conformance test harness for early interoperability testing [opp_31dfdad2eb2f74b28e49]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -1823,6 +1833,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html
 
+### Chile-localized field-robot pilot brokerage rather than robot resale [opp_5dd3b8c27ee35027c8fc]
+- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
+- Thesis: A low-capital operator could test whether foreign manufacturers will fund or support a Chilean pilot through a local representative who arranges one narrowly defined field trial with an identified farm, mine-service contractor, university, or inspection operator. The economic mechanism is supplier-funded demonstration, referral, or commission only if expressly offered by the manufacturer.
+- Value capture: Seek a written referral, pilot, distribution, or technical-service agreement from the manufacturer; alternatively charge the end user for a paid feasibility study. No commission or sale is assumed.
+- Participation hypothesis: Choose one use case with an observable operational task—crop monitoring, inter-row transport, terrain inspection, or facility mapping. Ask two manufacturers for written pilot terms, technical requirements, warranty boundaries, and any authorized-partner conditions. In parallel, approach five identifiable Chilean operators with a non-binding test proposal. Lowest-cost falsification: require one supplier to provide a verifiable pilot quotation or partner path and one operator to provide a real site/task brief; return zero for that wedge if neithe
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://robusto.cl/industrias/agro/; https://ihk-exportakademie.de/wp-content/uploads/2026/04/CHL-MEX-Delegationsbroschuere_IHKEA26.pdf
+
 ### Chile-specific online data analyst and map/search evaluator [opp_ea89dae5cf6eaae0f319]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
 - Thesis: A bilingual Chile resident with detailed local geographic and business knowledge can apply for location/search-quality evaluation work. The opportunity has a concrete payer and rate estimate, but no guaranteed hours, employment relationship, or guaranteed assignment after qualification.
@@ -1962,6 +1982,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.terraclear.com/reserve-terrascout/; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
+
+### Independent integration and after-sales wedge for imported low- and mid-priced robots [opp_27db6d85dc13eb5a18c0]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile
+- Thesis: The evidence supports testing a narrower wedge around commissioning, field maintenance, spare-parts coordination, operator training, or application-specific integration for imported brands that lack a visible local service channel. It does not prove an unmet buyer need or seller scarcity.
+- Value capture: Charge for a paid site survey, commissioning package, preventive-maintenance contract, training session, or spare-parts sourcing service. No margin, buyer, or recurring revenue is assumed until independently validated.
+- Participation hypothesis: Select one imported robot family appearing in Chilean trade data but not already covered by a clearly identified official local service partner. Build a one-page service offer limited to inspection, commissioning, or maintenance; contact importers listed in public trade records and relevant factories, logistics operators, agricultural firms, or labs. Lowest-cost falsification: interview five importers or operators and ask whether they currently have local commissioning/service coverage and whether they would pay for one defined intervention; st
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.recalar.cl/categorias/robots-industriales-otros/; https://mundos-virtuales.com/en/industrial-automation/
 
 ### Independent retrofit and field-validation service for low-cost agricultural weeding robots [opp_2d12caab9bd8d5bc8fa9]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States; adaptable to Chilean specialty crops

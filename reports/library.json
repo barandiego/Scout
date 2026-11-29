@@ -5540,6 +5540,94 @@
       "ai_leverage": "",
       "authorized_for_execution": false,
       "contrary_evidence": [
+        "CMF officially launched ATENA on September 30, 2026, explicitly allowing institutions to test integrations, directory interoperability and business models before the SFA becomes effective in July 2027. Source: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "CMF states that the testing environment includes the SFA APIs, directory APIs, information-delivery and payment APIs, consent management and synthetic test data, which directly overlaps with much of the proposed testing package. Source: https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "CMF documentation says the sandbox is available through an access and configuration process and that external entities may perform certification, suggesting a possible services gap around implementation and certification preparation. Source: https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html",
+        "The regulation includes a simplified participation path for smaller entities and a formal pilot/testing period, which could expand the addressable customer pool but also reduce immediate compliance urgency. Source: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
+        "Industry coverage reports that the CMF itself leads the sandbox and that the final certification step may involve external companies or OpenID Foundation-related security processes. Source: https://chocale.cl/2026/09/cmf-present%C3%B3-atena-el-sandbox-para-la-implementaci%C3%B3n-del-sistema-de-finanzas-abiertas/"
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-11-29T12:56:58.441805+00:00",
+      "discovery_lens": "chile_technology_import",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that the technical interoperability specifications and developer portal are available, participation can include a simplified path for smaller entities, and the system’s effective date was postponed to July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System and incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
+        },
+        {
+          "claim": "CMF states that ATENA enables institutions to test integrations, directory interoperability, and business models before the SFA enters into force.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [
+        "Three or more qualified target firms confirm that ATENA is sufficient for their needs and that they would not pay for external testing or evidence-pack support.",
+        "No qualified prospect agrees to a paid or refundable pilot after ten targeted discovery conversations, despite a narrowly defined scope and clear deliverables.",
+        "CMF confirms that no third-party test report, harness or evidence pack is relevant to participation, certification or partner onboarding.",
+        "ATENA provides automated reports or certificates that fully replace the proposed deliverables for the target customer segment.",
+        "The likely buyer set is limited to entities with substantial internal engineering, compliance and legal teams that already handle the work.",
+        "External certification and security testing are dominated by accredited or incumbent providers that a small entrant cannot access or credibly compete with.",
+        "The SFA implementation timetable is postponed materially beyond July 3, 2027 or technical requirements remain too unstable for a repeatable fixed-scope product.",
+        "Prospects describe the service as discretionary consulting with no budget, rather than a requirement tied to launch, registration, certification or partner acceptance."
+      ],
+      "geography": "Chile",
+      "id": "opp_622921c1d4d434f9828e",
+      "judge_reviewed": true,
+      "judgment": "The regulatory catalyst and pre-effective-date testing environment are supported by CMF primary sources in the supplied provenance, so this is not rejected for an unverified or misread regulatory change. A legally plausible narrow wedge exists: third-party implementation-readiness support for a specific consented-data/API flow, without claiming CMF approval or certification. However, the core proposed deliverables substantially overlap with ATENA’s own APIs, directory, consent-management, synthetic-data and integration-testing capabilities. There is no evidence yet that a third-party harness, defect report, or evidence pack is accepted for certification, onboarding, or regulatory purposes, nor that small target firms have budget or urgency to pay. The opportunity survives only as tightly scoped demand and access validation, not as a validated productized-services business.",
+      "last_record_updated_at": "2026-11-29T12:57:18.458157+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Number of Chilean entities that must participate, their implementation maturity and the subset lacking internal API, security or compliance engineering capacity.",
+        "Whether ATENA produces machine-readable logs, reports or functional certificates sufficient for clients, partners or CMF processes.",
+        "Whether external certification will be mandatory for the specific small fintech segments targeted, and what accredited providers may charge.",
+        "Actual customer willingness to pay, expected package price, sales cycle, procurement constraints and whether buyers prefer incumbent consultancies or software vendors.",
+        "Whether the July 3, 2027 effective date, technical annexes, cost rules or implementation phases will change again."
+      ],
+      "participation_path": "Use only the publicly available CMF technical materials and ATENA access process to build a small demonstrator against one documented integration flow. Contact 10 identifiable Chilean fintechs, payment providers, accounting platforms, or lenders that publicly mention API/open-finance implementation; offer a paid or refundable pilot only after confirming that the firm is preparing for SFA participation. Lowest-cost falsification: obtain three discovery calls and request one concrete integration artifact or test requirement; abandon if no prospect will share a real requirement or pay for a narrowly defined pilot. Do not represent the service as regulatory approval or CMF authorization.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrow productized testing asset could help small fintechs, accounting platforms, payment firms, or lenders validate API integration, consent flows, directory interoperability, and compliance evidence before the mandatory operating phase. This is a time-bounded implementation requirement, not a generic consulting market.",
+      "title": "Chile SFA sandbox-readiness testing for small fintechs and data-driven financial products",
+      "type": "regulatory_catalyst",
+      "unknowns": [
+        "Number of Chilean entities that must participate, their implementation maturity and the subset lacking internal API, security or compliance engineering capacity.",
+        "Whether ATENA produces machine-readable logs, reports or functional certificates sufficient for clients, partners or CMF processes.",
+        "Whether external certification will be mandatory for the specific small fintech segments targeted, and what accredited providers may charge.",
+        "Actual customer willingness to pay, expected package price, sales cycle, procurement constraints and whether buyers prefer incumbent consultancies or software vendors.",
+        "Whether the July 3, 2027 effective date, technical annexes, cost rules or implementation phases will change again.",
+        "Whether ATENA access is open and operationally simple enough that prospective customers do not need outside assistance.",
+        "Whether testing artifacts created by a third party would have legal, regulatory or partner-recognition value beyond internal engineering documentation.",
+        "Competitive landscape among Chilean system integrators, banks, API providers, certification firms and regional open-banking consultants.",
+        "Which exact regulated participant class has a mandatory, near-term SFA obligation and lacks internal implementation capacity.",
+        "Whether third-party-created testing artifacts are accepted or useful to CMF, certifiers, sponsoring institutions, or commercial counterparties.",
+        "ATENA eligibility, onboarding requirements, available reporting, and whether service providers can work within a client’s environment without material friction.",
+        "Whether external certification is required for the selected workflow, who can perform it, and the pricing/credential barriers.",
+        "Qualified buyer willingness to pay, decision-maker, price ceiling, sales cycle, and procurement constraints for a fixed-scope package.",
+        "Competitor offerings and pricing from Chilean integrators, open-finance specialists, security firms, and API vendors.",
+        "Whether a narrow workflow—such as consented account-data access for a specific lender or payment use case—has a nonredundant outcome tied to launch or partner acceptance."
+      ],
+      "value_capture_mechanism": "Sell a fixed-scope sandbox test package: documented API test harness, consent-flow test cases, interoperability logs, defect report, and evidence pack suitable for the client’s own regulatory or partner discussions. A buyer or price is not established by the evidence; payment willingness must be tested before building.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [
         "The opportunity has a genuine regulatory trigger: CMF incorporated Annex 3 technical specifications, including information exchange and payment initiation requirements, and made entities able to begin development for the SFA. Source: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
         "ATENA is explicitly intended for integration testing, interoperability testing with the participant directory, technical-standard validation, and business-model validation. This supports demand for testing activity, although not necessarily demand for an independent product. Source: https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
         "The published pre-entry testing guide describes API validation, FAPI 2.0/OIDC/mTLS flows, interoperability among participant types, structured test batteries, and traceable evidence. This creates a plausible niche for automation or better developer experience. Source: https://openfinancechile.atlassian.net/wiki/spaces/OFAC/pages/706413085/Gu%2Bas%2Bde%2Bpruebas%2BSandbox%2Bperiodo%2Bprevio%2Ba%2Bla%2Bentrada%2Ben%2Bvigencia",
@@ -13674,6 +13762,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-11-29T12:56:58.443284+00:00",
+      "discovery_lens": "chile_technology_import",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "A Chile-facing distributor publicly lists imported robotic platforms for agricultural monitoring, transport, and research, and states that models are acquired directly from factories.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Robots para agro en Chile y México",
+          "url": "https://robusto.cl/industrias/agro/"
+        },
+        {
+          "claim": "The document describes a Latin American agtech intermediary with active clients and identifies manufacturers seeking distribution and technical-service partners in Chile and Latin America.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "CHL-MEX Delegationsbroschuere IHK Exportakademie",
+          "url": "https://ihk-exportakademie.de/wp-content/uploads/2026/04/CHL-MEX-Delegationsbroschuere_IHKEA26.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.7,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_5dd3b8c27ee35027c8fc",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-11-29T12:56:58.534626+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Choose one use case with an observable operational task—crop monitoring, inter-row transport, terrain inspection, or facility mapping. Ask two manufacturers for written pilot terms, technical requirements, warranty boundaries, and any authorized-partner conditions. In parallel, approach five identifiable Chilean operators with a non-binding test proposal. Lowest-cost falsification: require one supplier to provide a verifiable pilot quotation or partner path and one operator to provide a real site/task brief; return zero for that wedge if neither occurs. Do not import inventory before written supplier terms and a paid or formally sponsored pilot.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A low-capital operator could test whether foreign manufacturers will fund or support a Chilean pilot through a local representative who arranges one narrowly defined field trial with an identified farm, mine-service contractor, university, or inspection operator. The economic mechanism is supplier-funded demonstration, referral, or commission only if expressly offered by the manufacturer.",
+      "title": "Chile-localized field-robot pilot brokerage rather than robot resale",
+      "type": "commercial_localization",
+      "unknowns": [],
+      "value_capture_mechanism": "Seek a written referral, pilot, distribution, or technical-service agreement from the manufacturer; alternatively charge the end user for a paid feasibility study. No commission or sale is assumed.",
+      "verified_sales": null,
+      "vertical": "chile_localization",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-20T05:43:25.097362+00:00",
       "discovery_lens": "remote_paid_evaluation",
       "estimated_capital": "",
@@ -14420,6 +14562,60 @@
       "type": "equipment_deployment_service",
       "unknowns": [],
       "value_capture_mechanism": "Potential per-acre, per-season or deployment fee paid by a grower or farm-services contractor, but the payer, price and unit economics remain unverified.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-11-29T12:56:58.442600+00:00",
+      "discovery_lens": "chile_technology_import",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Recalar reports recent Chilean import volumes, CIF value, median unit price, importer count, and brand-level price observations for tariff subheading 8479.50.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Importaciones de robots industriales en Chile 2026",
+          "url": "https://www.recalar.cl/categorias/robots-industriales-otros/"
+        },
+        {
+          "claim": "A Chile-based firm publicly identifies itself as an official FANUC integrator and SCHUNK distributor, supporting the existence of established competitors in generic robot integration.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Industrial Automation and Robotics in Chile",
+          "url": "https://mundos-virtuales.com/en/industrial-automation/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.78,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_27db6d85dc13eb5a18c0",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-11-29T12:56:58.534482+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Select one imported robot family appearing in Chilean trade data but not already covered by a clearly identified official local service partner. Build a one-page service offer limited to inspection, commissioning, or maintenance; contact importers listed in public trade records and relevant factories, logistics operators, agricultural firms, or labs. Lowest-cost falsification: interview five importers or operators and ask whether they currently have local commissioning/service coverage and whether they would pay for one defined intervention; stop if all have incumbent coverage or decline a paid diagnostic. Do not claim authorization, exclusivity, or technical competence without supplier confirmation.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The evidence supports testing a narrower wedge around commissioning, field maintenance, spare-parts coordination, operator training, or application-specific integration for imported brands that lack a visible local service channel. It does not prove an unmet buyer need or seller scarcity.",
+      "title": "Independent integration and after-sales wedge for imported low- and mid-priced robots",
+      "type": "distribution_and_service_wedge",
+      "unknowns": [],
+      "value_capture_mechanism": "Charge for a paid site survey, commissioning package, preventive-maintenance contract, training session, or spare-parts sourcing service. No margin, buyer, or recurring revenue is assumed until independently validated.",
       "verified_sales": null,
       "vertical": "robotics_agritech",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
@@ -16967,13 +17163,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-11-29T01:03:03.447492+00:00",
+  "generated_at": "2026-11-29T12:57:19.084396+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 140,
-  "reviewed_cards": 105,
+  "reviewed_cards": 106,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 382,
-  "watch": 242
+  "total_distinct_opportunities": 385,
+  "watch": 245
 }

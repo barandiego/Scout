@@ -264,6 +264,42 @@
       "category": "chile_localization",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Choose one use case with an observable operational task—crop monitoring, inter-row transport, terrain inspection, or facility mapping. Ask two manufacturers for written pilot terms, technical requirements, warranty boundaries, and any authorized-partner conditions. In parallel, approach five identifiable Chilean operators with a non-binding test proposal. Lowest-cost falsification: require one supplier to provide a verifiable pilot quotation or partner path and one operator to provide a real site/task brief; return zero for that wedge if neither occurs. Do not import inventory before written supplier terms and a paid or formally sponsored pilot.",
+      "current_thesis": "A low-capital operator could test whether foreign manufacturers will fund or support a Chilean pilot through a local representative who arranges one narrowly defined field trial with an identified farm, mine-service contractor, university, or inspection operator. The economic mechanism is supplier-funded demonstration, referral, or commission only if expressly offered by the manufacturer.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile-localized field-robot pilot brokerage rather than robot resale",
+      "opportunity_id": "opp_5dd3b8c27ee35027c8fc",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Find the smallest Chilean workflow whose economics differ from the original geography.",
+        "Secure lawful access, partners and after-sales support rather than copy protected technology.",
+        "Run a buyer interview or mock listing to falsify assumptions before capital commitment."
+      ],
+      "supporting_source_urls": [
+        "https://robusto.cl/industrias/agro/",
+        "https://ihk-exportakademie.de/wp-content/uploads/2026/04/CHL-MEX-Delegationsbroschuere_IHKEA26.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Seek a written referral, pilot, distribution, or technical-service agreement from the manufacturer; alternatively charge the end user for a paid feasibility study. No commission or sale is assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "chile_localization",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Apply on TELUS Digital's official Chile jobs page; prepare evidence of five years' Chile residence, bilingual capability, and local geographic knowledge; complete the qualification assessment and identity checks; track task count, payment, rejection rate, and effective hourly return. Lowest-cost falsification: apply and complete only the initial profile and qualification steps, then ask support for current task availability, payout schedule, tax documentation requirements, and whether the stated USD 7.80/hour estimate applies to the assigned Chile project before spending recurring weekly time.",
       "current_thesis": "A bilingual Chile resident with detailed local geographic and business knowledge can apply for location/search-quality evaluation work. The opportunity has a concrete payer and rate estimate, but no guaranteed hours, employment relationship, or guaranteed assignment after qualification.",
       "founder_hours_initial_unverified_estimate": "",
@@ -5744,6 +5780,46 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use only the publicly available CMF technical materials and ATENA access process to build a small demonstrator against one documented integration flow. Contact 10 identifiable Chilean fintechs, payment providers, accounting platforms, or lenders that publicly mention API/open-finance implementation; offer a paid or refundable pilot only after confirming that the firm is preparing for SFA participation. Lowest-cost falsification: obtain three discovery calls and request one concrete integration artifact or test requirement; abandon if no prospect will share a real requirement or pay for a narrowly defined pilot. Do not represent the service as regulatory approval or CMF authorization.",
+      "current_thesis": "A narrow productized testing asset could help small fintechs, accounting platforms, payment firms, or lenders validate API integration, consent flows, directory interoperability, and compliance evidence before the mandatory operating phase. This is a time-bounded implementation requirement, not a generic consulting market.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Number of Chilean entities that must participate, their implementation maturity and the subset lacking internal API, security or compliance engineering capacity.",
+        "Whether ATENA produces machine-readable logs, reports or functional certificates sufficient for clients, partners or CMF processes.",
+        "Whether external certification will be mandatory for the specific small fintech segments targeted, and what accredited providers may charge.",
+        "Actual customer willingness to pay, expected package price, sales cycle, procurement constraints and whether buyers prefer incumbent consultancies or software vendors.",
+        "Whether the July 3, 2027 effective date, technical annexes, cost rules or implementation phases will change again.",
+        "Whether ATENA access is open and operationally simple enough that prospective customers do not need outside assistance.",
+        "Whether testing artifacts created by a third party would have legal, regulatory or partner-recognition value beyond internal engineering documentation."
+      ],
+      "investment_authorized": false,
+      "name": "Chile SFA sandbox-readiness testing for small fintechs and data-driven financial products",
+      "opportunity_id": "opp_622921c1d4d434f9828e",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a fixed-scope sandbox test package: documented API test harness, consent-flow test cases, interoperability logs, defect report, and evidence pack suitable for the client’s own regulatory or partner discussions. A buyer or price is not established by the evidence; payment willingness must be tested before building.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use the CMF developer portal, technical annex, sandbox, and published participation requirements to build a minimal test harness against publicly available specifications. Contact potential participant categories only after identifying them from the CMF framework; request no-access, non-production technical interviews or written confirmation of their highest-cost conformance tasks. Falsify cheaply by attempting to execute the published test flow with one open-source API client and determining whether the documentation is sufficiently complete that no paid implementation help is needed. Do not represent the operator as an authorized participant or regulated provider without separately verifying permissions.",
       "current_thesis": "Entities that intend to participate in Chile's Sistema de Finanzas Abiertas will need to translate the technical annex into API conformance tests, consent-flow controls, security evidence, and operational readiness before the staged launch. The opportunity is implementation and testing work tied to a defined regulatory artifact, not a generic fintech platform.",
       "founder_hours_initial_unverified_estimate": "",
@@ -8505,6 +8581,42 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Select one imported robot family appearing in Chilean trade data but not already covered by a clearly identified official local service partner. Build a one-page service offer limited to inspection, commissioning, or maintenance; contact importers listed in public trade records and relevant factories, logistics operators, agricultural firms, or labs. Lowest-cost falsification: interview five importers or operators and ask whether they currently have local commissioning/service coverage and whether they would pay for one defined intervention; stop if all have incumbent coverage or decline a paid diagnostic. Do not claim authorization, exclusivity, or technical competence without supplier confirmation.",
+      "current_thesis": "The evidence supports testing a narrower wedge around commissioning, field maintenance, spare-parts coordination, operator training, or application-specific integration for imported brands that lack a visible local service channel. It does not prove an unmet buyer need or seller scarcity.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Independent integration and after-sales wedge for imported low- and mid-priced robots",
+      "opportunity_id": "opp_27db6d85dc13eb5a18c0",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://www.recalar.cl/categorias/robots-industriales-otros/",
+        "https://mundos-virtuales.com/en/industrial-automation/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Charge for a paid site survey, commissioning package, preventive-maintenance contract, training session, or spare-parts sourcing service. No margin, buyer, or recurring revenue is assumed until independently validated.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use the publicly listed DJI Agras T70P/T25P/T100 price and support claims to create a one-page operating assessment. Approach farms, agricultural contractors or cooperatives that can legally use the equipment; do not promise authorization or agronomic results. Run one paid or explicitly pre-paid pilot measuring hectares covered, refill time, downtime, labor hours and chemical-use records. Falsify if no operator permits an on-site assessment, no farm supplies a measurable use case, or the pilot cannot produce a cost comparison against its current spraying method.",
       "current_thesis": "The defensible wedge is not importing the drone or claiming a supply gap. It is a testable local operating layer: pre-purchase field assessment, application planning, operator training, maintenance coordination and utilization reporting for farms that already have access to the equipment. The payer and price remain unverified.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9208,7 +9320,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-11-29T01:03:03.629573+00:00",
+  "generated_at": "2026-11-29T12:57:19.220651+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

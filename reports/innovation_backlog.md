@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 242
+Candidates: 245
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -87,6 +87,18 @@ Candidates: 242
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://jobs.telusdigital.com/jobs/18154786-online-data-analyst-chile; https://jobs.telusdigital.com/search/jobs/in/country/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site; https://app.outlier.ai/opportunities/4506395005
+
+## Chile-localized field-robot pilot brokerage rather than robot resale
+- Status: watch | chile_localization
+- Current idea: A low-capital operator could test whether foreign manufacturers will fund or support a Chilean pilot through a local representative who arranges one narrowly defined field trial with an identified farm, mine-service contractor, university, or inspection operator. The economic mechanism is supplier-funded demonstration, referral, or commission only if expressly offered by the manufacturer.
+- Potential economic capture: Seek a written referral, pilot, distribution, or technical-service agreement from the manufacturer; alternatively charge the end user for a paid feasibility study. No commission or sale is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Find the smallest Chilean workflow whose economics differ from the original geography.
+  - Secure lawful access, partners and after-sales support rather than copy protected technology.
+  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://robusto.cl/industrias/agro/; https://ihk-exportakademie.de/wp-content/uploads/2026/04/CHL-MEX-Delegationsbroschuere_IHKEA26.pdf
 
 ## Chile-specific online data analyst and map/search evaluator
 - Status: watch | chile_localization
@@ -1816,6 +1828,18 @@ Candidates: 242
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html; https://www.cmfchile.cl/normativa/ncg_514_2024.pdf
 
+## Chile SFA sandbox-readiness testing for small fintechs and data-driven financial products
+- Status: watch | open_finance_chile
+- Current idea: A narrow productized testing asset could help small fintechs, accounting platforms, payment firms, or lenders validate API integration, consent flows, directory interoperability, and compliance evidence before the mandatory operating phase. This is a time-bounded implementation requirement, not a generic consulting market.
+- Potential economic capture: Sell a fixed-scope sandbox test package: documented API test harness, consent-flow test cases, interoperability logs, defect report, and evidence pack suitable for the client’s own regulatory or partner discussions. A buyer or price is not established by the evidence; payment willingness must be tested before building.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Number of Chilean entities that must participate, their implementation maturity and the subset lacking internal API, security or compliance engineering capacity.; Whether ATENA produces machine-readable logs, reports or functional certificates sufficient for clients, partners or CMF processes.; Whether external certification will be mandatory for the specific small fintech segments targeted, and what accredited providers may charge.
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
+
 ## Chile SFA sandbox-to-compliance implementation wedge
 - Status: watch | open_finance_chile
 - Current idea: Entities that intend to participate in Chile's Sistema de Finanzas Abiertas will need to translate the technical annex into API conformance tests, consent-flow controls, security evidence, and operational readiness before the staged launch. The opportunity is implementation and testing work tied to a defined regulatory artifact, not a generic fintech platform.
@@ -2679,6 +2703,18 @@ Candidates: 242
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/1760404/000110465926075802/tm2617498d1_partiiandiii.htm; https://www.demeterobotics.com/; https://www.harnix.md/
+
+## Independent integration and after-sales wedge for imported low- and mid-priced robots
+- Status: watch | robotics_agritech
+- Current idea: The evidence supports testing a narrower wedge around commissioning, field maintenance, spare-parts coordination, operator training, or application-specific integration for imported brands that lack a visible local service channel. It does not prove an unmet buyer need or seller scarcity.
+- Potential economic capture: Charge for a paid site survey, commissioning package, preventive-maintenance contract, training session, or spare-parts sourcing service. No margin, buyer, or recurring revenue is assumed until independently validated.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.recalar.cl/categorias/robots-industriales-otros/; https://mundos-virtuales.com/en/industrial-automation/
 
 ## Independent operating-support wedge around DJI agricultural drones already sold in Chile
 - Status: watch | robotics_agritech
