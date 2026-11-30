@@ -1,77 +1,37 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 700000.0,
-      "buyer": "UNIVERSIDAD DE CHILE",
-      "closes_at": "2026-12-01T10:00:00",
-      "code": "5684-498-COT26",
-      "estimated_budget": 700000.0,
-      "name": "SISTEMA DE PROYECCIÓN INALÁMBRICA",
-      "products": 5,
-      "region": "Región Metropolitana de Santiago"
+      "available_budget_clp": 562000.0,
+      "buyer": "CORPORACION MUNICIPAL DE TURISMO DE PAIHUANO",
+      "closes_at": "2026-12-02T15:30:00",
+      "code": "1286333-36-COT26",
+      "estimated_budget": 562000.0,
+      "name": "Adquisición de bandanas tubulares de microfibra para ser usado como souvenir, colección de 9 diseños diferentes.",
+      "products": 1,
+      "region": "Región de Coquimbo"
     },
     {
-      "available_budget_clp": 800000.0,
-      "buyer": "Departamento Provincial de Educación de Cachapoal",
-      "closes_at": "2026-12-01T16:30:00",
-      "code": "2062-214-COT26",
-      "estimated_budget": 800000.0,
-      "name": "COMPRA PROYECTO INCLUSION E INTERCULTURALIDAD LICEO IGNACIO CARRERA PINTO (ART. ASEO) DEPROV. 2026",
-      "products": 22,
-      "region": "Región del Libertador General Bernardo O´Higgins"
-    },
-    {
-      "available_budget_clp": 99000.0,
-      "buyer": "Dirección de Educación, Doctrina e Historia de Carabineros",
-      "closes_at": "2026-12-01T12:00:00",
-      "code": "3323-116-COT26",
-      "estimated_budget": 99000.0,
-      "name": "ADQUISICIÓN DE VENTILADOR INDUSTRIAL DE PISO PARA LA ACADEMIA DE CIENCIAS POLICIALES",
+      "available_budget_clp": 5500000.0,
+      "buyer": "Juzgado de Garantia de San Bernardo",
+      "closes_at": "2026-12-03T12:00:00",
+      "code": "746483-34-COT26",
+      "estimated_budget": 5500000.0,
+      "name": "FLETE POR MUDANZA DESDE CIUDAD DE CALAMA A SANTIAGO DE CHILE",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 300000.0,
-      "buyer": "I MUNICIPALIDAD DE VILCUN",
-      "closes_at": "2026-11-30T19:20:00",
-      "code": "3494-565-COT26",
-      "estimated_budget": 300000.0,
-      "name": "COMPRA TELEVISOR PARA JARDIN SEMILLITAS DE CAJON - SOLICITUD DE COMPRA N°13085",
+      "available_budget_clp": 150000.0,
+      "buyer": "CORPORACION MUNICIPAL DE TURISMO DE PAIHUANO",
+      "closes_at": "2026-12-02T15:30:00",
+      "code": "1286333-35-COT26",
+      "estimated_budget": 150000.0,
+      "name": "Adquisición de mini calendarios con iman, que incluyan logo corporativo, considerando una colección de 9 diseños diferentes",
       "products": 1,
-      "region": "Región de la Araucanía"
-    },
-    {
-      "available_budget_clp": 200000.0,
-      "buyer": "Universidad de Chile",
-      "closes_at": "2026-11-30T19:30:00",
-      "code": "836959-69-COT26",
-      "estimated_budget": 200000.0,
-      "name": "ENCHUFES Y TRANSFORMADORES",
-      "products": 3,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 683000.0,
-      "buyer": "Departamento Provincial de Educación de Cachapoal",
-      "closes_at": "2026-12-01T16:00:00",
-      "code": "2062-213-COT26",
-      "estimated_budget": 683000.0,
-      "name": "COMPRA PROYECTO INCLUSION E INTERCULTURALIDAD LICEO FRANCISCO TELLO (PINTURAS Y OTROS)",
-      "products": 37,
-      "region": "Región del Libertador General Bernardo O´Higgins"
-    },
-    {
-      "available_budget_clp": 1500000.0,
-      "buyer": "Universidad de Chile",
-      "closes_at": "2026-11-30T19:00:00",
-      "code": "836959-68-COT26",
-      "estimated_budget": 1500000.0,
-      "name": "Materiales de aseo",
-      "products": 24,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región de Coquimbo"
     }
   ],
-  "active_structurally_reconstructable_count": 7,
+  "active_structurally_reconstructable_count": 3,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -89,7 +49,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-11-29T22:44:24Z",
+  "generated_at": "2026-11-30T08:42:41Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -97,16 +57,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 1
+      "no_observable_competitive_prices": 2
     },
-    "resolved": 13,
-    "structurally_reconstructable": 19,
-    "with_observable_quote_totals": 12,
-    "with_purchase_order_indicator": 5
+    "resolved": 17,
+    "structurally_reconstructable": 18,
+    "with_observable_quote_totals": 15,
+    "with_purchase_order_indicator": 1
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-11-29T22:44:24Z"
+    "changed_to": "2026-11-30T08:42:41Z"
   }
 }
