@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-11-30T06:11:23.550880+00:00
+Generated: 2026-11-30T20:50:05.302708+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 246 (0 HQ survivors, 246 watches)
-- Rejected opportunities excluded: 143
+- Active research: 247 (0 HQ survivors, 247 watches)
+- Rejected opportunities excluded: 144
 - Critic-and-judge reviewed: 106
 - Autonomous execution authorization: 0
 
@@ -1523,6 +1523,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence; https://www.sii.cl/destacados/iva_bienes/plataformas_inscritas/
 
+### Apply to TELUS Digital Online Data Analyst — Chile [opp_c93bc90fc5dd0033eb36]
+- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
+- Thesis: This is a concrete application route for Chile-based bilingual evaluators, but an application is not evidence of accepted work or income. The absence of a public rate and task-volume guarantee makes expected earnings unverified.
+- Value capture: Hourly or task-based contractor payments if accepted, onboarded, and assigned available work. Rate, payment processor, payment timing, tax treatment, and minimum payout are unknown until the employer provides project terms.
+- Participation hypothesis: Apply only through TELUS Digital’s official Chile listing, using a current CV and accurate Chile residence, language, device, and availability information. Complete the required language, critical-thinking, and role-specific assessments if invited. Before accepting any work, verify the written rate, billable definition, payment method, payment schedule, minimum threshold, contractor tax obligations, and whether work is actually available. Lowest-cost falsification: submit the application at no cost and ask support/recruiting for the missing rat
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://jobs.telusdigital.com/jobs/18154786; https://jobs.telusdigital.com/search/jobs/in/country/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site
+
 ### ATENA-ready interoperability test harness for Chilean Open Finance participants [opp_39c7ecad0f54d46c3dea]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Entities that intend to participate have a defined pre-production environment and a dated implementation requirement, creating a bounded need for test fixtures, conformance checks, consent-flow demonstrations and integration troubleshooting before production access.
@@ -2083,6 +2093,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/newsroom/press-releases/2026-53-sec-establishes-joint-data-standards-required-under-financial-data-transparency-act-2022; https://public-inspection.federalregister.gov/2026-12787.pdf
 
+### Marketplace price-and-buy-box monitoring as a narrow validation service [opp_dbcaa71e0ef84091dd80]
+- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
+- Thesis: A small operator can test a narrowly defined data product that records public listing prices, shipping charges, stock status, and buy-box/featured placement for a seller’s selected SKUs. The evidence supports the mechanism, not willingness to pay or a profitable service business.
+- Value capture: Potential one-off payment for a manually prepared competitive-price report or recurring monitoring arrangement from an existing marketplace seller. Buyer identity, budget, conversion impact, and permissible data-collection method remain unverified.
+- Participation hypothesis: Do not build software or run ads initially. Select one Chilean seller who already lists products on Mercado Libre and offer a manually produced seven-day spreadsheet for 5–10 public SKUs: timestamped competing prices, shipping cost, seller rating, stock status, and observed featured placement. Use only publicly accessible pages and comply with platform terms; do not claim that a price change will increase sales. Lowest-cost falsification: contact 10 identifiable sellers through permitted public business channels or marketplace messaging, offer
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las; https://developers.mercadolibre.cl/es_cl/referencias-de-precios
+
 ### Narrow project-origination and qualification service for BESS at curtailment-constrained Chilean nodes [opp_ea7c6177f803c409dc74]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile, especially northern Antofagasta and Atacama nodes
 - Thesis: A small operator cannot credibly build a utility-scale battery from this evidence alone, but can test a lower-capital wedge: produce paid, node-specific diligence packages for developers, equipment suppliers or infrastructure investors. The concrete asset is a verified shortlist of sites/projects with interconnection evidence, curtailment exposure, likely dispatch use, permitting status and identified technical-commercial gaps. The cash-flow source would be a documented diligence or lead-generation purchase, not speculative
@@ -2442,16 +2462,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.bis.org/media-releases/20250624-next-generation-monetary-and-financial-system-takes-shape-based-tokenised-unified-ledger-bis; https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system
-
-### Tokenized-collateral operational test around DTCC production launch [opp_9bafd4dcad1184f971fd]
-- Status: WATCH_REQUIRES_VALIDATION | public_markets | United States
-- Thesis: The executable wedge is not issuing a token or selling investment advice; it is testing whether a small compliance, reconciliation, or transaction-monitoring utility can reduce manual work around a specific tokenized-collateral workflow.
-- Value capture: A narrowly defined software utility that reconciles wallet/ledger events with conventional custody or collateral records, initially demonstrated against public test data or a sandbox. No production access, buyer, pricing, or regulatory permission is assumed.
-- Participation hypothesis: Use the SEC-cited workflow list to select one process, such as collateral-pledge reconciliation. Build a local prototype using synthetic records and publicly documented transaction schemas, then request a technical discovery call or sandbox documentation from relevant market-infrastructure participants. Falsify if the workflow cannot be reproduced with public documentation or if three qualified practitioners do not confirm that the reconciliation problem exists and is materially manual.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.sec.gov/files/cft-written-wall-street-blockchain-august-2026.pdf; https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-asset-management-derivatives-forum-020926
 
 ### Uncertainty-gated compute allocation benchmark for agentic workloads [opp_e11d955a445b8052f051]
 - Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Global, initially cloud-native software teams

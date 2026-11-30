@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-11-30T06:11:23.550880+00:00",
+  "generated_at": "2026-11-30T20:50:05.302708+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -104,7 +104,7 @@
   "high_concentration": [
     {
       "cards": 102,
-      "share": 0.415,
+      "share": 0.413,
       "theme": "chile_open_finance"
     }
   ],
@@ -304,6 +304,16 @@
     },
     {
       "all_opportunity_ids": [
+        "opp_78e3949cb81b530dd931",
+        "opp_c93bc90fc5dd0033eb36"
+      ],
+      "count": 2,
+      "representative_id": "opp_78e3949cb81b530dd931",
+      "reviewed_count": 0,
+      "theme": "chile_localization:apply_telus_digital"
+    },
+    {
+      "all_opportunity_ids": [
         "opp_99de522ad05d0e01cebc",
         "opp_6ec905db3915e1dcfb85"
       ],
@@ -320,15 +330,6 @@
       "representative_id": "opp_93e4ca60385e20e286ec",
       "reviewed_count": 0,
       "theme": "chile_localization:apply_outlier_spanish"
-    },
-    {
-      "all_opportunity_ids": [
-        "opp_78e3949cb81b530dd931"
-      ],
-      "count": 1,
-      "representative_id": "opp_78e3949cb81b530dd931",
-      "reviewed_count": 0,
-      "theme": "chile_localization:apply_telus_digital"
     },
     {
       "all_opportunity_ids": [
@@ -410,6 +411,15 @@
       "representative_id": "opp_aee80b389d96a34344be",
       "reviewed_count": 0,
       "theme": "chile_localization:low_value_import"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_dbcaa71e0ef84091dd80"
+      ],
+      "count": 1,
+      "representative_id": "opp_dbcaa71e0ef84091dd80",
+      "reviewed_count": 0,
+      "theme": "chile_localization:marketplace_price_buy"
     },
     {
       "all_opportunity_ids": [
@@ -989,15 +999,6 @@
     },
     {
       "all_opportunity_ids": [
-        "opp_9bafd4dcad1184f971fd"
-      ],
-      "count": 1,
-      "representative_id": "opp_9bafd4dcad1184f971fd",
-      "reviewed_count": 0,
-      "theme": "public_markets:tokenized_collateral_operational"
-    },
-    {
-      "all_opportunity_ids": [
         "opp_7e02ca9e2e24b8ac6b6b"
       ],
       "count": 1,
@@ -1168,6 +1169,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 246,
+  "total_original_cards": 247,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

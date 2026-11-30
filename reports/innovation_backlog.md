@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 246
+Candidates: 247
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -39,6 +39,18 @@ Candidates: 246
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence; https://www.sii.cl/destacados/iva_bienes/plataformas_inscritas/
+
+## Apply to TELUS Digital Online Data Analyst — Chile
+- Status: watch | chile_localization
+- Current idea: This is a concrete application route for Chile-based bilingual evaluators, but an application is not evidence of accepted work or income. The absence of a public rate and task-volume guarantee makes expected earnings unverified.
+- Potential economic capture: Hourly or task-based contractor payments if accepted, onboarded, and assigned available work. Rate, payment processor, payment timing, tax treatment, and minimum payout are unknown until the employer provides project terms.
+- **Research routes to test (NOT validated claims):**
+  - Find the smallest Chilean workflow whose economics differ from the original geography.
+  - Secure lawful access, partners and after-sales support rather than copy protected technology.
+  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://jobs.telusdigital.com/jobs/18154786; https://jobs.telusdigital.com/search/jobs/in/country/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site
 
 ## Chile cross-border landed-cost and product-compliance layer for sub-US$500 imports
 - Status: watch | chile_localization
@@ -159,6 +171,18 @@ Candidates: 246
 - Critical gaps: Whether target businesses actually re-key or manually reconcile supplier DTEs after receiving structured XML.; Which accounting, ERP, procurement, or warehouse systems must be integrated for the workflow to be valuable.; Whether purchase orders, goods receipts, catalogs, cost centers, and payment records are accessible in machine-readable form.
 - Possible initial budget:
 - Source URLs: https://github.com/Rayaanxrio/DocExtract; https://www.sii.cl/destacados/factura_electronica/guias_ayuda/factura_electronica.html; https://zeus.sii.cl/IVA2000/Static/Formato_XML.html
+
+## Marketplace price-and-buy-box monitoring as a narrow validation service
+- Status: watch | chile_localization
+- Current idea: A small operator can test a narrowly defined data product that records public listing prices, shipping charges, stock status, and buy-box/featured placement for a seller’s selected SKUs. The evidence supports the mechanism, not willingness to pay or a profitable service business.
+- Potential economic capture: Potential one-off payment for a manually prepared competitive-price report or recurring monitoring arrangement from an existing marketplace seller. Buyer identity, budget, conversion impact, and permissible data-collection method remain unverified.
+- **Research routes to test (NOT validated claims):**
+  - Find the smallest Chilean workflow whose economics differ from the original geography.
+  - Secure lawful access, partners and after-sales support rather than copy protected technology.
+  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las-plataformas/; https://developers.mercadolibre.cl/es_cl/referencias-de-precios
 
 ## NFC review-and-contact hardware reseller for Chilean service businesses
 - Status: watch | chile_localization
@@ -2631,18 +2655,6 @@ Candidates: 246
 - Critical gaps: Current share price, market capitalization, enterprise value, and valuation relative to realistic fiscal 2027-2030 revenue and free cash flow.; Fiscal Q3 2026 revenue recognition, backlog balance, gross margin, operating cash flow, free cash flow, and deployment slippage.; Whether backlog growth is incremental, reclassified, or predominantly extensions of Walmart and GreenBox commitments.
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/0001837240/000119312526015495/ars_2025.pdf; https://ebs.publicnow.com/view/9A4CD81A9D4548A36FCD237CFB7E0DF8C5100E09
-
-## Tokenized-collateral operational test around DTCC production launch
-- Status: watch | public_markets
-- Current idea: The executable wedge is not issuing a token or selling investment advice; it is testing whether a small compliance, reconciliation, or transaction-monitoring utility can reduce manual work around a specific tokenized-collateral workflow.
-- Potential economic capture: A narrowly defined software utility that reconciles wallet/ledger events with conventional custody or collateral records, initially demonstrated against public test data or a sandbox. No production access, buyer, pricing, or regulatory permission is assumed.
-- **Research routes to test (NOT validated claims):**
-  - Find overlooked fundamentals and a named accessible security with dated primary filings.
-  - Compare risked intrinsic value, market expectations and specific downside scenarios.
-  - Define catalysts and invalidation thresholds before any governed investment decision.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.sec.gov/files/cft-written-wall-street-blockchain-august-2026.pdf; https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-asset-management-derivatives-forum-020926
 
 ## Application-specific cobot and machine-vision retrofit assessment for Chilean agroprocessors
 - Status: watch | robotics_agritech

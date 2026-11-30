@@ -117,6 +117,42 @@
       "category": "chile_localization",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Apply only through TELUS Digital’s official Chile listing, using a current CV and accurate Chile residence, language, device, and availability information. Complete the required language, critical-thinking, and role-specific assessments if invited. Before accepting any work, verify the written rate, billable definition, payment method, payment schedule, minimum threshold, contractor tax obligations, and whether work is actually available. Lowest-cost falsification: submit the application at no cost and ask support/recruiting for the missing rate and payout terms; treat the opportunity as zero income unless accepted and paid for completed tasks. Do not pay a fee or deposit.",
+      "current_thesis": "This is a concrete application route for Chile-based bilingual evaluators, but an application is not evidence of accepted work or income. The absence of a public rate and task-volume guarantee makes expected earnings unverified.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Apply to TELUS Digital Online Data Analyst — Chile",
+      "opportunity_id": "opp_c93bc90fc5dd0033eb36",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Find the smallest Chilean workflow whose economics differ from the original geography.",
+        "Secure lawful access, partners and after-sales support rather than copy protected technology.",
+        "Run a buyer interview or mock listing to falsify assumptions before capital commitment."
+      ],
+      "supporting_source_urls": [
+        "https://jobs.telusdigital.com/jobs/18154786",
+        "https://jobs.telusdigital.com/search/jobs/in/country/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Hourly or task-based contractor payments if accepted, onboarded, and assigned available work. Rate, payment processor, payment timing, tax treatment, and minimum payout are unknown until the employer provides project terms.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "chile_localization",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Choose one category with standardized SKUs and observable prices, such as replacement parts or specialist tools. Manually collect 30 foreign and Chilean listings, calculate all-in landed prices using the SII VAT rules, and publish a simple comparison page or spreadsheet. Test distribution through category-specific communities and search ads with a strict spending cap. Falsify if fewer than five of 30 items show a meaningful verified price or availability difference after VAT and shipping, or if users do not request links/quotes. Use only registered marketplaces or clearly disclose that the operator is not the seller, importer, or warranty provider.",
       "current_thesis": "A narrow tool that compares foreign listings on an all-in Chilean basis—VAT treatment, shipping, delivery, returns, warranty, and local alternatives—could reduce purchase friction for a defined product category. The opportunity is not generic dropshipping: it is a price-and-risk comparison or procurement workflow where the buyer can verify the final payable amount before purchase.",
       "founder_hours_initial_unverified_estimate": "",
@@ -481,6 +517,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "A paid pilot or per-document reconciliation service for a defined workflow; possible cash-flow source is the operator currently paying staff or an accounting provider to re-key, validate or reconcile supplier invoices. No buyer, price or margin is assumed until interviews or a paid pilot confirm it.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "chile_localization",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Do not build software or run ads initially. Select one Chilean seller who already lists products on Mercado Libre and offer a manually produced seven-day spreadsheet for 5–10 public SKUs: timestamped competing prices, shipping cost, seller rating, stock status, and observed featured placement. Use only publicly accessible pages and comply with platform terms; do not claim that a price change will increase sales. Lowest-cost falsification: contact 10 identifiable sellers through permitted public business channels or marketplace messaging, offer a free sample using their own SKUs, and require at least one paid request or explicit price quote before building automation. Unit economics cannot be claimed until a seller pays.",
+      "current_thesis": "A small operator can test a narrowly defined data product that records public listing prices, shipping charges, stock status, and buy-box/featured placement for a seller’s selected SKUs. The evidence supports the mechanism, not willingness to pay or a profitable service business.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Marketplace price-and-buy-box monitoring as a narrow validation service",
+      "opportunity_id": "opp_dbcaa71e0ef84091dd80",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Find the smallest Chilean workflow whose economics differ from the original geography.",
+        "Secure lawful access, partners and after-sales support rather than copy protected technology.",
+        "Run a buyer interview or mock listing to falsify assumptions before capital commitment."
+      ],
+      "supporting_source_urls": [
+        "https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las-plataformas/",
+        "https://developers.mercadolibre.cl/es_cl/referencias-de-precios"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential one-off payment for a manually prepared competitive-price report or recurring monitoring arrangement from an existing marketplace seller. Buyer identity, budget, conversion impact, and permissible data-collection method remain unverified.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -8347,42 +8419,6 @@
     },
     {
       "capital_required_unverified_estimate": "",
-      "category": "public_markets",
-      "commercially_validated": false,
-      "competition_confirmed": false,
-      "current_participation_path": "Use the SEC-cited workflow list to select one process, such as collateral-pledge reconciliation. Build a local prototype using synthetic records and publicly documented transaction schemas, then request a technical discovery call or sandbox documentation from relevant market-infrastructure participants. Falsify if the workflow cannot be reproduced with public documentation or if three qualified practitioners do not confirm that the reconciliation problem exists and is materially manual.",
-      "current_thesis": "The executable wedge is not issuing a token or selling investment advice; it is testing whether a small compliance, reconciliation, or transaction-monitoring utility can reduce manual work around a specific tokenized-collateral workflow.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "United States",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Tokenized-collateral operational test around DTCC production launch",
-      "opportunity_id": "opp_9bafd4dcad1184f971fd",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Find overlooked fundamentals and a named accessible security with dated primary filings.",
-        "Compare risked intrinsic value, market expectations and specific downside scenarios.",
-        "Define catalysts and invalidation thresholds before any governed investment decision."
-      ],
-      "supporting_source_urls": [
-        "https://www.sec.gov/files/cft-written-wall-street-blockchain-august-2026.pdf",
-        "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-asset-management-derivatives-forum-020926"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "A narrowly defined software utility that reconciles wallet/ledger events with conventional custody or collateral records, initially demonstrated against public test data or a sandbox. No production access, buyer, pricing, or regulatory permission is assumed.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
@@ -9356,7 +9392,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-11-30T06:11:23.730645+00:00",
+  "generated_at": "2026-11-30T20:50:05.409089+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

@@ -12088,6 +12088,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-11-30T20:49:40.016306+00:00",
+      "discovery_lens": "remote_paid_evaluation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Official TELUS listing for a remote, part-time Chile Online Data Analyst role; describes map, location, business, search, Spanish/English evaluation work and independent-contractor conditions, but does not state a public rate or guaranteed hours.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Online Data Analyst - Chile",
+          "url": "https://jobs.telusdigital.com/jobs/18154786"
+        },
+        {
+          "claim": "Official TELUS search page currently shows one Chile AI Community opening: Online Data Analyst - Chile.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "TELUS Digital Chile AI Community jobs",
+          "url": "https://jobs.telusdigital.com/search/jobs/in/country/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.93,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_c93bc90fc5dd0033eb36",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-11-30T20:49:40.075481+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Apply only through TELUS Digital’s official Chile listing, using a current CV and accurate Chile residence, language, device, and availability information. Complete the required language, critical-thinking, and role-specific assessments if invited. Before accepting any work, verify the written rate, billable definition, payment method, payment schedule, minimum threshold, contractor tax obligations, and whether work is actually available. Lowest-cost falsification: submit the application at no cost and ask support/recruiting for the missing rate and payout terms; treat the opportunity as zero income unless accepted and paid for completed tasks. Do not pay a fee or deposit.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "This is a concrete application route for Chile-based bilingual evaluators, but an application is not evidence of accepted work or income. The absence of a public rate and task-volume guarantee makes expected earnings unverified.",
+      "title": "Apply to TELUS Digital Online Data Analyst — Chile",
+      "type": "paid_remote_evaluation_assignment",
+      "unknowns": [],
+      "value_capture_mechanism": "Hourly or task-based contractor payments if accepted, onboarded, and assigned available work. Rate, payment processor, payment timing, tax treatment, and minimum payout are unknown until the employer provides project terms.",
+      "verified_sales": null,
+      "vertical": "chile_localization",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-13T00:54:14.465305+00:00",
       "discovery_lens": "chile_technology_import",
       "estimated_capital": "",
@@ -15112,6 +15166,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-11-30T20:49:40.016980+00:00",
+      "discovery_lens": "wildcard",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Chile’s competition authority states that platform mechanisms can influence seller prices and visibility; it identifies the buy box as a mechanism capable of directly influencing prices and product visibility, with lowest offered price as the primary criterion for featured placement.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "FNE Publishes Preliminary Report of E-Commerce Market Study",
+          "url": "https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las-plataformas/"
+        },
+        {
+          "claim": "Official Mercado Libre documentation says pricing references analyze current prices of similar products, external-platform prices, sales history, and demand to guide seller pricing.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Pricing Reference — Mercado Libre Developers",
+          "url": "https://developers.mercadolibre.cl/es_cl/referencias-de-precios"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.84,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_dbcaa71e0ef84091dd80",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-11-30T20:49:40.075618+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Do not build software or run ads initially. Select one Chilean seller who already lists products on Mercado Libre and offer a manually produced seven-day spreadsheet for 5–10 public SKUs: timestamped competing prices, shipping cost, seller rating, stock status, and observed featured placement. Use only publicly accessible pages and comply with platform terms; do not claim that a price change will increase sales. Lowest-cost falsification: contact 10 identifiable sellers through permitted public business channels or marketplace messaging, offer a free sample using their own SKUs, and require at least one paid request or explicit price quote before building automation. Unit economics cannot be claimed until a seller pays.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A small operator can test a narrowly defined data product that records public listing prices, shipping charges, stock status, and buy-box/featured placement for a seller’s selected SKUs. The evidence supports the mechanism, not willingness to pay or a profitable service business.",
+      "title": "Marketplace price-and-buy-box monitoring as a narrow validation service",
+      "type": "data_asset_or_monitoring_offer",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential one-off payment for a manually prepared competitive-price report or recurring monitoring arrangement from an existing marketplace seller. Buyer identity, budget, conversion impact, and permissible data-collection method remain unverified.",
+      "verified_sales": null,
+      "vertical": "chile_localization",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-30T06:10:57.192560+00:00",
       "discovery_lens": "energy_localization",
       "estimated_capital": "",
@@ -17056,60 +17164,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-22T22:58:15.833365+00:00",
-      "discovery_lens": "tokenization_finance",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "SEC-filed testimony reports production tokenized-security transactions processed by DTCC with more than 30 financial institutions and describes Treasury/repo DvP, equity DvP, securities lending, collateral pledges, token transfers, and CCP-margin workflows.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Written Testimony on Wall Street Blockchain and Digital Asset Infrastructure",
-          "url": "https://www.sec.gov/files/cft-written-wall-street-blockchain-august-2026.pdf"
-        },
-        {
-          "claim": "The SEC states that tokenized securities remain subject to securities regulation and identifies settlement modernization, ownership visibility, and corporate-action processes as relevant tokenization effects.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Remarks at the Asset Management Derivatives Forum 2026: Treasuries and Tokenization",
-          "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-asset-management-derivatives-forum-020926"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.78,
-      "falsification_conditions": [],
-      "geography": "United States",
-      "id": "opp_9bafd4dcad1184f971fd",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-22T22:58:15.861850+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Use the SEC-cited workflow list to select one process, such as collateral-pledge reconciliation. Build a local prototype using synthetic records and publicly documented transaction schemas, then request a technical discovery call or sandbox documentation from relevant market-infrastructure participants. Falsify if the workflow cannot be reproduced with public documentation or if three qualified practitioners do not confirm that the reconciliation problem exists and is materially manual.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "The executable wedge is not issuing a token or selling investment advice; it is testing whether a small compliance, reconciliation, or transaction-monitoring utility can reduce manual work around a specific tokenized-collateral workflow.",
-      "title": "Tokenized-collateral operational test around DTCC production launch",
-      "type": "market_participation",
-      "unknowns": [],
-      "value_capture_mechanism": "A narrowly defined software utility that reconciles wallet/ledger events with conventional custody or collateral records, initially demonstrated against public test data or a sandbox. No production access, buyer, pricing, or regulatory permission is assumed.",
-      "verified_sales": null,
-      "vertical": "public_markets",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-14T11:13:44.576089+00:00",
       "discovery_lens": "ai_open_source",
       "estimated_capital": "",
@@ -17217,13 +17271,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-11-30T06:11:23.550880+00:00",
+  "generated_at": "2026-11-30T20:50:05.302708+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 143,
+  "rejected_excluded": 144,
   "reviewed_cards": 106,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 389,
-  "watch": 246
+  "total_distinct_opportunities": 391,
+  "watch": 247
 }
