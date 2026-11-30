@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-11-29T22:28:49.870951+00:00
+Generated: 2026-11-30T06:11:23.550880+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 245 (0 HQ survivors, 245 watches)
-- Rejected opportunities excluded: 142
+- Active research: 246 (0 HQ survivors, 246 watches)
+- Rejected opportunities excluded: 143
 - Critic-and-judge reviewed: 106
 - Autonomous execution authorization: 0
 
@@ -2082,6 +2082,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/newsroom/press-releases/2026-53-sec-establishes-joint-data-standards-required-under-financial-data-transparency-act-2022; https://public-inspection.federalregister.gov/2026-12787.pdf
+
+### Narrow project-origination and qualification service for BESS at curtailment-constrained Chilean nodes [opp_ea7c6177f803c409dc74]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile, especially northern Antofagasta and Atacama nodes
+- Thesis: A small operator cannot credibly build a utility-scale battery from this evidence alone, but can test a lower-capital wedge: produce paid, node-specific diligence packages for developers, equipment suppliers or infrastructure investors. The concrete asset is a verified shortlist of sites/projects with interconnection evidence, curtailment exposure, likely dispatch use, permitting status and identified technical-commercial gaps. The cash-flow source would be a documented diligence or lead-generation purchase, not speculative
+- Value capture: Charge for a fixed-scope screening or diligence package only after confirming that a prospective client is already evaluating Chilean BESS projects. A possible second mechanism is referral or sourcing compensation, but no buyer, fee or permission is established by the sources and must be negotiated rather than assumed.
+- Participation hypothesis: Use public SEN/CNE/project records and one selected northern node to create a one-page sample on three already-public projects or operating assets, including source links, node data, curtailment exposure and missing diligence items. Send the sample to identifiable project developers, EPCs, storage OEMs or infrastructure advisers and ask whether they would buy a defined update or screening package; do not claim representation or imply access. Falsify if ten targeted organizations do not accept a discovery call, cannot identify a current diligenc
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.iea.org/files/2fcd8719-121f-4248-914a-75ea2485be21/Chile2050EnergyTransitionRoadmap.pdf; https://doi.org/10.1016/j.est.2026.125203
 
 ### NFC review-and-contact displays: only a testable local resale wedge, not a seller-scarcity claim [opp_fa014b2293a26ad04e87]
 - Status: WATCH_REQUIRES_VALIDATION | physical_distribution | Chile

@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 245
+Candidates: 246
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -579,6 +579,18 @@ Candidates: 245
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.energy.gov/documents/craig-order-202-26-31-pios-exhibits-3-01-3-07-july-24-2026; https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-36
+
+## Narrow project-origination and qualification service for BESS at curtailment-constrained Chilean nodes
+- Status: watch | energy_infrastructure
+- Current idea: A small operator cannot credibly build a utility-scale battery from this evidence alone, but can test a lower-capital wedge: produce paid, node-specific diligence packages for developers, equipment suppliers or infrastructure investors. The concrete asset is a verified shortlist of sites/projects with interconnection evidence, curtailment exposure, likely dispatch use, permitting status and identified technical-commercial gaps. The cash-flow source would be a documented diligence or lead-generation purchase, not speculative battery arbitrage.
+- Potential economic capture: Charge for a fixed-scope screening or diligence package only after confirming that a prospective client is already evaluating Chilean BESS projects. A possible second mechanism is referral or sourcing compensation, but no buyer, fee or permission is established by the sources and must be negotiated rather than assumed.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.iea.org/files/2fcd8719-121f-4248-914a-75ea2485be21/Chile2050EnergyTransitionRoadmap.pdf; https://doi.org/10.1016/j.est.2026.125203
 
 ## Regional EV-charging procurement and installation bid-monitoring wedge
 - Status: watch | energy_infrastructure

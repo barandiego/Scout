@@ -1769,6 +1769,42 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use public SEN/CNE/project records and one selected northern node to create a one-page sample on three already-public projects or operating assets, including source links, node data, curtailment exposure and missing diligence items. Send the sample to identifiable project developers, EPCs, storage OEMs or infrastructure advisers and ask whether they would buy a defined update or screening package; do not claim representation or imply access. Falsify if ten targeted organizations do not accept a discovery call, cannot identify a current diligence need, or reject a written fixed-price scope. Do not spend on proprietary data, legal structuring or site control before receiving a paid order or written engagement.",
+      "current_thesis": "A small operator cannot credibly build a utility-scale battery from this evidence alone, but can test a lower-capital wedge: produce paid, node-specific diligence packages for developers, equipment suppliers or infrastructure investors. The concrete asset is a verified shortlist of sites/projects with interconnection evidence, curtailment exposure, likely dispatch use, permitting status and identified technical-commercial gaps. The cash-flow source would be a documented diligence or lead-generation purchase, not speculative battery arbitrage.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile, especially northern Antofagasta and Atacama nodes",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Narrow project-origination and qualification service for BESS at curtailment-constrained Chilean nodes",
+      "opportunity_id": "opp_ea7c6177f803c409dc74",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://www.iea.org/files/2fcd8719-121f-4248-914a-75ea2485be21/Chile2050EnergyTransitionRoadmap.pdf",
+        "https://doi.org/10.1016/j.est.2026.125203"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Charge for a fixed-scope screening or diligence package only after confirming that a prospective client is already evaluating Chilean BESS projects. A possible second mechanism is referral or sourcing compensation, but no buyer, fee or permission is established by the sources and must be negotiated rather than assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Monitor Mercado Público and regional procurement notices, create a one-page opportunity brief from one live notice, and send it to independently identified licensed installers or equipment distributors without claiming endorsement. Falsification test: process three notices using only public documents and ask at least five relevant firms whether the brief saves enough time to justify a paid pilot; return zero revenue assumptions if nobody will review or pay. Do not bid, install, or imply electrical licensing unless separately qualified.",
       "current_thesis": "The actionable opportunity is not owning charging assets on speculation; it is identifying, qualifying, and packaging small regional charger-installation opportunities for licensed electrical contractors, property owners, or equipment suppliers. The sources establish public-program and procurement activity, but not contract value, margins, or repeat demand.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9320,7 +9356,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-11-29T22:28:49.995937+00:00",
+  "generated_at": "2026-11-30T06:11:23.730645+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
