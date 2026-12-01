@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 247
+Candidates: 250
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -628,6 +628,18 @@ Candidates: 247
 - Possible initial budget:
 - Source URLs: https://www.sec.cl/electromovilidad/; https://www.agenciase.org/concurso-carga-rapida-gef-7-2026/; https://buscalicitaciones.cl/compra-agil/1078113-14-COT26/adquisicion-e-instalacion-de-cargador-para-vehiculos-electricos-requerimiento-solicitado-por-la-unidad-de-sostenibilidad-energetica
 
+## Residential netbilling verification calculator for Chilean solar customers
+- Status: watch | energy_infrastructure
+- Current idea: A narrow calculator or audit asset could compare a customer’s generation, consumption, tariff, export compensation, and payback assumptions using distributor and regulatory inputs. This is only an executable wedge if the underlying tariff and customer-bill data can be legally obtained and the output is clearly an estimate rather than an engineering or financial guarantee.
+- Potential economic capture: Sell a fixed-price bill-and-system feasibility report or license a calculator to solar installers as a pre-sales qualification tool. The evidence verifies the compensation mechanism and market activity, but does not verify installer willingness to pay or a viable price.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cne.cl/wp-content/uploads/2026/11/RMensual_ERNC_v202611.pdf; https://unopuntocinco.org/publicaciones/estado-del-netbilling-y-la-generacion-distribuida-para-el-autoconsumo-en-chile-2026
+
 ## SEC-verified solar-plus-storage prequalification for Chilean small businesses
 - Status: watch | energy_infrastructure
 - Current idea: A small operator can reduce failed site visits and non-viable proposals by screening a customer’s load profile, roof/site, equipment eligibility, and preliminary network capacity before an authorized installer prepares a formal installation and connection proposal. The value is avoided engineering and sales effort plus potential electricity-bill savings; actual savings and payback remain site-specific and unproven.
@@ -1059,6 +1071,18 @@ Candidates: 247
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://github.com/sarcascoder/dacu; https://github.com/MorpheusEMH/kreuzberg
+
+## Local, CPU-first document extraction pack for Chilean procurement and accounting PDFs
+- Status: watch | innovation_adoption
+- Current idea: A reproducible asset could convert a defined class of Spanish-language PDFs—such as supplier invoices, tenders, or customs documents—into validated CSV/JSON with page references, rather than selling generic AI integration. Local execution can be tested without sending documents to a hosted API, but extraction accuracy and license compatibility remain unknown for the target corpus.
+- Potential economic capture: Offer a fixed-scope paid batch or downloadable processing kit for one document class, including schema, validation rules, reproducible scripts, and a documented accuracy report. Payment would need to come from an organization that already processes that document class; no demand or price is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Identify a real technical capability not yet adopted in one buyer's high-value workflow.
+  - Create a repeatable owned product/data/workflow asset rather than one-off AI agency services.
+  - Measure the fully loaded operating cost, human exceptions and distribution against the status quo.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://github.com/datalab-to/indra; https://github.com/zellux/paperwise; https://arxiv.org/abs/2608.18289
 
 ## Low-cost machine-vision retrofit feasibility audit
 - Status: watch | innovation_adoption
@@ -1527,6 +1551,18 @@ Candidates: 247
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html; https://www.cmfchile.cl/portal/principal/613/articles-50600_doc_pdf.pdf
+
+## Chile Open-Finance readiness test for consented account-data products
+- Status: watch | open_finance_chile
+- Current idea: A narrowly scoped, reusable implementation asset could reduce repeated discovery work for firms preparing to test SFA integrations: a versioned endpoint/field matrix, consent-flow checklist, test-account scripts, and machine-readable conformance fixtures. The evidence supports an implementation window, but does not prove that firms will pay an independent operator.
+- Potential economic capture: Sell or license a fixed-scope technical readiness pack only if a named prospective user confirms a paid need. The asset could be updated per regulatory release rather than delivered as open-ended consulting. No buyer, price, margin, or permission is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Whether three identifiable Chilean prospects have a budget for an independent readiness pack rather than internal work or a bundled vendor service.; Who the economic buyer is: CTO, compliance lead, product leader, regulated entity, systems integrator, or external counsel.; Expected price, gross margin, sales cycle, procurement requirements, and acceptable update frequency.
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640; https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf
 
 ## Chile Open-Finance sandbox conformance kit for small participants
 - Status: watch | open_finance_chile

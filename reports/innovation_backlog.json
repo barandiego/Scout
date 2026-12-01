@@ -1914,6 +1914,42 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Build a spreadsheet first using the CNE description and publicly posted distributor compensation data; test it on one consenting household bill and one installer-provided system quote. Falsification step: obtain three redacted bills and quotes from consenting users and compare the calculator’s estimate with the installer’s existing calculation. Stop if required tariff inputs are unavailable, results cannot be reconciled, or no installer agrees to a paid trial. Do not promise savings or sell electricity; confirm any professional, regulatory, or data-use requirements before commercialization.",
+      "current_thesis": "A narrow calculator or audit asset could compare a customer’s generation, consumption, tariff, export compensation, and payback assumptions using distributor and regulatory inputs. This is only an executable wedge if the underlying tariff and customer-bill data can be legally obtained and the output is clearly an estimate rather than an engineering or financial guarantee.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Residential netbilling verification calculator for Chilean solar customers",
+      "opportunity_id": "opp_38f4d096b8129a4f7748",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://www.cne.cl/wp-content/uploads/2026/11/RMensual_ERNC_v202611.pdf",
+        "https://unopuntocinco.org/publicaciones/estado-del-netbilling-y-la-generacion-distribuida-para-el-autoconsumo-en-chile-2026"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a fixed-price bill-and-system feasibility report or license a calculator to solar installers as a pre-sales qualification tool. The evidence verifies the compensation mechanism and market activity, but does not verify installer willingness to pay or a viable price.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use the SEC authorized-installer directory as a distribution list. Contact 10-20 listed installers and offer a no-commitment pilot: screen five of their existing commercial leads using anonymized electricity bills and site information, returning a standardized go/no-go report. Separately, recruit three small businesses through local business associations or direct outreach and request permission to analyze their last 12 electricity bills. The lowest-cost falsification test is to complete five screenings manually, without buying equipment or promising installation, and measure whether at least one installer or customer requests a paid follow-up. Do not perform regulated electrical design or submit connection paperwork unless partnered with an appropriately authorized professional.",
       "current_thesis": "A small operator can reduce failed site visits and non-viable proposals by screening a customer’s load profile, roof/site, equipment eligibility, and preliminary network capacity before an authorized installer prepares a formal installation and connection proposal. The value is avoided engineering and sales effort plus potential electricity-bill savings; actual savings and payback remain site-specific and unproven.",
       "founder_hours_initial_unverified_estimate": "",
@@ -3300,6 +3336,43 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Sell a narrowly scoped self-hosted package, installation, or annual update asset to a business that already processes repetitive documents. The sources establish technical capability and licenses, but do not establish a buyer, price, accuracy on Chilean documents, or permission to resell third-party components without checking each license and trademark condition.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "innovation_adoption",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Select 30 publicly accessible Chilean Spanish-language documents from one narrow class, run the same extraction pipeline using a permissively usable code path, and manually score field accuracy. Publish a five-document sample and a license inventory. Falsification step: ask three potential users to submit redacted sample documents and request payment for a 10-document pilot before adding connectors, dashboards, or ongoing service. Verify model-weight terms and obtain permission for any non-public documents.",
+      "current_thesis": "A reproducible asset could convert a defined class of Spanish-language PDFs—such as supplier invoices, tenders, or customs documents—into validated CSV/JSON with page references, rather than selling generic AI integration. Local execution can be tested without sending documents to a hosted API, but extraction accuracy and license compatibility remain unknown for the target corpus.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile/LatAm",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Local, CPU-first document extraction pack for Chilean procurement and accounting PDFs",
+      "opportunity_id": "opp_522cb8c36d847dd7dba3",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a real technical capability not yet adopted in one buyer's high-value workflow.",
+        "Create a repeatable owned product/data/workflow asset rather than one-off AI agency services.",
+        "Measure the fully loaded operating cost, human exceptions and distribution against the status quo."
+      ],
+      "supporting_source_urls": [
+        "https://github.com/datalab-to/indra",
+        "https://github.com/zellux/paperwise",
+        "https://arxiv.org/abs/2608.18289"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Offer a fixed-scope paid batch or downloadable processing kit for one document class, including schema, validation rules, reproducible scripts, and a documented accuracy report. Payment would need to come from an organization that already processes that document class; no demand or price is assumed.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -4779,6 +4852,47 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Sell a fixed-scope technical requirements matrix, test corpus specification, or gap-assessment template to an already regulated or authorized fintech/software provider. No purchaser, price, authorization, or market access is established.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Use only CMF-public documentation and the ATENA/NCG materials as source inputs; build a small sample pack covering one use case such as account aggregation or transaction categorization. Contact three identifiable Chilean fintechs, payment firms, or software vendors through their public business channels and ask whether they would pay for a dated readiness pack or paid pilot. Falsification step: before building integrations, send the sample checklist and request a paid pre-order or written commitment for a defined deliverable; if none will commit, stop. Do not access financial data or claim regulatory compliance without authorization.",
+      "current_thesis": "A narrowly scoped, reusable implementation asset could reduce repeated discovery work for firms preparing to test SFA integrations: a versioned endpoint/field matrix, consent-flow checklist, test-account scripts, and machine-readable conformance fixtures. The evidence supports an implementation window, but does not prove that firms will pay an independent operator.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Whether three identifiable Chilean prospects have a budget for an independent readiness pack rather than internal work or a bundled vendor service.",
+        "Who the economic buyer is: CTO, compliance lead, product leader, regulated entity, systems integrator, or external counsel.",
+        "Expected price, gross margin, sales cycle, procurement requirements, and acceptable update frequency.",
+        "Whether the official developer portal, NCG 514, Anexo 3, and ATENA already cover enough detail to eliminate most paid discovery value.",
+        "Whether Anexo 4 on incremental costs or later CMF guidance materially changes implementation requirements.",
+        "How many entities will actually pre-register or test in October 2026 and how many will need external assistance.",
+        "Whether the proposed pack can be generalized across participants or must be customized to each institution's role, systems, security model, and use case."
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open-Finance readiness test for consented account-data products",
+      "opportunity_id": "opp_a2fbd8ab977c54bdcf99",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell or license a fixed-scope technical readiness pack only if a named prospective user confirms a paid need. The asset could be updated per regulatory release rather than delivered as open-ended consulting. No buyer, price, margin, or permission is assumed.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -9392,7 +9506,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-11-30T20:50:05.409089+00:00",
+  "generated_at": "2026-12-01T14:17:39.475686+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

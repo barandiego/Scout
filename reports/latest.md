@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-11-30T20:50:04.971183+00:00
+Generated: 2026-12-01T14:17:38.846944+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['wildcard', 'remote_paid_evaluation', 'inventoryless_product_validation']
-- raw_candidates: 2
-- parseable_candidates: 2
-- normalized_candidates: 2
+- lenses: ['fixed_scope_paid_research_asset', 'geographic_arbitrage', 'ai_open_source']
+- raw_candidates: 3
+- parseable_candidates: 3
+- normalized_candidates: 3
 - normalization_rejected: 0
-- grounded_sources: 4
+- grounded_sources: 8
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
 - critic_reviews: 1
 - judge_reviews: 1
 - survivors: 0
-- watches: 2
-- rejected: 1
+- watches: 3
+- rejected: 0
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.0435774
+- cost_usd: 0.0453303
 - cost_uncertain: False
-- budget_remaining_usd: 0.0364226
+- budget_remaining_usd: 0.0346697
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,9 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Regional EV-charging procurement and installation bid-monitoring wedge: deferred_by_review_cap
-- Chile SFA interoperability test harness and compliance adapter for smaller financial participants: Primary CMF evidence supports that Chile’s SFA technical standards, ATENA sandbox, and a July 2027 production timetable are real, so this is not an unverified-regulatory-change thesis. A narrow, expert-led implementation-assurance service may be legally feasible because it can operate as a vendor to regulated participants rather than itself offering regulated financial products or accessing production customer data. However, no evidence establishes that the intended customers can grant a third-party provider usable ATENA/directory access, that smaller participants must or will procure external validation, or that the service provides value beyond CMF’s free sandbox and incumbent API/core-banking vendors. The current case supports research and buyer/access validation, not a conclusion that a standalone harness has viable economics.
-- Non-China rare-earth magnet supply-chain traceability dossier: deferred_by_review_cap
 - Chile Open Finance conformance-test asset for pre-registration and sandbox integration: deferred_by_review_cap
 - Chile SFA/ATENA conformance-test kit for small fintech participants: deferred_by_review_cap
 - NFC review-and-discovery displays for Chilean hospitality businesses: deferred_by_review_cap
@@ -51,13 +48,16 @@ No survivors. Scout does not manufacture a daily winner.
 - Narrow project-origination and qualification service for BESS at curtailment-constrained Chilean nodes: deferred_by_review_cap
 - Apply to TELUS Digital Online Data Analyst — Chile: deferred_by_review_cap
 - Marketplace price-and-buy-box monitoring as a narrow validation service: deferred_by_review_cap
+- Residential netbilling verification calculator for Chilean solar customers: deferred_by_review_cap
+- Local, CPU-first document extraction pack for Chilean procurement and accounting PDFs: deferred_by_review_cap
+- Chile Open-Finance readiness test for consented account-data products: The narrow, public-documentation-based readiness research wedge is legally feasible without accessing customer financial data or operating an SFA integration, and official CMF sources in the supplied provenance support that Chile's SFA rulemaking, technical annex, and ATENA testing environment are real. However, the stated timing premise is materially misread: October 2026 is described by the critic as a voluntary pre-registration/testing milestone, while entry into force is July 3, 2027. That weakens urgency but does not invalidate a narrowly scoped demand test. The decisive issue is commercial differentiation: official CMF documentation, the developer portal, ATENA, internal teams, integrators, and incumbent API/advisory vendors may make a standalone checklist/fixture pack low-value. No buyer, budget, procurement path, price, or evidence of willingness to pay is established. Treat this only as a pre-build validation hypothesis; do not infer demand from regulatory activity alone.
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
-    "research_queue_unreviewed=128"
+    "deep_review_lane=fresh",
+    "research_queue_unreviewed=130"
   ],
   "stages": [
     {
@@ -65,32 +65,50 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 24,
+      "grounded_source_count": 42,
       "search_source_urls": [
-        "https://app.outlier.ai/opportunities?adgroup_id=%7B%7Badset.id%7D%7D&domain=spanish&language=ES&locale=CL&pod=languages",
-        "https://chocale.cl/2026/07/fne-pide-mas-transparencia-a-las-plataformas-de-e-commerce/",
-        "https://developers.mercadolibre.cl/es_cl/referencias-de-precios",
-        "https://es.wikipedia.org/wiki/MercadoLibre",
-        "https://es.wikipedia.org/wiki/Mercado_en_l%C3%ADnea",
-        "https://global-selling.mercadolibre.com/devsite/pricing-reference",
-        "https://jobs.telusdigital.com/jobs/18154786",
-        "https://jobs.telusdigital.com/jobs/search",
-        "https://jobs.telusdigital.com/search/cfm19/external/jobs",
-        "https://jobs.telusdigital.com/search/jobs/in/country/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site",
-        "https://teclazo.com/en/blog/what-to-sell-on-mercado-libre-chile-2026",
-        "https://www.df.cl/empresas/retail/informe-de-la-fne-revela-los-datos-de-mercado-libre-en-chile-concentra-mas",
-        "https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las-plataformas/",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_RE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_RE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf",
-        "https://www.latercera.com/pulso/noticia/informe-de-la-fne-describe-el-poder-de-mercado-libre-en-el-comercio-electronico-en-chile/",
-        "https://www.reddit.com/r/AskChile/comments/1xjx5h9/han_vendido_por_mercado_libre/",
-        "https://www.reddit.com/r/chile/comments/1trp1b1/precios_dinámicos_en_mercado_libre/",
-        "https://www.youtube.com/watch?v=Ne3HL05ISpc",
-        "https://www.youtube.com/watch?v=nwLj27RRNTI"
+        "https://arxiv.org/abs/2604.14314",
+        "https://arxiv.org/abs/2608.18289",
+        "https://cincodias.elpais.com/companias/2025-05-19/grenergy-firma-un-nuevo-contrato-de-energia-verde-en-chile-de-390-gwh.html",
+        "https://cran.csail.mit.edu/web/packages/tesseract/tesseract.pdf",
+        "https://elpais.com/chile/2025-10-31/alza-en-las-cuentas-de-la-luz-cuanto-es-el-monto-de-la-compensacion-anunciado-por-el-gobierno.html",
+        "https://elpais.com/chile/2026-07-16/ordenar-la-cuenta-electrica-con-un-cheque-en-blanco.html",
+        "https://elpais.com/chile/2026-11-21/ximena-rincon-ministra-de-energia-de-chile-toda-la-energia-que-estamos-botando-puede-ir-a-los-centros-de-datos.html",
+        "https://en.wikipedia.org/wiki/Apache_Tika",
+        "https://en.wikipedia.org/wiki/Asprise_OCR",
+        "https://en.wikipedia.org/wiki/Mayan_%28software%29",
+        "https://en.wikipedia.org/wiki/OCRopus",
+        "https://github.com/Amarel-Taylor-Scott/document-ai-ocr-directory",
+        "https://github.com/datalab-to/indra",
+        "https://github.com/muzili/awesome-document-tools",
+        "https://github.com/naranyala/oss-media-parsers-for-ai",
+        "https://github.com/r11up/ocr-engines/blob/main/docs/engines/tesseract.md",
+        "https://github.com/sy-forks/surya-ocr",
+        "https://github.com/xberg-io/xberg",
+        "https://github.com/zellux/paperwise",
+        "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=1209198.2025-09-11.0.0%23&nombrearchivo=Decreto-38_10-DIC-2024&radioExportar=Normas",
+        "https://unopuntocinco.org/publicaciones/estado-del-netbilling-y-la-generacion-distribuida-para-el-autoconsumo-en-chile-2026",
+        "https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-110411_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.cne.cl/wp-content/uploads/2026/11/RMensual_ERNC_v202611.pdf",
+        "https://www.reddit.com/r/Deno/comments/1r2mnx8/kreuzberg_v430_and_benchmarks/",
+        "https://www.reddit.com/r/Deno/comments/1s0fdgc/kreuzberg_v450_we_loved_doclings_model_so_much/",
+        "https://www.reddit.com/r/IBM/comments/1s0fcfg/kreuzberg_v450_we_loved_doclings_model_so_much/",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1s0f5ar/kreuzberg_v450_we_loved_doclings_model_so_much/",
+        "https://www.reddit.com/r/WebAfterAI/comments/1vhbxsh/5_opensource_repos_for_fast_local_document/",
+        "https://www.reddit.com/r/golang/comments/1s0f4a4/kreuzberg_v450_we_loved_doclings_model_so_much/",
+        "https://www.reddit.com/r/kreuzberg_dev/comments/1r2n5h3/kreuzberg_v430_and_benchmarks/",
+        "https://www.reddit.com/r/kreuzberg_dev/comments/1s0fbe6/kreuzberg_v450_we_loved_doclings_model_so_much_we/",
+        "https://www.reddit.com/r/node/comments/1r2rw9y/updates_on_open_source_project_with_node_bindings/",
+        "https://www.reddit.com/r/ollama/comments/1vejt3j/xberg_v1_a_local_cpuonly_document_extraction/",
+        "https://www.reddit.com/r/rust/comments/1r2qzr0/updates_for_open_source_project_written_in_rust/",
+        "https://www.reddit.com/r/rust/comments/1s0eyn5/kreuzberg_v450_we_loved_doclings_model_so_much/",
+        "https://www.youtube.com/watch?v=_gcqMGUWN-E",
+        "https://www.youtube.com/watch?v=ft9Cyi1krmg"
       ]
     },
     {
@@ -105,11 +123,26 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
       "index": 1,
+      "stage": "normalization",
+      "outcome": "accepted",
+      "reasons": [],
+      "changes": [
+        "contrary_evidence:list_sanitized",
+        "major_risks:list_sanitized",
+        "unknowns:list_sanitized",
+        "falsification_conditions:list_sanitized",
+        "material_update:unknown_false"
+      ],
+      "grounded_sources": 3,
+      "retry_justified": false
+    },
+    {
+      "index": 2,
       "stage": "normalization",
       "outcome": "accepted",
       "reasons": [],
@@ -125,56 +158,55 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_9bafd4dcad1184f971fd",
+      "candidate_id": "opp_a2fbd8ab977c54bdcf99",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 35,
+      "grounded_source_count": 32,
       "search_source_urls": [
-        "https://apnews.com/article/588b84ea6d3b4745da42d58bb80bd718",
-        "https://assets.ctfassets.net/so75yocayyva/6zZVoaxLnwsCAgbOyRp5tu/b4ae4dea7553aea4781dab18310357bd/Handbook__2026__digital.pdf",
-        "https://blockwest.co/learn/tokenization-rails-explained/",
-        "https://en.wikipedia.org/wiki/Galaxy_Digital_%28company%29",
-        "https://files.dtcc.com/download/assets/25221-26/0dda7e1ad30411f19acc86f716da0f4d",
-        "https://files.dtcc.com/download/assets/The%2BConnective%2BTissue%2Bof%2BDigital%2BFinance/d84d5678b79211f18b07268987ca867a",
-        "https://reports.tiger-research.com/p/dtcc-from-canton-to-solana-the-next-eng",
-        "https://www.axios.com/2023/09/25/treasurys-yields-crypto-defi",
-        "https://www.axios.com/newsletters/axios-crypto-4ae14300-a9ef-11f0-a55c-2301a8cdea6e",
-        "https://www.coingecko.com/learn/dtcc-securities-tokenization-canton-solana",
-        "https://www.dtcc.com/insights/2026/dtcc-looks-forward-to-2026-and-reflects-on-its-success-in-2025-i4aw",
-        "https://www.dtcc.com/insights/2026/tokenization-is-here-now",
-        "https://www.dtcc.com/insights/2026/tokenization-is-here-now",
-        "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live?trk=public_post_comment-text",
-        "https://www.dtcc.com/press-releases/2026/dtcc-tokenization-service-goes-live?trk=public_post_comment-text",
-        "https://www.dtcc.com/products-and-services/digital-assets/collateral-appchain",
-        "https://www.dtcc.com/products-and-services/digital-assets/collateral-appchain",
-        "https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub",
-        "https://www.dtcc.com/products-and-services/digital-assets/tokenization/live-production-trades",
-        "https://www.dtcc.com/products-and-services/digital-assets/tokenization?source=pmbug.com",
-        "https://www.dtcc.com/products-and-services/digital-assets/tokenization?source=pmbug.com",
-        "https://www.ey.com/en_us/insights/banking-capital-markets/how-tokenized-collateral-changes-collateral-management",
-        "https://www.ey.com/en_us/insights/banking-capital-markets/how-tokenized-collateral-changes-collateral-management",
-        "https://www.gdf.io/wp-content/uploads/2026/07/8.7.26_V2_Unlocking-Capital-with-U.S-Tokenized-Money-Market-Funds-for-Collateral-Mobility.pdf",
-        "https://www.imf.org/_next/data/oQJrGqEdZJ0SbLpCb_ZlD/en/-/media/files/publications/imf-notes/2026/english/insea2026001.pdf.json",
-        "https://www.mordorintelligence.com/industry-reports/collateral-management-services-market",
-        "https://www.reddit.com/r/Chainlink/comments/1tazh33/the_dtcc_is_integrating_chainlink_data_and/",
-        "https://www.reddit.com/r/Chainlink/comments/1uxe3gq/the_dtcc_processes_its_firstever_production/",
-        "https://www.reddit.com/r/Hedera/comments/1uptbiz/global_digital_finance_gdf_and_the_international/",
-        "https://www.sec.gov/files/cft-written-wall-street-blockchain-august-2026.pdf?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.techradar.com/pro/5-myths-about-crypto-payments-for-merchants-and-e-commerce",
-        "https://www.techradar.com/pro/is-this-the-future-of-trading-nyse-reportedly-building-a-venue-for-24-7-tokenized-stock-and-edf-settling",
-        "https://www.techradar.com/pro/why-operational-infrastructure-is-redefining-private-credit",
-        "https://www.youtube.com/watch?v=IGHj6dBID1c",
-        "https://www.youtube.com/watch?v=h9sKVbmyNn4"
+        "https://banky.cl/",
+        "https://cincodias.elpais.com/companias/2025-02-25/la-fintech-embat-adquiere-la-estadounidense-necto-para-reforzar-sus-servicios-bancarios.html",
+        "https://cincodias.elpais.com/companias/2026-11-19/mutua-entra-en-la-fintech-devengo-que-cierra-una-ronda-de-cinco-millones-para-acelerar-su-expansion-internacional.html",
+        "https://elpais.com/america/termometro-social/2024-10-07/digitalizacion-financiera-en-america-latina-enfrenta-nueva-era-de-transformacion-y-oportunidades.html",
+        "https://elpais.com/chile/2025-08-14/un-plan-para-robustecer-la-seguridad-bancaria-en-chile-revela-un-viejo-problema-la-brecha-digital.html",
+        "https://en.wikipedia.org/wiki/Account_aggregation",
+        "https://en.wikipedia.org/wiki/AlpacaDB",
+        "https://en.wikipedia.org/wiki/Open_finance",
+        "https://es.wikipedia.org/wiki/Agregaci%C3%B3n_de_cuentas",
+        "https://es.wikipedia.org/wiki/Fapro",
+        "https://es.wikipedia.org/wiki/ProntoPaga",
+        "https://fycom.cl/es/atena-como-pueden-prepararse-las-instituciones-financieras-para-la-entrada-en-operacion-del-sistema-de-finanzas-abiertas/",
+        "https://mambu.com/en/customer/global66",
+        "https://time.com/article/2026/04/28/time100-companies-finance/",
+        "https://www.carey.cl/en/fmc-publishes-open-finance-system-regulation",
+        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
+        "https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-77095_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-86336_doc_pdf.pdf?ts=1729632042",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-80365.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.fiskil.com/es/open-finance/chile",
+        "https://www.leychile.cl/leychile/Navegar?idNorma=1187323&idParte=10393566",
+        "https://www.openbankingtracker.com/country/chile/aggregators",
+        "https://www.runtm.com/guides/mejores-proveedores-open-finance-latam/",
+        "https://www.techradar.com/pro/how-fintech-designed-interoperable-systems-that-actually-work",
+        "https://www.youtube.com/watch?v=BJFN-A2l-Bs",
+        "https://www.youtube.com/watch?v=KIFnfUNTaDM"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_9bafd4dcad1184f971fd",
-      "coercions": []
+      "candidate_id": "opp_a2fbd8ab977c54bdcf99",
+      "coercions": [
+        "contrary_evidence"
+      ]
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_9bafd4dcad1184f971fd",
+      "candidate_id": "opp_a2fbd8ab977c54bdcf99",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -182,7 +214,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_9bafd4dcad1184f971fd",
+      "candidate_id": "opp_a2fbd8ab977c54bdcf99",
       "coercions": []
     }
   ],
@@ -190,44 +222,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 151,
-      "cache_write_tokens": 5252,
+      "reasoning_tokens": 204,
+      "cache_write_tokens": 5471,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0144552,
+      "cumulative_cost_usd": 0.01540935,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13547,
+      "input_tokens": 13973,
       "cached_tokens": 0,
-      "output_tokens": 1236,
+      "output_tokens": 1951,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0144552
+      "estimated_cost_usd": 0.01540935
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 187,
-      "cache_write_tokens": 5242,
+      "reasoning_tokens": 131,
+      "cache_write_tokens": 5593,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0290339,
+      "cumulative_cost_usd": 0.0300598,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13675,
+      "input_tokens": 14030,
       "cached_tokens": 0,
-      "output_tokens": 1318,
+      "output_tokens": 1304,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0145787
+      "estimated_cost_usd": 0.01465045
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 62,
-      "cache_write_tokens": 3391,
+      "reasoning_tokens": 78,
+      "cache_write_tokens": 3149,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0435774,
+      "cumulative_cost_usd": 0.0453303,
       "model": "gpt-5.6-terra",
-      "input_tokens": 3394,
+      "input_tokens": 3152,
       "cached_tokens": 0,
-      "output_tokens": 505,
+      "output_tokens": 616,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.0145435
+      "estimated_cost_usd": 0.0152705
     }
   ]
 }

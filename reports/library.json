@@ -482,6 +482,96 @@
     {
       "ai_leverage": "",
       "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": true,
+      "discovered_at": "2026-12-01T14:17:06.825646+00:00",
+      "discovery_lens": "fixed_scope_paid_research_asset",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF announced June 2026 amendments to NCG 514 and incorporation of a technical annex for the Open Finance System.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF modifica la normativa que regula el Sistema de Finanzas Abiertas e incorpora anexo técnico",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html"
+        },
+        {
+          "claim": "CMF FAQ states the rule governing the SFA enters into force in October 2026 and describes gradual implementation.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Preguntas Frecuentes sobre el Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640"
+        },
+        {
+          "claim": "CMF and IDB launched ATENA in September 2026 as a controlled environment for testing integrations and developments related to the SFA.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA technological sandbox",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.88,
+      "falsification_conditions": [
+        "Fewer than three qualified prospects agree to review a sample and identify a concrete paid use case.",
+        "No prospect provides a paid pre-order, signed statement of work, deposit, or written budget commitment before material build effort.",
+        "Prospects state that official CMF materials, ATENA, incumbent vendors, or internal teams already meet the need.",
+        "The plausible price does not cover research, Spanish-language validation, maintenance, sales, and liability costs at an attractive margin.",
+        "The mandatory implementation date, technical annexes, or sandbox access are delayed enough that the buying window moves beyond the operator's practical horizon.",
+        "The deliverable requires participant-specific integration or regulatory advice, converting the product into unpriced consulting.",
+        "A competing provider offers substantially similar readiness material bundled with API connectivity, compliance, testing, or implementation services.",
+        "The October 2026 pre-registration/testing milestone produces little observable activity or no prospect urgency."
+      ],
+      "geography": "Chile",
+      "id": "opp_a2fbd8ab977c54bdcf99",
+      "judge_reviewed": true,
+      "judgment": "The narrow, public-documentation-based readiness research wedge is legally feasible without accessing customer financial data or operating an SFA integration, and official CMF sources in the supplied provenance support that Chile's SFA rulemaking, technical annex, and ATENA testing environment are real. However, the stated timing premise is materially misread: October 2026 is described by the critic as a voluntary pre-registration/testing milestone, while entry into force is July 3, 2027. That weakens urgency but does not invalidate a narrowly scoped demand test. The decisive issue is commercial differentiation: official CMF documentation, the developer portal, ATENA, internal teams, integrators, and incumbent API/advisory vendors may make a standalone checklist/fixture pack low-value. No buyer, budget, procurement path, price, or evidence of willingness to pay is established. Treat this only as a pre-build validation hypothesis; do not infer demand from regulatory activity alone.",
+      "last_record_updated_at": "2026-12-01T14:17:38.581445+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether three identifiable Chilean prospects have a budget for an independent readiness pack rather than internal work or a bundled vendor service.",
+        "Who the economic buyer is: CTO, compliance lead, product leader, regulated entity, systems integrator, or external counsel.",
+        "Expected price, gross margin, sales cycle, procurement requirements, and acceptable update frequency.",
+        "Whether the official developer portal, NCG 514, Anexo 3, and ATENA already cover enough detail to eliminate most paid discovery value.",
+        "Whether Anexo 4 on incremental costs or later CMF guidance materially changes implementation requirements."
+      ],
+      "participation_path": "Use only CMF-public documentation and the ATENA/NCG materials as source inputs; build a small sample pack covering one use case such as account aggregation or transaction categorization. Contact three identifiable Chilean fintechs, payment firms, or software vendors through their public business channels and ask whether they would pay for a dated readiness pack or paid pilot. Falsification step: before building integrations, send the sample checklist and request a paid pre-order or written commitment for a defined deliverable; if none will commit, stop. Do not access financial data or claim regulatory compliance without authorization.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrowly scoped, reusable implementation asset could reduce repeated discovery work for firms preparing to test SFA integrations: a versioned endpoint/field matrix, consent-flow checklist, test-account scripts, and machine-readable conformance fixtures. The evidence supports an implementation window, but does not prove that firms will pay an independent operator.",
+      "title": "Chile Open-Finance readiness test for consented account-data products",
+      "type": "fixed_scope_paid_research_asset",
+      "unknowns": [
+        "Whether three identifiable Chilean prospects have a budget for an independent readiness pack rather than internal work or a bundled vendor service.",
+        "Who the economic buyer is: CTO, compliance lead, product leader, regulated entity, systems integrator, or external counsel.",
+        "Expected price, gross margin, sales cycle, procurement requirements, and acceptable update frequency.",
+        "Whether the official developer portal, NCG 514, Anexo 3, and ATENA already cover enough detail to eliminate most paid discovery value.",
+        "Whether Anexo 4 on incremental costs or later CMF guidance materially changes implementation requirements.",
+        "How many entities will actually pre-register or test in October 2026 and how many will need external assistance.",
+        "Whether the proposed pack can be generalized across participants or must be customized to each institution's role, systems, security model, and use case.",
+        "Whether the operator has Spanish-language, Chilean regulatory, API-security, and local business-development access.",
+        "Whether existing API providers, consulting firms, law firms, banks, or industry associations already offer equivalent artifacts.",
+        "Whether the target market values conformance fixtures and test-account scripts enough to pay separately for them.",
+        "Whether at least three named Chilean prospective buyers identify a concrete paid use case and have a budget before any material build.",
+        "The actual economic buyer and procurement route for a dated readiness pack.",
+        "Whether public CMF/ATENA materials already provide sufficient endpoint, consent, testing, and conformance detail.",
+        "Expected price, sales cycle, update obligations, gross margin, and professional-liability exposure.",
+        "Whether ATENA or subsequent CMF guidance requires credentials, enrollment, or role-specific access that cannot be represented through reusable public artifacts.",
+        "Which specific participant role and consented-data workflow has enough pain to support a product rather than general open-finance research."
+      ],
+      "value_capture_mechanism": "Sell or license a fixed-scope technical readiness pack only if a named prospective user confirms a paid need. The asset could be updated per regulatory release rather than delivered as open-ended consulting. No buyer, price, margin, or permission is assumed.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
       "contrary_evidence": [
         "There is genuine evidence that the underlying supply exists: VIC Robotics publicly describes RaaS beginning at UF 20/month, with installation, mapping, maintenance, hardware replacement, software updates, and local support included. It identifies cleaning use cases across supermarkets, logistics, hospitals, hotels, and industrial sites. Robotic Work states that it is an official PUDU distributor in Chile and has local technical capacity and spare parts. Dimacofi separately markets PUDU cleaning equipment with national support. Geoprospec markets Gausium robots in Chile and explicitly describes RaaS as a way to validate results before purchase. Intertrade markets GIROX autonomous cleaning in Chile and claims existing operation across several facility classes. These facts support supplier availability and category legitimacy, but they do not prove that an independent intermediary can capture value. Source URLs: https://www.vicrobotics.com/faq ; https://www.robotic-work.com/ ; https://www.dimacofi.cl/pudu-cc1-pro/ ; https://geoprospec.cl/robots-de-limpieza/ ; https://www.intertrade.cl/girox/"
       ],
@@ -11018,6 +11108,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-01T14:17:06.827174+00:00",
+      "discovery_lens": "ai_open_source",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The repository describes a 1M-parameter OCR model intended to run on CPU, identifies Apache 2.0 code, and separately notes modified OpenRAIL-M conditions for model weights.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Indra OCR repository",
+          "url": "https://github.com/datalab-to/indra"
+        },
+        {
+          "claim": "Paperwise describes a self-hosted platform for OCR, metadata extraction, document organization, and grounded question answering.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Paperwise open-source document intelligence platform",
+          "url": "https://github.com/zellux/paperwise"
+        },
+        {
+          "claim": "The paper evaluates open-source OCR/LLM/VLM systems for structured extraction on a realistic public-sector document task and highlights the need for task-specific evaluation.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Evaluating Structured Information Extraction with Open Models in a High Risk Public Sector Application",
+          "url": "https://arxiv.org/abs/2608.18289"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.78,
+      "falsification_conditions": [],
+      "geography": "Chile/LatAm",
+      "id": "opp_522cb8c36d847dd7dba3",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-01T14:17:06.958312+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Select 30 publicly accessible Chilean Spanish-language documents from one narrow class, run the same extraction pipeline using a permissively usable code path, and manually score field accuracy. Publish a five-document sample and a license inventory. Falsification step: ask three potential users to submit redacted sample documents and request payment for a 10-document pilot before adding connectors, dashboards, or ongoing service. Verify model-weight terms and obtain permission for any non-public documents.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A reproducible asset could convert a defined class of Spanish-language PDFs—such as supplier invoices, tenders, or customs documents—into validated CSV/JSON with page references, rather than selling generic AI integration. Local execution can be tested without sending documents to a hosted API, but extraction accuracy and license compatibility remain unknown for the target corpus.",
+      "title": "Local, CPU-first document extraction pack for Chilean procurement and accounting PDFs",
+      "type": "fixed_scope_paid_research_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Offer a fixed-scope paid batch or downloadable processing kit for one document class, including schema, validation rules, reproducible scripts, and a documented accuracy report. Payment would need to come from an organization that already processes that document class; no demand or price is assumed.",
+      "verified_sales": null,
+      "vertical": "innovation_adoption",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-05T19:29:41.540016+00:00",
       "discovery_lens": "public_markets",
       "estimated_capital": "",
@@ -16462,6 +16613,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-01T14:17:06.828489+00:00",
+      "discovery_lens": "geographic_arbitrage",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CNE states that Chile’s netbilling framework permits users to sell surplus electricity to the distributor at a regulated price and reports distributed-generation installations.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CNE Monthly Renewable Energy Report, November 2026",
+          "url": "https://www.cne.cl/wp-content/uploads/2026/11/RMensual_ERNC_v202611.pdf"
+        },
+        {
+          "claim": "The report tracks the evolution of netbilling capacity installed in Chile through 2026.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Estado del Netbilling y la Generación Distribuida para el Autoconsumo en Chile 2026",
+          "url": "https://unopuntocinco.org/publicaciones/estado-del-netbilling-y-la-generacion-distribuida-para-el-autoconsumo-en-chile-2026"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.84,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_38f4d096b8129a4f7748",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-01T14:17:06.958088+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Build a spreadsheet first using the CNE description and publicly posted distributor compensation data; test it on one consenting household bill and one installer-provided system quote. Falsification step: obtain three redacted bills and quotes from consenting users and compare the calculator’s estimate with the installer’s existing calculation. Stop if required tariff inputs are unavailable, results cannot be reconciled, or no installer agrees to a paid trial. Do not promise savings or sell electricity; confirm any professional, regulatory, or data-use requirements before commercialization.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrow calculator or audit asset could compare a customer’s generation, consumption, tariff, export compensation, and payback assumptions using distributor and regulatory inputs. This is only an executable wedge if the underlying tariff and customer-bill data can be legally obtained and the output is clearly an estimate rather than an engineering or financial guarantee.",
+      "title": "Residential netbilling verification calculator for Chilean solar customers",
+      "type": "fixed_scope_paid_research_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Sell a fixed-price bill-and-system feasibility report or license a calculator to solar installers as a pre-sales qualification tool. The evidence verifies the compensation mechanism and market activity, but does not verify installer willingness to pay or a viable price.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-10-31T04:02:36.498195+00:00",
       "discovery_lens": "public_markets",
       "estimated_capital": "",
@@ -17271,13 +17476,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-11-30T20:50:05.302708+00:00",
+  "generated_at": "2026-12-01T14:17:39.307300+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 144,
-  "reviewed_cards": 106,
+  "reviewed_cards": 107,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 391,
-  "watch": 247
+  "total_distinct_opportunities": 394,
+  "watch": 250
 }

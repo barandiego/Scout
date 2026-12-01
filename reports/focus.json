@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-11-30T20:50:05.302708+00:00",
+  "generated_at": "2026-12-01T14:17:39.307300+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 101,
+      "other_cards_in_theme": 102,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -103,15 +103,15 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 102,
-      "share": 0.413,
+      "cards": 103,
+      "share": 0.412,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 101,
+  "theme_count": 102,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -128,6 +128,7 @@
         "opp_6a4b728dc1deec492d30",
         "opp_33f9b9c1789fa5606675",
         "opp_2602d2c8d12890a63912",
+        "opp_a2fbd8ab977c54bdcf99",
         "opp_f3ed71056a8945eb39da",
         "opp_a8a38cf6ef6ec7de4fdb",
         "opp_c1cd86e33e0ccaf8bbbd",
@@ -218,9 +219,9 @@
         "opp_91e6aa643afeffa47819",
         "opp_b67b5eb3dae2206c837c"
       ],
-      "count": 102,
+      "count": 103,
       "representative_id": "opp_e65bfa2752c716623239",
-      "reviewed_count": 62,
+      "reviewed_count": 63,
       "theme": "chile_open_finance"
     },
     {
@@ -311,6 +312,16 @@
       "representative_id": "opp_78e3949cb81b530dd931",
       "reviewed_count": 0,
       "theme": "chile_localization:apply_telus_digital"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_522cb8c36d847dd7dba3",
+        "opp_1e56231188a972422e29"
+      ],
+      "count": 2,
+      "representative_id": "opp_522cb8c36d847dd7dba3",
+      "reviewed_count": 0,
+      "theme": "document_extraction"
     },
     {
       "all_opportunity_ids": [
@@ -504,15 +515,6 @@
     },
     {
       "all_opportunity_ids": [
-        "opp_1e56231188a972422e29"
-      ],
-      "count": 1,
-      "representative_id": "opp_1e56231188a972422e29",
-      "reviewed_count": 0,
-      "theme": "document_extraction"
-    },
-    {
-      "all_opportunity_ids": [
         "opp_fa54176321cf12d8b287"
       ],
       "count": 1,
@@ -591,6 +593,15 @@
       "representative_id": "opp_a193543251a6c89867cc",
       "reviewed_count": 0,
       "theme": "energy_infrastructure:regional_ev_charging"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_38f4d096b8129a4f7748"
+      ],
+      "count": 1,
+      "representative_id": "opp_38f4d096b8129a4f7748",
+      "reviewed_count": 0,
+      "theme": "energy_infrastructure:residential_netbilling_verification"
     },
     {
       "all_opportunity_ids": [
@@ -1169,6 +1180,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 247,
+  "total_original_cards": 250,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

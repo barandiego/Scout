@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-11-30T20:50:05.302708+00:00
+Generated: 2026-12-01T14:17:39.307300+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 247 (0 HQ survivors, 247 watches)
+- Active research: 250 (0 HQ survivors, 250 watches)
 - Rejected opportunities excluded: 144
-- Critic-and-judge reviewed: 106
+- Critic-and-judge reviewed: 107
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -62,6 +62,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether ATENA exposes automated test results, downloadable traces, negative-test coverage, CI integration, or machine-readable conformance reports sufficient for pro; Whether CMF or accredited entities will require an external certification or validation artifact, or whether only ATENA and formal accreditation will matter.; The number of institutions that must integrate, their implementation budgets, and whether banks, PSBI/PSIP firms, vendors, or consultancies control the purchasing de
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://api.cmfchile.cl/
+
+### Chile Open-Finance readiness test for consented account-data products [opp_a2fbd8ab977c54bdcf99]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A narrowly scoped, reusable implementation asset could reduce repeated discovery work for firms preparing to test SFA integrations: a versioned endpoint/field matrix, consent-flow checklist, test-account scripts, and machine-readable conformance fixtures. The evidence supports an implementation window, but does not prove that firms will pay an independent operator.
+- Value capture: Sell or license a fixed-scope technical readiness pack only if a named prospective user confirms a paid need. The asset could be updated per regulatory release rather than delivered as open-ended consulting. No buyer, price, margin, or permission is assumed.
+- Participation hypothesis: Use only CMF-public documentation and the ATENA/NCG materials as source inputs; build a small sample pack covering one use case such as account aggregation or transaction categorization. Contact three identifiable Chilean fintechs, payment firms, or software vendors through their public business channels and ask whether they would pay for a dated readiness pack or paid pilot. Falsification step: before building integrations, send the sample checklist and request a paid pre-order or written commitment for a defined deliverable; if none will comm
+- Critic/judge: The narrow, public-documentation-based readiness research wedge is legally feasible without accessing customer financial data or operating an SFA integration, and official CMF sources in the supplied provenance support that Chile's SFA rulemaking, technical annex, and ATENA testing environment are real. However, the stated timing premise is materially misread: October 2026 is described by the critic as a voluntary pre-registration/testi
+- Next evidence gaps: Whether three identifiable Chilean prospects have a budget for an independent readiness pack rather than internal work or a bundled vendor service.; Who the economic buyer is: CTO, compliance lead, product leader, regulated entity, systems integrator, or external counsel.; Expected price, gross margin, sales cycle, procurement requirements, and acceptable update frequency.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640; https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf
 
 ### Chile RaaS deployment wedge for industrial-floor cleaning [opp_2f1839bb1c72fe283049]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile
@@ -1343,6 +1353,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.mercadolibre.cl/mas-vendidos/MLC1616; https://proveedores.flashdrop.cl/; https://www.zagaimp.com/
 
+### Local, CPU-first document extraction pack for Chilean procurement and accounting PDFs [opp_522cb8c36d847dd7dba3]
+- Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Chile/LatAm
+- Thesis: A reproducible asset could convert a defined class of Spanish-language PDFs—such as supplier invoices, tenders, or customs documents—into validated CSV/JSON with page references, rather than selling generic AI integration. Local execution can be tested without sending documents to a hosted API, but extraction accuracy and license compatibility remain unknown for the target corpus.
+- Value capture: Offer a fixed-scope paid batch or downloadable processing kit for one document class, including schema, validation rules, reproducible scripts, and a documented accuracy report. Payment would need to come from an organization that already processes that document class; no demand or price is assumed.
+- Participation hypothesis: Select 30 publicly accessible Chilean Spanish-language documents from one narrow class, run the same extraction pipeline using a permissively usable code path, and manually score field accuracy. Publish a five-document sample and a license inventory. Falsification step: ask three potential users to submit redacted sample documents and request payment for a 10-document pilot before adding connectors, dashboards, or ongoing service. Verify model-weight terms and obtain permission for any non-public documents.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://github.com/datalab-to/indra; https://github.com/zellux/paperwise; https://arxiv.org/abs/2608.18289
+
 ### Merger-arbitrage screening around the Paramount-Warner Bros. Discovery transaction [opp_94f35432533ab548a1f0]
 - Status: WATCH_REQUIRES_VALIDATION | public_markets | United States
 - Thesis: The transaction creates a directly observable spread-or-no-spread event whose value depends on the current WBD price, closing probability, timing, financing, regulatory conditions, and any adjustment mechanics. This is an executable public-market research setup, not a claim that the spread is attractive without a live price and risk calculation.
@@ -2332,6 +2352,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/2079013/000182912626010707/hallchadwickacq_ex99-1.htm; https://www.energy.gov/mesc/funding
+
+### Residential netbilling verification calculator for Chilean solar customers [opp_38f4d096b8129a4f7748]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile
+- Thesis: A narrow calculator or audit asset could compare a customer’s generation, consumption, tariff, export compensation, and payback assumptions using distributor and regulatory inputs. This is only an executable wedge if the underlying tariff and customer-bill data can be legally obtained and the output is clearly an estimate rather than an engineering or financial guarantee.
+- Value capture: Sell a fixed-price bill-and-system feasibility report or license a calculator to solar installers as a pre-sales qualification tool. The evidence verifies the compensation mechanism and market activity, but does not verify installer willingness to pay or a viable price.
+- Participation hypothesis: Build a spreadsheet first using the CNE description and publicly posted distributor compensation data; test it on one consenting household bill and one installer-provided system quote. Falsification step: obtain three redacted bills and quotes from consenting users and compare the calculator’s estimate with the installer’s existing calculation. Stop if required tariff inputs are unavailable, results cannot be reconciled, or no installer agrees to a paid trial. Do not promise savings or sell electricity; confirm any professional, regulatory, or
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cne.cl/wp-content/uploads/2026/11/RMensual_ERNC_v202611.pdf; https://unopuntocinco.org/publicaciones/estado-del-netbilling-y-la-generacion-distribuida-para-el-autoconsumo-en-chile-2026
 
 ### Restructuring-event monitoring and document-based catalyst research around Trinseo [opp_91d2d1e9524976272e95]
 - Status: WATCH_REQUIRES_VALIDATION | public_markets | United States / Ireland
