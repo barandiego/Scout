@@ -1,16 +1,58 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-01T02:49:04.355902+00:00
+Generated: 2026-12-01T22:56:28.032860+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 197
+- New this cycle: 230
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): none
-- Categories: agriculture 665, ai 92, commerce 2, energy 621, robotics 420
+- Feed failures (fail-open for public intake only): chile_nfc_commerce_news:unavailable_or_invalid
+- Categories: agriculture 672, ai 94, commerce 2, energy 623, robotics 409
 
 ## Recently encountered signals
+
+### Dhivagar9952/PrecisionAgriculturePy
+- Source: https://github.com/Dhivagar9952/PrecisionAgriculturePy
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### yatharthburde-debug/agroverse
+- Source: https://github.com/yatharthburde-debug/agroverse
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Degradation-aware techno-economic assessment of grid-connected photovoltaic–battery energy storage systems under tropical climate conditions
+- Source: https://doi.org/10.1016/j.est.2026.126079
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Research on Energy Optimization Management Technology for Grid-Connected Microgrids Based on Solid-State Battery Energy Storage
+- Source: https://doi.org/10.54254/2755-2721/2027.39734
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### hassanouammou/PotatoIoT
+- Source: https://github.com/hassanouammou/PotatoIoT
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### marwaalyammahi3-rgb/Agri-Compass
+- Source: https://github.com/marwaalyammahi3-rgb/Agri-Compass
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### SimpleG2019/awesome-chinese-agritech-and-smart-farming
+- Source: https://github.com/SimpleG2019/awesome-chinese-agritech-and-smart-farming
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Omarr127/AgriWin_G2
 - Source: https://github.com/Omarr127/AgriWin_G2
@@ -416,48 +458,6 @@ Generated: 2026-12-01T02:49:04.355902+00:00
 
 ### Tokiarivelo/mitsinjo-grid
 - Source: https://github.com/Tokiarivelo/mitsinjo-grid
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### saravanansaravanan49044-byte/Smart-Irrigation-Prediction-System-using-ML
-- Source: https://github.com/saravanansaravanan49044-byte/Smart-Irrigation-Prediction-System-using-ML
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### adinath-ugale/AgriSense-AI
-- Source: https://github.com/adinath-ugale/AgriSense-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### tanishkaD23/KrishiMitra-AI
-- Source: https://github.com/tanishkaD23/KrishiMitra-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### vedantrevale6969/jalrakshak
-- Source: https://github.com/vedantrevale6969/jalrakshak
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### shreyasjadhav7042/Smart-Farming-Assistant
-- Source: https://github.com/shreyasjadhav7042/Smart-Farming-Assistant
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### A Safety-Aware Fuzzy Neural Network for Real-Time Energy Management of Battery Energy Storage in Grid-Connected Microgrids
-- Source: https://doi.org/10.1109/appeec67771.2026.11749996
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Optimization of a Solar and Battery Storage Microgrid for Island Communities: An Energy-as-a-Service Model
-- Source: https://doi.org/10.1109/appeec67771.2026.11750011
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
