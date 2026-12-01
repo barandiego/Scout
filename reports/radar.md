@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-11-30T08:48:23.958513+00:00
+Generated: 2026-12-01T02:49:04.355902+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 187
+- New this cycle: 197
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 658, ai 92, commerce 2, energy 628, robotics 420
+- Categories: agriculture 665, ai 92, commerce 2, energy 621, robotics 420
 
 ## Recently encountered signals
+
+### Omarr127/AgriWin_G2
+- Source: https://github.com/Omarr127/AgriWin_G2
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Techno‐Economic Assessment for Solar Photovoltaic Plant and Battery Energy Storage System in Capacity Firming Application: A Malaysian Perspective
 - Source: https://doi.org/10.1002/est2.70582
@@ -452,12 +458,6 @@ Generated: 2026-11-30T08:48:23.958513+00:00
 
 ### Optimization of a Solar and Battery Storage Microgrid for Island Communities: An Energy-as-a-Service Model
 - Source: https://doi.org/10.1109/appeec67771.2026.11750011
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Techno-economic optimization of an off-grid solar-wind-battery energy storage system for sustainable rural electrification in Dibo, Ethiopia
-- Source: https://doi.org/10.1063/5.0357182
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
