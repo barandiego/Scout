@@ -1,113 +1,125 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 315000.0,
-      "buyer": "SERVICIO DE SALUD ARAUCANIA NORTE",
-      "closes_at": "2026-12-04T12:00:00",
-      "code": "1057390-370-COT26",
-      "estimated_budget": 315000.0,
-      "name": "COMPRA MATERIALES ELECTRICOS - DSSAN",
-      "products": 8,
+      "available_budget_clp": 2000000.0,
+      "buyer": "I MUNICIPALIDAD DE QUIRIHUE",
+      "closes_at": "2026-12-02T20:00:00",
+      "code": "4174-161-COT26",
+      "estimated_budget": 2000000.0,
+      "name": "ADORNOS Y ORNAMENTACION NAVIDEÑA PARA ARBOL NAVIDAD",
+      "products": 1,
+      "region": "Región del Ñuble"
+    },
+    {
+      "available_budget_clp": 492000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-03T10:00:00",
+      "code": "800-7983-COT26",
+      "estimated_budget": 492000.0,
+      "name": "CML_CARBOXYMETHYLCELLULO MMNº901",
+      "products": 2,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 243146.0,
+      "buyer": "I MUNICIPALIDAD DE SAN PEDRO",
+      "closes_at": "2026-12-02T20:00:00",
+      "code": "4498-107-COT26",
+      "estimated_budget": 243146.0,
+      "name": "Mesas escolares normada Nº5 para escuela Atalicio Aguilar Armijo, Faep 2025 M/20",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 1785000.0,
+      "buyer": "I MUNICIPALIDAD DE PUCON",
+      "closes_at": "2026-12-03T13:00:00",
+      "code": "2389-716-COT26",
+      "estimated_budget": 1785000.0,
+      "name": "Losartán Potásico 50mg, comprimidos recubiertos.",
+      "products": 1,
       "region": "Región de la Araucanía"
     },
     {
-      "available_budget_clp": 960000.0,
-      "buyer": "CORPORACIÓN MUNICIPAL PUEBLITO DE LAS VIZCACHAS",
-      "closes_at": "2026-12-01T23:30:00",
-      "code": "1219241-177-COT26",
-      "estimated_budget": 960000.0,
-      "name": "ADQUISICION MATERIALES  YESO",
-      "products": 7,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 200000.0,
-      "buyer": "I MUNICIPALIDAD DE PUCHUNCAVI",
-      "closes_at": "2026-12-02T08:00:00",
-      "code": "4013-288-COT26",
-      "estimated_budget": 200000.0,
-      "name": "SOLICITUD DE COTIZACIÓN PARA LA ADQUISICIÓN DE CARTELES INFORMATIVOS INSTITUCIONALES - CESFAM Y PSR COMUNA",
+      "available_budget_clp": 2034900.0,
+      "buyer": "I MUNICIPALIDAD DE PUCON",
+      "closes_at": "2026-12-03T13:00:00",
+      "code": "2389-717-COT26",
+      "estimated_budget": 2034900.0,
+      "name": "Metformina clorhidrato XR 1000mg, comprimidos recubiertos liberación prolongada.",
       "products": 1,
-      "region": "Región de Valparaíso"
+      "region": "Región de la Araucanía"
     },
     {
-      "available_budget_clp": 55000.0,
-      "buyer": "UNIVERSIDAD DE TALCA",
-      "closes_at": "2026-12-02T08:00:00",
-      "code": "1469-4467-COT26",
-      "estimated_budget": 55000.0,
-      "name": "20-45720 POLERAS CON ESTAMPADO",
+      "available_budget_clp": 300000.0,
+      "buyer": "Dirección Regional de Gendarmeria - Coyhaique",
+      "closes_at": "2026-12-02T20:00:00",
+      "code": "1403-538-COT26",
+      "estimated_budget": 300000.0,
+      "name": "COMPRA DE PASAJES TERRESTRES AYSEN-COYHAIQUE CDP PUERTO AYSÉN E1O2RT9",
       "products": 1,
-      "region": "Región del Maule"
+      "region": "Región Aysén del General Carlos Ibáñez del Campo"
     },
     {
-      "available_budget_clp": 1150000.0,
-      "buyer": "UNIVERSIDAD DE TALCA",
-      "closes_at": "2026-12-02T08:00:00",
-      "code": "1469-4562-COT26",
-      "estimated_budget": 1150000.0,
-      "name": "20-45156 SERVICIO DE BANQUETERIA",
-      "products": 2,
-      "region": "Región del Maule"
-    },
-    {
-      "available_budget_clp": 1360000.0,
-      "buyer": "MINISTERIO PUBLICO",
-      "closes_at": "2026-12-01T22:39:00",
-      "code": "697058-101-COT26",
-      "estimated_budget": 1360000.0,
-      "name": "ADQUISICIÓN DE 38 CELULAR SENIOR/ADULTO MAYOR PARA LA FISCALÍA REGIONAL METROPOLITANA OCCIDENTE DEL MINISTERIO PÚBLICO",
+      "available_budget_clp": 133000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-03T10:00:00",
+      "code": "5153-2249-COT26",
+      "estimated_budget": 133000.0,
+      "name": "CML_CUBRE OBJETO CIRCULAR 12MM MMNº926/25",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 100000.0,
-      "buyer": "I MUNICIPALIDAD DE TALCAHUANO",
-      "closes_at": "2026-12-02T08:00:00",
-      "code": "2358-652-COT26",
-      "estimated_budget": 100000.0,
-      "name": "©sc 119 DSP-Prog. Violencia de genero-Vajilla y Cubiertos",
+      "available_budget_clp": 2284800.0,
+      "buyer": "I MUNICIPALIDAD DE PUCON",
+      "closes_at": "2026-12-03T13:00:00",
+      "code": "2389-714-COT26",
+      "estimated_budget": 2284800.0,
+      "name": "Atorvastatina 20mg, comprimidos recubiertos.",
       "products": 1,
+      "region": "Región de la Araucanía"
+    },
+    {
+      "available_budget_clp": 523600.0,
+      "buyer": "I MUNICIPALIDAD DE PUCON",
+      "closes_at": "2026-12-03T13:00:00",
+      "code": "2389-715-COT26",
+      "estimated_budget": 523600.0,
+      "name": "Espironolactona 25mg, comprimidos ranurados",
+      "products": 1,
+      "region": "Región de la Araucanía"
+    },
+    {
+      "available_budget_clp": 239420.0,
+      "buyer": "Dirección Regional de Gendarmeria - Coyhaique",
+      "closes_at": "2026-12-03T10:00:00",
+      "code": "1403-545-COT26",
+      "estimated_budget": 239420.0,
+      "name": "COMPRA DE MATERIALES DE MANTENCIÓN Y REPARACIÓN UNIDAD CDP PUERTO AYSÉN",
+      "products": 22,
+      "region": "Región Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "available_budget_clp": 952000.0,
+      "buyer": "I MUNICIPALIDAD DE LAJA",
+      "closes_at": "2026-12-03T14:00:00",
+      "code": "3737-107-COT26",
+      "estimated_budget": 952000.0,
+      "name": "Adq. Artículos de Cocina e Insumos para Talleres Mas Salud en Comunidad",
+      "products": 32,
       "region": "Región del Biobío"
-    },
-    {
-      "available_budget_clp": 350000.0,
-      "buyer": "CORPORACIÓN MUNICIPAL PUEBLITO DE LAS VIZCACHAS",
-      "closes_at": "2026-12-01T22:40:00",
-      "code": "1219241-176-COT26",
-      "estimated_budget": 350000.0,
-      "name": "CAMARA 360 GRADOS",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 100000.0,
-      "buyer": "I MUNICIPALIDAD DE TALCAHUANO",
-      "closes_at": "2026-12-02T08:00:00",
-      "code": "2358-653-COT26",
-      "estimated_budget": 100000.0,
-      "name": "©sc 119 DSP-Prog. Violencia de genero-Vajilla y Cubiertos",
-      "products": 1,
-      "region": "Región del Biobío"
-    },
-    {
-      "available_budget_clp": 60000.0,
-      "buyer": "UNIVERSIDAD DE TALCA",
-      "closes_at": "2026-12-02T08:00:00",
-      "code": "1469-4561-COT26",
-      "estimated_budget": 60000.0,
-      "name": "20-46120 CARRO DE CARGA",
-      "products": 1,
-      "region": "Región del Maule"
     }
   ],
-  "active_structurally_reconstructable_count": 10,
+  "active_structurally_reconstructable_count": 11,
   "diagnostics": {
-    "api_failures": {},
+    "api_failures": {
+      "api_rate_limited": 2
+    },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 20,
+    "details_fetched": 18,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -119,24 +131,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-01T02:36:45Z",
-  "inserted_history": 20,
+  "generated_at": "2026-12-01T22:50:47Z",
+  "inserted_history": 18,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
+  "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 20,
+    "records": 18,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 3
+      "no_observable_competitive_prices": 2
     },
-    "resolved": 10,
-    "structurally_reconstructable": 17,
-    "with_observable_quote_totals": 7,
-    "with_purchase_order_indicator": 3
+    "resolved": 7,
+    "structurally_reconstructable": 16,
+    "with_observable_quote_totals": 5,
+    "with_purchase_order_indicator": 1
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-01T02:36:45Z"
+    "changed_to": "2026-12-01T22:50:47Z"
   }
 }
