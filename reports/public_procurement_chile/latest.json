@@ -1,37 +1,107 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 562000.0,
-      "buyer": "CORPORACION MUNICIPAL DE TURISMO DE PAIHUANO",
-      "closes_at": "2026-12-02T15:30:00",
-      "code": "1286333-36-COT26",
-      "estimated_budget": 562000.0,
-      "name": "Adquisición de bandanas tubulares de microfibra para ser usado como souvenir, colección de 9 diseños diferentes.",
-      "products": 1,
-      "region": "Región de Coquimbo"
+      "available_budget_clp": 315000.0,
+      "buyer": "SERVICIO DE SALUD ARAUCANIA NORTE",
+      "closes_at": "2026-12-04T12:00:00",
+      "code": "1057390-370-COT26",
+      "estimated_budget": 315000.0,
+      "name": "COMPRA MATERIALES ELECTRICOS - DSSAN",
+      "products": 8,
+      "region": "Región de la Araucanía"
     },
     {
-      "available_budget_clp": 5500000.0,
-      "buyer": "Juzgado de Garantia de San Bernardo",
-      "closes_at": "2026-12-03T12:00:00",
-      "code": "746483-34-COT26",
-      "estimated_budget": 5500000.0,
-      "name": "FLETE POR MUDANZA DESDE CIUDAD DE CALAMA A SANTIAGO DE CHILE",
+      "available_budget_clp": 960000.0,
+      "buyer": "CORPORACIÓN MUNICIPAL PUEBLITO DE LAS VIZCACHAS",
+      "closes_at": "2026-12-01T23:30:00",
+      "code": "1219241-177-COT26",
+      "estimated_budget": 960000.0,
+      "name": "ADQUISICION MATERIALES  YESO",
+      "products": 7,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 200000.0,
+      "buyer": "I MUNICIPALIDAD DE PUCHUNCAVI",
+      "closes_at": "2026-12-02T08:00:00",
+      "code": "4013-288-COT26",
+      "estimated_budget": 200000.0,
+      "name": "SOLICITUD DE COTIZACIÓN PARA LA ADQUISICIÓN DE CARTELES INFORMATIVOS INSTITUCIONALES - CESFAM Y PSR COMUNA",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 55000.0,
+      "buyer": "UNIVERSIDAD DE TALCA",
+      "closes_at": "2026-12-02T08:00:00",
+      "code": "1469-4467-COT26",
+      "estimated_budget": 55000.0,
+      "name": "20-45720 POLERAS CON ESTAMPADO",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 1150000.0,
+      "buyer": "UNIVERSIDAD DE TALCA",
+      "closes_at": "2026-12-02T08:00:00",
+      "code": "1469-4562-COT26",
+      "estimated_budget": 1150000.0,
+      "name": "20-45156 SERVICIO DE BANQUETERIA",
+      "products": 2,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 1360000.0,
+      "buyer": "MINISTERIO PUBLICO",
+      "closes_at": "2026-12-01T22:39:00",
+      "code": "697058-101-COT26",
+      "estimated_budget": 1360000.0,
+      "name": "ADQUISICIÓN DE 38 CELULAR SENIOR/ADULTO MAYOR PARA LA FISCALÍA REGIONAL METROPOLITANA OCCIDENTE DEL MINISTERIO PÚBLICO",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 150000.0,
-      "buyer": "CORPORACION MUNICIPAL DE TURISMO DE PAIHUANO",
-      "closes_at": "2026-12-02T15:30:00",
-      "code": "1286333-35-COT26",
-      "estimated_budget": 150000.0,
-      "name": "Adquisición de mini calendarios con iman, que incluyan logo corporativo, considerando una colección de 9 diseños diferentes",
+      "available_budget_clp": 100000.0,
+      "buyer": "I MUNICIPALIDAD DE TALCAHUANO",
+      "closes_at": "2026-12-02T08:00:00",
+      "code": "2358-652-COT26",
+      "estimated_budget": 100000.0,
+      "name": "©sc 119 DSP-Prog. Violencia de genero-Vajilla y Cubiertos",
       "products": 1,
-      "region": "Región de Coquimbo"
+      "region": "Región del Biobío"
+    },
+    {
+      "available_budget_clp": 350000.0,
+      "buyer": "CORPORACIÓN MUNICIPAL PUEBLITO DE LAS VIZCACHAS",
+      "closes_at": "2026-12-01T22:40:00",
+      "code": "1219241-176-COT26",
+      "estimated_budget": 350000.0,
+      "name": "CAMARA 360 GRADOS",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 100000.0,
+      "buyer": "I MUNICIPALIDAD DE TALCAHUANO",
+      "closes_at": "2026-12-02T08:00:00",
+      "code": "2358-653-COT26",
+      "estimated_budget": 100000.0,
+      "name": "©sc 119 DSP-Prog. Violencia de genero-Vajilla y Cubiertos",
+      "products": 1,
+      "region": "Región del Biobío"
+    },
+    {
+      "available_budget_clp": 60000.0,
+      "buyer": "UNIVERSIDAD DE TALCA",
+      "closes_at": "2026-12-02T08:00:00",
+      "code": "1469-4561-COT26",
+      "estimated_budget": 60000.0,
+      "name": "20-46120 CARRO DE CARGA",
+      "products": 1,
+      "region": "Región del Maule"
     }
   ],
-  "active_structurally_reconstructable_count": 3,
+  "active_structurally_reconstructable_count": 10,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -49,7 +119,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-11-30T08:42:41Z",
+  "generated_at": "2026-12-01T02:36:45Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -57,16 +127,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 2
+      "no_observable_competitive_prices": 3
     },
-    "resolved": 17,
-    "structurally_reconstructable": 18,
-    "with_observable_quote_totals": 15,
-    "with_purchase_order_indicator": 1
+    "resolved": 10,
+    "structurally_reconstructable": 17,
+    "with_observable_quote_totals": 7,
+    "with_purchase_order_indicator": 3
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-11-30T08:42:41Z"
+    "changed_to": "2026-12-01T02:36:45Z"
   }
 }
