@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-01T22:56:28.032860+00:00
+Generated: 2026-12-02T21:49:03.910451+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 230
+- New this cycle: 184
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): chile_nfc_commerce_news:unavailable_or_invalid
-- Categories: agriculture 672, ai 94, commerce 2, energy 623, robotics 409
+- Feed failures (fail-open for public intake only): none
+- Categories: agriculture 680, ai 92, commerce 2, energy 621, robotics 405
 
 ## Recently encountered signals
+
+### S-PANDIYAN/kathiravan
+- Source: https://github.com/S-PANDIYAN/kathiravan
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### vk0843162-tech/KISHAN-SAHAYAK
+- Source: https://github.com/vk0843162-tech/KISHAN-SAHAYAK
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Dhivagar9952/PrecisionAgriculturePy
 - Source: https://github.com/Dhivagar9952/PrecisionAgriculturePy
@@ -448,16 +460,4 @@ Generated: 2026-12-01T22:56:28.032860+00:00
 - Source: https://github.com/abhiB-labs/Precision-Farming-System-
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Hariharan-K-2106/RootPulse-AI
-- Source: https://github.com/Hariharan-K-2106/RootPulse-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Tokiarivelo/mitsinjo-grid
-- Source: https://github.com/Tokiarivelo/mitsinjo-grid
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
