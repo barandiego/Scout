@@ -1,114 +1,114 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 2000000.0,
-      "buyer": "I MUNICIPALIDAD DE QUIRIHUE",
-      "closes_at": "2026-12-02T20:00:00",
-      "code": "4174-161-COT26",
-      "estimated_budget": 2000000.0,
-      "name": "ADORNOS Y ORNAMENTACION NAVIDEÑA PARA ARBOL NAVIDAD",
-      "products": 1,
-      "region": "Región del Ñuble"
+      "available_budget_clp": 2189700.0,
+      "buyer": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS COPIHUES",
+      "closes_at": "2026-12-04T16:00:00",
+      "code": "1456839-75-COT26",
+      "estimated_budget": 2189700.0,
+      "name": "ROPA DE TERRENO Y PARA EMERGENCIAS",
+      "products": 4,
+      "region": "Región del Biobío"
     },
     {
-      "available_budget_clp": 492000.0,
-      "buyer": "UNIVERSIDAD DE CHILE",
-      "closes_at": "2026-12-03T10:00:00",
-      "code": "800-7983-COT26",
-      "estimated_budget": 492000.0,
-      "name": "CML_CARBOXYMETHYLCELLULO MMNº901",
+      "available_budget_clp": 390000.0,
+      "buyer": "I MUNICIPALIDAD DE OSORNO",
+      "closes_at": "2026-12-03T19:00:00",
+      "code": "2306-1208-COT26",
+      "estimated_budget": 390000.0,
+      "name": "ADQUISICION DE MATERIAL ASEO ESC.EFRAIN CAMPANA SILVA,FONDOS DAEM",
+      "products": 16,
+      "region": "Región de los Lagos"
+    },
+    {
+      "available_budget_clp": 7000000.0,
+      "buyer": "SERVICIO DE SALUD METROPOLITANA NORTE HOSPITAL SAN JOSE",
+      "closes_at": "2026-12-03T18:40:00",
+      "code": "1549-4920-COT26",
+      "estimated_budget": 7000000.0,
+      "name": "SE REQUIERE ADAPTADOR FIBRA OPTICA FUENTE DE LUZ STORZ, ADAPTADOR FIBRA EXTREMO OPTICA STORZ, ADAPTADOR FIBRA PARA OPTICA STORZ, ADAPTADOR FIBRA PARA OPTICA WOLF, PARA EL HOSPITAL SAN JOSE/PAC 2026",
+      "products": 4,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 2020040.0,
+      "buyer": "Dirección Regional de Gendarmeria - Metropolitana",
+      "closes_at": "2026-12-03T19:00:00",
+      "code": "1411-1649-COT26",
+      "estimated_budget": 2020040.0,
+      "name": "C.P.F San Miguel Adq. De Refrigerador y Procesador Industrial de verduras.",
       "products": 2,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 243146.0,
-      "buyer": "I MUNICIPALIDAD DE SAN PEDRO",
-      "closes_at": "2026-12-02T20:00:00",
-      "code": "4498-107-COT26",
-      "estimated_budget": 243146.0,
-      "name": "Mesas escolares normada Nº5 para escuela Atalicio Aguilar Armijo, Faep 2025 M/20",
+      "available_budget_clp": 878811.0,
+      "buyer": "PARQUE METROPOLITANO DE SANTIAGO",
+      "closes_at": "2026-12-04T09:00:00",
+      "code": "607-342-COT26",
+      "estimated_budget": 878811.0,
+      "name": "Alimentos secos para felinos cachorros",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 1785000.0,
-      "buyer": "I MUNICIPALIDAD DE PUCON",
-      "closes_at": "2026-12-03T13:00:00",
-      "code": "2389-716-COT26",
-      "estimated_budget": 1785000.0,
-      "name": "Losartán Potásico 50mg, comprimidos recubiertos.",
+      "available_budget_clp": 553000.0,
+      "buyer": "I MUNICIPALIDAD DE VINA DEL MAR",
+      "closes_at": "2026-12-03T18:45:00",
+      "code": "2424-2313-COT26",
+      "estimated_budget": 553000.0,
+      "name": "5437 SERVICIO DE IMPRESION",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 86000.0,
+      "buyer": "I MUNICIPALIDAD DE LUMACO",
+      "closes_at": "2026-12-07T09:00:00",
+      "code": "4407-446-COT26",
+      "estimated_budget": 86000.0,
+      "name": "Bloqueador Solar Funcionarios CESFAM Lumaco",
       "products": 1,
       "region": "Región de la Araucanía"
     },
     {
-      "available_budget_clp": 2034900.0,
-      "buyer": "I MUNICIPALIDAD DE PUCON",
-      "closes_at": "2026-12-03T13:00:00",
-      "code": "2389-717-COT26",
-      "estimated_budget": 2034900.0,
-      "name": "Metformina clorhidrato XR 1000mg, comprimidos recubiertos liberación prolongada.",
+      "available_budget_clp": 7100000.0,
+      "buyer": "UNIVERSIDAD DE TALCA",
+      "closes_at": "2026-12-03T19:00:00",
+      "code": "1208066-585-COT26",
+      "estimated_budget": 7100000.0,
+      "name": "Servicio de fotocopiado e impresión para Facultad Psicología”.",
       "products": 1,
-      "region": "Región de la Araucanía"
+      "region": "Región del Maule"
     },
     {
-      "available_budget_clp": 300000.0,
-      "buyer": "Dirección Regional de Gendarmeria - Coyhaique",
-      "closes_at": "2026-12-02T20:00:00",
-      "code": "1403-538-COT26",
-      "estimated_budget": 300000.0,
-      "name": "COMPRA DE PASAJES TERRESTRES AYSEN-COYHAIQUE CDP PUERTO AYSÉN E1O2RT9",
+      "available_budget_clp": 1500000.0,
+      "buyer": "I MUNICIPALIDAD DE HUASCO",
+      "closes_at": "2026-12-07T15:00:00",
+      "code": "3703-570-COT26",
+      "estimated_budget": 1500000.0,
+      "name": "Materiales para Mejoramiento Comunitario PPL",
       "products": 1,
-      "region": "Región Aysén del General Carlos Ibáñez del Campo"
+      "region": "Región de Atacama"
     },
     {
-      "available_budget_clp": 133000.0,
-      "buyer": "UNIVERSIDAD DE CHILE",
-      "closes_at": "2026-12-03T10:00:00",
-      "code": "5153-2249-COT26",
-      "estimated_budget": 133000.0,
-      "name": "CML_CUBRE OBJETO CIRCULAR 12MM MMNº926/25",
+      "available_budget_clp": 204000.0,
+      "buyer": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
+      "closes_at": "2026-12-04T11:30:00",
+      "code": "930-47-COT26",
+      "estimated_budget": 204000.0,
+      "name": "SERVICIO DE CATERING - PROG. SNCD_CEL_JDE 2026 (REQ. N°38)",
       "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región de Antofagasta"
     },
     {
-      "available_budget_clp": 2284800.0,
-      "buyer": "I MUNICIPALIDAD DE PUCON",
-      "closes_at": "2026-12-03T13:00:00",
-      "code": "2389-714-COT26",
-      "estimated_budget": 2284800.0,
-      "name": "Atorvastatina 20mg, comprimidos recubiertos.",
-      "products": 1,
-      "region": "Región de la Araucanía"
-    },
-    {
-      "available_budget_clp": 523600.0,
-      "buyer": "I MUNICIPALIDAD DE PUCON",
-      "closes_at": "2026-12-03T13:00:00",
-      "code": "2389-715-COT26",
-      "estimated_budget": 523600.0,
-      "name": "Espironolactona 25mg, comprimidos ranurados",
-      "products": 1,
-      "region": "Región de la Araucanía"
-    },
-    {
-      "available_budget_clp": 239420.0,
-      "buyer": "Dirección Regional de Gendarmeria - Coyhaique",
-      "closes_at": "2026-12-03T10:00:00",
-      "code": "1403-545-COT26",
-      "estimated_budget": 239420.0,
-      "name": "COMPRA DE MATERIALES DE MANTENCIÓN Y REPARACIÓN UNIDAD CDP PUERTO AYSÉN",
-      "products": 22,
-      "region": "Región Aysén del General Carlos Ibáñez del Campo"
-    },
-    {
-      "available_budget_clp": 952000.0,
-      "buyer": "I MUNICIPALIDAD DE LAJA",
-      "closes_at": "2026-12-03T14:00:00",
-      "code": "3737-107-COT26",
-      "estimated_budget": 952000.0,
-      "name": "Adq. Artículos de Cocina e Insumos para Talleres Mas Salud en Comunidad",
-      "products": 32,
-      "region": "Región del Biobío"
+      "available_budget_clp": 360618.0,
+      "buyer": "I MUNICIPALIDAD DE CATEMU",
+      "closes_at": "2026-12-03T18:46:00",
+      "code": "4280-527-COT26",
+      "estimated_budget": 360618.0,
+      "name": "Copas y Placas - Actividad Vóleibol",
+      "products": 4,
+      "region": "Región de Valparaíso"
     }
   ],
   "active_structurally_reconstructable_count": 11,
@@ -131,7 +131,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-01T22:50:47Z",
+  "generated_at": "2026-12-02T21:43:46Z",
   "inserted_history": 18,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -139,16 +139,16 @@
   "phase1": {
     "records": 18,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 2
+      "no_observable_competitive_prices": 1
     },
     "resolved": 7,
-    "structurally_reconstructable": 16,
-    "with_observable_quote_totals": 5,
-    "with_purchase_order_indicator": 1
+    "structurally_reconstructable": 17,
+    "with_observable_quote_totals": 6,
+    "with_purchase_order_indicator": 6
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-01T22:50:47Z"
+    "changed_to": "2026-12-02T21:43:46Z"
   }
 }
