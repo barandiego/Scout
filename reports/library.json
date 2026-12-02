@@ -2652,6 +2652,96 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": true,
+      "discovered_at": "2026-10-23T09:06:55.339259+00:00",
+      "discovery_lens": "adoption_lag",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Public inventory includes used industrial robots with visible listings, including a used Yaskawa Motoman unit listed at $10,000; the marketplace targets small fabricators as well as larger OEMs.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Robot Inventory - iGAM",
+          "url": "https://igam.com/robot-inventory/"
+        },
+        {
+          "claim": "Used-robot purchasing has material diligence issues involving licensing, controller generation, condition and opaque pricing; the source identifies multiple dealer inventories without published prices.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Buying a used industrial robot: What to verify before you wire funds",
+          "url": "https://www.fivewestfinancial.com/blog/robotics-automation-private-party-purchase.html"
+        },
+        {
+          "claim": "The marketplace reports transaction and asking-price examples across specific robot models, providing an observable price-discovery and resale reference.",
+          "grounded_in_provider_search": true,
+          "source_type": "other",
+          "title": "Used Industrial Robot Prices - Market Data & Price Guide",
+          "url": "https://www.harmonicrange.com/prices"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [
+        "After at least 30 qualified conversations with small manufacturers or fabrication shops in one narrowly defined application, fewer than 3 agree to a paid diagnostic, inspection, or compatibility review.",
+        "No prospect agrees to pay at least $1,000 for a defined deliverable, or the price required to cover delivery costs is rejected consistently.",
+        "Prospects express interest but defer because they need full integration, financing, warranty, or installation rather than independent sourcing.",
+        "At least 5 qualified prospects independently state that their incumbent dealer, integrator, or manufacturing-extension center already provides the needed verification at no incremental cost.",
+        "An independent review shows that inspection reports cannot materially reduce uncertainty about commissioning cost, safety compliance, or software compatibility.",
+        "The service requires customized engineering for most cases, making delivery costs approach or exceed the expected fee.",
+        "A 90-day test produces no paid engagement, purchase commitment, or repeatable referral channel despite targeted outreach.",
+        "The proposed application has insufficient used-robot inventory with compatible payload, reach, controller, safety equipment, and peripherals at economically viable prices."
+      ],
+      "geography": "United States",
+      "id": "opp_466390b18f98e532423c",
+      "judge_reviewed": true,
+      "judgment": "There is a plausible, bounded pain point—used industrial robot condition, controller/software compatibility, and safety/integration diligence—and public used-equipment inventory supports that a sourcing market exists. However, this is not yet HQ-worthy as a business: no evidence shows that the proposed inspection materially changes a buyer’s commissioning outcome, that small manufacturers will pay separately for it, or that fees can cover travel, engineering review, insurance, and liability. The offered geography is the United States, while the trusted vertical rubric requires Chilean farm-size, labor, water, infrastructure, local-service, and participation constraints; none are addressed. The application is only hypothesized (machine tending or palletizing), rather than tied to an identified buyer, quantified labor/throughput baseline, and repeatable local delivery model. This should remain a narrowly bounded validation hypothesis, not a conclusion that used-robot sourcing is a viable standalone company.",
+      "last_record_updated_at": "2026-12-02T13:34:56.829350+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether small manufacturers will pay an independent party before contacting a dealer or integrator.",
+        "The achievable fixed fee and gross margin after travel, hands-on testing, engineering review, insurance, and report preparation.",
+        "Whether an inspection can reliably predict commissioning cost and production performance without testing the robot in the buyer's actual cell.",
+        "The share of used robots with transferable software licenses, usable controllers, complete cables, current parts support, and adequate documentation.",
+        "The frequency with which a buyer's application is sufficiently standardized for a reusable checklist or configuration template."
+      ],
+      "participation_path": "Select one local manufacturing workflow and publish a one-page checklist covering payload, reach, controller, software-license transfer, safety equipment and required peripherals. Use publicly listed inventory from iGAM or comparable dealers to create three candidate configurations. Falsification step: contact 10 small manufacturers or fabrication shops with a specific used-robot configuration and ask whether they would pay for an independent pre-purchase inspection or written compatibility review; do not buy inventory or represent yourself as an authorized integrator. A positive test requires at least one paid inspection or written purchase commitment, not merely interest.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The executable wedge is not generic automation consulting; it is a narrowly scoped sourcing-and-verification service for one repeatable application, such as machine tending or palletizing. The economic mechanism is reducing search, mis-purchase and commissioning risk before a capital purchase.",
+      "title": "Transparent used-robot sourcing and pre-purchase inspection for small manufacturers",
+      "type": "service_offer",
+      "unknowns": [
+        "Whether small manufacturers will pay an independent party before contacting a dealer or integrator.",
+        "The achievable fixed fee and gross margin after travel, hands-on testing, engineering review, insurance, and report preparation.",
+        "Whether an inspection can reliably predict commissioning cost and production performance without testing the robot in the buyer's actual cell.",
+        "The share of used robots with transferable software licenses, usable controllers, complete cables, current parts support, and adequate documentation.",
+        "The frequency with which a buyer's application is sufficiently standardized for a reusable checklist or configuration template.",
+        "Whether dealers and integrators already bundle equivalent diligence into quotes, warranties, or resale services.",
+        "The geographic density of suitable small manufacturers and whether customer acquisition cost is compatible with a low-ticket service.",
+        "Potential professional-liability, product-liability, workplace-safety, and misrepresentation exposure.",
+        "The percentage of prospects with a sufficiently urgent labor, throughput, or quality problem to justify automation now.",
+        "Whether a paid inspection or purchase commitment can be obtained without the provider becoming responsible for integration or installation.",
+        "Whether a narrowly defined buyer—such as a specific type of fabricator with a specific machine-tending or palletizing cell—will pay at least a viable fee before selecting an integrator.",
+        "Whether an independent inspection can predict integration cost, safety remediation, controller/software compatibility, and production performance with enough accuracy to affect purchase decisions.",
+        "What percentage of prospective buyers require full turnkey integration, warranty, financing, installation, and operational accountability rather than diligence only.",
+        "Whether there is sufficient geographic density of customers and inspectable inventory for a service business without uneconomic travel.",
+        "Whether a Chilean version can meet importer, safety, service, spare-parts, maintenance, and end-user support requirements, and whether local farm/industrial economics justify automation.",
+        "Whether a credible lease, managed-operation, distributor, integrator, or owner-operator participation model creates superior economics to a standalone inspection fee."
+      ],
+      "value_capture_mechanism": "A fixed-fee inspection, compatibility report and sourcing package, with any success fee disclosed only if a buyer independently agrees to it. No buyer, conversion rate or margin is assumed.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": true,
       "discovered_at": "2026-10-07T18:20:34.777731+00:00",
       "discovery_lens": "cost_curve",
       "estimated_capital": "",
@@ -11962,67 +12052,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-23T09:06:55.339259+00:00",
-      "discovery_lens": "adoption_lag",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "Public inventory includes used industrial robots with visible listings, including a used Yaskawa Motoman unit listed at $10,000; the marketplace targets small fabricators as well as larger OEMs.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Robot Inventory - iGAM",
-          "url": "https://igam.com/robot-inventory/"
-        },
-        {
-          "claim": "Used-robot purchasing has material diligence issues involving licensing, controller generation, condition and opaque pricing; the source identifies multiple dealer inventories without published prices.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Buying a used industrial robot: What to verify before you wire funds",
-          "url": "https://www.fivewestfinancial.com/blog/robotics-automation-private-party-purchase.html"
-        },
-        {
-          "claim": "The marketplace reports transaction and asking-price examples across specific robot models, providing an observable price-discovery and resale reference.",
-          "grounded_in_provider_search": true,
-          "source_type": "other",
-          "title": "Used Industrial Robot Prices - Market Data & Price Guide",
-          "url": "https://www.harmonicrange.com/prices"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.82,
-      "falsification_conditions": [],
-      "geography": "United States",
-      "id": "opp_466390b18f98e532423c",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-23T09:06:55.403132+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Select one local manufacturing workflow and publish a one-page checklist covering payload, reach, controller, software-license transfer, safety equipment and required peripherals. Use publicly listed inventory from iGAM or comparable dealers to create three candidate configurations. Falsification step: contact 10 small manufacturers or fabrication shops with a specific used-robot configuration and ask whether they would pay for an independent pre-purchase inspection or written compatibility review; do not buy inventory or represent yourself as an authorized integrator. A positive test requires at least one paid inspection or written purchase commitment, not merely interest.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "The executable wedge is not generic automation consulting; it is a narrowly scoped sourcing-and-verification service for one repeatable application, such as machine tending or palletizing. The economic mechanism is reducing search, mis-purchase and commissioning risk before a capital purchase.",
-      "title": "Transparent used-robot sourcing and pre-purchase inspection for small manufacturers",
-      "type": "service_offer",
-      "unknowns": [],
-      "value_capture_mechanism": "A fixed-fee inspection, compatibility report and sourcing package, with any success fee disclosed only if a buyer independently agrees to it. No buyer, conversion rate or margin is assumed.",
-      "verified_sales": null,
-      "vertical": "robotics_agritech",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-14T23:37:58.281002+00:00",
       "discovery_lens": "energy_industrial",
       "estimated_capital": "",
@@ -13795,6 +13824,60 @@
       "type": "regulatory-enabled infrastructure",
       "unknowns": [],
       "value_capture_mechanism": "A narrowly scoped paid testing asset: an open-source or low-cost SFA conformance harness plus paid deployment, test-case customization and remediation support. A second possible mechanism is recurring monitoring of API uptime, schema changes and consent-flow failures for participating institutions. Buyer and price are not yet verified; this should be treated as a validation target, not an assumed sale.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-02T13:34:20.212837+00:00",
+      "discovery_lens": "regulation_infrastructure",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The CMF published technical specifications for SFA interoperability and payment initiation, added a developer portal, introduced simplified participation and testing provisions, and postponed entry into force until July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
+        },
+        {
+          "claim": "ATENA allows institutions to test integrations, interoperability with the participant directory and compliance with technical standards before the SFA is scheduled to enter into force in July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.89,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_055205e89629470e8300",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-02T13:34:20.306709+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use the public CMF developer documentation and ATENA materials to build a minimal mock provider/client covering only one documented flow, such as consent creation plus account-data retrieval. Publish a free validator and contact ten Chilean fintechs or software vendors listed in public industry directories, asking them to run a test—not asking for a purchase commitment. The lowest-cost falsification step is to spend no more than one day implementing the flow and measure whether at least three relevant firms can identify a concrete integration problem and request a private pilot. Do not access production financial data or represent the tool as CMF-certified.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Small information-based service providers and payment-related participants may need a low-cost way to test API behavior, consent states, directory interactions and security controls before formal participation. The evidence supports a compliance/testing need, but does not establish a paying customer, mandated vendor or price.",
+      "title": "Chile SFA/API conformance test harness for small fintech participants",
+      "type": "infrastructure_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "A narrowly scoped downloadable or hosted test harness that validates an implementation against publicly documented CMF API schemas and produces a reproducible defect report. Possible cash-flow sources are pre-sales, paid implementation tests or fixed-price validation engagements; no buyer, price or permission is assumed.",
       "verified_sales": null,
       "vertical": "open_finance_chile",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
@@ -17476,13 +17559,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-01T14:17:39.307300+00:00",
+  "generated_at": "2026-12-02T13:34:57.598018+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 144,
-  "reviewed_cards": 107,
+  "reviewed_cards": 108,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 394,
-  "watch": 250
+  "total_distinct_opportunities": 395,
+  "watch": 251
 }

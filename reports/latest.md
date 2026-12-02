@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-01T14:17:38.846944+00:00
+Generated: 2026-12-02T13:34:57.107481+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['fixed_scope_paid_research_asset', 'geographic_arbitrage', 'ai_open_source']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['public_markets', 'physical_commerce', 'regulation_infrastructure']
+- raw_candidates: 1
+- parseable_candidates: 1
+- normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 8
+- grounded_sources: 2
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
 - critic_reviews: 1
 - judge_reviews: 1
 - survivors: 0
-- watches: 3
+- watches: 2
 - rejected: 0
 - errors_by_stage: {}
-- rejection_reasons: {}
-- cost_usd: 0.0453303
+- rejection_reasons: {'discarded_ungrounded_url': 1}
+- cost_usd: 0.04538845
 - cost_uncertain: False
-- budget_remaining_usd: 0.0346697
+- budget_remaining_usd: 0.03461155
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Chile Open Finance conformance-test asset for pre-registration and sandbox integration: deferred_by_review_cap
 - Chile SFA/ATENA conformance-test kit for small fintech participants: deferred_by_review_cap
 - NFC review-and-discovery displays for Chilean hospitality businesses: deferred_by_review_cap
 - Sell greenhouse NFT capacity, not indoor vertical-farm lettuce: deferred_by_review_cap
@@ -51,12 +50,13 @@ No survivors. Scout does not manufacture a daily winner.
 - Residential netbilling verification calculator for Chilean solar customers: deferred_by_review_cap
 - Local, CPU-first document extraction pack for Chilean procurement and accounting PDFs: deferred_by_review_cap
 - Chile Open-Finance readiness test for consented account-data products: The narrow, public-documentation-based readiness research wedge is legally feasible without accessing customer financial data or operating an SFA integration, and official CMF sources in the supplied provenance support that Chile's SFA rulemaking, technical annex, and ATENA testing environment are real. However, the stated timing premise is materially misread: October 2026 is described by the critic as a voluntary pre-registration/testing milestone, while entry into force is July 3, 2027. That weakens urgency but does not invalidate a narrowly scoped demand test. The decisive issue is commercial differentiation: official CMF documentation, the developer portal, ATENA, internal teams, integrators, and incumbent API/advisory vendors may make a standalone checklist/fixture pack low-value. No buyer, budget, procurement path, price, or evidence of willingness to pay is established. Treat this only as a pre-build validation hypothesis; do not infer demand from regulatory activity alone.
+- Chile SFA/API conformance test harness for small fintech participants: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
+    "deep_review_lane=backlog",
     "research_queue_unreviewed=130"
   ],
   "stages": [
@@ -65,88 +65,47 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 42,
+      "grounded_source_count": 28,
       "search_source_urls": [
-        "https://arxiv.org/abs/2604.14314",
-        "https://arxiv.org/abs/2608.18289",
-        "https://cincodias.elpais.com/companias/2025-05-19/grenergy-firma-un-nuevo-contrato-de-energia-verde-en-chile-de-390-gwh.html",
-        "https://cran.csail.mit.edu/web/packages/tesseract/tesseract.pdf",
-        "https://elpais.com/chile/2025-10-31/alza-en-las-cuentas-de-la-luz-cuanto-es-el-monto-de-la-compensacion-anunciado-por-el-gobierno.html",
-        "https://elpais.com/chile/2026-07-16/ordenar-la-cuenta-electrica-con-un-cheque-en-blanco.html",
-        "https://elpais.com/chile/2026-11-21/ximena-rincon-ministra-de-energia-de-chile-toda-la-energia-que-estamos-botando-puede-ir-a-los-centros-de-datos.html",
-        "https://en.wikipedia.org/wiki/Apache_Tika",
-        "https://en.wikipedia.org/wiki/Asprise_OCR",
-        "https://en.wikipedia.org/wiki/Mayan_%28software%29",
-        "https://en.wikipedia.org/wiki/OCRopus",
-        "https://github.com/Amarel-Taylor-Scott/document-ai-ocr-directory",
-        "https://github.com/datalab-to/indra",
-        "https://github.com/muzili/awesome-document-tools",
-        "https://github.com/naranyala/oss-media-parsers-for-ai",
-        "https://github.com/r11up/ocr-engines/blob/main/docs/engines/tesseract.md",
-        "https://github.com/sy-forks/surya-ocr",
-        "https://github.com/xberg-io/xberg",
-        "https://github.com/zellux/paperwise",
-        "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=1209198.2025-09-11.0.0%23&nombrearchivo=Decreto-38_10-DIC-2024&radioExportar=Normas",
-        "https://unopuntocinco.org/publicaciones/estado-del-netbilling-y-la-generacion-distribuida-para-el-autoconsumo-en-chile-2026",
-        "https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-110411_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://apnews.com/article/267c7040d4e5c4b1b7149ea69a68654b",
+        "https://apnews.com/article/3bd62dd2d73ed711fa754ead1997634a",
+        "https://apnews.com/article/e78ccd51a7f66099d84fda885d2907a3",
+        "https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=f7cca9af-5246-47a4-b6ac-647bd38df702",
+        "https://elpais.com/chile/2025-06-24/el-consumo-de-plasticos-crece-en-un-7-en-chile-impulsado-por-la-mineria-y-la-agricultura.html",
+        "https://elpais.com/chile/2026-07-24/el-gobierno-de-kast-busca-salvar-al-salmon-las-cerezas-y-el-vino-de-los-aranceles-impuestos-por-ee-uu.html",
+        "https://elpais.com/chile/2026-10-16/chile-retira-el-vino-de-la-mesa.html",
+        "https://en.wikipedia.org/wiki/Economy_of_Chile",
+        "https://en.wikipedia.org/wiki/Open_finance",
+        "https://nara.cl/en/data",
+        "https://platform.sicex.com/en/sisduan/chile/import",
+        "https://www.carey.cl/en/cmf-amends-ncg-no-514-and-incorporates-technical-standards-for-the-implementation-of-the-open-finance-system",
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa2.php?entidad_web=ALL&enviado=1&hidden_mercado=%25&materia=ALL&numero=514&tiponorma=NCG",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-102547_doc_pdf.pdf",
         "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+        "https://www.cmfchile.cl/portal/principal/613/articles-100816_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/613/articles-82752_recurso_1.pdf",
         "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.cne.cl/wp-content/uploads/2026/11/RMensual_ERNC_v202611.pdf",
-        "https://www.reddit.com/r/Deno/comments/1r2mnx8/kreuzberg_v430_and_benchmarks/",
-        "https://www.reddit.com/r/Deno/comments/1s0fdgc/kreuzberg_v450_we_loved_doclings_model_so_much/",
-        "https://www.reddit.com/r/IBM/comments/1s0fcfg/kreuzberg_v450_we_loved_doclings_model_so_much/",
-        "https://www.reddit.com/r/LocalLLaMA/comments/1s0f5ar/kreuzberg_v450_we_loved_doclings_model_so_much/",
-        "https://www.reddit.com/r/WebAfterAI/comments/1vhbxsh/5_opensource_repos_for_fast_local_document/",
-        "https://www.reddit.com/r/golang/comments/1s0f4a4/kreuzberg_v450_we_loved_doclings_model_so_much/",
-        "https://www.reddit.com/r/kreuzberg_dev/comments/1r2n5h3/kreuzberg_v430_and_benchmarks/",
-        "https://www.reddit.com/r/kreuzberg_dev/comments/1s0fbe6/kreuzberg_v450_we_loved_doclings_model_so_much_we/",
-        "https://www.reddit.com/r/node/comments/1r2rw9y/updates_on_open_source_project_with_node_bindings/",
-        "https://www.reddit.com/r/ollama/comments/1vejt3j/xberg_v1_a_local_cpuonly_document_extraction/",
-        "https://www.reddit.com/r/rust/comments/1r2qzr0/updates_for_open_source_project_written_in_rust/",
-        "https://www.reddit.com/r/rust/comments/1s0eyn5/kreuzberg_v450_we_loved_doclings_model_so_much/",
-        "https://www.youtube.com/watch?v=_gcqMGUWN-E",
-        "https://www.youtube.com/watch?v=ft9Cyi1krmg"
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-77242.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-82752.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782111319",
+        "https://www.sec.gov/Archives/edgar/data/866374/000119312526413181/d123485ddefa14a.htm",
+        "https://www.sec.gov/Archives/edgar/data/866374/000130817926000365/flex_courtesy-pdf.pdf",
+        "https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/minuta-mensual/informe-mensual---enero---abril-2026.pdf",
+        "https://www.trade.gov/country-commercial-guides/chile-ecommerce",
+        "https://www.youtube.com/watch?v=9X_OGTRZcfU",
+        "https://www.youtube.com/watch?v=hSqxTQzY5eo"
       ]
     },
     {
       "index": 0,
       "stage": "normalization",
       "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
+      "reasons": [
+        "discarded_ungrounded_url"
       ],
-      "grounded_sources": 3,
-      "retry_justified": false
-    },
-    {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
       "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 3,
-      "retry_justified": false
-    },
-    {
-      "index": 2,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
+        "signal:sanitized",
         "contrary_evidence:list_sanitized",
         "major_risks:list_sanitized",
         "unknowns:list_sanitized",
@@ -158,55 +117,48 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_a2fbd8ab977c54bdcf99",
+      "candidate_id": "opp_466390b18f98e532423c",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 32,
+      "grounded_source_count": 25,
       "search_source_urls": [
-        "https://banky.cl/",
-        "https://cincodias.elpais.com/companias/2025-02-25/la-fintech-embat-adquiere-la-estadounidense-necto-para-reforzar-sus-servicios-bancarios.html",
-        "https://cincodias.elpais.com/companias/2026-11-19/mutua-entra-en-la-fintech-devengo-que-cierra-una-ronda-de-cinco-millones-para-acelerar-su-expansion-internacional.html",
-        "https://elpais.com/america/termometro-social/2024-10-07/digitalizacion-financiera-en-america-latina-enfrenta-nueva-era-de-transformacion-y-oportunidades.html",
-        "https://elpais.com/chile/2025-08-14/un-plan-para-robustecer-la-seguridad-bancaria-en-chile-revela-un-viejo-problema-la-brecha-digital.html",
-        "https://en.wikipedia.org/wiki/Account_aggregation",
-        "https://en.wikipedia.org/wiki/AlpacaDB",
-        "https://en.wikipedia.org/wiki/Open_finance",
-        "https://es.wikipedia.org/wiki/Agregaci%C3%B3n_de_cuentas",
-        "https://es.wikipedia.org/wiki/Fapro",
-        "https://es.wikipedia.org/wiki/ProntoPaga",
-        "https://fycom.cl/es/atena-como-pueden-prepararse-las-instituciones-financieras-para-la-entrada-en-operacion-del-sistema-de-finanzas-abiertas/",
-        "https://mambu.com/en/customer/global66",
-        "https://time.com/article/2026/04/28/time100-companies-finance/",
-        "https://www.carey.cl/en/fmc-publishes-open-finance-system-regulation",
-        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
-        "https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-77095_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-86336_doc_pdf.pdf?ts=1729632042",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-80365.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.fiskil.com/es/open-finance/chile",
-        "https://www.leychile.cl/leychile/Navegar?idNorma=1187323&idParte=10393566",
-        "https://www.openbankingtracker.com/country/chile/aggregators",
-        "https://www.runtm.com/guides/mejores-proveedores-open-finance-latam/",
-        "https://www.techradar.com/pro/how-fintech-designed-interoperable-systems-that-actually-work",
-        "https://www.youtube.com/watch?v=BJFN-A2l-Bs",
-        "https://www.youtube.com/watch?v=KIFnfUNTaDM"
+        "https://americanmcc.org/wp-content/uploads/2024/09/2021_08_27_IMEC-Survey-Report_FINAL-2.pdf",
+        "https://apnews.com/article/7d542b5ee92caa9d79efa28de89afbbe",
+        "https://industrialmonitordirect.com/blogs/knowledgebase/used-robot-buying-guide-technical-checklist-for-engineers",
+        "https://journals.sagepub.com/doi/10.3233/ATDE220137",
+        "https://nvlpubs.nist.gov/nistpubs/gcr/2024/NIST.GCR.24-054.pdf",
+        "https://robotsdoneright.com/",
+        "https://robotstrading.com/inventory/robots",
+        "https://robotstrading.com/resources/robots-for-manufacturing",
+        "https://robotstrading.com/resources/used-fanuc-robot-prices",
+        "https://time.com/article/2026/10/26/intrinsic-ceo-wendy-tan-white-interview",
+        "https://www.automate.org/robotics/industry-insights/small-manufacturers-are-supposed-to-be-automations-next-big-market-what-s-stopping-them",
+        "https://www.axios.com/local/twin-cities/2023/08/14/minnesota-robots-manufacturing-hub-automation-workers",
+        "https://www.catalystconnection.org/wp-content/uploads/2024/08/2024-Manufacturers-Survey-Report-FINAL.pdf",
+        "https://www.fivewestfinancial.com/blog/robotics-automation-private-party-purchase.html",
+        "https://www.harmonicrange.com/",
+        "https://www.harmonicrange.com/prices",
+        "https://www.itpro.com/technology/artificial-intelligence/how-the-uk-leading-europe-ai-driven-manufacturing",
+        "https://www.nist.gov/system/files/documents/2017/02/13/smallmfrroboticswspreport-public-nistmep.pdf",
+        "https://www.nist.gov/system/files/documents/mep/data/TheNewHire.pdf",
+        "https://www.pandct.com/uploads/downloads/Hexagon%20Advanced%20Manufacturing%20Report.pdf",
+        "https://www.reddit.com/r/robotics/comments/1x51xaa/whats_stopping_small_manufacturers_from_adopting/",
+        "https://www.scsp.ai/robotics-preliminary-report/",
+        "https://www.tandfonline.com/doi/full/10.1080/13662716.2021.2007757",
+        "https://www.techradar.com/pro/robot-co-workers-could-soon-be-a-common-sight-as-intel-report-claims-workplace-robotics-are-approaching-a-critical-threshold",
+        "https://www.techradar.com/pro/why-industrial-ai-is-adopting-faster-than-its-working"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_a2fbd8ab977c54bdcf99",
+      "candidate_id": "opp_466390b18f98e532423c",
       "coercions": [
         "contrary_evidence"
       ]
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_a2fbd8ab977c54bdcf99",
+      "candidate_id": "opp_466390b18f98e532423c",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -214,7 +166,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_a2fbd8ab977c54bdcf99",
+      "candidate_id": "opp_466390b18f98e532423c",
       "coercions": []
     }
   ],
@@ -222,44 +174,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 204,
-      "cache_write_tokens": 5471,
+      "reasoning_tokens": 224,
+      "cache_write_tokens": 5171,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01540935,
+      "cumulative_cost_usd": 0.01399835,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13973,
+      "input_tokens": 13701,
       "cached_tokens": 0,
-      "output_tokens": 1951,
+      "output_tokens": 833,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01540935
+      "estimated_cost_usd": 0.01399835
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 131,
-      "cache_write_tokens": 5593,
+      "reasoning_tokens": 118,
+      "cache_write_tokens": 5282,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0300598,
+      "cumulative_cost_usd": 0.02864745,
       "model": "gpt-5.6-luna",
-      "input_tokens": 14030,
+      "input_tokens": 13783,
       "cached_tokens": 0,
-      "output_tokens": 1304,
+      "output_tokens": 1357,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01465045
+      "estimated_cost_usd": 0.0146491
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 78,
-      "cache_write_tokens": 3149,
+      "reasoning_tokens": 219,
+      "cache_write_tokens": 2614,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0453303,
+      "cumulative_cost_usd": 0.04538845,
       "model": "gpt-5.6-terra",
-      "input_tokens": 3152,
+      "input_tokens": 2617,
       "cached_tokens": 0,
-      "output_tokens": 616,
+      "output_tokens": 850,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.0152705
+      "estimated_cost_usd": 0.016741
     }
   ]
 }

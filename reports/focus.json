@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-01T14:17:39.307300+00:00",
+  "generated_at": "2026-12-02T13:34:57.598018+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 102,
+      "other_cards_in_theme": 103,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -68,6 +68,14 @@
       "title": "Local-first Chilean DTE invoice reconciliation and exception review"
     },
     {
+      "opportunity_id": "opp_466390b18f98e532423c",
+      "other_cards_in_theme": 0,
+      "reviewed": true,
+      "status": "watch",
+      "theme": "robotics_agritech:transparent_used_robot",
+      "title": "Transparent used-robot sourcing and pre-purchase inspection for small manufacturers"
+    },
+    {
       "opportunity_id": "opp_36a79f45b8a96526d2d1",
       "other_cards_in_theme": 0,
       "reviewed": true,
@@ -90,21 +98,13 @@
       "status": "watch",
       "theme": "general:managed_agent_orchestration",
       "title": "Managed agent orchestration is lowering the cost of production AI workflows"
-    },
-    {
-      "opportunity_id": "opp_0b970dfcca09a4135b23",
-      "other_cards_in_theme": 0,
-      "reviewed": true,
-      "status": "watch",
-      "theme": "general:eu_ai_act",
-      "title": "EU AI Act transparency and enforcement obligations are becoming operational"
     }
   ],
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 103,
-      "share": 0.412,
+      "cards": 104,
+      "share": 0.414,
       "theme": "chile_open_finance"
     }
   ],
@@ -217,9 +217,10 @@
         "opp_d07e5129079383327c52",
         "opp_5173eb38ccea91c51324",
         "opp_91e6aa643afeffa47819",
-        "opp_b67b5eb3dae2206c837c"
+        "opp_b67b5eb3dae2206c837c",
+        "opp_055205e89629470e8300"
       ],
-      "count": 103,
+      "count": 104,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 63,
       "theme": "chile_open_finance"
@@ -1167,7 +1168,7 @@
       ],
       "count": 1,
       "representative_id": "opp_466390b18f98e532423c",
-      "reviewed_count": 0,
+      "reviewed_count": 1,
       "theme": "robotics_agritech:transparent_used_robot"
     },
     {
@@ -1180,6 +1181,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 250,
+  "total_original_cards": 251,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

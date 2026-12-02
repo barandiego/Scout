@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-01T14:17:39.307300+00:00
+Generated: 2026-12-02T13:34:57.598018+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 250 (0 HQ survivors, 250 watches)
+- Active research: 251 (0 HQ survivors, 251 watches)
 - Rejected opportunities excluded: 144
-- Critic-and-judge reviewed: 107
+- Critic-and-judge reviewed: 108
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -292,6 +292,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Current share prices, enterprise values, forward revenue and EBITDA multiples, and whether valuation already discounts the cited backlog.; Backlog cancellation, termination, change-order, milestone-payment, and customer-concentration terms for each company.; Gross-margin and free-cash-flow economics by data-center project, including working-capital requirements, warranty exposure, liquidated damages, and financing costs.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/929008/000092900826000021/wcc-2q2026slides.htm; https://www.sec.gov/Archives/edgar/data/2110029/000119312526344714/eroc-ex99_1.htm; https://www.sec.gov/Archives/edgar/data/1488139/000162828026051825/amerescoq22026supplement.htm
+
+### Transparent used-robot sourcing and pre-purchase inspection for small manufacturers [opp_466390b18f98e532423c]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States
+- Thesis: The executable wedge is not generic automation consulting; it is a narrowly scoped sourcing-and-verification service for one repeatable application, such as machine tending or palletizing. The economic mechanism is reducing search, mis-purchase and commissioning risk before a capital purchase.
+- Value capture: A fixed-fee inspection, compatibility report and sourcing package, with any success fee disclosed only if a buyer independently agrees to it. No buyer, conversion rate or margin is assumed.
+- Participation hypothesis: Select one local manufacturing workflow and publish a one-page checklist covering payload, reach, controller, software-license transfer, safety equipment and required peripherals. Use publicly listed inventory from iGAM or comparable dealers to create three candidate configurations. Falsification step: contact 10 small manufacturers or fabrication shops with a specific used-robot configuration and ask whether they would pay for an independent pre-purchase inspection or written compatibility review; do not buy inventory or represent yourself as
+- Critic/judge: There is a plausible, bounded pain point—used industrial robot condition, controller/software compatibility, and safety/integration diligence—and public used-equipment inventory supports that a sourcing market exists. However, this is not yet HQ-worthy as a business: no evidence shows that the proposed inspection materially changes a buyer’s commissioning outcome, that small manufacturers will pay separately for it, or that fees can cov
+- Next evidence gaps: Whether small manufacturers will pay an independent party before contacting a dealer or integrator.; The achievable fixed fee and gross margin after travel, hands-on testing, engineering review, insurance, and report preparation.; Whether an inspection can reliably predict commissioning cost and production performance without testing the robot in the buyer's actual cell.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://igam.com/robot-inventory/; https://www.fivewestfinancial.com/blog/robotics-automation-private-party-purchase.html; https://www.harmonicrange.com/prices
 
 ### AI and data-center growth are making electricity and grid access a binding cost constraint [opp_9806dd7c2bc14a3373b4]
 - Status: WATCH_REQUIRES_VALIDATION | general | global, with pronounced effects in the United States and other advanced power markets
@@ -1493,16 +1503,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking/sr-nasdaq-2025-072; https://www.sec.gov/files/rules/sro/nysetex/2026/34-105338.pdf; https://www.fdic.gov/news/press-releases/2026/agencies-clarify-capital-treatment-tokenized-securities
 
-### Transparent used-robot sourcing and pre-purchase inspection for small manufacturers [opp_466390b18f98e532423c]
-- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States
-- Thesis: The executable wedge is not generic automation consulting; it is a narrowly scoped sourcing-and-verification service for one repeatable application, such as machine tending or palletizing. The economic mechanism is reducing search, mis-purchase and commissioning risk before a capital purchase.
-- Value capture: A fixed-fee inspection, compatibility report and sourcing package, with any success fee disclosed only if a buyer independently agrees to it. No buyer, conversion rate or margin is assumed.
-- Participation hypothesis: Select one local manufacturing workflow and publish a one-page checklist covering payload, reach, controller, software-license transfer, safety equipment and required peripherals. Use publicly listed inventory from iGAM or comparable dealers to create three candidate configurations. Falsification step: contact 10 small manufacturers or fabrication shops with a specific used-robot configuration and ask whether they would pay for an independent pre-purchase inspection or written compatibility review; do not buy inventory or represent yourself as
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://igam.com/robot-inventory/; https://www.fivewestfinancial.com/blog/robotics-automation-private-party-purchase.html; https://www.harmonicrange.com/prices
-
 ### 100 kW+ commercial battery enrollment pipeline for wholesale-market aggregators [opp_2c199bc3e65ca5181196]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
 - Thesis: Existing commercial or industrial batteries may have additional wholesale-market value, but the operator may not know whether the asset is technically eligible, telemetry-ready, or large enough for an aggregator’s program.
@@ -1832,6 +1832,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/educa/621/w3-article-85051.html
+
+### Chile SFA/API conformance test harness for small fintech participants [opp_055205e89629470e8300]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Small information-based service providers and payment-related participants may need a low-cost way to test API behavior, consent states, directory interactions and security controls before formal participation. The evidence supports a compliance/testing need, but does not establish a paying customer, mandated vendor or price.
+- Value capture: A narrowly scoped downloadable or hosted test harness that validates an implementation against publicly documented CMF API schemas and produces a reproducible defect report. Possible cash-flow sources are pre-sales, paid implementation tests or fixed-price validation engagements; no buyer, price or permission is assumed.
+- Participation hypothesis: Use the public CMF developer documentation and ATENA materials to build a minimal mock provider/client covering only one documented flow, such as consent creation plus account-data retrieval. Publish a free validator and contact ten Chilean fintechs or software vendors listed in public industry directories, asking them to run a test—not asking for a purchase commitment. The lowest-cost falsification step is to spend no more than one day implementing the flow and measure whether at least three relevant firms can identify a concrete integration p
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
 
 ### Chile SFA/APIBox interoperability test harness for fintech participants [opp_f3ae66d425cfc84e615e]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 250
+Candidates: 251
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1948,6 +1948,18 @@ Candidates: 250
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/educa/621/w3-article-85051.html
 
+## Chile SFA/API conformance test harness for small fintech participants
+- Status: watch | open_finance_chile
+- Current idea: Small information-based service providers and payment-related participants may need a low-cost way to test API behavior, consent states, directory interactions and security controls before formal participation. The evidence supports a compliance/testing need, but does not establish a paying customer, mandated vendor or price.
+- Potential economic capture: A narrowly scoped downloadable or hosted test harness that validates an implementation against publicly documented CMF API schemas and produces a reproducible defect report. Possible cash-flow sources are pre-sales, paid implementation tests or fixed-price validation engagements; no buyer, price or permission is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
+
 ## Chile SFA/APIBox interoperability test harness for fintech participants
 - Status: watch | open_finance_chile
 - Current idea: Entities intending to participate in Chile's Open Finance System have a defined implementation deadline and a public test environment. This creates a narrow need for integration-validation assets rather than generic fintech consulting.
@@ -2988,7 +3000,7 @@ Candidates: 250
   - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
   - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
   - Arrange a bounded field validation with an actual farm operator before scaling.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Critical gaps: Whether small manufacturers will pay an independent party before contacting a dealer or integrator.; The achievable fixed fee and gross margin after travel, hands-on testing, engineering review, insurance, and report preparation.; Whether an inspection can reliably predict commissioning cost and production performance without testing the robot in the buyer's actual cell.
 - Possible initial budget:
 - Source URLs: https://igam.com/robot-inventory/; https://www.fivewestfinancial.com/blog/robotics-automation-private-party-purchase.html; https://www.harmonicrange.com/prices
 
