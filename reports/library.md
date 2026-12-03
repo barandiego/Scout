@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-02T13:34:57.598018+00:00
+Generated: 2026-12-03T17:50:11.694301+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 251 (0 HQ survivors, 251 watches)
-- Rejected opportunities excluded: 144
+- Active research: 250 (0 HQ survivors, 250 watches)
+- Rejected opportunities excluded: 145
 - Critic-and-judge reviewed: 108
 - Autonomous execution authorization: 0
 
@@ -2092,16 +2092,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://rellingsystems.com/resources/blog/machine-vision-system-cost; https://dev-aspire.imgix.net/files/base/ebm/controldesign/document/2025/08/6890f0a086dd7abaec512356-wp_022_avs_vision.pdf?dl=6890f0a086dd7abaec512356-wp_022_avs_vision.pdf
-
-### Low-cost narrow-row weeding robot as a paid field trial or custom build [opp_32c9ef20cb6badbd9957]
-- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States; adaptable internationally
-- Thesis: A small operator could test a limited wedge: build or adapt a low-cost platform for one crop and row geometry, then charge for a supervised field trial or per-acre weeding service. The economic mechanism is substituting a lower-capital experimental service for immediate purchase of a commercial machine.
-- Value capture: Paid pilot, per-acre field service, or custom adaptation fee. Crop suitability, labor savings, agronomic efficacy and permission to operate remain unverified and must be established with a farm customer.
-- Participation hypothesis: Choose one locally accessible crop with narrow, regular rows and document the target weed-control task. Reproduce only the minimum navigation and treatment subsystem from the open-source design; do not claim commercial field readiness. Falsification step: obtain written permission from one farm or research plot for a small, supervised test and compare treated versus untreated rows using a predefined measure such as weed count, crop damage and operator hours. Stop if no farm will permit a paid or supervised trial, or if the robot cannot complete
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://arxiv.org/abs/2509.25056; https://www.ndsu.edu/agriculture/sites/default/files/2026-02/2026%20ACAW%20ANDERSON%20Robotic%20Weeding%20PPT.pdf
 
 ### Lower-cost orchard automation wedge focused on one labor-intensive operation [opp_06119586462e850260cf]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States specialty-crop regions

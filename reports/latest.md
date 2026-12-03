@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-02T13:34:57.107481+00:00
+Generated: 2026-12-03T17:50:11.288614+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['public_markets', 'physical_commerce', 'regulation_infrastructure']
-- raw_candidates: 1
-- parseable_candidates: 1
-- normalized_candidates: 1
+- lenses: ['robotics_automation', 'energy_industrial', 'mining_materials']
+- raw_candidates: 0
+- parseable_candidates: 0
+- normalized_candidates: 0
 - normalization_rejected: 0
-- grounded_sources: 2
+- grounded_sources: 0
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
 - critic_reviews: 1
 - judge_reviews: 1
 - survivors: 0
-- watches: 2
-- rejected: 0
+- watches: 0
+- rejected: 1
 - errors_by_stage: {}
-- rejection_reasons: {'discarded_ungrounded_url': 1}
-- cost_usd: 0.04538845
+- rejection_reasons: {}
+- cost_usd: 0.05467565
 - cost_uncertain: False
-- budget_remaining_usd: 0.03461155
+- budget_remaining_usd: 0.02532435
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -57,7 +57,7 @@ No survivors. Scout does not manufacture a daily winner.
 {
   "notes": [
     "deep_review_lane=backlog",
-    "research_queue_unreviewed=130"
+    "research_queue_unreviewed=129"
   ],
   "stages": [
     {
@@ -65,100 +65,69 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 28,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://apnews.com/article/267c7040d4e5c4b1b7149ea69a68654b",
-        "https://apnews.com/article/3bd62dd2d73ed711fa754ead1997634a",
-        "https://apnews.com/article/e78ccd51a7f66099d84fda885d2907a3",
-        "https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=f7cca9af-5246-47a4-b6ac-647bd38df702",
-        "https://elpais.com/chile/2025-06-24/el-consumo-de-plasticos-crece-en-un-7-en-chile-impulsado-por-la-mineria-y-la-agricultura.html",
-        "https://elpais.com/chile/2026-07-24/el-gobierno-de-kast-busca-salvar-al-salmon-las-cerezas-y-el-vino-de-los-aranceles-impuestos-por-ee-uu.html",
-        "https://elpais.com/chile/2026-10-16/chile-retira-el-vino-de-la-mesa.html",
-        "https://en.wikipedia.org/wiki/Economy_of_Chile",
-        "https://en.wikipedia.org/wiki/Open_finance",
-        "https://nara.cl/en/data",
-        "https://platform.sicex.com/en/sisduan/chile/import",
-        "https://www.carey.cl/en/cmf-amends-ncg-no-514-and-incorporates-technical-standards-for-the-implementation-of-the-open-finance-system",
-        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa2.php?entidad_web=ALL&enviado=1&hidden_mercado=%25&materia=ALL&numero=514&tiponorma=NCG",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-102547_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
-        "https://www.cmfchile.cl/portal/principal/613/articles-100816_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/613/articles-82752_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-77242.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-82752.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782111319",
-        "https://www.sec.gov/Archives/edgar/data/866374/000119312526413181/d123485ddefa14a.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000130817926000365/flex_courtesy-pdf.pdf",
-        "https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/minuta-mensual/informe-mensual---enero---abril-2026.pdf",
-        "https://www.trade.gov/country-commercial-guides/chile-ecommerce",
-        "https://www.youtube.com/watch?v=9X_OGTRZcfU",
-        "https://www.youtube.com/watch?v=hSqxTQzY5eo"
+        "https://ifr.org/downloads/press_docs/2025-09-25-IFR_press_release_Americas_in_English.pdf",
+        "https://ifr.org/downloads/press_docs/PressConference2025_presentation.pdf",
+        "https://ifr.org/ifr-press-releases/P20",
+        "https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years",
+        "https://ifr.org/ifr-press-releases/news/record-3.5-million-industrial-robots-operating-worldwide",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/news/five-million-robots-now-operate-in-factories-globally",
+        "https://ifr.org/news/presidents-report-by-jane-heffner-3-2026/",
+        "https://ifr.org/post/exciting-times-for-robot-suppliers",
+        "https://www.iea.org/files/435d1d9e-2814-44a2-b059-e080987e3c79/Electrification.pdf?embed=true",
+        "https://www.iea.org/files/ef5e9b70-3374-4caa-ba9d-19c72253bfc4/GlobalCriticalMineralsOutlook2025.pdf",
+        "https://www.iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk",
+        "https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security/executive-summary",
+        "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+        "https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals",
+        "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+        "https://www.iea.org/reports/global-critical-minerals-outlook-2026/market-overview"
       ]
     },
     {
-      "index": 0,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [
-        "discarded_ungrounded_url"
-      ],
-      "changes": [
-        "signal:sanitized",
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
       "stage": "critic",
-      "candidate_id": "opp_466390b18f98e532423c",
+      "candidate_id": "opp_32c9ef20cb6badbd9957",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 25,
+      "grounded_source_count": 22,
       "search_source_urls": [
-        "https://americanmcc.org/wp-content/uploads/2024/09/2021_08_27_IMEC-Survey-Report_FINAL-2.pdf",
-        "https://apnews.com/article/7d542b5ee92caa9d79efa28de89afbbe",
-        "https://industrialmonitordirect.com/blogs/knowledgebase/used-robot-buying-guide-technical-checklist-for-engineers",
-        "https://journals.sagepub.com/doi/10.3233/ATDE220137",
-        "https://nvlpubs.nist.gov/nistpubs/gcr/2024/NIST.GCR.24-054.pdf",
-        "https://robotsdoneright.com/",
-        "https://robotstrading.com/inventory/robots",
-        "https://robotstrading.com/resources/robots-for-manufacturing",
-        "https://robotstrading.com/resources/used-fanuc-robot-prices",
-        "https://time.com/article/2026/10/26/intrinsic-ceo-wendy-tan-white-interview",
-        "https://www.automate.org/robotics/industry-insights/small-manufacturers-are-supposed-to-be-automations-next-big-market-what-s-stopping-them",
-        "https://www.axios.com/local/twin-cities/2023/08/14/minnesota-robots-manufacturing-hub-automation-workers",
-        "https://www.catalystconnection.org/wp-content/uploads/2024/08/2024-Manufacturers-Survey-Report-FINAL.pdf",
-        "https://www.fivewestfinancial.com/blog/robotics-automation-private-party-purchase.html",
-        "https://www.harmonicrange.com/",
-        "https://www.harmonicrange.com/prices",
-        "https://www.itpro.com/technology/artificial-intelligence/how-the-uk-leading-europe-ai-driven-manufacturing",
-        "https://www.nist.gov/system/files/documents/2017/02/13/smallmfrroboticswspreport-public-nistmep.pdf",
-        "https://www.nist.gov/system/files/documents/mep/data/TheNewHire.pdf",
-        "https://www.pandct.com/uploads/downloads/Hexagon%20Advanced%20Manufacturing%20Report.pdf",
-        "https://www.reddit.com/r/robotics/comments/1x51xaa/whats_stopping_small_manufacturers_from_adopting/",
-        "https://www.scsp.ai/robotics-preliminary-report/",
-        "https://www.tandfonline.com/doi/full/10.1080/13662716.2021.2007757",
-        "https://www.techradar.com/pro/robot-co-workers-could-soon-be-a-common-sight-as-intel-report-claims-workplace-robotics-are-approaching-a-critical-threshold",
-        "https://www.techradar.com/pro/why-industrial-ai-is-adopting-faster-than-its-working"
+        "https://arxiv.org/abs/2509.25056",
+        "https://carbonrobotics.com/laserweeder",
+        "https://extension.umn.edu/agriculture/animals-and-livestock/dairy/dairy-news/are-milking-robots-right-for-you",
+        "https://farmdroid.com/",
+        "https://farmdroid.com/",
+        "https://farmdroid.com/blog/2026-season-wrap-up-farmdroid-fd20-seeding-and-weeding-season-in-numbers/",
+        "https://farmdroid.com/blog/the-investment-case-for-a-field-robot-that-seeds-and-weeds/",
+        "https://farmdroid.com/faq/",
+        "https://farmdroid.com/farmdroid-demo-field-day-notifications/",
+        "https://farmdroid.com/products/mechanical-weeding-system/",
+        "https://farmdroid.com/wp-content/uploads/Brochure-Q1-2025-English-WEB.pdf",
+        "https://farmdroid.com/wp-content/uploads/Brochure-Q4-2025-English-web.pdf",
+        "https://farmdroid.com/wp-content/uploads/Brochure-Q4-2025-English-web.pdf",
+        "https://farmdroid.com/wp-content/uploads/Brochure-Q4-2025-English-web.pdf",
+        "https://farmdroid.com/wp-content/uploads/Brochure-Q4-2025-English-web.pdf",
+        "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100PIRI.TXT",
+        "https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators",
+        "https://www.epa.gov/pesticide-worker-safety/federal-certification-standards-pesticide-applicators",
+        "https://www.epa.gov/pesticide-worker-safety/federal-certification-standards-pesticide-applicators",
+        "https://www.epa.gov/pesticide-worker-safety/worker-protection-standard-application-exclusion-zone",
+        "https://www.epa.gov/system/files/documents/2025-12/aez-infographic-employers.pdf",
+        "https://www.ndsu.edu/agriculture/sites/default/files/2026-02/2026%20ACAW%20ANDERSON%20Robotic%20Weeding%20PPT.pdf"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_466390b18f98e532423c",
+      "candidate_id": "opp_32c9ef20cb6badbd9957",
       "coercions": [
-        "contrary_evidence"
+        "critic_case"
       ]
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_466390b18f98e532423c",
+      "candidate_id": "opp_32c9ef20cb6badbd9957",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -166,7 +135,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_466390b18f98e532423c",
+      "candidate_id": "opp_32c9ef20cb6badbd9957",
       "coercions": []
     }
   ],
@@ -174,44 +143,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 224,
-      "cache_write_tokens": 5171,
+      "reasoning_tokens": 252,
+      "cache_write_tokens": 5480,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01399835,
+      "cumulative_cost_usd": 0.0133512,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13701,
+      "input_tokens": 13808,
       "cached_tokens": 0,
-      "output_tokens": 833,
+      "output_tokens": 263,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01399835
+      "estimated_cost_usd": 0.0133512
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 118,
-      "cache_write_tokens": 5282,
+      "reasoning_tokens": 291,
+      "cache_write_tokens": 5299,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02864745,
+      "cumulative_cost_usd": 0.03972915,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13783,
+      "input_tokens": 21469,
       "cached_tokens": 0,
-      "output_tokens": 1357,
-      "web_search_calls": 1,
-      "estimated_cost_usd": 0.0146491
+      "output_tokens": 1516,
+      "web_search_calls": 2,
+      "estimated_cost_usd": 0.02637795
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 219,
-      "cache_write_tokens": 2614,
+      "reasoning_tokens": 36,
+      "cache_write_tokens": 2909,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.04538845,
+      "cumulative_cost_usd": 0.05467565,
       "model": "gpt-5.6-terra",
-      "input_tokens": 2617,
+      "input_tokens": 2912,
       "cached_tokens": 0,
-      "output_tokens": 850,
+      "output_tokens": 639,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.016741
+      "estimated_cost_usd": 0.0149465
     }
   ]
 }
