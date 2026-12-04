@@ -1,83 +1,175 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 500000.0,
-      "buyer": "SUPERINTENDENCIA DE ELECTRICIDAD Y COMBUSTIBLES",
-      "closes_at": "2026-12-07T14:00:00",
-      "code": "1614-82-COT26",
-      "estimated_budget": 500000.0,
-      "name": "SC-307 Sillas ergonómicas.",
+      "available_budget_clp": 612000.0,
+      "buyer": "UNIVERSIDAD DEL BIO BIO",
+      "closes_at": "2026-12-05T10:50:00",
+      "code": "2704-2466-COT26",
+      "estimated_budget": 612000.0,
+      "name": "SC 8107  IMPRESORA  3D",
       "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región del Biobío"
     },
     {
-      "available_budget_clp": 160650.0,
-      "buyer": "SERVICIO DE SALUD NUBLE HOSPITAL DE SAN CARLOS DR BENICIO ARZOLA MEDIN",
-      "closes_at": "2026-12-07T08:00:00",
-      "code": "1057510-2129-COT26",
-      "estimated_budget": 160650.0,
-      "name": "INSUMOS MEDICOS CAMPAÑA INVIERNO",
-      "products": 1,
-      "region": "Región del Ñuble"
+      "available_budget_clp": 2468000.0,
+      "buyer": "SERVICIO NAC DE SALUD HOSPITAL TRAUMATOLOGICO",
+      "closes_at": "2026-12-08T13:30:00",
+      "code": "1057431-308-COT26",
+      "estimated_budget": 2468000.0,
+      "name": "ÁCIDOS GRASOS HIPEROXIGENADOS Y TUBO TAPA GRIS CON FLUOR",
+      "products": 2,
+      "region": "Región del Biobío"
     },
     {
-      "available_budget_clp": 500000.0,
-      "buyer": "Tribunal Oral en Lo Penal Calama",
-      "closes_at": "2026-12-11T20:00:00",
-      "code": "662458-4-COT26",
-      "estimated_budget": 500000.0,
-      "name": "ADQUISICION ARTICULOS DE OFICINA",
-      "products": 10,
+      "available_budget_clp": 4363000.0,
+      "buyer": "Carabineros de Chile - Prefectura Valdivia",
+      "closes_at": "2026-12-05T12:00:00",
+      "code": "4230-106-COT26",
+      "estimated_budget": 4363000.0,
+      "name": "SERVICIO DE MANTENCION, REPARACION Y CAMBIO DE LINEAS ELECTRICAS DE ALIMENTACION ELECTRICA A LA CICINA, OFICINA DE ADQUISICIONES, PASILLO COMANDANCIA Y OFICINA SR COMANDANTE DE GRUPO, DE LA ESCUELA DE",
+      "products": 1,
+      "region": "Región de Los Ríos"
+    },
+    {
+      "available_budget_clp": 7150000.0,
+      "buyer": "CENTRO ONCOLOGICO DEL NORTE",
+      "closes_at": "2026-12-07T10:00:00",
+      "code": "1077920-32-COT26",
+      "estimated_budget": 7150000.0,
+      "name": "AGUJAS GRIPPER PLUS C CONECTOR NEEDLELESS: MEDIDA 20G x 19mm de acero inoxidable, non coring,no siliconada, con bisel lateral y sistema de bioseguridad con conector needleless, clamps, almohadilla aco",
+      "products": 1,
       "region": "Región de Antofagasta"
     },
     {
-      "available_budget_clp": 1500000.0,
-      "buyer": "INSTITUTO NACIONAL DE ESTADISTICAS",
-      "closes_at": "2026-12-07T10:00:00",
-      "code": "744-18-COT26",
-      "estimated_budget": 1500000.0,
-      "name": "ADQUISICION DE LENTES DE SOL Y REPELENTE DE INSECTOS PARA FUNCIONARIOS A TERRENO",
-      "products": 2,
-      "region": "Región de Valparaíso"
+      "available_budget_clp": 650000.0,
+      "buyer": "CORPORACIÓN DE DESAROLLO REGIONAL DE ANTOFAGASTA",
+      "closes_at": "2026-12-05T12:00:00",
+      "code": "1551737-20-COT26",
+      "estimated_budget": 650000.0,
+      "name": "Servicio de sistema de control de asistencia híbrido (presencial y teletrabajo) para la Corporación de Desarrollo Regional de Antofagasta.",
+      "products": 1,
+      "region": "Región de Antofagasta"
     },
     {
-      "available_budget_clp": 3200000.0,
-      "buyer": "ILUSTRE MUNICIPALIDAD DE CUREPTO",
-      "closes_at": "2026-12-07T08:00:00",
-      "code": "4316-63-COT26",
-      "estimated_budget": 3200000.0,
-      "name": "Implementos deportivos",
-      "products": 26,
+      "available_budget_clp": 240000.0,
+      "buyer": "SERVICIO DE SALUD DEL MAULE HOSPITAL DE MOLINA",
+      "closes_at": "2026-12-09T10:00:00",
+      "code": "636811-117-COT26",
+      "estimated_budget": 240000.0,
+      "name": "MANTENCIÓN CORRECTIVA EQUIPAMIENTO MEDICO",
+      "products": 2,
       "region": "Región del Maule"
     },
     {
-      "available_budget_clp": 2037399.0,
-      "buyer": "SERVICIO DE SALUD NUBLE HOSPITAL DE SAN CARLOS DR BENICIO ARZOLA MEDIN",
-      "closes_at": "2026-12-07T08:00:00",
-      "code": "1057510-2127-COT26",
-      "estimated_budget": 2037399.0,
-      "name": "INSUMOS MEDICOS CAMPAÑA INVIERNO",
+      "available_budget_clp": 800000.0,
+      "buyer": "UNIVERSIDAD DE LA FRONTERA",
+      "closes_at": "2026-12-06T19:00:00",
+      "code": "5586-3453-COT26",
+      "estimated_budget": 800000.0,
+      "name": "S/C MEDALLAS CONMEMORATIVAS",
+      "products": 1,
+      "region": "Región de la Araucanía"
+    },
+    {
+      "available_budget_clp": 154000.0,
+      "buyer": "I MUNICIPALIDAD DE IQUIQUE",
+      "closes_at": "2026-12-07T11:00:00",
+      "code": "2404-797-COT26",
+      "estimated_budget": 154000.0,
+      "name": "adquisición de PAÑALES PARA ADULTOS TIPO CALZON (PANTS) programa Cuidados Domiciliarios",
       "products": 2,
+      "region": "Región de Tarapacá"
+    },
+    {
+      "available_budget_clp": 4065000.0,
+      "buyer": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ",
+      "closes_at": "2026-12-11T12:30:00",
+      "code": "707420-97-COT26",
+      "estimated_budget": 4065000.0,
+      "name": "Servicio arriendo de salón y alimentación para un total de 132 personas, divididas en 3 jornadas a realizarse los días lunes 4, martes 5 y miércoles 6 de enero del 2027, en la comuna de Cauquenes.",
+      "products": 2,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 6500000.0,
+      "buyer": "CONTRALORIA GENERAL DE LA REPUBLICA",
+      "closes_at": "2026-12-09T12:00:00",
+      "code": "885-1001-COT26",
+      "estimated_budget": 6500000.0,
+      "name": "Adquisición de máquina láser para corte y grabado 1300X90 MM para la Unidad de Servicios Gráficos de la Contraloría General de la República",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 87740.0,
+      "buyer": "Servicio de Salud del Reloncaví",
+      "closes_at": "2026-12-09T12:00:00",
+      "code": "1665-180-COT26",
+      "estimated_budget": 87740.0,
+      "name": "Soporte TV Móvil SCN°650",
+      "products": 1,
+      "region": "Región de los Lagos"
+    },
+    {
+      "available_budget_clp": 300000.0,
+      "buyer": "I MUNICIPALIDAD DE PORTEZUELO",
+      "closes_at": "2026-12-07T11:00:00",
+      "code": "3594-1202-COT26",
+      "estimated_budget": 300000.0,
+      "name": "IMPRESORA MULTIFUNCIONAL CDM",
+      "products": 1,
       "region": "Región del Ñuble"
     },
     {
-      "available_budget_clp": 3000000.0,
-      "buyer": "HOSPITAL PADRE ALBERTO HURTADO",
-      "closes_at": "2026-12-04T21:35:00",
-      "code": "1057503-3088-COT26",
-      "estimated_budget": 3000000.0,
-      "name": "Adquisición de KIT PRISMAFLEX TPE 2000 SET (código 107144)",
+      "available_budget_clp": 831000.0,
+      "buyer": "SEREMI de Educación Arica y Parinacota",
+      "closes_at": "2026-12-06T11:00:00",
+      "code": "5667-265-COT26",
+      "estimated_budget": 831000.0,
+      "name": "Cuaderno Superclass, Tipo Ecocuero; SC65; GRA",
+      "products": 1,
+      "region": "Región de Arica y Parinacota"
+    },
+    {
+      "available_budget_clp": 5000000.0,
+      "buyer": "Hospital de Castro",
+      "closes_at": "2026-12-05T11:01:00",
+      "code": "1514-719-COT26",
+      "estimated_budget": 5000000.0,
+      "name": "INSUMOS PARA OSTOMIA",
+      "products": 4,
+      "region": "Región de los Lagos"
+    },
+    {
+      "available_budget_clp": 7215000.0,
+      "buyer": "Corporación Municipal de Lo Prado",
+      "closes_at": "2026-12-07T09:00:00",
+      "code": "1216062-609-COT26",
+      "estimated_budget": 7215000.0,
+      "name": "SOL N°999 RETIRO Y ANALISIS DE MUESTRAS DE LABORATORIO",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 5240000.0,
+      "buyer": "Servicio de Salud del Reloncaví",
+      "closes_at": "2026-12-09T09:00:00",
+      "code": "2136-339-COT26",
+      "estimated_budget": 5240000.0,
+      "name": "REPUESTOS ÉQUIPOS MÉDICOS - SOL.1414",
+      "products": 1,
+      "region": "Región de los Lagos"
     }
   ],
-  "active_structurally_reconstructable_count": 7,
+  "active_structurally_reconstructable_count": 16,
   "diagnostics": {
-    "api_failures": {},
+    "api_failures": {
+      "api_rate_limited": 4
+    },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 20,
+    "details_fetched": 16,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -89,24 +181,22 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-04T01:13:28Z",
-  "inserted_history": 20,
+  "generated_at": "2026-12-04T13:55:02Z",
+  "inserted_history": 16,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
+  "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 20,
-    "rejection_reasons": {
-      "no_observable_competitive_prices": 6
-    },
-    "resolved": 13,
-    "structurally_reconstructable": 14,
-    "with_observable_quote_totals": 7,
-    "with_purchase_order_indicator": 4
+    "records": 16,
+    "rejection_reasons": {},
+    "resolved": 0,
+    "structurally_reconstructable": 16,
+    "with_observable_quote_totals": 0,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-04T01:13:28Z"
+    "changed_to": "2026-12-04T13:55:02Z"
   }
 }
