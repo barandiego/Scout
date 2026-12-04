@@ -1,6 +1,6 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-04T13:55:59.070011+00:00
+Generated: 2026-12-04T23:24:28.335235+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
@@ -8,9 +8,27 @@ Generated: 2026-12-04T13:55:59.070011+00:00
 - New this cycle: 191
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
-- Categories: agriculture 690, ai 98, commerce 2, energy 606, robotics 404
+- Categories: agriculture 693, ai 99, commerce 2, energy 601, robotics 405
 
 ## Recently encountered signals
+
+### srilekhyavanamadi/Smart-Assistant-Farming
+- Source: https://github.com/srilekhyavanamadi/Smart-Assistant-Farming
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### NachirUddin75/Agrivision
+- Source: https://github.com/NachirUddin75/Agrivision
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### shanomal787-ux/AgriVision-AI
+- Source: https://github.com/shanomal787-ux/AgriVision-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### zeyad-mohamedd/smart-agriculture-ai
 - Source: https://github.com/zeyad-mohamedd/smart-agriculture-ai
@@ -440,24 +458,6 @@ Generated: 2026-12-04T13:55:59.070011+00:00
 
 ### 2010saif2-commits/AGRICYCLE
 - Source: https://github.com/2010saif2-commits/AGRICYCLE
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### thatomaelane/GridSense-AI-Interactive-Microgrid-Energy-Management-System-Virtual-Engineering-Laboratory
-- Source: https://github.com/thatomaelane/GridSense-AI-Interactive-Microgrid-Energy-Management-System-Virtual-Engineering-Laboratory
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### OPTIMAL ENERGY MANAGEMENT IN GRID-CONNECTED MICROGRIDS WITH RENEWABLE ENERGY AND BATTERY STORAGE INTEGRATION
-- Source: https://doi.org/10.62441/actainnovations.vi.3551
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### sakshirathi2109/smart-agriculture-management-system
-- Source: https://github.com/sakshirathi2109/smart-agriculture-management-system
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
