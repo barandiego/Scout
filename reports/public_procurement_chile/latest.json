@@ -1,125 +1,83 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 2189700.0,
-      "buyer": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS COPIHUES",
-      "closes_at": "2026-12-04T16:00:00",
-      "code": "1456839-75-COT26",
-      "estimated_budget": 2189700.0,
-      "name": "ROPA DE TERRENO Y PARA EMERGENCIAS",
-      "products": 4,
-      "region": "Región del Biobío"
-    },
-    {
-      "available_budget_clp": 390000.0,
-      "buyer": "I MUNICIPALIDAD DE OSORNO",
-      "closes_at": "2026-12-03T19:00:00",
-      "code": "2306-1208-COT26",
-      "estimated_budget": 390000.0,
-      "name": "ADQUISICION DE MATERIAL ASEO ESC.EFRAIN CAMPANA SILVA,FONDOS DAEM",
-      "products": 16,
-      "region": "Región de los Lagos"
-    },
-    {
-      "available_budget_clp": 7000000.0,
-      "buyer": "SERVICIO DE SALUD METROPOLITANA NORTE HOSPITAL SAN JOSE",
-      "closes_at": "2026-12-03T18:40:00",
-      "code": "1549-4920-COT26",
-      "estimated_budget": 7000000.0,
-      "name": "SE REQUIERE ADAPTADOR FIBRA OPTICA FUENTE DE LUZ STORZ, ADAPTADOR FIBRA EXTREMO OPTICA STORZ, ADAPTADOR FIBRA PARA OPTICA STORZ, ADAPTADOR FIBRA PARA OPTICA WOLF, PARA EL HOSPITAL SAN JOSE/PAC 2026",
-      "products": 4,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 2020040.0,
-      "buyer": "Dirección Regional de Gendarmeria - Metropolitana",
-      "closes_at": "2026-12-03T19:00:00",
-      "code": "1411-1649-COT26",
-      "estimated_budget": 2020040.0,
-      "name": "C.P.F San Miguel Adq. De Refrigerador y Procesador Industrial de verduras.",
-      "products": 2,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 878811.0,
-      "buyer": "PARQUE METROPOLITANO DE SANTIAGO",
-      "closes_at": "2026-12-04T09:00:00",
-      "code": "607-342-COT26",
-      "estimated_budget": 878811.0,
-      "name": "Alimentos secos para felinos cachorros",
+      "available_budget_clp": 500000.0,
+      "buyer": "SUPERINTENDENCIA DE ELECTRICIDAD Y COMBUSTIBLES",
+      "closes_at": "2026-12-07T14:00:00",
+      "code": "1614-82-COT26",
+      "estimated_budget": 500000.0,
+      "name": "SC-307 Sillas ergonómicas.",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 553000.0,
-      "buyer": "I MUNICIPALIDAD DE VINA DEL MAR",
-      "closes_at": "2026-12-03T18:45:00",
-      "code": "2424-2313-COT26",
-      "estimated_budget": 553000.0,
-      "name": "5437 SERVICIO DE IMPRESION",
+      "available_budget_clp": 160650.0,
+      "buyer": "SERVICIO DE SALUD NUBLE HOSPITAL DE SAN CARLOS DR BENICIO ARZOLA MEDIN",
+      "closes_at": "2026-12-07T08:00:00",
+      "code": "1057510-2129-COT26",
+      "estimated_budget": 160650.0,
+      "name": "INSUMOS MEDICOS CAMPAÑA INVIERNO",
       "products": 1,
-      "region": "Región de Valparaíso"
+      "region": "Región del Ñuble"
     },
     {
-      "available_budget_clp": 86000.0,
-      "buyer": "I MUNICIPALIDAD DE LUMACO",
-      "closes_at": "2026-12-07T09:00:00",
-      "code": "4407-446-COT26",
-      "estimated_budget": 86000.0,
-      "name": "Bloqueador Solar Funcionarios CESFAM Lumaco",
-      "products": 1,
-      "region": "Región de la Araucanía"
-    },
-    {
-      "available_budget_clp": 7100000.0,
-      "buyer": "UNIVERSIDAD DE TALCA",
-      "closes_at": "2026-12-03T19:00:00",
-      "code": "1208066-585-COT26",
-      "estimated_budget": 7100000.0,
-      "name": "Servicio de fotocopiado e impresión para Facultad Psicología”.",
-      "products": 1,
-      "region": "Región del Maule"
-    },
-    {
-      "available_budget_clp": 1500000.0,
-      "buyer": "I MUNICIPALIDAD DE HUASCO",
-      "closes_at": "2026-12-07T15:00:00",
-      "code": "3703-570-COT26",
-      "estimated_budget": 1500000.0,
-      "name": "Materiales para Mejoramiento Comunitario PPL",
-      "products": 1,
-      "region": "Región de Atacama"
-    },
-    {
-      "available_budget_clp": 204000.0,
-      "buyer": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
-      "closes_at": "2026-12-04T11:30:00",
-      "code": "930-47-COT26",
-      "estimated_budget": 204000.0,
-      "name": "SERVICIO DE CATERING - PROG. SNCD_CEL_JDE 2026 (REQ. N°38)",
-      "products": 1,
+      "available_budget_clp": 500000.0,
+      "buyer": "Tribunal Oral en Lo Penal Calama",
+      "closes_at": "2026-12-11T20:00:00",
+      "code": "662458-4-COT26",
+      "estimated_budget": 500000.0,
+      "name": "ADQUISICION ARTICULOS DE OFICINA",
+      "products": 10,
       "region": "Región de Antofagasta"
     },
     {
-      "available_budget_clp": 360618.0,
-      "buyer": "I MUNICIPALIDAD DE CATEMU",
-      "closes_at": "2026-12-03T18:46:00",
-      "code": "4280-527-COT26",
-      "estimated_budget": 360618.0,
-      "name": "Copas y Placas - Actividad Vóleibol",
-      "products": 4,
+      "available_budget_clp": 1500000.0,
+      "buyer": "INSTITUTO NACIONAL DE ESTADISTICAS",
+      "closes_at": "2026-12-07T10:00:00",
+      "code": "744-18-COT26",
+      "estimated_budget": 1500000.0,
+      "name": "ADQUISICION DE LENTES DE SOL Y REPELENTE DE INSECTOS PARA FUNCIONARIOS A TERRENO",
+      "products": 2,
       "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 3200000.0,
+      "buyer": "ILUSTRE MUNICIPALIDAD DE CUREPTO",
+      "closes_at": "2026-12-07T08:00:00",
+      "code": "4316-63-COT26",
+      "estimated_budget": 3200000.0,
+      "name": "Implementos deportivos",
+      "products": 26,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 2037399.0,
+      "buyer": "SERVICIO DE SALUD NUBLE HOSPITAL DE SAN CARLOS DR BENICIO ARZOLA MEDIN",
+      "closes_at": "2026-12-07T08:00:00",
+      "code": "1057510-2127-COT26",
+      "estimated_budget": 2037399.0,
+      "name": "INSUMOS MEDICOS CAMPAÑA INVIERNO",
+      "products": 2,
+      "region": "Región del Ñuble"
+    },
+    {
+      "available_budget_clp": 3000000.0,
+      "buyer": "HOSPITAL PADRE ALBERTO HURTADO",
+      "closes_at": "2026-12-04T21:35:00",
+      "code": "1057503-3088-COT26",
+      "estimated_budget": 3000000.0,
+      "name": "Adquisición de KIT PRISMAFLEX TPE 2000 SET (código 107144)",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
     }
   ],
-  "active_structurally_reconstructable_count": 11,
+  "active_structurally_reconstructable_count": 7,
   "diagnostics": {
-    "api_failures": {
-      "api_rate_limited": 2
-    },
+    "api_failures": {},
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 18,
+    "details_fetched": 20,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -131,24 +89,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-02T21:43:46Z",
-  "inserted_history": 18,
+  "generated_at": "2026-12-04T01:13:28Z",
+  "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_API_ERRORS",
+  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
   "phase1": {
-    "records": 18,
+    "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 1
+      "no_observable_competitive_prices": 6
     },
-    "resolved": 7,
-    "structurally_reconstructable": 17,
-    "with_observable_quote_totals": 6,
-    "with_purchase_order_indicator": 6
+    "resolved": 13,
+    "structurally_reconstructable": 14,
+    "with_observable_quote_totals": 7,
+    "with_purchase_order_indicator": 4
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-02T21:43:46Z"
+    "changed_to": "2026-12-04T01:13:28Z"
   }
 }
