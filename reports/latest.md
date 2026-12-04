@@ -1,10 +1,10 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-04T10:06:58.227230+00:00
+Generated: 2026-12-04T20:19:11.872439+00:00
 
-- outcome: SUCCESS
+- outcome: DEGRADED_SUCCESS
 - ok: True
-- lenses: ['tokenization_finance', 'business_model_migration', 'cost_curve']
+- lenses: ['open_finance_chile', 'adoption_lag', 'underserved_buyers']
 - raw_candidates: 2
 - parseable_candidates: 2
 - normalized_candidates: 2
@@ -17,12 +17,12 @@ Generated: 2026-12-04T10:06:58.227230+00:00
 - judge_reviews: 0
 - survivors: 0
 - watches: 2
-- rejected: 1
-- errors_by_stage: {}
+- rejected: 0
+- errors_by_stage: {'critic': 1}
 - rejection_reasons: {}
-- cost_usd: 0.02882245
+- cost_usd: 0.03008595
 - cost_uncertain: False
-- budget_remaining_usd: 0.05117755
+- budget_remaining_usd: 0.04991405
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,8 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Sell greenhouse NFT capacity, not indoor vertical-farm lettuce: deferred_by_review_cap
-- Spanish (Chile) language evaluation contractor application: critic_invalid_output
 - Confidence-gated automation for narrow document-review workflows: deferred_by_review_cap
 - Operational access layer for tokenized money-market funds: deferred_by_review_cap
 - Chile SFA interoperability test harness for smaller regulated participants: The regulatory premise is sufficiently grounded by CMF primary sources: the SFA technical framework, July 2027 implementation timing, developer/testing provisions, and ATENA sandbox are evidenced. However, the proposed product substantially overlaps with a regulator-provided sandbox and may not have the access, evidentiary standing, or distinct functionality needed to be commercially useful. A narrow non-certification workflow—such as local pre-submission regression testing against public specifications for a specific vendor or smaller participant—could be feasible, but no evidence establishes that buyers will pay rather than use ATENA, internal teams, certifiers, or incumbent integrators. This is HQ-worthy research but not yet a validated wedge.
@@ -51,13 +49,16 @@ No survivors. Scout does not manufacture a daily winner.
 - Chile SFA/API conformance test harness for small fintech participants: deferred_by_review_cap
 - Chile Open Finance interoperability test harness for smaller regulated participants: deferred_by_review_cap
 - Permissioned liquidity and post-trade tooling for tokenized U.S. equities: deferred_by_review_cap
+- Chile SFA data-access conformance and product-comparison asset: deferred_by_review_cap
+- Shared-use pilot and service route for small specialty-crop growers priced out of agribots: critic_invalid_output
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
-    "research_queue_unreviewed=130"
+    "deep_review_lane=fresh",
+    "research_queue_unreviewed=131",
+    "critic:invalid_decision"
   ],
   "stages": [
     {
@@ -65,26 +66,38 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 30,
       "search_source_urls": [
-        "https://www.cmfchile.cl/institucional/inc/dictamenes.php",
-        "https://www.cmfchile.cl/normativa/ncg_559_2026.pdf",
-        "https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113273.html",
+        "https://agriculturalhumanoids.com/",
+        "https://apnews.com/article/df6087837925c14cfdd7ad2f80410a54",
+        "https://cmfchile.cl/portal/principal/613/articles-59919_doc_pdf.pdf",
+        "https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf",
+        "https://ecommons.cornell.edu/bitstream/1813/71535/1/Verma37_Supplier_switching_inertia.pdf",
+        "https://en.wikipedia.org/wiki/Agricultural_robot",
+        "https://en.wikipedia.org/wiki/FarmWise",
+        "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/",
+        "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/",
+        "https://news.agropages.com/News/NewsDetail---59684.htm",
+        "https://roxver.com/?order=pilot",
+        "https://smartsoilai.com/shop/autonomous-weeding-robot",
+        "https://workingrobots.org/prices/",
+        "https://www.agricultural-robotics.com/robot/GW",
+        "https://www.axios.com/2023/04/25/crop-dusting-drone",
+        "https://www.axios.com/2024/04/28/robot-grass-lawn-mower-wars-american-market",
+        "https://www.axios.com/local/seattle/2026/10/23/yakima-valley-reservoir-farms-ai-robot-testing-apple-harvest",
+        "https://www.cmfchile.cl/educa/621/w3-article-85048.html",
         "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-108561.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-82752.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=6478dda17297672085fb49eb6ad0fda4VFdwQmVVNXFRVEZOUkUweFQxUmpkMDlCUFQwPQ%3D%3D&secuencia=-1&t=1781887982",
-        "https://www.iea.org/files/ef5e9b70-3374-4caa-ba9d-19c72253bfc4/GlobalCriticalMineralsOutlook2025.pdf",
-        "https://www.iea.org/reports/global-energy-review-2026/technology-battery-storage?__cf_chl_f_tk=3enBvMF_hGNsO9aT4hHBJlkYqiIYaDmUChRkV7rvJfc-1783440994-1.0.1.1-lVakMqlEQo_OyL_zB49nv04l0bzvaVneYdz2QqTut.E",
-        "https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf",
-        "https://www.sec.gov/files/rules/sro/nyse/2026/34-105260.pdf",
-        "https://www.sec.gov/newsroom/press-releases/2026-90-sec-issues-innovation-exemption-facilitate-trading-tokenized-nms-stock-request-comment",
-        "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities?_bhlid=e11ccec8dca9a67c466c91bee9c1b066f060ac7c"
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-77242.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=65a5bba4562baee1f1870a0468f56d1fVFdwQmVVNUVRVE5OUkUwd1QwUk5NazVSUFQwPQ%3D%3D&secuencia=-1&t=1720024671",
+        "https://www.mckinsey.com/industries/industrials/our-insights/~/link.aspx?_id=B7127D169FA84AACBEFA3865CA6E04BE&_z=z",
+        "https://www.nedo.go.jp/content/100981086.pdf",
+        "https://www.roboticsreviewed.com/research/agricultural-robot-cost/",
+        "https://www.techradar.com/computing/maybe-robots-dont-need-legs-or-fingers-to-do-laundry-weave-robotics-isaac-1-isnt-pretty-or-super-humanoid-but-it-might-be-ready-to-handle-basic-chores",
+        "https://www.techradar.com/pro/why-industrial-ai-is-adopting-faster-than-its-working",
+        "https://www.youtube.com/watch?v=V4MOzMrwS30",
+        "https://www.youtube.com/watch?v=qGdY7dxokC0",
+        "https://www2.census.gov/ces/wp/2022/CES-WP-22-12.pdf"
       ]
     },
     {
@@ -119,68 +132,69 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_32e5affc69f7f526e7c4",
+      "candidate_id": "opp_71b1e39898082ad0dcf6",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 21,
+      "grounded_source_count": 27,
       "search_source_urls": [
-        "https://elpais.com/america/termometro-social/2024-10-07/digitalizacion-financiera-en-america-latina-enfrenta-nueva-era-de-transformacion-y-oportunidades.html",
-        "https://openfinancechile.atlassian.net/wiki/spaces/OFAC/pages/435749124/v1.0.0%2B-%2BModelo%2Bde%2Bgobierno",
-        "https://openfinancechile.atlassian.net/wiki/spaces/OFAC/pages/706413085/Gu%2Bas%2Bde%2Bpruebas%2BSandbox%2Bperiodo%2Bprevio%2Ba%2Bla%2Bentrada%2Ben%2Bvigencia",
-        "https://openfinanceconnect.cl/",
-        "https://ozoneapi.com/blog/what-our-regional-gms-are-expecting-in-open-finance-this-h2/",
-        "https://sfasandbox.cl/",
-        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000098/managementcommentary2q20.htm",
-        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000098/managementcommentary2q2026.pdf",
-        "https://www.youtube.com/watch?v=LZ4jF1VLsng",
-        "https://www.youtube.com/watch?v=hSqxTQzY5eo"
+        "https://acis.cals.arizona.edu/agricultural-ipm/vegetables/vegetable-ipm-updates/page/11?Insectpage=2&PlantDiagnosticpage=17&Trappingpage=25",
+        "https://acis.cals.arizona.edu/agricultural-ipm/vegetables/vegetable-ipm-updates/page/12?Insectpage=2&PlantDiagnosticpage=50&Trappingpage=92&Weedspage=9",
+        "https://acis.cals.arizona.edu/agricultural-ipm/vegetables/vegetable-ipm-updates/page/8?Insectpage=60&PlantDiagnosticpage=16&Trappingpage=5",
+        "https://acis.cals.arizona.edu/agricultural-ipm/vegetables/vegetable-ipm-updates/page/9?Biometeorologypage=11&Insectpage=10&PlantDiagnosticpage=38&Trappingpage=46&Weedspage=16",
+        "https://acis.cals.arizona.edu/agricultural-ipm/vegetables/vegetable-ipm-updates/page/9?Insectpage=6&PlantDiagnosticpage=4&Trappingpage=17",
+        "https://acsess.onlinelibrary.wiley.com/doi/full/10.1002/agj2.70246",
+        "https://agfundernews.com/70-of-specialty-crop-growers-now-investing-in-farm-robots-says-new-western-growers-report",
+        "https://apnews.com/article/0ac08d0baa1a855319b93c82c04f9450",
+        "https://apnews.com/article/df6087837925c14cfdd7ad2f80410a54",
+        "https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf",
+        "https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf",
+        "https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf",
+        "https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf",
+        "https://en.wikipedia.org/wiki/FarmWise",
+        "https://ers.usda.gov/sites/default/files/_laserfiche/publications/95828/AP-082.pdf?v=23039",
+        "https://online.flippingbook.com/view/898179145/114/",
+        "https://roxver.com/",
+        "https://roxver.com/?order=pilot",
+        "https://sat.afpc.tamu.edu/2025/08/29/the-labor-technology-shift-for-smaller-southeastern-u-s-specialty-crop-growers/",
+        "https://time.com/7094876/guardian-agriculture-sc1/",
+        "https://www.axios.com/2020/06/20/automation-farms-weed-remover",
+        "https://www.axios.com/local/seattle/2026/10/23/yakima-valley-reservoir-farms-ai-robot-testing-apple-harvest",
+        "https://www.ers.usda.gov/media/7569/ap-082-report-summary.pdf?v=72808",
+        "https://www.nifa.usda.gov/about-nifa/impacts/automation-specialty-crops",
+        "https://www.techradar.com/pro/the-farmer-isnt-disappearing-theyre-moving-up-the-stack-how-ai-is-reshaping-the-role-of-modern-agriculture",
+        "https://www.youtube.com/watch?v=0AOm1xajEi0",
+        "https://www.youtube.com/watch?v=L_wyIN1YvAg"
       ]
-    },
-    {
-      "stage": "critic",
-      "candidate_id": "opp_32e5affc69f7f526e7c4",
-      "coercions": []
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 224,
-      "cache_write_tokens": 5523,
+      "reasoning_tokens": 281,
+      "cache_write_tokens": 5452,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01465235,
+      "cumulative_cost_usd": 0.0148192,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13829,
+      "input_tokens": 13823,
       "cached_tokens": 0,
-      "output_tokens": 1342,
+      "output_tokens": 1485,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01465235
+      "estimated_cost_usd": 0.0148192
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 165,
-      "cache_write_tokens": 5418,
+      "reasoning_tokens": 113,
+      "cache_write_tokens": 5343,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02882245,
+      "cumulative_cost_usd": 0.03008595,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13778,
+      "input_tokens": 13730,
       "cached_tokens": 0,
-      "output_tokens": 953,
+      "output_tokens": 1878,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0141701
+      "estimated_cost_usd": 0.01526675
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 251
+Candidates: 253
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1720,6 +1720,18 @@ Candidates: 251
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html; https://www.bcentral.cl/documents/33528/7849961/Informe%2Bde%2BEstabilidad%2BFinanciera%2BSegundo%2BSemestre%2B2025.pdf/15e2cf9a-a349-21e8-9989-7660445cddf6?t=1763148232836
 
+## Chile SFA data-access conformance and product-comparison asset
+- Status: watch | open_finance_chile
+- Current idea: The immediate value redistribution is not generic fintech demand; it is implementation work and reusable infrastructure for firms that must normalize institution-level product data, consent flows, access controls, error handling and API conformance before or during participation in the SFA. A narrow wedge is a test harness plus normalized public product/fee dataset, rather than attempting to become a regulated financial provider.
+- Potential economic capture: Potential sale or paid pilot of a conformance-test package, data-normalization component or monitoring subscription to an existing fintech, bank technology vendor or registered prospective SFA participant. No buyer, price or conversion is assumed; willingness to pay remains unverified.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html; https://cmfchile.cl/portal/principal/613/articles-59919_doc_pdf.pdf
+
 ## Chile SFA implementation adapter for consent, directory and API conformance
 - Status: watch | open_finance_chile
 - Current idea: Banks, card issuers, account providers and prospective fintech participants must translate the technical standard into consent management, participant-directory processes, secure interfaces, testing and operational controls. The likely value is in reducing implementation and certification friction, not in selling generic fintech strategy.
@@ -2919,6 +2931,18 @@ Candidates: 251
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.invernadero.cl/inicio/183-invernadero-hidroponico-100-mts2-.html; https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF
+
+## Shared-use pilot and service route for small specialty-crop growers priced out of agribots
+- Status: watch | robotics_agritech
+- Current idea: The executable wedge is not manufacturing a robot or claiming farm-wide savings. It is testing whether several nearby growers will pay for a narrowly defined, supervised mechanical-weeding service or shared pilot using a low-cost unit, converting a large fixed equipment purchase into a field-day purchase. The economic mechanism is utilization pooling and local operating support; actual utilization, labor savings and service price remain unknown.
+- Potential economic capture: Possible cash flow from paid per-acre, per-field-day or pilot-season service, or from arranging a shared purchase among growers. No price, margin, acreage capacity or buyer commitment is assumed. The cited US$12,000 figure is a vendor-stated pilot price, not a delivered total cost.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://roxver.com/?order=pilot; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
 
 ## Small-business route into on-demand robotic manufacturing and parts production
 - Status: watch | robotics_agritech

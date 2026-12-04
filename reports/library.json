@@ -13564,6 +13564,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-04T20:18:50.699673+00:00",
+      "discovery_lens": "open_finance_chile",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF describes the SFA, participant categories and the 24-month implementation timing from July 3, 2024.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF publica norma que regula el Sistema de Finanzas Abiertas en el marco de la Ley Fintec",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html"
+        },
+        {
+          "claim": "The law requires participating institutions to provide secure access, delivery and exchange of specified financial information and to maintain public product information in open-data format.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Diario Oficial: Ley Fintec, Sistema de Finanzas Abiertas",
+          "url": "https://cmfchile.cl/portal/principal/613/articles-59919_doc_pdf.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.78,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_f29eafd1adb3c963842f",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-04T20:18:50.784167+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Lowest-cost falsification: obtain the operative CMF SFA technical requirements and public product-data interfaces, then build a small test harness covering authentication/consent, schema validation, rate/error handling and reconciliation for one narrow product class. Approach three identifiable Chilean fintechs or bank-technology vendors with a non-binding demonstration and ask whether they would pay for a time-boxed pilot or instead build internally. Do not handle consumer financial data or represent the prototype as regulated advice or a certified SFA service. Proceed only if at least one target requests a scoped paid proposal or supplies test requirements.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The immediate value redistribution is not generic fintech demand; it is implementation work and reusable infrastructure for firms that must normalize institution-level product data, consent flows, access controls, error handling and API conformance before or during participation in the SFA. A narrow wedge is a test harness plus normalized public product/fee dataset, rather than attempting to become a regulated financial provider.",
+      "title": "Chile SFA data-access conformance and product-comparison asset",
+      "type": "regulatory-enablement asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential sale or paid pilot of a conformance-test package, data-normalization component or monitoring subscription to an existing fintech, bank technology vendor or registered prospective SFA participant. No buyer, price or conversion is assumed; willingness to pay remains unverified.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-18T16:56:54.583802+00:00",
       "discovery_lens": "open_finance_chile",
       "estimated_capital": "",
@@ -16858,6 +16912,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-04T20:18:50.700579+00:00",
+      "discovery_lens": "adoption_lag",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "ROXVER publicly states a US$12,000 pilot-robot price, subject to confirmation, with taxes, shipping and import charges separate; it requests crop and field suitability information.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "ROXVER Mechanical Weeding Robot",
+          "url": "https://roxver.com/?order=pilot"
+        },
+        {
+          "claim": "University of Georgia extension material reports commercial agricultural-robot prices can exceed $400,000 and that high prices limit access for small and medium growers.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Agribots: Autonomous Ground Robots for Specialty Crops",
+          "url": "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.8,
+      "falsification_conditions": [],
+      "geography": "United States specialty-crop regions; initial local cluster required",
+      "id": "opp_71b1e39898082ad0dcf6",
+      "judge_reviewed": false,
+      "judgment": "critic_invalid_output",
+      "last_record_updated_at": "2026-12-04T20:19:11.609824+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Lowest-cost falsification: select one crop and field geometry within a drivable cluster; collect written quotes and operating constraints from ROXVER or another vendor; interview 10 growers, crop consultants and farm-labor contractors; request deposits or signed paid-trial commitments for a single field day before purchasing equipment. Run one supervised trial and measure labor hours, weed-control quality, downtime, crop damage and delivered cost per treated acre against the grower’s current method. Abandon the wedge if no grower will pay a deposit or if field suitability requires substantial custom engineering.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The executable wedge is not manufacturing a robot or claiming farm-wide savings. It is testing whether several nearby growers will pay for a narrowly defined, supervised mechanical-weeding service or shared pilot using a low-cost unit, converting a large fixed equipment purchase into a field-day purchase. The economic mechanism is utilization pooling and local operating support; actual utilization, labor savings and service price remain unknown.",
+      "title": "Shared-use pilot and service route for small specialty-crop growers priced out of agribots",
+      "type": "equipment-as-a-service pilot",
+      "unknowns": [],
+      "value_capture_mechanism": "Possible cash flow from paid per-acre, per-field-day or pilot-season service, or from arranging a shared purchase among growers. No price, margin, acreage capacity or buyer commitment is assumed. The cited US$12,000 figure is a vendor-stated pilot price, not a delivered total cost.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-10-24T08:38:52.197691+00:00",
       "discovery_lens": "fixed_scope_paid_research_asset",
       "estimated_capital": "",
@@ -17559,13 +17667,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-04T10:06:58.562033+00:00",
+  "generated_at": "2026-12-04T20:19:12.232949+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 146,
   "reviewed_cards": 108,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 397,
-  "watch": 251
+  "total_distinct_opportunities": 399,
+  "watch": 253
 }

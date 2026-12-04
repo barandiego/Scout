@@ -5414,6 +5414,42 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Lowest-cost falsification: obtain the operative CMF SFA technical requirements and public product-data interfaces, then build a small test harness covering authentication/consent, schema validation, rate/error handling and reconciliation for one narrow product class. Approach three identifiable Chilean fintechs or bank-technology vendors with a non-binding demonstration and ask whether they would pay for a time-boxed pilot or instead build internally. Do not handle consumer financial data or represent the prototype as regulated advice or a certified SFA service. Proceed only if at least one target requests a scoped paid proposal or supplies test requirements.",
+      "current_thesis": "The immediate value redistribution is not generic fintech demand; it is implementation work and reusable infrastructure for firms that must normalize institution-level product data, consent flows, access controls, error handling and API conformance before or during participation in the SFA. A narrow wedge is a test harness plus normalized public product/fee dataset, rather than attempting to become a regulated financial provider.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile SFA data-access conformance and product-comparison asset",
+      "opportunity_id": "opp_f29eafd1adb3c963842f",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html",
+        "https://cmfchile.cl/portal/principal/613/articles-59919_doc_pdf.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential sale or paid pilot of a conformance-test package, data-normalization component or monitoring subscription to an existing fintech, bank technology vendor or registered prospective SFA participant. No buyer, price or conversion is assumed; willingness to pay remains unverified.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "First, download the CMF technical annex and Developers' Portal materials, map one narrow participant workflow, and build a local validator or consent-flow prototype using only published specifications. Then contact publicly listed SFA participants or fintech applicants with a no-commitment technical review request; do not represent the prototype as CMF-certified. Lowest-cost falsification: obtain three independent technical interviews and ask whether the same concrete conformance artifact would be purchased or used, and whether their current vendor stack already covers it. Stop if no participant confirms an uncovered requirement or permits a paid pilot.",
       "current_thesis": "Banks, card issuers, account providers and prospective fintech participants must translate the technical standard into consent management, participant-directory processes, secure interfaces, testing and operational controls. The likely value is in reducing implementation and certification friction, not in selling generic fintech strategy.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9252,6 +9288,42 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Lowest-cost falsification: select one crop and field geometry within a drivable cluster; collect written quotes and operating constraints from ROXVER or another vendor; interview 10 growers, crop consultants and farm-labor contractors; request deposits or signed paid-trial commitments for a single field day before purchasing equipment. Run one supervised trial and measure labor hours, weed-control quality, downtime, crop damage and delivered cost per treated acre against the grower’s current method. Abandon the wedge if no grower will pay a deposit or if field suitability requires substantial custom engineering.",
+      "current_thesis": "The executable wedge is not manufacturing a robot or claiming farm-wide savings. It is testing whether several nearby growers will pay for a narrowly defined, supervised mechanical-weeding service or shared pilot using a low-cost unit, converting a large fixed equipment purchase into a field-day purchase. The economic mechanism is utilization pooling and local operating support; actual utilization, labor savings and service price remain unknown.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States specialty-crop regions; initial local cluster required",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Shared-use pilot and service route for small specialty-crop growers priced out of agribots",
+      "opportunity_id": "opp_71b1e39898082ad0dcf6",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://roxver.com/?order=pilot",
+        "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Possible cash flow from paid per-acre, per-field-day or pilot-season service, or from arranging a shared purchase among growers. No price, margin, acreage capacity or buyer commitment is assumed. The cited US$12,000 figure is a vendor-stated pilot price, not a delivered total cost.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Choose one measurable task—such as inspection, grinding, welding, or low-volume replacement-part production—and document the current manual process, required tolerances, cycle time, and prospective test site. Use NSF’s suitability assessment and eligibility rules before spending on a proposal. Falsification step: obtain a written process specification or sample part from one potential test user and determine whether the task can be evaluated with off-the-shelf sensors/robotics; abandon the wedge if no test artifact or measurable acceptance criterion is available.",
       "current_thesis": "A small US company with a specific manufacturing bottleneck could pursue non-dilutive validation funding for a narrowly defined robotic cell, inspection workflow, or on-demand replacement-part process. This is a funding and pilot route, not evidence of an already validated commercial product.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9546,7 +9618,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-04T10:06:58.686482+00:00",
+  "generated_at": "2026-12-04T20:19:12.376763+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

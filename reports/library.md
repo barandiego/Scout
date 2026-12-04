@@ -1,10 +1,10 @@
 # Scout — opportunity library
 
-Generated: 2026-12-04T10:06:58.562033+00:00
+Generated: 2026-12-04T20:19:12.232949+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 251 (0 HQ survivors, 251 watches)
+- Active research: 253 (0 HQ survivors, 253 watches)
 - Rejected opportunities excluded: 146
 - Critic-and-judge reviewed: 108
 - Autonomous execution authorization: 0
@@ -1783,6 +1783,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://recalar.cl/categorias/robots-industriales-otros/; https://robusto.cl/en/about/
 
+### Chile SFA data-access conformance and product-comparison asset [opp_f29eafd1adb3c963842f]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: The immediate value redistribution is not generic fintech demand; it is implementation work and reusable infrastructure for firms that must normalize institution-level product data, consent flows, access controls, error handling and API conformance before or during participation in the SFA. A narrow wedge is a test harness plus normalized public product/fee dataset, rather than attempting to become a regulated financial provider.
+- Value capture: Potential sale or paid pilot of a conformance-test package, data-normalization component or monitoring subscription to an existing fintech, bank technology vendor or registered prospective SFA participant. No buyer, price or conversion is assumed; willingness to pay remains unverified.
+- Participation hypothesis: Lowest-cost falsification: obtain the operative CMF SFA technical requirements and public product-data interfaces, then build a small test harness covering authentication/consent, schema validation, rate/error handling and reconciliation for one narrow product class. Approach three identifiable Chilean fintechs or bank-technology vendors with a non-binding demonstration and ask whether they would pay for a time-boxed pilot or instead build internally. Do not handle consumer financial data or represent the prototype as regulated advice or a cert
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html; https://cmfchile.cl/portal/principal/613/articles-59919_doc_pdf.pdf
+
 ### Chile SFA implementation conformance and API test harness [opp_6239e0aa7c5cddf9b177]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: The rule creates a bounded implementation deadline and a concrete interoperability surface. The likely near-term need is not generic fintech software but repeatable testing, schema validation, consent-flow documentation, and evidence packages that help prospective SFA participants or technology suppliers identify conformance gaps before July 2027.
@@ -2392,6 +2402,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.invernadero.cl/inicio/183-invernadero-hidroponico-100-mts2-.html; https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF
+
+### Shared-use pilot and service route for small specialty-crop growers priced out of agribots [opp_71b1e39898082ad0dcf6]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States specialty-crop regions; initial local cluster required
+- Thesis: The executable wedge is not manufacturing a robot or claiming farm-wide savings. It is testing whether several nearby growers will pay for a narrowly defined, supervised mechanical-weeding service or shared pilot using a low-cost unit, converting a large fixed equipment purchase into a field-day purchase. The economic mechanism is utilization pooling and local operating support; actual utilization, labor savings and service price remain unknown.
+- Value capture: Possible cash flow from paid per-acre, per-field-day or pilot-season service, or from arranging a shared purchase among growers. No price, margin, acreage capacity or buyer commitment is assumed. The cited US$12,000 figure is a vendor-stated pilot price, not a delivered total cost.
+- Participation hypothesis: Lowest-cost falsification: select one crop and field geometry within a drivable cluster; collect written quotes and operating constraints from ROXVER or another vendor; interview 10 growers, crop consultants and farm-labor contractors; request deposits or signed paid-trial commitments for a single field day before purchasing equipment. Run one supervised trial and measure labor hours, weed-control quality, downtime, crop damage and delivered cost per treated acre against the grower’s current method. Abandon the wedge if no grower will pay a dep
+- Critic/judge: critic_invalid_output
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://roxver.com/?order=pilot; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
 
 ### SII company-record change monitor for accounting and compliance firms [opp_40dcdc904cd9586f5e77]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
