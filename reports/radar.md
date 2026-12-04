@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-04T01:17:45.018418+00:00
+Generated: 2026-12-04T13:55:59.070011+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 257
+- New this cycle: 191
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 687, ai 92, commerce 2, energy 612, robotics 407
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
+- Categories: agriculture 690, ai 98, commerce 2, energy 606, robotics 404
 
 ## Recently encountered signals
+
+### zeyad-mohamedd/smart-agriculture-ai
+- Source: https://github.com/zeyad-mohamedd/smart-agriculture-ai
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Solar Photovoltaic-Battery Storage vs. Ground-Source Heat Pumps for Residential Cooling in Saudi Arabia: A Verified Techno-Economic Comparison
 - Source: https://doi.org/10.32604/ee.2026.093282
@@ -452,12 +458,6 @@ Generated: 2026-12-04T01:17:45.018418+00:00
 
 ### sakshirathi2109/smart-agriculture-management-system
 - Source: https://github.com/sakshirathi2109/smart-agriculture-management-system
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Shegin733/Smart-Farming-Application
-- Source: https://github.com/Shegin733/Smart-Farming-Application
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
