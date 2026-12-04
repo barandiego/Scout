@@ -1,16 +1,64 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-02T21:49:03.910451+00:00
+Generated: 2026-12-04T01:17:45.018418+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 184
+- New this cycle: 257
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): none
-- Categories: agriculture 680, ai 92, commerce 2, energy 621, robotics 405
+- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 687, ai 92, commerce 2, energy 612, robotics 407
 
 ## Recently encountered signals
+
+### Solar Photovoltaic-Battery Storage vs. Ground-Source Heat Pumps for Residential Cooling in Saudi Arabia: A Verified Techno-Economic Comparison
+- Source: https://doi.org/10.32604/ee.2026.093282
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### SOH-Aware Energy Management of Li-Ion Battery Storage in Off-Grid Microgrids Using a Hybrid Physics-Data Framework
+- Source: https://doi.org/10.3390/en19235845
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Battery Energy Storage System for Smoothing Variable Electrolyzer Power Input Driven by Solar Plant
+- Source: https://doi.org/10.1109/cistem68888.2026.11807834
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Demand-Side Energy Management of a Hybrid Solar Photovoltaic System with Battery Storage and Grid Support Using a Fuzzy Logic Controller
+- Source: https://doi.org/10.3791/74835
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### sohancreation/Krishi-OS
+- Source: https://github.com/sohancreation/Krishi-OS
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Rahulsk47/Agriverse-AI
+- Source: https://github.com/Rahulsk47/Agriverse-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Enhancing the Economic Feasibility of Community Solar Microgrids Using Battery Energy Storage: A Case Study
+- Source: https://doi.org/10.1109/cistem68888.2026.11807912
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Minimizing electricity purchasing costs in renewable-integrated distribution grids via optimal coordination of soft open points, battery energy storage, and capacitors
+- Source: https://doi.org/10.1016/j.est.2026.126065
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
 
 ### S-PANDIYAN/kathiravan
 - Source: https://github.com/S-PANDIYAN/kathiravan
@@ -410,54 +458,6 @@ Generated: 2026-12-02T21:49:03.910451+00:00
 
 ### Shegin733/Smart-Farming-Application
 - Source: https://github.com/Shegin733/Smart-Farming-Application
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### ashmeet-0/BHOOMI-JEEVAN
-- Source: https://github.com/ashmeet-0/BHOOMI-JEEVAN
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### AgriMitra1133/agrimitra-learning.github.
-- Source: https://github.com/AgriMitra1133/agrimitra-learning.github.
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Mohan-Sai-Karthikeya101/AgriLink.ai
-- Source: https://github.com/Mohan-Sai-Karthikeya101/AgriLink.ai
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Battery Energy Storage System for Stacked Services to Power Grids: An Inventory Theory-Based Approach
-- Source: https://doi.org/10.1109/tsg.2026.3750027
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### cffarmsagro-eng/cf-farms-agro
-- Source: https://github.com/cffarmsagro-eng/cf-farms-agro
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### charantej-hoop/AgriSense
-- Source: https://github.com/charantej-hoop/AgriSense
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### nirbhaypatil1008/FARM-SATHI
-- Source: https://github.com/nirbhaypatil1008/FARM-SATHI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### abhiB-labs/Precision-Farming-System-
-- Source: https://github.com/abhiB-labs/Precision-Farming-System-
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
