@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 250
+Candidates: 251
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1446,6 +1446,18 @@ Candidates: 250
 
 ## Chile Open Finance interoperability test harness for smaller regulated participants
 - Status: watch | open_finance_chile
+- Current idea: Financial institutions and prospective participants have a defined technical target and a public test environment, creating a narrower opportunity than generic fintech consulting: reusable conformance tests, API fixtures, consent-flow tests, directory-registration checks and sandbox integration scripts.
+- Potential economic capture: A small operator could package a narrowly scoped test harness, implementation checklist and reproducible ATENA test cases, charging only for a fixed-scope technical assessment or integration package if an institution agrees to purchase it. No buyer, price or conversion is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
+
+## Chile Open Finance interoperability test harness for smaller regulated participants
+- Status: watch | open_finance_chile
 - Current idea: Smaller financial institutions and fintech participants must validate API interoperability, participant-directory interactions, credentials and technical compliance before production participation. The regulatory timetable creates a bounded pre-production testing window rather than an indefinite market trend.
 - Potential economic capture: A narrowly scoped test harness or implementation package could charge for documented conformance testing, integration diagnostics, synthetic test-data scenarios and evidence packages prepared for an institution’s internal compliance or engineering review. Actual willingness to pay, pricing and procurement route are unverified.
 - **Research routes to test (NOT validated claims):**
@@ -1707,18 +1719,6 @@ Candidates: 250
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html; https://www.bcentral.cl/documents/33528/7849961/Informe%2Bde%2BEstabilidad%2BFinanciera%2BSegundo%2BSemestre%2B2025.pdf/15e2cf9a-a349-21e8-9989-7660445cddf6?t=1763148232836
-
-## Chile SFA developer-conformance test harness before July 2027 implementation
-- Status: watch | open_finance_chile
-- Current idea: A narrowly scoped interoperability and conformance test asset could be useful before regulated entities need production readiness. This is a preparatory wedge, not evidence of an established market or guaranteed demand.
-- Potential economic capture: Sell or license a downloadable/API-based test suite, schema validator, mock participant server, and compliance-oriented test reports. No verified price or buyer contract was found.
-- **Research routes to test (NOT validated claims):**
-  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
-  - Check license perimeter, API access, legal compliance and competitor pricing.
-  - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cdn.hacienda.cl/asset/hacienda_prod/attachment/e3c0a8c3b7d47dbb3f9b3e28a1bb11881759c8266302d7fc2de981ec599c369a/1769809551?_expiration=1776720910&_hash=Ue9QaJpD7YDUx8eM3myFf9t86l0s3XUWOW6FWuweMf8
 
 ## Chile SFA implementation adapter for consent, directory and API conformance
 - Status: watch | open_finance_chile
@@ -2643,6 +2643,18 @@ Candidates: 250
 - Critical gaps: Whether an appointed liquidation manager or intermediary currently exists and who controls communications with prospective buyers.; Whether a formal sale process was launched, completed, abandoned or privately negotiated after August 2026.; Whether the caps-and-closures equipment is installed, operational, complete, transferable and supported by remaining personnel.
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/1802457/000180245726000025/originmaterials-specialmee.htm; https://www.sec.gov/Archives/edgar/data/1802457/000180245726000021/orgn-20260501.htm
+
+## Permissioned liquidity and post-trade tooling for tokenized U.S. equities
+- Status: watch | public_markets
+- Current idea: The immediate executable wedge is not issuing tokens or operating an exchange; it is building compliance, reconciliation, corporate-action, inventory and settlement software that can be tested by an already-authorized venue, broker, custodian or infrastructure provider. The opportunity remains contingent on venue permissions and DTC readiness.
+- Potential economic capture: Potential revenue would come from a paid pilot, integration contract or software license with an authorized market participant. No customer, pricing or approval is presumed.
+- **Research routes to test (NOT validated claims):**
+  - Find overlooked fundamentals and a named accessible security with dated primary filings.
+  - Compare risked intrinsic value, market expectations and specific downside scenarios.
+  - Define catalysts and invalidation thresholds before any governed investment decision.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.sec.gov/newsroom/press-releases/2026-90-sec-issues-innovation-exemption-facilitate-trading-tokenized-nms-stock-request-comment; https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf
 
 ## Pre-spin-off event-driven position in Flex’s Cloud and Power Infrastructure separation
 - Status: watch | public_markets

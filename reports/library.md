@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-03T17:50:11.694301+00:00
+Generated: 2026-12-04T10:06:58.562033+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 250 (0 HQ survivors, 250 watches)
-- Rejected opportunities excluded: 145
+- Active research: 251 (0 HQ survivors, 251 watches)
+- Rejected opportunities excluded: 146
 - Critic-and-judge reviewed: 108
 - Autonomous execution authorization: 0
 
@@ -1723,6 +1723,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/articles-82752_recurso_1.pdf
 
+### Chile Open Finance interoperability test harness for smaller regulated participants [opp_0ae27c80ee88613962bd]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Financial institutions and prospective participants have a defined technical target and a public test environment, creating a narrower opportunity than generic fintech consulting: reusable conformance tests, API fixtures, consent-flow tests, directory-registration checks and sandbox integration scripts.
+- Value capture: A small operator could package a narrowly scoped test harness, implementation checklist and reproducible ATENA test cases, charging only for a fixed-scope technical assessment or integration package if an institution agrees to purchase it. No buyer, price or conversion is assumed.
+- Participation hypothesis: Use the CMF technical annex and developer materials to build one open-source or privately demonstrated conformance test covering a single data-sharing or payment-initiation flow. Attempt the flow in ATENA or document the exact blocker. Contact only institutions or software vendors publicly identified as preparing for SFA participation, offering the artifact as a fixed-scope pilot; falsify the opportunity if the test cannot run in ATENA, the specifications are inaccessible, or three targeted prospects decline a technical review without requestin
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
+
 ### Chile Open Finance interoperability-test tooling for ATENA readiness [opp_7ebd27e125a482b865b2]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: The regulatory deadline creates a bounded implementation window in which prospective participants and technology providers must discover and correct API, certificate, consent, directory, availability, and interoperability defects before production participation. The actionable wedge is not generic consulting: it is a reusable conformance-test harness and defect-reporting workflow mapped to the published technical requirements.
@@ -1772,16 +1782,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://recalar.cl/categorias/robots-industriales-otros/; https://robusto.cl/en/about/
-
-### Chile SFA developer-conformance test harness before July 2027 implementation [opp_32e5affc69f7f526e7c4]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: A narrowly scoped interoperability and conformance test asset could be useful before regulated entities need production readiness. This is a preparatory wedge, not evidence of an established market or guaranteed demand.
-- Value capture: Sell or license a downloadable/API-based test suite, schema validator, mock participant server, and compliance-oriented test reports. No verified price or buyer contract was found.
-- Participation hypothesis: Use only the CMF technical annex and developer materials as the specification. Build a minimal validator for one exchange flow and one payment-initiation flow; publish reproducible test results and request technical feedback from listed prospective participants or ecosystem developers. Falsification step: spend one weekend implementing a small subset, then check whether the official materials are sufficiently complete and whether at least three identifiable ecosystem participants will review or test it. Do not process live financial data or cla
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cdn.hacienda.cl/asset/hacienda_prod/attachment/e3c0a8c3b7d47dbb3f9b3e28a1bb11881759c8266302d7fc2de981ec599c369a/1769809551?_expiration=1776720910&_hash=Ue9QaJpD7YDUx8eM3myF
 
 ### Chile SFA implementation conformance and API test harness [opp_6239e0aa7c5cddf9b177]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -2262,6 +2262,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.solinftec.com/en-us/solinftec-to-launch-ag-robotics-first-amazon-parts-store-as-us-solix/; https://www.sec.gov/Archives/edgar/data/1760404/000110465926104951/tm2617498d6_partiiandiii.htm
+
+### Permissioned liquidity and post-trade tooling for tokenized U.S. equities [opp_adca4d5a7fa5be023f73]
+- Status: WATCH_REQUIRES_VALIDATION | public_markets | United States
+- Thesis: The immediate executable wedge is not issuing tokens or operating an exchange; it is building compliance, reconciliation, corporate-action, inventory and settlement software that can be tested by an already-authorized venue, broker, custodian or infrastructure provider. The opportunity remains contingent on venue permissions and DTC readiness.
+- Value capture: Potential revenue would come from a paid pilot, integration contract or software license with an authorized market participant. No customer, pricing or approval is presumed.
+- Participation hypothesis: Build a minimal reconciliation prototype that maps a conventional equity position to a tokenized representation and produces an exception report for transfers, corporate actions and settlement status. Use public SEC/Nasdaq documents as the specification, then seek written technical feedback from an authorized venue, broker-dealer, custodian or market-infrastructure vendor. Falsify if no regulated participant will review the prototype, if DTC/venue APIs are unavailable for a test, or if the prototype cannot identify a concrete operational except
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.sec.gov/newsroom/press-releases/2026-90-sec-issues-innovation-exemption-facilitate-trading-tokenized-nms-stock-request-comment; https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf
 
 ### Piloto de autenticidad NFC para botellas de vino chileno [opp_c726ef50d9c70a45080e]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile

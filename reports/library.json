@@ -13240,6 +13240,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-04T10:06:46.355454+00:00",
+      "discovery_lens": "tokenization_finance",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that the June 1, 2026 amendment incorporates technical specifications for information exchange and payment initiation, with entry into force postponed to July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
+        },
+        {
+          "claim": "CMF states that ATENA enables institutions to test integrations, directory interoperability and compliance preparation before the planned July 2027 operation.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.93,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_0ae27c80ee88613962bd",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-04T10:06:46.429191+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use the CMF technical annex and developer materials to build one open-source or privately demonstrated conformance test covering a single data-sharing or payment-initiation flow. Attempt the flow in ATENA or document the exact blocker. Contact only institutions or software vendors publicly identified as preparing for SFA participation, offering the artifact as a fixed-scope pilot; falsify the opportunity if the test cannot run in ATENA, the specifications are inaccessible, or three targeted prospects decline a technical review without requesting a paid or procurement-compatible next step.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Financial institutions and prospective participants have a defined technical target and a public test environment, creating a narrower opportunity than generic fintech consulting: reusable conformance tests, API fixtures, consent-flow tests, directory-registration checks and sandbox integration scripts.",
+      "title": "Chile Open Finance interoperability test harness for smaller regulated participants",
+      "type": "infrastructure_offer",
+      "unknowns": [],
+      "value_capture_mechanism": "A small operator could package a narrowly scoped test harness, implementation checklist and reproducible ATENA test cases, charging only for a fixed-scope technical assessment or integration package if an institution agrees to purchase it. No buyer, price or conversion is assumed.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-17T23:20:19.295026+00:00",
       "discovery_lens": "regulation_infrastructure",
       "estimated_capital": "",
@@ -13502,60 +13556,6 @@
       "value_capture_mechanism": "Per-site commissioning or troubleshooting, paid operator training, preventive-maintenance visits, and sourcing of replacement components. Actual attainable prices, margins and authorization requirements remain unknown and must be verified with equipment owners and manufacturers.",
       "verified_sales": null,
       "vertical": "robotics_agritech",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
-      "discovered_at": "2026-10-23T16:28:22.696391+00:00",
-      "discovery_lens": "chile_technology_import",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "CMF states that the amendment incorporates technical specifications, a developer portal, and postpones entry into force until July 2027.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
-          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
-        },
-        {
-          "claim": "Chile’s Hacienda material describes the open-finance framework, participating entities, payment initiation, and implementation timelines.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Chile’s Fintech and Open Finance Bill",
-          "url": "https://cdn.hacienda.cl/asset/hacienda_prod/attachment/e3c0a8c3b7d47dbb3f9b3e28a1bb11881759c8266302d7fc2de981ec599c369a/1769809551?_expiration=1776720910&_hash=Ue9QaJpD7YDUx8eM3myFf9t86l0s3XUWOW6FWuweMf8"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.86,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_32e5affc69f7f526e7c4",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-23T16:28:22.725304+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Use only the CMF technical annex and developer materials as the specification. Build a minimal validator for one exchange flow and one payment-initiation flow; publish reproducible test results and request technical feedback from listed prospective participants or ecosystem developers. Falsification step: spend one weekend implementing a small subset, then check whether the official materials are sufficiently complete and whether at least three identifiable ecosystem participants will review or test it. Do not process live financial data or claim CMF certification.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A narrowly scoped interoperability and conformance test asset could be useful before regulated entities need production readiness. This is a preparatory wedge, not evidence of an established market or guaranteed demand.",
-      "title": "Chile SFA developer-conformance test harness before July 2027 implementation",
-      "type": "software_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "Sell or license a downloadable/API-based test suite, schema validator, mock participant server, and compliance-oriented test reports. No verified price or buyer contract was found.",
-      "verified_sales": null,
-      "vertical": "open_finance_chile",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -16156,6 +16156,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-04T10:06:46.356096+00:00",
+      "discovery_lens": "tokenization_finance",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "SEC describes temporary conditional relief for tokenized NMS stock venues using permissioned automated market makers and liquidity pools, including conditions for liquidity providers.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "SEC Issues “Innovation Exemption” to Facilitate the Trading of Tokenized NMS Stock",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-90-sec-issues-innovation-exemption-facilitate-trading-tokenized-nms-stock-request-comment"
+        },
+        {
+          "claim": "SEC describes approval of Nasdaq’s rule change enabling securities to trade in tokenized form, subject to the relevant market and infrastructure framework.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Order approving Nasdaq rule change for securities trading in tokenized form",
+          "url": "https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.87,
+      "falsification_conditions": [],
+      "geography": "United States",
+      "id": "opp_adca4d5a7fa5be023f73",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-04T10:06:46.429331+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Build a minimal reconciliation prototype that maps a conventional equity position to a tokenized representation and produces an exception report for transfers, corporate actions and settlement status. Use public SEC/Nasdaq documents as the specification, then seek written technical feedback from an authorized venue, broker-dealer, custodian or market-infrastructure vendor. Falsify if no regulated participant will review the prototype, if DTC/venue APIs are unavailable for a test, or if the prototype cannot identify a concrete operational exception that an existing system does not already solve.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The immediate executable wedge is not issuing tokens or operating an exchange; it is building compliance, reconciliation, corporate-action, inventory and settlement software that can be tested by an already-authorized venue, broker, custodian or infrastructure provider. The opportunity remains contingent on venue permissions and DTC readiness.",
+      "title": "Permissioned liquidity and post-trade tooling for tokenized U.S. equities",
+      "type": "market_infrastructure_wedge",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential revenue would come from a paid pilot, integration contract or software license with an authorized market participant. No customer, pricing or approval is presumed.",
+      "verified_sales": null,
+      "vertical": "public_markets",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-22T21:32:22.290993+00:00",
       "discovery_lens": "nfc_smart_commerce",
       "estimated_capital": "",
@@ -17505,13 +17559,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-03T17:50:11.694301+00:00",
+  "generated_at": "2026-12-04T10:06:58.562033+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 145,
+  "rejected_excluded": 146,
   "reviewed_cards": 108,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 395,
-  "watch": 250
+  "total_distinct_opportunities": 397,
+  "watch": 251
 }

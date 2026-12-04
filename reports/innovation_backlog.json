@@ -4521,6 +4521,42 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use the CMF technical annex and developer materials to build one open-source or privately demonstrated conformance test covering a single data-sharing or payment-initiation flow. Attempt the flow in ATENA or document the exact blocker. Contact only institutions or software vendors publicly identified as preparing for SFA participation, offering the artifact as a fixed-scope pilot; falsify the opportunity if the test cannot run in ATENA, the specifications are inaccessible, or three targeted prospects decline a technical review without requesting a paid or procurement-compatible next step.",
+      "current_thesis": "Financial institutions and prospective participants have a defined technical target and a public test environment, creating a narrower opportunity than generic fintech consulting: reusable conformance tests, API fixtures, consent-flow tests, directory-registration checks and sandbox integration scripts.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance interoperability test harness for smaller regulated participants",
+      "opportunity_id": "opp_0ae27c80ee88613962bd",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A small operator could package a narrowly scoped test harness, implementation checklist and reproducible ATENA test cases, charging only for a fixed-scope technical assessment or integration package if an institution agrees to purchase it. No buyer, price or conversion is assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Build the smallest non-production demonstrator against publicly available CMF technical specifications and ATENA documentation: implement one read-data flow, one payment-initiation mock flow and participant-directory/credential checks using synthetic data. Publish a test report and offer it to a small sample of Chilean fintechs, payment operators or financial institutions for feedback; do not represent the service as CMF-approved or assume access to private endpoints. Falsification step: before building a full product, interview or email 10 identifiable prospective participants and ask whether they already have an internal implementation owner, whether they will use ATENA, and whether they would pay for an external conformance diagnostic. Proceed only if at least one respondent agrees to test the demonstrator under its own permissions.",
       "current_thesis": "Smaller financial institutions and fintech participants must validate API interoperability, participant-directory interactions, credentials and technical compliance before production participation. The regulatory timetable creates a bounded pre-production testing window rather than an indefinite market trend.",
       "founder_hours_initial_unverified_estimate": "",
@@ -5371,42 +5407,6 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "A narrowly scoped paid test package or software asset: automated mock-provider endpoints, consent-state test cases, schema/field validation, negative tests for unauthorized access, audit-log checks and exportable evidence packs. The economic mechanism is selling reduced integration and pre-certification effort rather than selling financial intermediation or customer data.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "open_finance_chile",
-      "commercially_validated": false,
-      "competition_confirmed": false,
-      "current_participation_path": "Use only the CMF technical annex and developer materials as the specification. Build a minimal validator for one exchange flow and one payment-initiation flow; publish reproducible test results and request technical feedback from listed prospective participants or ecosystem developers. Falsification step: spend one weekend implementing a small subset, then check whether the official materials are sufficiently complete and whether at least three identifiable ecosystem participants will review or test it. Do not process live financial data or claim CMF certification.",
-      "current_thesis": "A narrowly scoped interoperability and conformance test asset could be useful before regulated entities need production readiness. This is a preparatory wedge, not evidence of an established market or guaranteed demand.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Chile SFA developer-conformance test harness before July 2027 implementation",
-      "opportunity_id": "opp_32e5affc69f7f526e7c4",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
-        "Check license perimeter, API access, legal compliance and competitor pricing.",
-        "Test buyer procurement and technical access before writing integration infrastructure."
-      ],
-      "supporting_source_urls": [
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://cdn.hacienda.cl/asset/hacienda_prod/attachment/e3c0a8c3b7d47dbb3f9b3e28a1bb11881759c8266302d7fc2de981ec599c369a/1769809551?_expiration=1776720910&_hash=Ue9QaJpD7YDUx8eM3myFf9t86l0s3XUWOW6FWuweMf8"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Sell or license a downloadable/API-based test suite, schema validator, mock participant server, and compliance-oriented test reports. No verified price or buyer contract was found.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -8383,6 +8383,42 @@
       "category": "public_markets",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Build a minimal reconciliation prototype that maps a conventional equity position to a tokenized representation and produces an exception report for transfers, corporate actions and settlement status. Use public SEC/Nasdaq documents as the specification, then seek written technical feedback from an authorized venue, broker-dealer, custodian or market-infrastructure vendor. Falsify if no regulated participant will review the prototype, if DTC/venue APIs are unavailable for a test, or if the prototype cannot identify a concrete operational exception that an existing system does not already solve.",
+      "current_thesis": "The immediate executable wedge is not issuing tokens or operating an exchange; it is building compliance, reconciliation, corporate-action, inventory and settlement software that can be tested by an already-authorized venue, broker, custodian or infrastructure provider. The opportunity remains contingent on venue permissions and DTC readiness.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Permissioned liquidity and post-trade tooling for tokenized U.S. equities",
+      "opportunity_id": "opp_adca4d5a7fa5be023f73",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Find overlooked fundamentals and a named accessible security with dated primary filings.",
+        "Compare risked intrinsic value, market expectations and specific downside scenarios.",
+        "Define catalysts and invalidation thresholds before any governed investment decision."
+      ],
+      "supporting_source_urls": [
+        "https://www.sec.gov/newsroom/press-releases/2026-90-sec-issues-innovation-exemption-facilitate-trading-tokenized-nms-stock-request-comment",
+        "https://www.sec.gov/files/rules/sro/nasdaq/2026/34-105047.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential revenue would come from a paid pilot, integration contract or software license with an authorized market participant. No customer, pricing or approval is presumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "public_markets",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Read Flex’s Form 10, subsequent amendments, transaction agreement, financing disclosures, and current quote/borrow data; build a pro forma valuation of Flex and the proposed SpinCo; then paper-trade the parent/SpinCo exposure around the January–March 2027 transaction window. The lowest-cost falsification step is to test whether a conservative valuation using disclosed segment financials produces any spread after taxes, borrow costs, transaction costs, and execution risk. If no spread exists, do not trade.",
       "current_thesis": "The transaction creates a dated corporate-action catalyst and may cause the parent and future SpinCo to be valued against different peer groups and capital structures. The evidence supports a special-situations research or trading setup, but does not establish mispricing or expected return.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9510,7 +9546,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-03T17:50:11.856313+00:00",
+  "generated_at": "2026-12-04T10:06:58.686482+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
