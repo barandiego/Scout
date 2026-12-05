@@ -1,37 +1,6 @@
 {
-  "active_candidates": [
-    {
-      "available_budget_clp": 7000000.0,
-      "buyer": "SUBSECRETARIA DEL MINISTERIO DE EDUCACION PUBLICA",
-      "closes_at": "2026-12-05T20:13:00",
-      "code": "1129590-2-COT26",
-      "estimated_budget": 7000000.0,
-      "name": "ADQUISICIÓN DE LICENCIAS AUTODESK AUTOCAD LT PARA LA SUBSECRETARÍA DE EDUCACIÓN.",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 90230.0,
-      "buyer": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
-      "closes_at": "2026-12-07T13:00:00",
-      "code": "1392-137-COT26",
-      "estimated_budget": 90230.0,
-      "name": "Adquisición soportes alza monitor.",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 5500000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-05T20:15:00",
-      "code": "1057491-2196-COT26",
-      "estimated_budget": 5500000.0,
-      "name": "Balón angioplastía 5-20mm ultrapresión",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    }
-  ],
-  "active_structurally_reconstructable_count": 3,
+  "active_candidates": [],
+  "active_structurally_reconstructable_count": 0,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -49,7 +18,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-04T23:20:40Z",
+  "generated_at": "2026-12-05T08:03:02Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -57,16 +26,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 9
+      "no_observable_competitive_prices": 6
     },
-    "resolved": 17,
-    "structurally_reconstructable": 11,
-    "with_observable_quote_totals": 8,
-    "with_purchase_order_indicator": 5
+    "resolved": 20,
+    "structurally_reconstructable": 14,
+    "with_observable_quote_totals": 14,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-04T23:20:40Z"
+    "changed_to": "2026-12-05T08:03:02Z"
   }
 }
