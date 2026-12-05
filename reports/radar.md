@@ -1,16 +1,34 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-04T23:24:28.335235+00:00
+Generated: 2026-12-05T08:10:57.781087+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 191
+- New this cycle: 188
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
-- Categories: agriculture 693, ai 99, commerce 2, energy 601, robotics 405
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 697, ai 99, commerce 2, energy 595, robotics 407
 
 ## Recently encountered signals
+
+### BATTERY CHEMISTRY, SOLID ELECTROLYTES, AND ADVANCED ENERGY STORAGE MATERIALS: FUNDAMENTALS, ELECTROCHEMICAL CHARACTERIZATION, APPLICATIONS, AND FUTURE PERSPECTIVES
+- Source: https://doi.org/10.58532/nbennurests2b1p1c2
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Reliability‐Aware Co‐Planning of Hybrid Battery and Hydrogen Energy Storage in Spatially‐Constrained ‹scp›RES‹/scp› ‐Rich Power Distribution Grids
+- Source: https://doi.org/10.1002/est2.70593
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### iliasskjaja/ev-fast-charger-and-v2g-microgrid-ems
+- Source: https://github.com/iliasskjaja/ev-fast-charger-and-v2g-microgrid-ems
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
 
 ### srilekhyavanamadi/Smart-Assistant-Farming
 - Source: https://github.com/srilekhyavanamadi/Smart-Assistant-Farming
@@ -440,24 +458,6 @@ Generated: 2026-12-04T23:24:28.335235+00:00
 
 ### atibsso500-byte/Torba-.-Nasa
 - Source: https://github.com/atibsso500-byte/Torba-.-Nasa
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### sureshsabitha2004-boop/DATA-DRIVEN-RECOMMENDATION-FOR-TAILORED-CROP-SELECTION
-- Source: https://github.com/sureshsabitha2004-boop/DATA-DRIVEN-RECOMMENDATION-FOR-TAILORED-CROP-SELECTION
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Hydrogen and Battery Energy Storage for Resilient High-Renewable Microgrids: A Multi-Objective Assessment of Cost, Emissions and Employment Under Uncertainty
-- Source: https://doi.org/10.3390/su182211579
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### 2010saif2-commits/AGRICYCLE
-- Source: https://github.com/2010saif2-commits/AGRICYCLE
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
