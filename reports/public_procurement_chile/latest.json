@@ -1,6 +1,57 @@
 {
-  "active_candidates": [],
-  "active_structurally_reconstructable_count": 0,
+  "active_candidates": [
+    {
+      "available_budget_clp": 328800.0,
+      "buyer": "CORP NACIONAL FORESTAL",
+      "closes_at": "2026-12-09T11:00:00",
+      "code": "1943-211-COT26",
+      "estimated_budget": 328800.0,
+      "name": "INSUMOS DE CAFETERÍA",
+      "products": 5,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 50000.0,
+      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE COELEMU",
+      "closes_at": "2026-12-07T15:00:00",
+      "code": "1057506-436-COT26",
+      "estimated_budget": 50000.0,
+      "name": "Tarjetas para credenciales compatible con impresora TDC 1500",
+      "products": 1,
+      "region": "Región del Ñuble"
+    },
+    {
+      "available_budget_clp": 3300000.0,
+      "buyer": "I MUNICIPALIDAD DE PUCHUNCAVI",
+      "closes_at": "2026-12-07T16:30:00",
+      "code": "1134432-802-COT26",
+      "estimated_budget": 3300000.0,
+      "name": "Arriendo de impresora de gran formato para Dirección de Obras Municipales",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 390900.0,
+      "buyer": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+      "closes_at": "2026-12-07T14:00:00",
+      "code": "1126922-1200-COT26",
+      "estimated_budget": 390900.0,
+      "name": "Recursos de aprendizaje para la Escuela Rural Manuel Gatica",
+      "products": 8,
+      "region": "Región de los Lagos"
+    },
+    {
+      "available_budget_clp": 460000.0,
+      "buyer": "ILUSTRE MUNICIPALIDAD DE POZO ALMONTE",
+      "closes_at": "2026-12-06T14:50:00",
+      "code": "2591-2695-COT26",
+      "estimated_budget": 460000.0,
+      "name": "ADQUISICIÓN DE MATERIALES DE CONSTRUCCIÓN PARA HABILITACIÓN DE  SECTOR DE SECADO DE ROPA AL AIRE LIBRE – ELEAM POZO ALMONTE.",
+      "products": 1,
+      "region": "Región de Tarapacá"
+    }
+  ],
+  "active_structurally_reconstructable_count": 5,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -18,7 +69,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-05T08:03:02Z",
+  "generated_at": "2026-12-05T17:18:14Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -26,16 +77,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 6
+      "no_observable_competitive_prices": 7
     },
-    "resolved": 20,
-    "structurally_reconstructable": 14,
-    "with_observable_quote_totals": 14,
-    "with_purchase_order_indicator": 0
+    "resolved": 15,
+    "structurally_reconstructable": 13,
+    "with_observable_quote_totals": 8,
+    "with_purchase_order_indicator": 2
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-05T08:03:02Z"
+    "changed_to": "2026-12-05T17:18:14Z"
   }
 }
