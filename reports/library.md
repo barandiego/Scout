@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-05T06:00:14.742209+00:00
+Generated: 2026-12-05T16:49:43.367334+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 254 (0 HQ survivors, 254 watches)
-- Rejected opportunities excluded: 146
+- Rejected opportunities excluded: 147
 - Critic-and-judge reviewed: 109
 - Autonomous execution authorization: 0
 

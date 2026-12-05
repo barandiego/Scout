@@ -1,10 +1,10 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-05T06:00:14.469534+00:00
+Generated: 2026-12-05T16:49:42.907255+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['seller_supply_gap', 'chile_technology_import', 'early_adoption_investing']
+- lenses: ['market_positioning', 'asset_ownership', 'nfc_smart_commerce']
 - raw_candidates: 1
 - parseable_candidates: 1
 - normalized_candidates: 1
@@ -12,17 +12,17 @@ Generated: 2026-12-05T06:00:14.469534+00:00
 - grounded_sources: 2
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 1
+- judge_attempts: 0
 - critic_reviews: 1
-- judge_reviews: 1
+- judge_reviews: 0
 - survivors: 0
-- watches: 2
-- rejected: 0
+- watches: 0
+- rejected: 1
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.04350555
+- cost_usd: 0.02828735
 - cost_uncertain: False
-- budget_remaining_usd: 0.03649445
+- budget_remaining_usd: 0.05171265
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -56,7 +56,7 @@ No survivors. Scout does not manufacture a daily winner.
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
+    "deep_review_lane=fresh",
     "research_queue_unreviewed=131"
   ],
   "stages": [
@@ -65,34 +65,29 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 26,
+      "grounded_source_count": 21,
       "search_source_urls": [
-        "https://docs.publicnow.com/viewDoc?filename=93598%5CEXT%5CB6B3DF1290B4085A9AE2210D6123407E84D45406_FBB7D0386B7E4CF4F7FFE926514F697EC48C790E.PDF",
-        "https://forecastnest.com/multibagger-selection/predictions/b0577bf8-93c0-4b80-886f-c199f69901c3",
-        "https://ihk-exportakademie.de/wp-content/uploads/2026/04/CHL-MEX-Delegationsbroschuere_IHKEA26.pdf",
-        "https://moneyweek.com/investments/small-cap-stocks/agile-and-undervalued-uk-small-caps",
-        "https://moneyweek.com/investments/small-cap-stocks/uk-small-caps-good-things-come-in-small-packages",
-        "https://openfinance.institute/noticias/sistema-de-finanzas-abiertas-chile-guia",
-        "https://osiriskapital.com/research/identifying-fundamental-inflections-operational-turnarounds-and-valuation-discon",
-        "https://res.americancentury.com/docs/qr_gbl_conc_growth.pdf",
-        "https://robusto.cl/industrias/agro/",
-        "https://rtspowersystems.com/",
-        "https://s25.q4cdn.com/550667411/files/doc_events/2026/09/16/Ciena-Investor-Forum-2026-Full-Transcript-of-the-Day-s-Events-Final.pdf",
-        "https://tecmundo.com/",
-        "https://uk.investing.com/news/stock-market-news/revvity-at-morgan-stanley-conference-ai-margins-and-growth-93CH-4867943",
-        "https://whirrwork.com/providers/yprobots/",
-        "https://www.axios.com/2025/07/16/chariot-defense-battlefield-energy-warmoth",
-        "https://www.axios.com/newsletters/axios-pro-rata-c9b5580d-fe42-4bf9-b1e5-1b769c7cf924",
+        "https://elpais.com/chile/2025-07-04/los-pagos-con-tarjetas-telefonos-y-plataformas-digitales-ganan-terreno-en-chile.html",
+        "https://elpais.com/elpais/2019/02/28/escaparate/1551375000_956298.html",
+        "https://movilcard.cl/empresas/",
+        "https://nfctech.cl/",
+        "https://nfctech.cl/preguntas-frecuentes.html",
+        "https://nfctech.cl/preguntas-frecuentes.html",
+        "https://popl.cl/es/",
+        "https://tarjetas-nfc.com/precios",
+        "https://tucalificacion.cl/",
+        "https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-100345_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-82778_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-86336_doc_pdf.pdf?ts=1729632042",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-99378_doc_pdf.pdf",
         "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.diamond-hill.com/sitefiles/live/documents/composites/commentaries/Commentary-Select-composite.pdf?c=639112725800000000",
-        "https://www.irf.uk/cut/248",
-        "https://www.kiplinger.com/investing/live/spacex-ipo-spcx-stock-updates-and-commentary",
-        "https://www.kiplinger.com/investing/tech-stocks/saasmageddon-survivors-top-software-stocks-to-buy",
-        "https://www.vicrobotics.com/",
-        "https://www.youtube.com/watch?v=jMKNHmRhEt0",
-        "https://www.youtube.com/watch?v=jZoH1Zkn0TE"
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-93115.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=036658812da9b73bffcf0fcaf0bb35f3VFdwQmVVNVVSWGhOUkdNMVRYcEJNMDFCUFQwPQ%3D%3D&secuencia=-1&t=1776271673"
       ]
     },
     {
@@ -112,96 +107,81 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_cc801200847ba7165b70",
+      "candidate_id": "opp_afc4265bd4cba9e3d5ac",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 22,
+      "grounded_source_count": 32,
       "search_source_urls": [
-        "https://banky.cl/",
-        "https://elpais.com/america/termometro-social/2024-10-07/digitalizacion-financiera-en-america-latina-enfrenta-nueva-era-de-transformacion-y-oportunidades.html",
-        "https://en.wikipedia.org/wiki/Open_finance",
-        "https://openfinance.institute/proveedores",
-        "https://ozoneapi.com/blog/the-status-of-open-finance-in-latin-america-2026-regional-report/",
-        "https://www.carey.cl/en/cmf-amends-ncg-no-514-and-incorporates-technical-standards-for-the-implementation-of-the-open-finance-system",
-        "https://www.cgap.org/research/publication/open-finance-oversight-and-supervision-emerging-practices-and-early-lessons",
-        "https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html",
-        "https://www.cmfchile.cl/portal/prensa/615/articles-100979_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-96504_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.iadb.org/en/news/idb-unveils-apibox-new-open-source-tool-testing-open-finance-applications",
-        "https://www.openbankingtracker.com/open-banking-apis-latin-america",
-        "https://www.youtube.com/watch?v=DR23p8564-k",
-        "https://www.youtube.com/watch?v=LZ4jF1VLsng"
+        "https://apnews.com/article/09eb0cbd44c5b7e8b86f57560a6b3c0d",
+        "https://apnews.com/article/65e3d8840da9a5e140b65c482317d14a",
+        "https://elpais.com/tecnologia/2025-12-30/asi-son-las-campanas-de-extorsion-contra-pequenas-empresas-espanolas-en-google-maps-pueden-hundirte-el-negocio.html",
+        "https://nfctech.cl/",
+        "https://nfctech.cl/blog/tarjeta-nfc-resenas-google-que-es-y-como-funciona.html",
+        "https://nfctech.cl/preguntas-frecuentes.html",
+        "https://nfctech.cl/sobre.html",
+        "https://services.google.com/fh/files/helpcenter/official_gbp_best_practices_playbook_2026.pdf",
+        "https://services.google.com/fh/files/helpcenter/official_gbp_best_practices_playbook_2026.pdf",
+        "https://support.google.com/business/answer/14114287?hl=en-ES",
+        "https://support.google.com/business/answer/16816815?hl=en-AU29",
+        "https://support.google.com/business/answer/3474122?hl=en&orgid=145",
+        "https://support.google.com/business/answer/3474122?hl=en-SD",
+        "https://support.google.com/business/answer/7400114?hl=en-11",
+        "https://support.google.com/contributionpolicy/answer/7400114?cId=cj",
+        "https://support.google.com/contributionpolicy/answer/7400114?hl=en-ES",
+        "https://time.com/6192933/fake-reviews-regulation/",
+        "https://trustbolts.com/wp-content/uploads/2026/11/TrustBolt-Terms-and-Conditions.pdf",
+        "https://tucalificacion.cl/",
+        "https://www.discoverpuertorico.com/industry/download/575506-google-my-business-guide-englishpdf.pdf",
+        "https://www.gotobermuda.com/sites/default/files/2025-10/3_-_reviews_management_best_practices_-_bermuda.pdf",
+        "https://www.reddit.com/r/GoogleMyBusiness/comments/1rj5t3c/are_google_review_filter_pages_allowed/",
+        "https://www.reddit.com/r/GoogleMyBusiness/comments/1vf1o6m/profile_restricted_for_fake_engagement/",
+        "https://www.reddit.com/r/GoogleMyBusiness/comments/1w9l37a/reviews_removed_for_incentivization_appeal_or_no/",
+        "https://www.reddit.com/r/GoogleMyBusiness/comments/1xce24a/lots_of_google_deleted_our_reviews_threads_lately/",
+        "https://www.reddit.com/r/GoogleMyBusiness/comments/1xemz5w/google_reviews_with_qr_code/",
+        "https://www.reddit.com/r/GoogleSupport/comments/1u6505t/gbp_reviews_visible_to_reviewer_but_hidden/",
+        "https://www.reddit.com/r/localseo/comments/1wr46nu/googles_own_pages_say_owners_cant_delete_reviews/",
+        "https://www.reddit.com/r/localseo/comments/1xbcoas/how_we_got_300_google_reviews_my_personal/",
+        "https://www.reddit.com/r/smallbusiness/comments/1dt50t4/is_it_against_googles_rules_to_offer_an_incentive/",
+        "https://www.reddit.com/r/whitespark/comments/1u3xums/new_google_is_asking_your_customers_to_report_you/",
+        "https://www.redmangomarketing.com/wp-content/uploads/2025/02/rmm-how-to-maintain-google-my-business-profile.pdf"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_cc801200847ba7165b70",
-      "coercions": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_cc801200847ba7165b70",
-      "response_status": "completed",
-      "incomplete_reason": "",
-      "grounded_source_count": 0,
-      "search_source_urls": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_cc801200847ba7165b70",
-      "coercions": []
+      "candidate_id": "opp_afc4265bd4cba9e3d5ac",
+      "coercions": [
+        "contrary_evidence"
+      ]
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 212,
-      "cache_write_tokens": 5538,
+      "reasoning_tokens": 240,
+      "cache_write_tokens": 5189,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0140109,
+      "cumulative_cost_usd": 0.01397505,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13918,
+      "input_tokens": 13622,
       "cached_tokens": 0,
-      "output_tokens": 792,
+      "output_tokens": 826,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0140109
+      "estimated_cost_usd": 0.01397505
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 185,
-      "cache_write_tokens": 5213,
+      "reasoning_tokens": 122,
+      "cache_write_tokens": 5278,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02872155,
+      "cumulative_cost_usd": 0.02828735,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13538,
+      "input_tokens": 13684,
       "cached_tokens": 0,
-      "output_tokens": 1452,
+      "output_tokens": 1093,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01471065
-    },
-    {
-      "stage": "judge",
-      "available": true,
-      "reasoning_tokens": 50,
-      "cache_write_tokens": 2940,
-      "accounting_notes": [],
-      "cumulative_cost_usd": 0.04350555,
-      "model": "gpt-5.6-terra",
-      "input_tokens": 2943,
-      "cached_tokens": 0,
-      "output_tokens": 619,
-      "web_search_calls": 0,
-      "estimated_cost_usd": 0.014784
+      "estimated_cost_usd": 0.0143123
     }
   ]
 }
