@@ -4173,9 +4173,13 @@
       "founder_hours_ongoing_unverified_estimate": "",
       "geography": "Chile",
       "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
+        "Whether CMF or ATENA testing is sufficiently complete, automated, stable, and available for all relevant conformance cases.",
+        "Whether the CMF permits private tools to represent test results in accreditation or directory-enrollment processes.",
+        "Whether third-party certification is mandatory for all relevant participant classes and whether certified entities can sell testing software independently.",
+        "The number of entities that will actually need to build or certify integrations, segmented by mandatory versus simplified participation.",
+        "Whether banks, payment institutions, fintechs, and vendors have already selected systems integrators or internal tooling.",
+        "Actual pricing, procurement authority, sales-cycle length, and budget availability.",
+        "Whether the technical annex will materially change before implementation, creating maintenance costs and liability for an independent validator."
       ],
       "investment_authorized": false,
       "name": "Chile Open Finance conformance-test harness for fintech/API teams",
@@ -5991,6 +5995,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "A small operator could package an automated conformance-test suite, mock data environment, API contract checker, error-log diagnostic tool, and evidence-generation workflow for an entity preparing for ATENA or SFA participation. Potential payment would be for software access, implementation support, or a fixed pre-registration readiness test; no buyer, price, or conversion is assumed until validated.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Build the smallest possible REST/FAPI-oriented mock participant and test-report generator using the CMF technical specifications. Register or otherwise access the publicly available ATENA/pre-registration process when eligible, then contact named prospective SFA participants only after identifying them in CMF’s participant or relevant public registries. Offer a time-boxed paid or unpaid technical pilot only if the counterparty confirms procurement authority and scope. Lowest-cost falsification: spend one week implementing a single data-sharing flow against the published specifications and ask 10 identifiable Chilean fintechs, payment firms, or regulated institutions whether they will review the test output or pay for a pilot; abandon if none will provide a technical review, sandbox access path, or written problem statement.",
+      "current_thesis": "A narrowly scoped test harness, API adapter, or conformance package could reduce integration effort for smaller prospective participants before mandatory implementation. This is an implementation-timing opportunity, not evidence of guaranteed customer demand or regulatory approval.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile SFA sandbox adapter for small fintechs and account-information providers",
+      "opportunity_id": "opp_9ddb6b98eca555f03277",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a fixed-scope sandbox integration, conformance test package, or self-hosted technical asset to an identified prospective participant; alternatively use a paid pilot to validate demand before building a reusable product. No buyer, price, margin, or permission is assumed.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -9618,7 +9658,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-04T20:19:12.376763+00:00",
+  "generated_at": "2026-12-05T06:00:14.836491+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

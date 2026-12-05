@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 253
+Candidates: 254
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1344,7 +1344,7 @@ Candidates: 253
   - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
   - Check license perimeter, API access, legal compliance and competitor pricing.
   - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Critical gaps: Whether CMF or ATENA testing is sufficiently complete, automated, stable, and available for all relevant conformance cases.; Whether the CMF permits private tools to represent test results in accreditation or directory-enrollment processes.; Whether third-party certification is mandatory for all relevant participant classes and whether certified entities can sell testing software independently.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/articles-82752_recurso_1.pdf
 
@@ -1899,6 +1899,18 @@ Candidates: 253
 - Critical gaps: How many entities are actually obligated to participate, by implementation group and deadline.; Whether ATENA already includes automated conformance tests, mocks, diagnostics, reporting, or exportable evidence sufficient for most use cases.; Whether the CMF will permit or encourage third-party tools to connect to ATENA or whether testing must occur only through regulator-controlled interfaces.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640
+
+## Chile SFA sandbox adapter for small fintechs and account-information providers
+- Status: watch | open_finance_chile
+- Current idea: A narrowly scoped test harness, API adapter, or conformance package could reduce integration effort for smaller prospective participants before mandatory implementation. This is an implementation-timing opportunity, not evidence of guaranteed customer demand or regulatory approval.
+- Potential economic capture: Sell a fixed-scope sandbox integration, conformance test package, or self-hosted technical asset to an identified prospective participant; alternatively use a paid pilot to validate demand before building a reusable product. No buyer, price, margin, or permission is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
 
 ## Chile SFA sandbox and conformance testing for prospective data-consumer fintechs
 - Status: watch | open_finance_chile
