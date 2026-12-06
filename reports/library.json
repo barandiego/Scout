@@ -3330,6 +3330,87 @@
     {
       "ai_leverage": "",
       "authorized_for_execution": false,
+      "contrary_evidence": [
+        "There is meaningful evidence against a fatal rejection. The OpenTrain listing reportedly exists and advertises remote Spanish-English evaluation work with a stated US$14–24/hour range. OpenTrain documents a funded-milestone payment process through Stripe, and Chile appears on its payout-country availability list, reducing—but not eliminating—payment-access risk. A separate Chile/LATAM evaluator listing confirms that comparable AI-evaluation work is being recruited in the region, which supports market existence even though its lower US$7–12/hour rate is adverse evidence on pricing power. Sources: https://www.opentrain.ai/jobs/bilingual-ai-safety-data-evaluator-english-spanish-c1--cmni8aczu001004l4jlwcn0fe/ ; https://www.opentrain.ai/docs/payments/overview/ ; https://www.opentrain.ai/docs/payments/payout-country-availability/ ; https://cl.linkedin.com/jobs/view/quality-evaluator-%E2%80%93-fluent-english-europe-latam-at-anyone-ai-4478597242"
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-10-24T03:17:26.442345+00:00",
+      "discovery_lens": "remote_paid_evaluation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Listing describes a remote hourly contractor role for Spanish-English evaluation, states worldwide availability, and lists US$14–24/hour with US$20/hour shown.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Bilingual AI Safety Data Evaluator – Remote",
+          "url": "https://www.opentrain.ai/jobs/bilingual-ai-safety-data-evaluator-english-spanish-c1--cmni8aczu001004l4jlwcn0fe/"
+        },
+        {
+          "claim": "LinkedIn listing shows a remote independent-contractor evaluator role in Chile/LATAM with published compensation of US$7–12/hour and up to three months of part-time commitment.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Quality Evaluator – Fluent English (Europe & LATAM)",
+          "url": "https://cl.linkedin.com/jobs/view/quality-evaluator-%E2%80%93-english-at-anyone-ai-4478597242"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.78,
+      "falsification_conditions": [
+        "The application page rejects Chilean residents or the role is closed.",
+        "The employer cannot provide written confirmation of the applicable rate, payment unit, payment method, approval process, and expected task availability before production work begins.",
+        "Any fee, deposit, purchase, or materially unpaid production sample is required.",
+        "The applicant passes screening but receives no paid work or receives less than a commercially meaningful number of hours within the first agreed evaluation period.",
+        "Actual net compensation after rejected work, fees, taxes, and payment friction is materially below the applicant's reservation wage.",
+        "The work requires exposure to disturbing content that makes participation unsuitable.",
+        "The advertised rate is shown to be a stale aggregator error or is not applicable to Chile."
+      ],
+      "geography": "Chile",
+      "id": "opp_b55f1420dab520bdff40",
+      "judge_reviewed": true,
+      "judgment": "The premise is sufficiently grounded for a narrow, low-capital paid-work channel: a primary OpenTrain listing describes a bilingual Spanish-English remote evaluator role, and OpenTrain payment documentation plus country-availability material support a plausible payout path to Chile. The economic mechanism is direct—an AI-data buyer or its partner pays approved contractors for accepted evaluation work—and the participation path is realistic for a suitably qualified applicant. However, this is not yet a dependable income opportunity: the published hourly range is not evidence of accepted-task volume, realized hourly earnings, screening conversion, project duration, or guaranteed work. The competing LATAM listing at US$7–12/hour and the platform terms caveat around work guarantees materially weaken pricing and income confidence. It survives as a tightly bounded diligence/application hypothesis, not as a forecastable revenue stream or scalable business wedge.",
+      "last_record_updated_at": "2026-12-06T01:29:42.125805+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether the specific OpenTrain listing was still accepting Chilean applicants as of the application date.",
+        "Whether the advertised US$14–24/hour rate applies to all approved work, only selected tasks, or a top-end candidate tier.",
+        "Probability of passing screening and any unpaid or paid training.",
+        "Expected weekly hours, task allocation, idle time, and project duration.",
+        "Whether safety-related content creates a material psychological or suitability cost for the applicant."
+      ],
+      "participation_path": "Submit an application only after checking that the role still accepts applicants from Chile and that contractor payout terms are disclosed during onboarding. Falsification test: complete the free application and any stated screening, then require written confirmation of rate, payment method, payment schedule, and expected task availability before doing project work; abandon the route if any fee, deposit, purchase, or unpaid production sample is requested.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A qualified bilingual applicant can test a specific paid-work channel involving rating model outputs and flagging unsafe or illogical responses; actual income remains uncertain because the listing does not guarantee hours or acceptance.",
+      "title": "Bilingual AI safety evaluator contract accessible from Chile",
+      "type": "remote_paid_evaluation",
+      "unknowns": [
+        "Whether the specific OpenTrain listing was still accepting Chilean applicants as of the application date.",
+        "Whether the advertised US$14–24/hour rate applies to all approved work, only selected tasks, or a top-end candidate tier.",
+        "Probability of passing screening and any unpaid or paid training.",
+        "Expected weekly hours, task allocation, idle time, and project duration.",
+        "Whether safety-related content creates a material psychological or suitability cost for the applicant.",
+        "Exact contractor agreement, rejection rules, platform fees, exchange-rate effects, Chilean tax treatment, and payment timing for this specific role.",
+        "Whether the role is operated directly by OpenTrain or is a partner listing whose hiring and payment terms are controlled elsewhere.",
+        "Whether the named job remains open and explicitly accepts applicants resident in Chile at application time.",
+        "The actual acceptance rate, required qualifications, screening burden, and whether screening includes uncompensated production-like work.",
+        "Expected paid hours per week, idle time between tasks, project duration, and probability of repeat assignments.",
+        "The binding contractor agreement and role-specific rate card, including payment unit, quality thresholds, dispute process, payout timing, and deductions.",
+        "Net hourly compensation after all rejected work, taxes, payment-provider costs, and exchange-rate effects.",
+        "Whether the applicant's Spanish/English proficiency, evaluation judgment, and tolerance for safety-content exposure meet the practical bar."
+      ],
+      "value_capture_mechanism": "Apply through the employer’s application page, pass screening, and complete hourly safety-data evaluation assignments if accepted. The work may involve disturbing content, so applicant suitability is a material constraint.",
+      "verified_sales": null,
+      "vertical": "general",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": true,
       "discovered_at": "2026-10-22T13:27:42.385222+00:00",
@@ -11045,6 +11126,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-06T01:29:24.181483+00:00",
+      "discovery_lens": "energy_localization",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The IEA reports that Chile had 15.1% wind and solar curtailment in 2024, driven by transmission bottlenecks and local midday renewable surpluses, and identifies grid expansion and storage as responses.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Renewables 2025",
+          "url": "https://iea.blob.core.windows.net/assets/11fa0e66-6309-4fa7-a108-1f29da2707bc/Renewables2025.pdf"
+        },
+        {
+          "claim": "Chile's National Electric Coordinator reports large-scale variable-renewable curtailment in 2025 and provides the hourly distribution and average curtailment data.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Informe de Monitoreo 2025",
+          "url": "https://www.coordinador.cl/wp-content/uploads/2026/04/Informe-Monitoreo-2025.pdf"
+        },
+        {
+          "claim": "Ember estimates 11,900 GWh of renewable electricity was curtailed in Chile between January 2022 and May 2025 and identifies storage and demand-side use as mechanisms to recover value.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Reducing curtailment in Chile: key to unlocking the full potential of renewable energy",
+          "url": "https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [],
+      "geography": "Chile, initially Antofagasta and Atacama",
+      "id": "opp_768bc288d6304ea468f4",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-06T01:29:24.269335+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use the Coordinador Eléctrico Nacional public data and published curtailment reports to create one worked example for a specific northern node and load type. Build a spreadsheet or lightweight dashboard showing hourly curtailment, nodal prices, distance to transmission constraints, and a simple battery/flexible-load dispatch model. Contact renewable-project developers, battery integrators and industrial energy managers whose public project locations overlap the shortlist; ask for a paid 1-site validation using their interval load or generation data. Lowest-cost falsification: before building software, manually analyze 30-90 days of public hourly data for 3 candidate nodes and seek 3 written expressions of interest or one paid validation. If no relevant operator will share data or pay for the site-specific analysis, abandon the wedge. Do not assume market access, interconnection rights, dispatch eligibility, savings, or a buyer.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A project developer or industrial electricity user may avoid wasted generation or improve battery/flexible-load economics by selecting sites and operating windows using node-level curtailment, marginal-price and congestion data rather than national-average power prices. The mechanism is capture of otherwise-dispatched energy, avoided charging cost, or improved battery utilization—not merely selling an energy-efficiency report.",
+      "title": "Curtailment-aware battery and flexible-load site screening for Chilean renewable projects",
+      "type": "data_product",
+      "unknowns": [],
+      "value_capture_mechanism": "A narrowly scoped, repeatable screening asset: ingest public Coordinador Eléctrico Nacional generation, curtailment, nodal-price and transmission data; rank candidate substations or industrial loads; produce an auditable shortlist for a battery, thermal load, desalination process, cold storage facility or other flexible load. Initial monetization should be a paid fixed-fee screening or refundable reservation for a defined site, with no claim of savings until interval data and an interconnection review validate it.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-05T00:44:14.415165+00:00",
       "discovery_lens": "energy_localization",
       "estimated_capital": "",
@@ -12837,60 +12979,6 @@
       "value_capture_mechanism": "A narrowly scoped, reusable procurement package: site-screening worksheet, BESS/microgrid specification, vendor-neutral bill of materials, interconnection checklist, resilience-benefit calculation, and bid-evaluation template. Cash flow would come from a utility, Tribal utility, engineering prime, or grant-funded project procurement if one elects to purchase the package; no purchase or margin is assumed.",
       "verified_sales": null,
       "vertical": "energy_infrastructure",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
-      "discovered_at": "2026-10-24T03:17:26.442345+00:00",
-      "discovery_lens": "remote_paid_evaluation",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "Listing describes a remote hourly contractor role for Spanish-English evaluation, states worldwide availability, and lists US$14–24/hour with US$20/hour shown.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Bilingual AI Safety Data Evaluator – Remote",
-          "url": "https://www.opentrain.ai/jobs/bilingual-ai-safety-data-evaluator-english-spanish-c1--cmni8aczu001004l4jlwcn0fe/"
-        },
-        {
-          "claim": "LinkedIn listing shows a remote independent-contractor evaluator role in Chile/LATAM with published compensation of US$7–12/hour and up to three months of part-time commitment.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Quality Evaluator – Fluent English (Europe & LATAM)",
-          "url": "https://cl.linkedin.com/jobs/view/quality-evaluator-%E2%80%93-english-at-anyone-ai-4478597242"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.78,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_b55f1420dab520bdff40",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-24T03:17:26.504382+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Submit an application only after checking that the role still accepts applicants from Chile and that contractor payout terms are disclosed during onboarding. Falsification test: complete the free application and any stated screening, then require written confirmation of rate, payment method, payment schedule, and expected task availability before doing project work; abandon the route if any fee, deposit, purchase, or unpaid production sample is requested.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A qualified bilingual applicant can test a specific paid-work channel involving rating model outputs and flagging unsafe or illogical responses; actual income remains uncertain because the listing does not guarantee hours or acceptance.",
-      "title": "Bilingual AI safety evaluator contract accessible from Chile",
-      "type": "remote_paid_evaluation",
-      "unknowns": [],
-      "value_capture_mechanism": "Apply through the employer’s application page, pass screening, and complete hourly safety-data evaluation assignments if accepted. The work may involve disturbing content, so applicant suitability is a material constraint.",
-      "verified_sales": null,
-      "vertical": "general",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -17758,13 +17846,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-05T16:49:43.367334+00:00",
+  "generated_at": "2026-12-06T01:29:42.926424+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 147,
-  "reviewed_cards": 109,
+  "reviewed_cards": 110,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 401,
-  "watch": 254
+  "total_distinct_opportunities": 402,
+  "watch": 255
 }

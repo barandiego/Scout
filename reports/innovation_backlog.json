@@ -1624,6 +1624,43 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use the Coordinador Eléctrico Nacional public data and published curtailment reports to create one worked example for a specific northern node and load type. Build a spreadsheet or lightweight dashboard showing hourly curtailment, nodal prices, distance to transmission constraints, and a simple battery/flexible-load dispatch model. Contact renewable-project developers, battery integrators and industrial energy managers whose public project locations overlap the shortlist; ask for a paid 1-site validation using their interval load or generation data. Lowest-cost falsification: before building software, manually analyze 30-90 days of public hourly data for 3 candidate nodes and seek 3 written expressions of interest or one paid validation. If no relevant operator will share data or pay for the site-specific analysis, abandon the wedge. Do not assume market access, interconnection rights, dispatch eligibility, savings, or a buyer.",
+      "current_thesis": "A project developer or industrial electricity user may avoid wasted generation or improve battery/flexible-load economics by selecting sites and operating windows using node-level curtailment, marginal-price and congestion data rather than national-average power prices. The mechanism is capture of otherwise-dispatched energy, avoided charging cost, or improved battery utilization—not merely selling an energy-efficiency report.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile, initially Antofagasta and Atacama",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Curtailment-aware battery and flexible-load site screening for Chilean renewable projects",
+      "opportunity_id": "opp_768bc288d6304ea468f4",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://iea.blob.core.windows.net/assets/11fa0e66-6309-4fa7-a108-1f29da2707bc/Renewables2025.pdf",
+        "https://www.coordinador.cl/wp-content/uploads/2026/04/Informe-Monitoreo-2025.pdf",
+        "https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A narrowly scoped, repeatable screening asset: ingest public Coordinador Eléctrico Nacional generation, curtailment, nodal-price and transmission data; rank candidate substations or industrial loads; produce an auditable shortlist for a battery, thermal load, desalination process, cold storage facility or other flexible load. Initial monetization should be a paid fixed-fee screening or refundable reservation for a defined site, with no claim of savings until interval data and an interconnection review validate it.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Download public CEN generation, curtailment and congestion materials and construct a list of solar PMGD plants with repeated reductions or operating limits. Contact owners only through publicly disclosed company channels and request permission for a 30-day data-room review containing hourly generation, curtailed energy, node, contract structure and interconnection limits. Build a spreadsheet comparing lost generation value against battery CAPEX, degradation, round-trip losses, market participation and permitting costs. Stop if three owner contacts cannot provide plant-level data or if the first two reviewed sites cannot show a plausible payback under conservative assumptions.",
       "current_thesis": "A narrow opportunity exists to identify solar PMGD sites where measured curtailment, local congestion or price timing could justify a behind-the-meter or co-located battery study. The opportunity is not proven until a specific plant’s dispatch data, interconnection constraints, battery cost, revenue stack and permitting path produce positive economics.",
       "founder_hours_initial_unverified_estimate": "",
@@ -2313,9 +2350,13 @@
       "founder_hours_ongoing_unverified_estimate": "",
       "geography": "Chile",
       "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
+        "Whether the specific OpenTrain listing was still accepting Chilean applicants as of the application date.",
+        "Whether the advertised US$14–24/hour rate applies to all approved work, only selected tasks, or a top-end candidate tier.",
+        "Probability of passing screening and any unpaid or paid training.",
+        "Expected weekly hours, task allocation, idle time, and project duration.",
+        "Whether safety-related content creates a material psychological or suitability cost for the applicant.",
+        "Exact contractor agreement, rejection rules, platform fees, exchange-rate effects, Chilean tax treatment, and payment timing for this specific role.",
+        "Whether the role is operated directly by OpenTrain or is a partner listing whose hiring and payment terms are controlled elsewhere."
       ],
       "investment_authorized": false,
       "name": "Bilingual AI safety evaluator contract accessible from Chile",
@@ -9658,7 +9699,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-05T16:49:43.559477+00:00",
+  "generated_at": "2026-12-06T01:29:43.102828+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

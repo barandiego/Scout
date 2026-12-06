@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 254
+Candidates: 255
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -532,6 +532,18 @@ Candidates: 254
 - Possible initial budget:
 - Source URLs: https://www.coordinador.cl/wp-content/uploads/2026/04/Informe-Monitoreo-2025.pdf; https://cartas.coordinador.cl/download_anexos/69404cd735635766073a7e4c/0; https://www.coordinador.cl/wp-content/uploads/2025/05/Informe_Final_Congestiones_PMGD_Mayo.pdf
 
+## Curtailment-aware battery and flexible-load site screening for Chilean renewable projects
+- Status: watch | energy_infrastructure
+- Current idea: A project developer or industrial electricity user may avoid wasted generation or improve battery/flexible-load economics by selecting sites and operating windows using node-level curtailment, marginal-price and congestion data rather than national-average power prices. The mechanism is capture of otherwise-dispatched energy, avoided charging cost, or improved battery utilization—not merely selling an energy-efficiency report.
+- Potential economic capture: A narrowly scoped, repeatable screening asset: ingest public Coordinador Eléctrico Nacional generation, curtailment, nodal-price and transmission data; rank candidate substations or industrial loads; produce an auditable shortlist for a battery, thermal load, desalination process, cold storage facility or other flexible load. Initial monetization should be a paid fixed-fee screening or refundable reservation for a defined site, with no claim of savings until interval data and an interconnection review validate it.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://iea.blob.core.windows.net/assets/11fa0e66-6309-4fa7-a108-1f29da2707bc/Renewables2025.pdf; https://www.coordinador.cl/wp-content/uploads/2026/04/Informe-Monitoreo-2025.pdf; https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf
+
 ## Curtailment-led battery feasibility wedge for Chilean PMGD solar assets
 - Status: watch | energy_infrastructure
 - Current idea: A narrow opportunity exists to identify solar PMGD sites where measured curtailment, local congestion or price timing could justify a behind-the-meter or co-located battery study. The opportunity is not proven until a specific plant’s dispatch data, interconnection constraints, battery cost, revenue stack and permitting path produce positive economics.
@@ -756,7 +768,7 @@ Candidates: 254
   - Name a specific payer, customer job and credible reason existing alternatives fail.
   - Choose a low-cost differentiation wedge (availability, price, experience, distribution or technology).
   - Test channel, willingness to pay, ownership and contribution margin before building.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Critical gaps: Whether the specific OpenTrain listing was still accepting Chilean applicants as of the application date.; Whether the advertised US$14–24/hour rate applies to all approved work, only selected tasks, or a top-end candidate tier.; Probability of passing screening and any unpaid or paid training.
 - Possible initial budget:
 - Source URLs: https://www.opentrain.ai/jobs/bilingual-ai-safety-data-evaluator-english-spanish-c1--cmni8aczu001004l4jlwcn0fe/; https://cl.linkedin.com/jobs/view/quality-evaluator-%E2%80%93-english-at-anyone-ai-4478597242
 

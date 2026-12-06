@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-05T16:49:43.367334+00:00
+Generated: 2026-12-06T01:29:42.926424+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 254 (0 HQ survivors, 254 watches)
+- Active research: 255 (0 HQ survivors, 255 watches)
 - Rejected opportunities excluded: 147
-- Critic-and-judge reviewed: 109
+- Critic-and-judge reviewed: 110
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -372,6 +372,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Project-level unlevered IRRs, net present values, and payback periods by market, duration, degradation profile, and revenue stack.; How quickly arbitrage spreads, ancillary-service prices, and capacity prices decline as storage penetration increases.; The proportion of the cited global capacity that is contracted, subsidized, vertically integrated, or economically marginal.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.iea.org/reports/electricity-2026/flexibility; https://www.iea.org/reports/energy-technology-perspectives-2026/executive-summary
+
+### Bilingual AI safety evaluator contract accessible from Chile [opp_b55f1420dab520bdff40]
+- Status: WATCH_REQUIRES_VALIDATION | general | Chile
+- Thesis: A qualified bilingual applicant can test a specific paid-work channel involving rating model outputs and flagging unsafe or illogical responses; actual income remains uncertain because the listing does not guarantee hours or acceptance.
+- Value capture: Apply through the employer’s application page, pass screening, and complete hourly safety-data evaluation assignments if accepted. The work may involve disturbing content, so applicant suitability is a material constraint.
+- Participation hypothesis: Submit an application only after checking that the role still accepts applicants from Chile and that contractor payout terms are disclosed during onboarding. Falsification test: complete the free application and any stated screening, then require written confirmation of rate, payment method, payment schedule, and expected task availability before doing project work; abandon the route if any fee, deposit, purchase, or unpaid production sample is requested.
+- Critic/judge: The premise is sufficiently grounded for a narrow, low-capital paid-work channel: a primary OpenTrain listing describes a bilingual Spanish-English remote evaluator role, and OpenTrain payment documentation plus country-availability material support a plausible payout path to Chile. The economic mechanism is direct—an AI-data buyer or its partner pays approved contractors for accepted evaluation work—and the participation path is realis
+- Next evidence gaps: Whether the specific OpenTrain listing was still accepting Chilean applicants as of the application date.; Whether the advertised US$14–24/hour rate applies to all approved work, only selected tasks, or a top-end candidate tier.; Probability of passing screening and any unpaid or paid training.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.opentrain.ai/jobs/bilingual-ai-safety-data-evaluator-english-spanish-c1--cmni8aczu001004l4jlwcn0fe/; https://cl.linkedin.com/jobs/view/quality-evaluator-%E2%80%93-english-at-anyone-ai-4478597242
 
 ### Chile Open Finance conformance and integration test harness [opp_8173c8a9e4dbb2d4ed8c]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -1333,6 +1343,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.coordinador.cl/wp-content/uploads/2026/04/Informe-Monitoreo-2025.pdf; https://cartas.coordinador.cl/download_anexos/69404cd735635766073a7e4c/0; https://www.coordinador.cl/wp-content/uploads/2025/05/Informe_Final_Congestiones_PMGD_Mayo.pdf
 
+### Curtailment-aware battery and flexible-load site screening for Chilean renewable projects [opp_768bc288d6304ea468f4]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile, initially Antofagasta and Atacama
+- Thesis: A project developer or industrial electricity user may avoid wasted generation or improve battery/flexible-load economics by selecting sites and operating windows using node-level curtailment, marginal-price and congestion data rather than national-average power prices. The mechanism is capture of otherwise-dispatched energy, avoided charging cost, or improved battery utilization—not merely selling an energy-efficiency report.
+- Value capture: A narrowly scoped, repeatable screening asset: ingest public Coordinador Eléctrico Nacional generation, curtailment, nodal-price and transmission data; rank candidate substations or industrial loads; produce an auditable shortlist for a battery, thermal load, desalination process, cold storage facility or other flexible load. Initial monetization should be a paid fixed-fee screening or refundable reservation for a defined site, with no
+- Participation hypothesis: Use the Coordinador Eléctrico Nacional public data and published curtailment reports to create one worked example for a specific northern node and load type. Build a spreadsheet or lightweight dashboard showing hourly curtailment, nodal prices, distance to transmission constraints, and a simple battery/flexible-load dispatch model. Contact renewable-project developers, battery integrators and industrial energy managers whose public project locations overlap the shortlist; ask for a paid 1-site validation using their interval load or generation
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://iea.blob.core.windows.net/assets/11fa0e66-6309-4fa7-a108-1f29da2707bc/Renewables2025.pdf; https://www.coordinador.cl/wp-content/uploads/2026/04/Informe-Monitoreo-2025.pdf; https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf
+
 ### Curtailment-led battery feasibility wedge for Chilean PMGD solar assets [opp_be96f644fc5f681b8c7f]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile, especially congested solar regions in the Norte Chico and Atacama
 - Thesis: A narrow opportunity exists to identify solar PMGD sites where measured curtailment, local congestion or price timing could justify a behind-the-meter or co-located battery study. The opportunity is not proven until a specific plant’s dispatch data, interconnection constraints, battery cost, revenue stack and permitting path produce positive economics.
@@ -1642,16 +1662,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/documents/formula-grant-program-infographic; https://www.energy.gov/oe/funding-opportunities-and-requests-information
-
-### Bilingual AI safety evaluator contract accessible from Chile [opp_b55f1420dab520bdff40]
-- Status: WATCH_REQUIRES_VALIDATION | general | Chile
-- Thesis: A qualified bilingual applicant can test a specific paid-work channel involving rating model outputs and flagging unsafe or illogical responses; actual income remains uncertain because the listing does not guarantee hours or acceptance.
-- Value capture: Apply through the employer’s application page, pass screening, and complete hourly safety-data evaluation assignments if accepted. The work may involve disturbing content, so applicant suitability is a material constraint.
-- Participation hypothesis: Submit an application only after checking that the role still accepts applicants from Chile and that contractor payout terms are disclosed during onboarding. Falsification test: complete the free application and any stated screening, then require written confirmation of rate, payment method, payment schedule, and expected task availability before doing project work; abandon the route if any fee, deposit, purchase, or unpaid production sample is requested.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.opentrain.ai/jobs/bilingual-ai-safety-data-evaluator-english-spanish-c1--cmni8aczu001004l4jlwcn0fe/; https://cl.linkedin.com/jobs/view/quality-evaluator-%E2%80%93-english-at-anyone-ai-4478597242
 
 ### Build a pre-compliance prototype for Chile’s Open Finance APIs [opp_ed6870a3272f346bc0b3]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
