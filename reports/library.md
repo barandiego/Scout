@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-06T01:29:42.926424+00:00
+Generated: 2026-12-06T12:53:54.430777+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 255 (0 HQ survivors, 255 watches)
+- Active research: 256 (0 HQ survivors, 256 watches)
 - Rejected opportunities excluded: 147
-- Critic-and-judge reviewed: 110
+- Critic-and-judge reviewed: 111
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -332,6 +332,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether Maule agroprocessors will pay directly for a feasibility assessment rather than request a free quote from an integrator.; The achievable price, gross margin, and delivery time for the assessment.; Whether suppliers will offer referral fees, white-label delivery, or non-exclusive permission.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://fairino.cl/; https://thunderrobotics.cl/
+
+### Apply for Spanish (Chile) freelance AI-evaluation/writing tasks through Outlier; treat approval and task allocation as unverified until paid work occurs [opp_09ad767624b483a05c74]
+- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
+- Thesis: A Chile-based bilingual writer may be able to convert unused remote hours into contractor income without inventory or upfront application fees, but the economic opportunity is conditional on passing screening, receiving project access, having available tasks, and satisfying payout/KYC requirements.
+- Value capture: Complete the platform qualification and perform accepted evaluation or writing tasks; the platform is the payer. No income, hours, approval probability, or continuity should be assumed from the public listing.
+- Participation hypothesis: Open the current Outlier Spanish (Chile) application page, confirm that Chile remains an eligible location, review the independent-contractor and payout terms, and apply without paying any fee or deposit. Record the application date, qualification steps, stated rate, payment method, identity/tax requirements, and whether a paid task is actually offered. Falsify cheaply by stopping if Chile eligibility, payout access, or task allocation is unavailable, or by spending no more than one short application session before any unpaid assessment becomes
+- Critic/judge: This is a real, low-capital application funnel with primary evidence that Chile is eligible and that Outlier offers Spanish (Chile) AI-evaluation/writing work with stated payment rails. It can support a tightly bounded paid-task verification test, but it does not yet satisfy the full Chile-localization rubric as an HQ-worthy opportunity: there is no independent Chilean market/alternative-platform comparison, no verified effective net ho
+- Next evidence gaps: Whether the role remains open to a specific applicant in Chile on the application date.; Applicant approval probability and the pass rate for screening and project-specific assessments.; Time required for account setup, identity verification, assessments, onboarding, and unpaid training.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://app.outlier.ai/opportunities/4481627005; https://app.outlier.ai/login?ad_id=628025286&campaign_id=368362216&domain=spanish&id=4500426005&job_post_id=4500426005&language=ES&li_fat_id=8e2ddbb7-96b9-440b-b6cd-0dcb29660d9c&lo
 
 ### Apply to Outlier Spanish-Chile AI training evaluation assignment [opp_1426f3e0ac915111a8b6]
 - Status: WATCH_REQUIRES_VALIDATION | geographic_arbitrage | Chile

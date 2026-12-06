@@ -45,6 +45,46 @@
       "category": "chile_localization",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Open the current Outlier Spanish (Chile) application page, confirm that Chile remains an eligible location, review the independent-contractor and payout terms, and apply without paying any fee or deposit. Record the application date, qualification steps, stated rate, payment method, identity/tax requirements, and whether a paid task is actually offered. Falsify cheaply by stopping if Chile eligibility, payout access, or task allocation is unavailable, or by spending no more than one short application session before any unpaid assessment becomes disproportionate. A successful application is not evidence of income; verify only through a completed paid task and received payout.",
+      "current_thesis": "A Chile-based bilingual writer may be able to convert unused remote hours into contractor income without inventory or upfront application fees, but the economic opportunity is conditional on passing screening, receiving project access, having available tasks, and satisfying payout/KYC requirements.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Whether the role remains open to a specific applicant in Chile on the application date.",
+        "Applicant approval probability and the pass rate for screening and project-specific assessments.",
+        "Time required for account setup, identity verification, assessments, onboarding, and unpaid training.",
+        "Whether a paid project will be assigned after approval and how soon assignment will occur.",
+        "Actual task availability, maximum task volume, task limits, and continuity over the next several weeks.",
+        "Whether the USD 10/hour figure applies to this applicant and whether it represents tracked task time or effective elapsed time.",
+        "Effective hourly earnings after unpaid work, rejected or capped tasks, waiting time, exchange costs, PayPal/AirTM fees, and Chilean taxes."
+      ],
+      "investment_authorized": false,
+      "name": "Apply for Spanish (Chile) freelance AI-evaluation/writing tasks through Outlier; treat approval and task allocation as unverified until paid work occurs",
+      "opportunity_id": "opp_09ad767624b483a05c74",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Find the smallest Chilean workflow whose economics differ from the original geography.",
+        "Secure lawful access, partners and after-sales support rather than copy protected technology.",
+        "Run a buyer interview or mock listing to falsify assumptions before capital commitment."
+      ],
+      "supporting_source_urls": [
+        "https://app.outlier.ai/opportunities/4481627005",
+        "https://app.outlier.ai/login?ad_id=628025286&campaign_id=368362216&domain=spanish&id=4500426005&job_post_id=4500426005&language=ES&li_fat_id=8e2ddbb7-96b9-440b-b6cd-0dcb29660d9c&locale=CL&pod=languages"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Complete the platform qualification and perform accepted evaluation or writing tasks; the platform is the payer. No income, hours, approval probability, or continuity should be assumed from the public listing.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "chile_localization",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Apply only through Outlier’s official application page and do not pay deposits or access fees. During onboarding, verify the written rate, payable activity, payout method, dispute rules, contractor status, age requirement, and Chile availability. Lowest-cost falsification: submit the application using existing credentials and discontinue if the role is unavailable, the applicant is ineligible, or compensation terms are withheld until after an extensive unpaid process.",
       "current_thesis": "A qualified Spanish-speaking Chile-based coder may obtain paid AI-training evaluation assignments after screening, but the economic opportunity is contingent and should not be treated as present income before a contract and payable task are issued.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9699,7 +9739,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-06T01:29:43.102828+00:00",
+  "generated_at": "2026-12-06T12:53:54.558465+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

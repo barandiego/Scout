@@ -2995,6 +2995,92 @@
       "ai_leverage": "",
       "authorized_for_execution": false,
       "contrary_evidence": [
+        "There is genuine positive evidence: the primary Outlier listing identifies Chile as an eligible location, describes Spanish (Chile) writing and AI-evaluation work, and states that core-project rates average approximately USD 10/hour, with flexible scheduling and PayPal/AirTM payment. The application flow is live and explicitly presents weekly payment and independent-contractor terms. Outlier's FAQ confirms a real onboarding-to-tasking process and weekly payments via PayPal, AirTM, or ACH. Independent anecdotal reports include Chile-based contributors who received payment and found the work financially worthwhile. These facts support testing the opportunity, but they do not establish approval probability, task volume, continuity, net pay, or payout reliability for this applicant. Sources: https://app.outlier.ai/opportunities/4481627005 ; https://app.outlier.ai/login?id=4481627005&job_post_id=4481627005 ; https://outlier.ai/faq ; https://www.reddit.com/r/outlier_ai/comments/1jaijds/good_experience_with_outlier_from_chile/"
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-12-06T12:53:31.255786+00:00",
+      "discovery_lens": "remote_paid_evaluation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Outlier lists the role as remote across several countries including Chile; states that core-project work by Spanish (Chile) writing experts averages USD 10/hour; identifies flexible hours and PayPal/AirTM payment; describes AI-model feedback work.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Spanish (Chile) Freelance Writer",
+          "url": "https://app.outlier.ai/opportunities/4481627005"
+        },
+        {
+          "claim": "The live application flow identifies the opportunity as Spanish freelance writing from Chile, states that pay is delivered weekly, and presents application terms including independent-contractor and arbitration agreements.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Welcome to Outlier — Escritor Freelance en Español (Chile), Remoto",
+          "url": "https://app.outlier.ai/login?ad_id=628025286&campaign_id=368362216&domain=spanish&id=4500426005&job_post_id=4500426005&language=ES&li_fat_id=8e2ddbb7-96b9-440b-b6cd-0dcb29660d9c&locale=CL&pod=languages"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [
+        "Chile is no longer eligible or the advertised opportunity cannot be accessed through the official Outlier domain.",
+        "The applicant is rejected, cannot complete verification, or cannot satisfy required education, identity, tax, or payment conditions.",
+        "No paid task is offered within 14 days after completing all required onboarding and qualification steps.",
+        "The first paid project offers no available tasks, materially lower rates, or effective earnings below the applicant's minimum acceptable wage after counting onboarding and idle time.",
+        "A paid task is completed but payment is not received through the stated payment rail within the applicable payment cycle, absent a documented and credible resolution.",
+        "The applicant must spend more than one short application session or complete substantial unpaid work before there is credible evidence of paid task access.",
+        "Observed task availability is too inconsistent to produce meaningful income over a four-week observation period.",
+        "The platform's terms or project conditions impose material costs, restrictions, or account risks that make expected net value negative."
+      ],
+      "geography": "Chile",
+      "id": "opp_09ad767624b483a05c74",
+      "judge_reviewed": true,
+      "judgment": "This is a real, low-capital application funnel with primary evidence that Chile is eligible and that Outlier offers Spanish (Chile) AI-evaluation/writing work with stated payment rails. It can support a tightly bounded paid-task verification test, but it does not yet satisfy the full Chile-localization rubric as an HQ-worthy opportunity: there is no independent Chilean market/alternative-platform comparison, no verified effective net hourly economics, no demonstrated availability or continuity of work, and no documented resolution of Chilean contractor/tax and payout compatibility. The opportunity is best framed as contingent supplemental freelance income—not a dependable business or localization wedge—until a Chilean applicant completes paid work and receives payout.",
+      "last_record_updated_at": "2026-12-06T12:53:53.895881+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether the role remains open to a specific applicant in Chile on the application date.",
+        "Applicant approval probability and the pass rate for screening and project-specific assessments.",
+        "Time required for account setup, identity verification, assessments, onboarding, and unpaid training.",
+        "Whether a paid project will be assigned after approval and how soon assignment will occur.",
+        "Actual task availability, maximum task volume, task limits, and continuity over the next several weeks."
+      ],
+      "participation_path": "Open the current Outlier Spanish (Chile) application page, confirm that Chile remains an eligible location, review the independent-contractor and payout terms, and apply without paying any fee or deposit. Record the application date, qualification steps, stated rate, payment method, identity/tax requirements, and whether a paid task is actually offered. Falsify cheaply by stopping if Chile eligibility, payout access, or task allocation is unavailable, or by spending no more than one short application session before any unpaid assessment becomes disproportionate. A successful application is not evidence of income; verify only through a completed paid task and received payout.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A Chile-based bilingual writer may be able to convert unused remote hours into contractor income without inventory or upfront application fees, but the economic opportunity is conditional on passing screening, receiving project access, having available tasks, and satisfying payout/KYC requirements.",
+      "title": "Apply for Spanish (Chile) freelance AI-evaluation/writing tasks through Outlier; treat approval and task allocation as unverified until paid work occurs",
+      "type": "remote_paid_evaluation",
+      "unknowns": [
+        "Whether the role remains open to a specific applicant in Chile on the application date.",
+        "Applicant approval probability and the pass rate for screening and project-specific assessments.",
+        "Time required for account setup, identity verification, assessments, onboarding, and unpaid training.",
+        "Whether a paid project will be assigned after approval and how soon assignment will occur.",
+        "Actual task availability, maximum task volume, task limits, and continuity over the next several weeks.",
+        "Whether the USD 10/hour figure applies to this applicant and whether it represents tracked task time or effective elapsed time.",
+        "Effective hourly earnings after unpaid work, rejected or capped tasks, waiting time, exchange costs, PayPal/AirTM fees, and Chilean taxes.",
+        "Applicable Chilean contractor, tax, foreign-exchange, and labor-law obligations.",
+        "Minimum payout thresholds, dispute outcomes, and the practical risk of payment delay or account suspension.",
+        "Whether alternative platforms or direct freelance channels offer better expected value for the same applicant.",
+        "Whether the opportunity remains accessible to the specific applicant in Chile at application time.",
+        "The applicant-specific offered rate, unpaid qualification burden, and time from application to first paid task.",
+        "Task volume, maximum payable hours, rejection rates, and work continuity over at least four weeks.",
+        "Whether weekly payout is successfully received in Chile through the applicant's selected payment rail after all fees and verification requirements.",
+        "Effective net hourly earnings after all unpaid time, platform/payment charges, currency conversion, and Chilean tax obligations.",
+        "Whether the applicant's qualifications and Spanish-Chile localization expertise create a meaningful selection advantage.",
+        "Current Chilean alternatives and their actual rates, reliability, and onboarding friction."
+      ],
+      "value_capture_mechanism": "Complete the platform qualification and perform accepted evaluation or writing tasks; the platform is the payer. No income, hours, approval probability, or continuity should be assumed from the public listing.",
+      "verified_sales": null,
+      "vertical": "chile_localization",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [
         "The opportunity is not obviously fraudulent: the Chile-specific application page is publicly reachable and identifies the exact Spanish-Chile coding role. Outlier states that rates are disclosed before project work, payments are processed weekly, and work is performed remotely on a flexible schedule. Its FAQ confirms that the platform is operated by Scale AI and that contributors have completed paid work. A Chile-based user report describes receiving approximately $500 over several weeks, although this is anecdotal and cannot establish typical results. Sources: https://app.outlier.ai/login?job_post_id=4476998005, https://outlier.ai/faq, https://www.reddit.com/r/outlier_ai/comments/1jaijds/Good_experience_with_Outlier_from_Chile"
       ],
       "critic_reviewed": true,
@@ -17846,13 +17932,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-06T01:29:42.926424+00:00",
+  "generated_at": "2026-12-06T12:53:54.430777+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 147,
-  "reviewed_cards": 110,
+  "reviewed_cards": 111,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 402,
-  "watch": 255
+  "total_distinct_opportunities": 403,
+  "watch": 256
 }

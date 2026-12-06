@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 255
+Candidates: 256
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -15,6 +15,18 @@ Candidates: 255
 - Critical gaps: The issuer associated with CIK 2110029 is not identified by name in the opportunity record, making independent issuer-level analysis incomplete.; Powell's exact data-center revenue, backlog percentage, customer concentration, contract cancellation provisions, payment milestones, gross margins, and expected conversion schedule are unknown.; The identity and credit quality of the customer behind the $400 million-plus order are undisclosed.
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/80420/000008042026000063/ex991-powlq2xfy2026earning.htm; https://www.sec.gov/Archives/edgar/data/2110029/000119312526249668/d12401ds1a.htm
+
+## Apply for Spanish (Chile) freelance AI-evaluation/writing tasks through Outlier; treat approval and task allocation as unverified until paid work occurs
+- Status: watch | chile_localization
+- Current idea: A Chile-based bilingual writer may be able to convert unused remote hours into contractor income without inventory or upfront application fees, but the economic opportunity is conditional on passing screening, receiving project access, having available tasks, and satisfying payout/KYC requirements.
+- Potential economic capture: Complete the platform qualification and perform accepted evaluation or writing tasks; the platform is the payer. No income, hours, approval probability, or continuity should be assumed from the public listing.
+- **Research routes to test (NOT validated claims):**
+  - Find the smallest Chilean workflow whose economics differ from the original geography.
+  - Secure lawful access, partners and after-sales support rather than copy protected technology.
+  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
+- Critical gaps: Whether the role remains open to a specific applicant in Chile on the application date.; Applicant approval probability and the pass rate for screening and project-specific assessments.; Time required for account setup, identity verification, assessments, onboarding, and unpaid training.
+- Possible initial budget:
+- Source URLs: https://app.outlier.ai/opportunities/4481627005; https://app.outlier.ai/login?ad_id=628025286&campaign_id=368362216&domain=spanish&id=4500426005&job_post_id=4500426005&language=ES&li_fat_id=8e2ddbb7-96b9-440b-b6cd-0dcb29660d9c&locale=CL&pod=languages
 
 ## Apply to Outlier Spanish–Chile AI-training evaluation work
 - Status: watch | chile_localization
