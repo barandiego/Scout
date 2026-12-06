@@ -3497,6 +3497,94 @@
     {
       "ai_leverage": "",
       "authorized_for_execution": false,
+      "contrary_evidence": [
+        "CMF explicitly provides a technological sandbox, ATENA, for institutions to verify technical adequacy, test interoperability with the participant directory, and prepare compliance before July 2027. This directly weakens the need for a standalone third-party prototype for basic sandbox readiness. Source: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "CMF's FAQ identifies voluntary pre-registration for sandbox and directory testing from October 2026, supporting a genuine near-term validation window rather than a purely speculative future event. Source: https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640#page=2",
+        "The regulatory framework includes technical specifications, payment-initiation requirements, a developer portal, a trial period, and simplified participation for smaller entities. These features could create implementation complexity that external specialists can monetize. Source: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
+        "The participant ecosystem is broad and includes banking, retail-finance, insurance, cooperative, and fintech associations, increasing the potential number of affected organizations. Source: https://www.cmfchile.cl/portal/principal/623/w4-article-76009.html",
+        "Commercial and technical competition already exists. Sensedia advertises a Chile Open Finance platform, while Synaptic/Boufin and Banky position themselves around Chilean Open Finance APIs. Sources: https://developers.sensedia.com/en/products/open-finance-chile ; https://synaptic.cl/ ; https://banky.cl/"
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-10-24T03:17:26.443353+00:00",
+      "discovery_lens": "wildcard",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that the amendment includes technical specifications for interoperability and payment initiation, publishes a developer portal, and postpones entry into force until July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
+        },
+        {
+          "claim": "Official CMF documentation provides API specifications, integration and operational guidance, security specifications, and a participant directory.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Finanzas Abiertas CMF - Portal del desarrollador",
+          "url": "https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.74,
+      "falsification_conditions": [
+        "Within 21 days, fewer than three substantive responses are obtained from identifiable potential participants, API providers, or implementation partners.",
+        "Within 30 days, no qualified prospect agrees to review a concrete prototype, test harness, or fixed-scope assessment proposal.",
+        "Prospects consistently state that ATENA and CMF documentation are sufficient for their needs or that testing is being handled by an incumbent vendor.",
+        "No prospect identifies a specific compliance, security, consent, interoperability, or payment-initiation problem that the proposed deliverable would solve.",
+        "A credible buyer will not provide a bounded scope, decision-maker access, test-environment access, or a paid discovery commitment.",
+        "The CMF changes the technical specifications or timetable in a way that invalidates the prototype before a buyer can evaluate it.",
+        "Competitive quotes or incumbent offerings make the proposed assessment economically unattractive at the operator's required price.",
+        "The only interested parties are non-regulated observers, students, consultants, or firms seeking free technical research rather than a purchase."
+      ],
+      "geography": "Chile",
+      "id": "opp_ed6870a3272f346bc0b3",
+      "judge_reviewed": true,
+      "judgment": "The official CMF sources support the core regulatory/timing premise: published technical materials and a pre-production testing path make a non-production, documentation-led conformance assessment legally and technically plausible. The proposal does not need to claim production payment initiation, access customer financial data, or regulated status, so the available evidence does not trigger a fatal API-access or regulatory-misread condition. However, it has not established that a regulated participant will pay an independent provider for this work. ATENA and CMF documentation may enable self-service; incumbent Open Finance/API vendors can bundle the same work; and regulated buyers face procurement, security, and vendor-qualification friction. Treat it strictly as a low-cost buyer-discovery test, with a narrow deliverable such as consent/security/API conformance gap assessment, not as a validated implementation business.",
+      "last_record_updated_at": "2026-12-06T22:38:59.567590+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether any target entity has a funded budget for external conformance, sandbox-readiness, security, or payment-initiation testing.",
+        "Whether the CMF sandbox exposes sufficient functionality and documentation for participants to self-serve without external help.",
+        "The exact number, size, and implementation maturity of entities expected to participate in the first operating phases.",
+        "Whether buyers require independent validation, audit evidence, certification, or merely internal test results.",
+        "Whether the proposed operator can obtain access to ATENA, complete any participant onboarding, and lawfully handle test credentials or financial data."
+      ],
+      "participation_path": "Use the CMF developer portal and technical documentation to build a local mock integration checklist and one demonstrable consent/payment-initiation test harness. Contact identifiable entities only through publicly listed channels and ask whether they will review a non-production prototype or purchase a bounded technical assessment. Falsification test: within 21 days, obtain at least three substantive responses from potential participants or developers and one request for a scoped technical review; if not, return zero rather than treating regulation as demand.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The evidence supports a timing window for a technical validation asset—not a proven customer or revenue opportunity. A small operator could test whether regulated or prospective participating entities need help validating consent, security, API integration, logging, or payment-initiation flows before implementation.",
+      "title": "Build a pre-compliance prototype for Chile’s Open Finance APIs",
+      "type": "narrow_testable_wedge",
+      "unknowns": [
+        "Whether any target entity has a funded budget for external conformance, sandbox-readiness, security, or payment-initiation testing.",
+        "Whether the CMF sandbox exposes sufficient functionality and documentation for participants to self-serve without external help.",
+        "The exact number, size, and implementation maturity of entities expected to participate in the first operating phases.",
+        "Whether buyers require independent validation, audit evidence, certification, or merely internal test results.",
+        "Whether the proposed operator can obtain access to ATENA, complete any participant onboarding, and lawfully handle test credentials or financial data.",
+        "Whether the technical specifications, payment-initiation details, cost-allocation rules, or implementation timetable will change before production.",
+        "The price buyers would accept for a fixed-output assessment versus a larger incumbent systems-integration engagement.",
+        "Whether Spanish-language delivery, Chilean regulatory expertise, local presence, and procurement eligibility are necessary to win work.",
+        "Whether the three-response and one-scoped-review test can reach genuine budget holders rather than general contacts or non-buying technical staff.",
+        "Whether ATENA access and the relevant test flows are available to an external assessor, directly or only through an enrolled participant.",
+        "Whether target participants need independent evidence for security, consent, interoperability, logging, or payment-initiation controls rather than internal test results.",
+        "Which exact payer has an urgent and budgeted problem: bank, cooperative, payment provider, fintech participant, or implementation partner.",
+        "Accepted pricing and margin for a fixed-output assessment versus incumbent integration or advisory engagements.",
+        "Whether local legal, Spanish-language, security-certification, insurance, or supplier-registration requirements are prerequisites for procurement.",
+        "Whether outreach produces substantive decision-maker responses and at least one bounded, paid or purchase-credible scope."
+      ],
+      "value_capture_mechanism": "Offer a narrowly scoped, fixed-output API conformance or sandbox-readiness assessment using the public CMF documentation. Any payment, buyer, permissions, production access, or regulatory status must be confirmed directly; the public evidence does not establish them.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": true,
       "discovered_at": "2026-10-22T13:27:42.385222+00:00",
@@ -12066,6 +12154,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-06T22:38:35.632956+00:00",
+      "discovery_lens": "geographic_arbitrage",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF published modifications to NCG 514, added technical specifications for data exchange and payment initiation, created a developer portal, and postponed entry into force to July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF modifica la normativa que regula el Sistema de Finanzas Abiertas e incorpora anexo técnico",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html"
+        },
+        {
+          "claim": "ATENA allows institutions to test integrations, interoperability with the participant directory and business models before the planned July 2027 operation.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+        },
+        {
+          "claim": "CMF states that implementation is gradual, with entry into force on July 3, 2027 and voluntary pre-registration for sandbox and directory testing from October 2026.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Preguntas Frecuentes sobre el Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.9,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_0e376520007ff15ddff6",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-06T22:38:35.700319+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Build a minimal sandbox-compatible prototype using the CMF technical materials and publicly available ATENA/pre-registration information. Contact 10 identifiable institutions or fintech infrastructure providers listed in the relevant CMF ecosystem materials with a one-page scope and request either a paid diagnostic, a letter of interest, or access to a non-production test case. Falsification threshold: stop if none will provide a real integration scenario or pay for a small fixed-scope diagnostic. Do not claim authorization to access regulated data or production systems.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Small regulated entities and prospective participants face a concrete integration and testing requirement before production participation. A narrowly scoped implementation asset could reduce the cost of validating APIs, directory interoperability and required test evidence; this is an implementation wedge, not proof of recurring software demand.",
+      "title": "Pre-registration and interoperability testing kit for Chilean Open Finance participants",
+      "type": "service_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "A fixed-scope test harness, compliance evidence pack and integration-readiness assessment sold to an identifiable class of Chilean financial institutions or technology providers preparing for SFA participation. No buyer, price or conversion rate is assumed; willingness to pay must be established through outreach.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-24T04:36:34.580118+00:00",
       "discovery_lens": "geographic_arbitrage",
       "estimated_capital": "",
@@ -13065,60 +13214,6 @@
       "value_capture_mechanism": "A narrowly scoped, reusable procurement package: site-screening worksheet, BESS/microgrid specification, vendor-neutral bill of materials, interconnection checklist, resilience-benefit calculation, and bid-evaluation template. Cash flow would come from a utility, Tribal utility, engineering prime, or grant-funded project procurement if one elects to purchase the package; no purchase or margin is assumed.",
       "verified_sales": null,
       "vertical": "energy_infrastructure",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
-      "discovered_at": "2026-10-24T03:17:26.443353+00:00",
-      "discovery_lens": "wildcard",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "CMF states that the amendment includes technical specifications for interoperability and payment initiation, publishes a developer portal, and postpones entry into force until July 2027.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
-          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
-        },
-        {
-          "claim": "Official CMF documentation provides API specifications, integration and operational guidance, security specifications, and a participant directory.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Finanzas Abiertas CMF - Portal del desarrollador",
-          "url": "https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.74,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_ed6870a3272f346bc0b3",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-24T03:17:26.504603+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Use the CMF developer portal and technical documentation to build a local mock integration checklist and one demonstrable consent/payment-initiation test harness. Contact identifiable entities only through publicly listed channels and ask whether they will review a non-production prototype or purchase a bounded technical assessment. Falsification test: within 21 days, obtain at least three substantive responses from potential participants or developers and one request for a scoped technical review; if not, return zero rather than treating regulation as demand.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "The evidence supports a timing window for a technical validation asset—not a proven customer or revenue opportunity. A small operator could test whether regulated or prospective participating entities need help validating consent, security, API integration, logging, or payment-initiation flows before implementation.",
-      "title": "Build a pre-compliance prototype for Chile’s Open Finance APIs",
-      "type": "narrow_testable_wedge",
-      "unknowns": [],
-      "value_capture_mechanism": "Offer a narrowly scoped, fixed-output API conformance or sandbox-readiness assessment using the public CMF documentation. Any payment, buyer, permissions, production access, or regulatory status must be confirmed directly; the public evidence does not establish them.",
-      "verified_sales": null,
-      "vertical": "open_finance_chile",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -17932,13 +18027,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-06T12:53:54.430777+00:00",
+  "generated_at": "2026-12-06T22:39:00.309204+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 147,
-  "reviewed_cards": 111,
+  "reviewed_cards": 112,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 403,
-  "watch": 256
+  "total_distinct_opportunities": 404,
+  "watch": 257
 }

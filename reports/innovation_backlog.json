@@ -3801,9 +3801,13 @@
       "founder_hours_ongoing_unverified_estimate": "",
       "geography": "Chile",
       "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
+        "Whether any target entity has a funded budget for external conformance, sandbox-readiness, security, or payment-initiation testing.",
+        "Whether the CMF sandbox exposes sufficient functionality and documentation for participants to self-serve without external help.",
+        "The exact number, size, and implementation maturity of entities expected to participate in the first operating phases.",
+        "Whether buyers require independent validation, audit evidence, certification, or merely internal test results.",
+        "Whether the proposed operator can obtain access to ATENA, complete any participant onboarding, and lawfully handle test credentials or financial data.",
+        "Whether the technical specifications, payment-initiation details, cost-allocation rules, or implementation timetable will change before production.",
+        "The price buyers would accept for a fixed-output assessment versus a larger incumbent systems-integration engagement."
       ],
       "investment_authorized": false,
       "name": "Build a pre-compliance prototype for Chile’s Open Finance APIs",
@@ -7588,6 +7592,43 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Build a minimal sandbox-compatible prototype using the CMF technical materials and publicly available ATENA/pre-registration information. Contact 10 identifiable institutions or fintech infrastructure providers listed in the relevant CMF ecosystem materials with a one-page scope and request either a paid diagnostic, a letter of interest, or access to a non-production test case. Falsification threshold: stop if none will provide a real integration scenario or pay for a small fixed-scope diagnostic. Do not claim authorization to access regulated data or production systems.",
+      "current_thesis": "Small regulated entities and prospective participants face a concrete integration and testing requirement before production participation. A narrowly scoped implementation asset could reduce the cost of validating APIs, directory interoperability and required test evidence; this is an implementation wedge, not proof of recurring software demand.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Pre-registration and interoperability testing kit for Chilean Open Finance participants",
+      "opportunity_id": "opp_0e376520007ff15ddff6",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A fixed-scope test harness, compliance evidence pack and integration-readiness assessment sold to an identifiable class of Chilean financial institutions or technology providers preparing for SFA participation. No buyer, price or conversion rate is assumed; willingness to pay must be established through outreach.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Build a minimal validator for one workflow—such as PAS FHIR prior-authorization request/response validation—using the published CMS and ONC requirements. Test it against publicly documented payer or vendor sandbox endpoints where available, then send the reproducible test results to 10 identifiable health-IT implementation contacts and ask whether they would pay for a pre-production conformance report. Lowest-cost falsification: create a 3–5 page report and validator covering one endpoint and seek three paid pilot commitments before building a broader product.",
       "current_thesis": "Payers and their technology vendors face a dated interoperability implementation requirement plus version-specific testing risk. A narrowly scoped validator, synthetic-data test suite, or implementation-readiness artifact could reduce integration and certification friction.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9739,7 +9780,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-06T12:53:54.558465+00:00",
+  "generated_at": "2026-12-06T22:39:00.477391+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

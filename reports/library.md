@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-06T12:53:54.430777+00:00
+Generated: 2026-12-06T22:39:00.309204+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 256 (0 HQ survivors, 256 watches)
+- Active research: 257 (0 HQ survivors, 257 watches)
 - Rejected opportunities excluded: 147
-- Critic-and-judge reviewed: 111
+- Critic-and-judge reviewed: 112
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -392,6 +392,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether the specific OpenTrain listing was still accepting Chilean applicants as of the application date.; Whether the advertised US$14–24/hour rate applies to all approved work, only selected tasks, or a top-end candidate tier.; Probability of passing screening and any unpaid or paid training.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.opentrain.ai/jobs/bilingual-ai-safety-data-evaluator-english-spanish-c1--cmni8aczu001004l4jlwcn0fe/; https://cl.linkedin.com/jobs/view/quality-evaluator-%E2%80%93-english-at-anyone-ai-4478597242
+
+### Build a pre-compliance prototype for Chile’s Open Finance APIs [opp_ed6870a3272f346bc0b3]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: The evidence supports a timing window for a technical validation asset—not a proven customer or revenue opportunity. A small operator could test whether regulated or prospective participating entities need help validating consent, security, API integration, logging, or payment-initiation flows before implementation.
+- Value capture: Offer a narrowly scoped, fixed-output API conformance or sandbox-readiness assessment using the public CMF documentation. Any payment, buyer, permissions, production access, or regulatory status must be confirmed directly; the public evidence does not establish them.
+- Participation hypothesis: Use the CMF developer portal and technical documentation to build a local mock integration checklist and one demonstrable consent/payment-initiation test harness. Contact identifiable entities only through publicly listed channels and ask whether they will review a non-production prototype or purchase a bounded technical assessment. Falsification test: within 21 days, obtain at least three substantive responses from potential participants or developers and one request for a scoped technical review; if not, return zero rather than treating regul
+- Critic/judge: The official CMF sources support the core regulatory/timing premise: published technical materials and a pre-production testing path make a non-production, documentation-led conformance assessment legally and technically plausible. The proposal does not need to claim production payment initiation, access customer financial data, or regulated status, so the available evidence does not trigger a fatal API-access or regulatory-misread cond
+- Next evidence gaps: Whether any target entity has a funded budget for external conformance, sandbox-readiness, security, or payment-initiation testing.; Whether the CMF sandbox exposes sufficient functionality and documentation for participants to self-serve without external help.; The exact number, size, and implementation maturity of entities expected to participate in the first operating phases.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812
 
 ### Chile Open Finance conformance and integration test harness [opp_8173c8a9e4dbb2d4ed8c]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -1493,6 +1503,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/articles-82752_recurso_1.pdf; https://www.cmfchile.cl/portal/prensa/615/articles-99083_doc_pdf.pdf
 
+### Pre-registration and interoperability testing kit for Chilean Open Finance participants [opp_0e376520007ff15ddff6]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Small regulated entities and prospective participants face a concrete integration and testing requirement before production participation. A narrowly scoped implementation asset could reduce the cost of validating APIs, directory interoperability and required test evidence; this is an implementation wedge, not proof of recurring software demand.
+- Value capture: A fixed-scope test harness, compliance evidence pack and integration-readiness assessment sold to an identifiable class of Chilean financial institutions or technology providers preparing for SFA participation. No buyer, price or conversion rate is assumed; willingness to pay must be established through outreach.
+- Participation hypothesis: Build a minimal sandbox-compatible prototype using the CMF technical materials and publicly available ATENA/pre-registration information. Contact 10 identifiable institutions or fintech infrastructure providers listed in the relevant CMF ecosystem materials with a one-page scope and request either a paid diagnostic, a letter of interest, or access to a non-production test case. Falsification threshold: stop if none will provide a real integration scenario or pay for a small fixed-scope diagnostic. Do not claim authorization to access regulated
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640
+
 ### Regional EV-charging procurement and installation bid-monitoring wedge [opp_a193543251a6c89867cc]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile
 - Thesis: The actionable opportunity is not owning charging assets on speculation; it is identifying, qualifying, and packaging small regional charger-installation opportunities for licensed electrical contractors, property owners, or equipment suppliers. The sources establish public-program and procurement activity, but not contract value, margins, or repeat demand.
@@ -1672,16 +1692,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/documents/formula-grant-program-infographic; https://www.energy.gov/oe/funding-opportunities-and-requests-information
-
-### Build a pre-compliance prototype for Chile’s Open Finance APIs [opp_ed6870a3272f346bc0b3]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: The evidence supports a timing window for a technical validation asset—not a proven customer or revenue opportunity. A small operator could test whether regulated or prospective participating entities need help validating consent, security, API integration, logging, or payment-initiation flows before implementation.
-- Value capture: Offer a narrowly scoped, fixed-output API conformance or sandbox-readiness assessment using the public CMF documentation. Any payment, buyer, permissions, production access, or regulatory status must be confirmed directly; the public evidence does not establish them.
-- Participation hypothesis: Use the CMF developer portal and technical documentation to build a local mock integration checklist and one demonstrable consent/payment-initiation test harness. Contact identifiable entities only through publicly listed channels and ask whether they will review a non-production prototype or purchase a bounded technical assessment. Falsification test: within 21 days, obtain at least three substantive responses from potential participants or developers and one request for a scoped technical review; if not, return zero rather than treating regul
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812
 
 ### Chile low-value import VAT and landed-cost decision asset [opp_aee80b389d96a34344be]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile

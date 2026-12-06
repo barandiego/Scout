@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-06T12:53:54.101968+00:00
+Generated: 2026-12-06T22:38:59.852345+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['remote_paid_evaluation', 'inventoryless_product_validation', 'fixed_scope_paid_research_asset']
+- lenses: ['geographic_arbitrage', 'ai_open_source', 'public_markets']
 - raw_candidates: 1
 - parseable_candidates: 1
 - normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 2
+- grounded_sources: 3
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
 - critic_reviews: 1
 - judge_reviews: 1
 - survivors: 0
-- watches: 1
+- watches: 2
 - rejected: 0
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.0444346
+- cost_usd: 0.04357885
 - cost_uncertain: False
-- budget_remaining_usd: 0.0355654
+- budget_remaining_usd: 0.03642115
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Chile SFA API-conformance and consent-flow testing wedge before July 2027: deferred_by_review_cap
 - Chile open-finance implementation evidence and regression testing as a reusable technical asset: deferred_by_review_cap
 - Independent integration and after-sales wedge for imported low- and mid-priced robots: deferred_by_review_cap
 - Chile-localized field-robot pilot brokerage rather than robot resale: deferred_by_review_cap
@@ -51,12 +50,13 @@ No survivors. Scout does not manufacture a daily winner.
 - Chile SFA sandbox adapter for small fintechs and account-information providers: deferred_by_review_cap
 - Curtailment-aware battery and flexible-load site screening for Chilean renewable projects: deferred_by_review_cap
 - Apply for Spanish (Chile) freelance AI-evaluation/writing tasks through Outlier; treat approval and task allocation as unverified until paid work occurs: This is a real, low-capital application funnel with primary evidence that Chile is eligible and that Outlier offers Spanish (Chile) AI-evaluation/writing work with stated payment rails. It can support a tightly bounded paid-task verification test, but it does not yet satisfy the full Chile-localization rubric as an HQ-worthy opportunity: there is no independent Chilean market/alternative-platform comparison, no verified effective net hourly economics, no demonstrated availability or continuity of work, and no documented resolution of Chilean contractor/tax and payout compatibility. The opportunity is best framed as contingent supplemental freelance income—not a dependable business or localization wedge—until a Chilean applicant completes paid work and receives payout.
+- Pre-registration and interoperability testing kit for Chilean Open Finance participants: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
+    "deep_review_lane=backlog",
     "research_queue_unreviewed=131"
   ],
   "stages": [
@@ -65,26 +65,36 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 28,
       "search_source_urls": [
-        "https://app.outlier.ai/login?ad_id=628025286&campaign_id=368362216&domain=spanish&id=4500426005&job_post_id=4500426005&language=ES&li_fat_id=8e2ddbb7-96b9-440b-b6cd-0dcb29660d9c&locale=CL&pod=languages",
-        "https://app.outlier.ai/opportunities/4481627005",
-        "https://app.outlier.ai/opportunities?adgroup_id=%7B%7Badset.id%7D%7D&domain=spanish&language=ES&locale=CL&pod=languages",
-        "https://betterllama.com/en/",
-        "https://cbf.cl/subscribe/subscription-charges/",
-        "https://outlier.ai/",
-        "https://outlier.ai/legal/flexible-working-guidelines",
-        "https://tramites.inapi.cl/TrademarkNewGazette/DownloadFile?date=05%2F26%2F2023+00%3A00%3A00&stream_id=af9a3a1a-d6fb-ed11-891f-040973dcfef1",
-        "https://www.acc.com/sites/default/files/resources/upload/TR1855208.pdf",
-        "https://www.bcentral.cl/en/web/banco-central/content/-/details/contenido-general-faqs",
-        "https://www.dataannotation.tech/?4a42b2c5_page=2&672bc2f4_page=1&projects=CHEM",
-        "https://www.dataannotation.tech/?projects=PROG_SA&projects=TH&worker_src=G",
-        "https://www.dataannotation.tech/job-board/spanish-expert?projects=LAW&worker_src=G",
-        "https://www.dataannotation.tech/spanish-es",
-        "https://www.legal500.com/guides/chapter/chile-fintech/?export-pdf=",
-        "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso114.pdf",
-        "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso114.pdf",
-        "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso114.pdf?share=pocket"
+        "https://aeropost.com/SCL/en/rates",
+        "https://apnews.com/article/1f4168dca0060353b3766f0924d9c7da",
+        "https://apnews.com/article/2b64f3bcc607ed85b09592515479a9a7",
+        "https://apnews.com/article/7db914b38a80284f803067be78df5404",
+        "https://cases.stretto.com/public/x511/14517/PLEADINGS/1451703162680000000002.pdf",
+        "https://es.wikipedia.org/wiki/Shopee",
+        "https://github.com/abilityai/trinity",
+        "https://github.com/awesome-llms-labs/awesome-multi-agents-workflow",
+        "https://github.com/langchain-ai/deepagents",
+        "https://github.com/microsoft/agent-lightning",
+        "https://github.com/wanxingai/LightAgent",
+        "https://infobydata.com/en/marketing/compras-en-temu-shein-y-aliexpress-cuanto-compran-los-chilenos-en-plataformas-extranjeras-y-que-impuestos-pagan",
+        "https://www.axios.com/newsletters/axios-pro-rata-c9b5580d-fe42-4bf9-b1e5-1b769c7cf924",
+        "https://www.axios.com/newsletters/axios-pro-rata-ee2bb87d-7727-42df-84ba-01f8e9c2ce65",
+        "https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=6478dda17297672085fb49eb6ad0fda4VFdwQmVVNXFRVEZOUkUweFQxUmpkMDlCUFQwPQ%3D%3D&secuencia=-1&t=1781887982",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf",
+        "https://www.reddit.com/r/internationalshopper/comments/1xlg3r3/looking_to_buy_cd_from_chile/",
+        "https://www.sec.gov/Archives/edgar/data/1333274/000119312526454094/d112556dex991.htm",
+        "https://www.techradar.com/pro/whats-the-most-affordable-shipping-solution",
+        "https://www.tured.com/compras-internacionales-chile/",
+        "https://www.youtube.com/watch?v=TBGzqDH8RmE",
+        "https://www.youtube.com/watch?v=fF92BuMemPk"
       ]
     },
     {
@@ -99,63 +109,54 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_09ad767624b483a05c74",
+      "candidate_id": "opp_ed6870a3272f346bc0b3",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 35,
+      "grounded_source_count": 28,
       "search_source_urls": [
-        "https://app.outlier.ai/login?id=4481627005&job_post_id=4481627005",
-        "https://app.outlier.ai/opportunities/4481627005",
-        "https://assets.oriendata.ai/policy/independent_contractor_agreement.pdf",
-        "https://digiserved.com/platforms/outlier/",
-        "https://elpais.com/tecnologia/2026-10-15/los-trabajadores-europeos-que-entrenan-las-ia-ya-sabia-que-me-metia-en-unas-condiciones-que-no-eran-las-mejores.html",
-        "https://escribr.com/outlier-ai-review/",
-        "https://fair.work/wp-content/uploads/sites/17/2026/01/Fairwork-Chile-Report-2025-ENGLISH.pdf",
-        "https://fiderahq.com/is-it-legit/outlier-ai",
-        "https://hiring.sojistudio.com/es/tools/platform-kit/pdf",
-        "https://hiring.sojistudio.com/tools/platform-kit/pdf",
-        "https://hiringremote.work/platforms/outlier",
-        "https://lakhasly.com/ar/download/y9g5wBcuQK/PDF",
-        "https://outlier.ai/faq",
-        "https://outlier.ai/legal/terms-of-use?ajs=b42e9491-519f-4634-985b-f061530171fd",
-        "https://time.com/6962608/data-annotation-legit-tech-jobs-ai/",
-        "https://www.aiworkexpert.com/platforms/outlier/pay",
-        "https://www.fer-sr.ch/uploads/ABCProcedures/digidocs/LT_2025.08.05_IA_tacherons_suisses.pdf",
-        "https://www.glassdoor.com/Reviews/Outlier-AI-Writer-Reviews-EI_IE2858115.0%2C10_KO11%2C17.htm",
-        "https://www.indeed.com/cmp/Outlier-Ai/reviews?fcountry=ALL&fjobtitle=Writer",
-        "https://www.kiplinger.com/business/602555/ways-to-earn-extra-cash",
-        "https://www.reddit.com/r/RemoteJobHunters/comments/1hd8oe7",
-        "https://www.reddit.com/r/WFHJobs/comments/1syvsik/outlier_ai/",
-        "https://www.reddit.com/r/outlier_ai/comments/1bjkktt",
-        "https://www.reddit.com/r/outlier_ai/comments/1gucm1d/what_is_the_average_monthly_earnings_for_a/",
-        "https://www.reddit.com/r/outlier_ai/comments/1jaijds",
-        "https://www.reddit.com/r/outlier_ai/comments/1nr82jq",
-        "https://www.reddit.com/r/outlier_ai/comments/1q5tqg8/experience_with_outlier/",
-        "https://www.reddit.com/r/outlier_ai/comments/1ugru6o/my_account_got_incorrectly_suspended/",
-        "https://www.reddit.com/r/outlier_ai/comments/1vhsrto/deactivated_after_2_months_172_hours_worked_and_a/",
-        "https://www.reddit.com/r/outlier_ai/comments/1vjhv8t/first_joiner_experiences_and_questions/",
-        "https://www.reddit.com/r/outlier_ai/comments/1xisfdk/reliability/",
-        "https://www.reddit.com/r/remotework/comments/1ihnfy5/my_experience_with_outlierai_a_general_analysis/",
-        "https://www.themodernwallet.com/guides/is-outlier-ai-legit/",
-        "https://www.youtube.com/watch?v=0n7Zp5v39Co",
-        "https://www.youtube.com/watch?v=ufg5ipuZzd8"
+        "https://banky.cl/",
+        "https://cincodias.elpais.com/companias/2025-04-23/nalba-advisors-entra-en-la-fiebre-de-compras-de-consultoras-tecnologicas-al-hacerse-con-deep-payments.html",
+        "https://cmfchile.cl/portal/principal/613/articles-76009_recurso_1.pdf",
+        "https://developers.sensedia.com/en/products/open-finance-chile",
+        "https://elpais.com/america/termometro-social/2024-10-07/digitalizacion-financiera-en-america-latina-enfrenta-nueva-era-de-transformacion-y-oportunidades.html",
+        "https://elpais.com/chile/2025-07-04/los-pagos-con-tarjetas-telefonos-y-plataformas-digitales-ganan-terreno-en-chile.html",
+        "https://elpais.com/chile/2025-08-14/un-plan-para-robustecer-la-seguridad-bancaria-en-chile-revela-un-viejo-problema-la-brecha-digital.html",
+        "https://elpais.com/chile/branded/2026-09-29/la-velocidad-del-dinero-digital-pone-a-prueba-los-controles-contra-el-blanqueo.html",
+        "https://en.wikipedia.org/wiki/Open_finance",
+        "https://es.wikipedia.org/wiki/Fapro",
+        "https://es.wikipedia.org/wiki/Tecnolog%C3%ADa_financiera",
+        "https://ozoneapi.com/blog/the-status-of-open-finance-in-latin-america-2026-regional-report/",
+        "https://synaptic.cl/",
+        "https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-112955.html?trk=public_post_comment-text",
+        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/portal/principal/623/articles-78894_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-96504_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-108561.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-60920.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-76009.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48739.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.youtube.com/watch?v=9X_OGTRZcfU",
+        "https://www.youtube.com/watch?v=LZ4jF1VLsng"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_09ad767624b483a05c74",
-      "coercions": [
-        "contrary_evidence"
-      ]
+      "candidate_id": "opp_ed6870a3272f346bc0b3",
+      "coercions": []
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_09ad767624b483a05c74",
+      "candidate_id": "opp_ed6870a3272f346bc0b3",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -163,7 +164,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_09ad767624b483a05c74",
+      "candidate_id": "opp_ed6870a3272f346bc0b3",
       "coercions": []
     }
   ],
@@ -171,44 +172,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 242,
-      "cache_write_tokens": 5280,
+      "reasoning_tokens": 163,
+      "cache_write_tokens": 5417,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0140394,
+      "cumulative_cost_usd": 0.01405345,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13777,
+      "input_tokens": 13951,
       "cached_tokens": 0,
-      "output_tokens": 850,
+      "output_tokens": 827,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0140394
+      "estimated_cost_usd": 0.01405345
     },
     {
       "stage": "critic",
       "available": true,
       "reasoning_tokens": 141,
-      "cache_write_tokens": 5446,
+      "cache_write_tokens": 5268,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0283571,
+      "cumulative_cost_usd": 0.02873985,
       "model": "gpt-5.6-luna",
-      "input_tokens": 14005,
+      "input_tokens": 13679,
       "cached_tokens": 0,
-      "output_tokens": 1037,
+      "output_tokens": 1406,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0143177
+      "estimated_cost_usd": 0.0146864
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 201,
-      "cache_write_tokens": 3227,
+      "reasoning_tokens": 58,
+      "cache_write_tokens": 3250,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0444346,
+      "cumulative_cost_usd": 0.04357885,
       "model": "gpt-5.6-terra",
-      "input_tokens": 3230,
+      "input_tokens": 3253,
       "cached_tokens": 0,
-      "output_tokens": 667,
+      "output_tokens": 559,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.0160775
+      "estimated_cost_usd": 0.014839
     }
   ]
 }
