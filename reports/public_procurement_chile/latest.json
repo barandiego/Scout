@@ -1,54 +1,54 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 328800.0,
-      "buyer": "CORP NACIONAL FORESTAL",
-      "closes_at": "2026-12-09T11:00:00",
-      "code": "1943-211-COT26",
-      "estimated_budget": 328800.0,
-      "name": "INSUMOS DE CAFETERÍA",
-      "products": 5,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 50000.0,
-      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE COELEMU",
-      "closes_at": "2026-12-07T15:00:00",
-      "code": "1057506-436-COT26",
-      "estimated_budget": 50000.0,
-      "name": "Tarjetas para credenciales compatible con impresora TDC 1500",
+      "available_budget_clp": 7280000.0,
+      "buyer": "DIRECCION DE LOGISTICA DE CARABINEROS",
+      "closes_at": "2026-12-09T12:00:00",
+      "code": "3179-350-COT26",
+      "estimated_budget": 7280000.0,
+      "name": "ADQUISICIÓN DE TÓNER PARA IMPRESORAS, DESTINADAS A LA DIRECCIÓN DE LOGÍSTICA Y DEPARTAMENTO DE ADQUISICIONES Y ABASTECIMIENTO L.2",
       "products": 1,
-      "region": "Región del Ñuble"
+      "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 3300000.0,
-      "buyer": "I MUNICIPALIDAD DE PUCHUNCAVI",
-      "closes_at": "2026-12-07T16:30:00",
-      "code": "1134432-802-COT26",
-      "estimated_budget": 3300000.0,
-      "name": "Arriendo de impresora de gran formato para Dirección de Obras Municipales",
-      "products": 1,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 390900.0,
-      "buyer": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
-      "closes_at": "2026-12-07T14:00:00",
-      "code": "1126922-1200-COT26",
-      "estimated_budget": 390900.0,
-      "name": "Recursos de aprendizaje para la Escuela Rural Manuel Gatica",
-      "products": 8,
-      "region": "Región de los Lagos"
-    },
-    {
-      "available_budget_clp": 460000.0,
-      "buyer": "ILUSTRE MUNICIPALIDAD DE POZO ALMONTE",
-      "closes_at": "2026-12-06T14:50:00",
-      "code": "2591-2695-COT26",
-      "estimated_budget": 460000.0,
-      "name": "ADQUISICIÓN DE MATERIALES DE CONSTRUCCIÓN PARA HABILITACIÓN DE  SECTOR DE SECADO DE ROPA AL AIRE LIBRE – ELEAM POZO ALMONTE.",
-      "products": 1,
+      "available_budget_clp": 7000000.0,
+      "buyer": "HOSPITAL DOCTOR ERNESTO TORRES GALDAMES",
+      "closes_at": "2026-12-07T10:00:00",
+      "code": "1070620-4697-COT26",
+      "estimated_budget": 7000000.0,
+      "name": "XAR.COMPRA DE IMPLANTES MEMO 465",
+      "products": 7,
       "region": "Región de Tarapacá"
+    },
+    {
+      "available_budget_clp": 7200000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-07T12:30:00",
+      "code": "1057491-2195-COT26",
+      "estimated_budget": 7200000.0,
+      "name": "INSUMOS PARA PROCEDIMIENTOS DE HEMODINAMIA Y ANGIOPLASTIA VASCULAR(DESPACHO PARCIALIZADO)",
+      "products": 4,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 7100000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-07T12:30:00",
+      "code": "1057491-2194-COT26",
+      "estimated_budget": 7100000.0,
+      "name": "INTRODUCTORES VASCULARES CON VÁLVULA HEMOSTÁTICA Y GUÍAS HIDROFÍLICAS PARA PROCEDIMIENTOS ENDOVASCULARES",
+      "products": 2,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 5500000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-06T22:21:00",
+      "code": "1057491-2196-COT26",
+      "estimated_budget": 5500000.0,
+      "name": "Balón angioplastía 5-20mm ultrapresión",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
     }
   ],
   "active_structurally_reconstructable_count": 5,
@@ -69,7 +69,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-05T17:18:14Z",
+  "generated_at": "2026-12-06T01:46:36Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -77,16 +77,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 7
+      "no_observable_competitive_prices": 5
     },
     "resolved": 15,
-    "structurally_reconstructable": 13,
-    "with_observable_quote_totals": 8,
+    "structurally_reconstructable": 15,
+    "with_observable_quote_totals": 10,
     "with_purchase_order_indicator": 2
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-05T17:18:14Z"
+    "changed_to": "2026-12-06T01:46:36Z"
   }
 }
