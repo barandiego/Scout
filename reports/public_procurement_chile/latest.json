@@ -1,57 +1,27 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 7280000.0,
-      "buyer": "DIRECCION DE LOGISTICA DE CARABINEROS",
-      "closes_at": "2026-12-09T12:00:00",
-      "code": "3179-350-COT26",
-      "estimated_budget": 7280000.0,
-      "name": "ADQUISICIÓN DE TÓNER PARA IMPRESORAS, DESTINADAS A LA DIRECCIÓN DE LOGÍSTICA Y DEPARTAMENTO DE ADQUISICIONES Y ABASTECIMIENTO L.2",
+      "available_budget_clp": 700000.0,
+      "buyer": "SERVICIO DE SALUD DEL LIBERTADOR B O'HIGGINS HOSPITAL REG RANCAGUA",
+      "closes_at": "2026-12-07T11:00:00",
+      "code": "2080-1094-COT26",
+      "estimated_budget": 700000.0,
+      "name": "ADQUISICION DE ANCLAJE",
       "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región del Libertador General Bernardo O´Higgins"
     },
     {
-      "available_budget_clp": 7000000.0,
-      "buyer": "HOSPITAL DOCTOR ERNESTO TORRES GALDAMES",
-      "closes_at": "2026-12-07T10:00:00",
-      "code": "1070620-4697-COT26",
-      "estimated_budget": 7000000.0,
-      "name": "XAR.COMPRA DE IMPLANTES MEMO 465",
+      "available_budget_clp": 4200000.0,
+      "buyer": "I MUNICIPALIDAD DE ANTOFAGASTA",
+      "closes_at": "2026-12-10T10:00:00",
+      "code": "2605-82-COT26",
+      "estimated_budget": 4200000.0,
+      "name": "COMPRA DE HERRAMIENTAS PARA",
       "products": 7,
-      "region": "Región de Tarapacá"
-    },
-    {
-      "available_budget_clp": 7200000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-07T12:30:00",
-      "code": "1057491-2195-COT26",
-      "estimated_budget": 7200000.0,
-      "name": "INSUMOS PARA PROCEDIMIENTOS DE HEMODINAMIA Y ANGIOPLASTIA VASCULAR(DESPACHO PARCIALIZADO)",
-      "products": 4,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 7100000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-07T12:30:00",
-      "code": "1057491-2194-COT26",
-      "estimated_budget": 7100000.0,
-      "name": "INTRODUCTORES VASCULARES CON VÁLVULA HEMOSTÁTICA Y GUÍAS HIDROFÍLICAS PARA PROCEDIMIENTOS ENDOVASCULARES",
-      "products": 2,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 5500000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-06T22:21:00",
-      "code": "1057491-2196-COT26",
-      "estimated_budget": 5500000.0,
-      "name": "Balón angioplastía 5-20mm ultrapresión",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región de Antofagasta"
     }
   ],
-  "active_structurally_reconstructable_count": 5,
+  "active_structurally_reconstructable_count": 2,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -69,7 +39,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-06T01:46:36Z",
+  "generated_at": "2026-12-06T13:42:38Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -77,16 +47,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 5
+      "no_observable_competitive_prices": 6
     },
-    "resolved": 15,
-    "structurally_reconstructable": 15,
-    "with_observable_quote_totals": 10,
+    "resolved": 18,
+    "structurally_reconstructable": 14,
+    "with_observable_quote_totals": 12,
     "with_purchase_order_indicator": 2
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-06T01:46:36Z"
+    "changed_to": "2026-12-06T13:42:38Z"
   }
 }
