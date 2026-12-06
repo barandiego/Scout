@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-05T17:21:54.352962+00:00
+Generated: 2026-12-06T01:49:12.829572+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 187
+- New this cycle: 172
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 703, ai 98, commerce 2, energy 592, robotics 405
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
+- Categories: agriculture 702, ai 97, commerce 2, energy 593, robotics 406
 
 ## Recently encountered signals
+
+### alisherml/AI-Smart-Farming-Assistant
+- Source: https://github.com/alisherml/AI-Smart-Farming-Assistant
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Daksh1196/KrishiBuddy
 - Source: https://github.com/Daksh1196/KrishiBuddy
@@ -452,12 +458,6 @@ Generated: 2026-12-05T17:21:54.352962+00:00
 
 ### khadseyash726-eng/Filed-shift--Adapting-Farms-with-NASA-data
 - Source: https://github.com/khadseyash726-eng/Filed-shift--Adapting-Farms-with-NASA-data
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### khadseyash726-eng/JALVAYU360
-- Source: https://github.com/khadseyash726-eng/JALVAYU360
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
