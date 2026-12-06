@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-06T13:48:00.729730+00:00
+Generated: 2026-12-06T22:51:08.416229+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 180
+- New this cycle: 175
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 702, ai 90, commerce 2, energy 607, robotics 399
+- Categories: agriculture 704, ai 87, commerce 1, energy 606, robotics 402
 
 ## Recently encountered signals
+
+### Yuvaraj13923/SmartAgri
+- Source: https://github.com/Yuvaraj13923/SmartAgri
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Four-stage adaptive robust-stochastic coordination of multi-hub energy microgrids with integrated battery and hydrogen storage using a nested decomposition approach with dual-reser
 - Source: https://doi.org/10.1016/j.est.2026.125942
@@ -452,12 +458,6 @@ Generated: 2026-12-06T13:48:00.729730+00:00
 
 ### rakshithnagaraju30/KrishiSutra
 - Source: https://github.com/rakshithnagaraju30/KrishiSutra
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### JohannaGonzalezInacap/AGRO-X
-- Source: https://github.com/JohannaGonzalezInacap/AGRO-X
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
