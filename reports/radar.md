@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-06T22:51:08.416229+00:00
+Generated: 2026-12-07T08:42:51.022532+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 175
+- New this cycle: 184
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 704, ai 87, commerce 1, energy 606, robotics 402
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 714, ai 87, commerce 2, energy 611, robotics 386
 
 ## Recently encountered signals
+
+### sandeep52003/Hydroponics-IoT-Based-Farming
+- Source: https://github.com/sandeep52003/Hydroponics-IoT-Based-Farming
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### darshika-03/Agriculture_website
+- Source: https://github.com/darshika-03/Agriculture_website
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Yuvaraj13923/SmartAgri
 - Source: https://github.com/Yuvaraj13923/SmartAgri
@@ -446,18 +458,6 @@ Generated: 2026-12-06T22:51:08.416229+00:00
 
 ### divy151005/KrishiGuard_AI
 - Source: https://github.com/divy151005/KrishiGuard_AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### mihirakanshana/AI-Crop-Leaf-Disease-Doctor-with-Soil-Telemetry-project
-- Source: https://github.com/mihirakanshana/AI-Crop-Leaf-Disease-Doctor-with-Soil-Telemetry-project
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### rakshithnagaraju30/KrishiSutra
-- Source: https://github.com/rakshithnagaraju30/KrishiSutra
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
