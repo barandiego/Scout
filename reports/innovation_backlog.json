@@ -1216,6 +1216,43 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use ISO-NE public participant materials to create a checklist covering registration, telemetry, bidding fields, state-of-charge constraints, and settlement data. Identify storage projects or market participants with publicly disclosed ISO-NE assets, then offer a narrowly scoped fixed deliverable: identify missing fields and reconcile one month of public or client-provided dispatch/settlement data. Lowest-cost falsification: ask three identifiable storage operators, aggregators, or engineering firms whether they will provide a redacted sample or pay for a limited readiness review; reject the wedge if none has an active ISO-NE storage project, a documented readiness gap, or willingness to share test data.",
+      "current_thesis": "The opportunity is not a generic battery investment thesis. It is a testable operational wedge: help an already-constructed or contracted storage owner verify market-readiness, telemetry, state-of-charge controls, bidding configuration, and settlement reconciliation before entering or expanding participation. Falling historical revenue makes the falsification requirement important; technical readiness alone does not prove profitability.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "New England, United States",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Battery-market participation readiness and telemetry/compliance wedge in ISO-NE",
+      "opportunity_id": "opp_fbf64a46f28f5380e142",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://www.iso-ne.com/static-assets/documents/100041/2026-summer-quarterly-markets-report.pdf",
+        "https://www.iso-ne.com/participate/support/participant-readiness-outlook",
+        "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A paid readiness audit, data-validation project, or subcontracted implementation task for a storage owner, optimizer, aggregator, or qualified market participant. No buyer, fee, margin, or permission is assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Select one announced project category, compile a 10-item evidence table of potential feedstock suppliers, equipment vendors, or regional service providers using public records, and send it unsolicited to the project entity or its publicly identified partners. Falsify after 10 targeted contacts if no recipient confirms a current procurement, diligence, or partnership need. Do not claim DOE affiliation, grant eligibility, or access to confidential procurement processes.",
       "current_thesis": "The verifiable cash-flow source is federal project funding, but eligibility and project scale make direct participation unsuitable for most independents. A narrower wedge is evidence-backed partner, feedstock, equipment, or permitting research for applicants and selected project developers.",
       "founder_hours_initial_unverified_estimate": "",
@@ -1839,6 +1876,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Revenue from equipment procurement, installation, commissioning, and documented savings or grant-compliance support. The evidence does not establish a standard price, margin, or guaranteed customer conversion.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Build a one-page project-screening memo using one public utility/cooperative or municipal target identified from DOE subaward records. Map its existing transformer, reconductoring, microgrid, storage, or monitoring needs against the published eligibility categories. Send a factual expression of interest offering a fixed-scope needs assessment or vendor-sourcing pilot, without claiming grant eligibility or guaranteed funding. Lowest-cost falsification: contact five eligible organizations or their publicly listed procurement/grants offices and count whether any confirm an active need, named project, or request for outside preparation support. Stop if there is no response or no identifiable project within two weeks.",
+      "current_thesis": "A small operator cannot capture the federal award directly without an eligible project structure, but can test a narrowly defined application-support, equipment-sourcing, or refurbishment-coordination offer around utilities, cooperatives, municipalities, tribes, or manufacturers preparing eligible projects. The verifiable cash-flow catalyst is the public funding timetable and the requirement for eligible subawards or project partners.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Grid-resilience grant application and equipment-reuse wedge for small utilities",
+      "opportunity_id": "opp_33e0b39937391ad67cf7",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid",
+        "https://www.energy.gov/documents/formula-grant-program-infographic"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Paid project-preparation or sourcing work for an existing eligible applicant; alternatively, a referral or subcontracting role with a utility, engineering firm, equipment refurbisher, or manufacturer. No buyer, fee, margin, or award is assumed.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -7556,42 +7629,6 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Use only publicly available CMF specifications and clearly separate original analysis/code from copied regulatory text. Build a small test harness covering five documented API/error cases. Ask three Chilean fintech or banking-infrastructure firms whether they would review it and pay for a pilot or code review; do not represent the asset as CMF-approved or offer regulated implementation advice. Lowest-cost falsification is a public Git repository with five tests and direct outreach to prospective implementers. Kill the test if no technically responsible contact agrees to review or if the specifications cannot support deterministic tests.",
-      "current_thesis": "A narrowly scoped reusable asset could be a versioned conformance-test workbook or sandbox test harness for prospective participants and software vendors: endpoint cases, consent-flow checks, error fixtures and release-difference logs. The mechanism is pre-implementation risk reduction, not access to live customer financial data.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Pre-implementation testing asset for Chile Open Finance integrations",
-      "opportunity_id": "opp_962e03a6a16029e4f872",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
-        "Check license perimeter, API access, legal compliance and competitor pricing.",
-        "Test buyer procurement and technical access before writing integration infrastructure."
-      ],
-      "supporting_source_urls": [
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Sell a fixed-price test pack or license it to fintech integrators, banks, payment firms or software vendors preparing for OFS participation. Buyer identity, price, procurement route and permission to reuse CMF materials remain unverified.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "open_finance_chile",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Build a minimal sandbox-compatible prototype using the CMF technical materials and publicly available ATENA/pre-registration information. Contact 10 identifiable institutions or fintech infrastructure providers listed in the relevant CMF ecosystem materials with a one-page scope and request either a paid diagnostic, a letter of interest, or access to a non-production test case. Falsification threshold: stop if none will provide a real integration scenario or pay for a small fixed-scope diagnostic. Do not claim authorization to access regulated data or production systems.",
       "current_thesis": "Small regulated entities and prospective participants face a concrete integration and testing requirement before production participation. A narrowly scoped implementation asset could reduce the cost of validating APIs, directory interoperability and required test evidence; this is an implementation wedge, not proof of recurring software demand.",
       "founder_hours_initial_unverified_estimate": "",
@@ -7886,6 +7923,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Produce a narrowly scoped, source-linked watchlist covering one copper-consuming niche—such as wire-and-cable fabricators—with supplier-country concentration, export-control events, mine/refinery disruptions, and substitute-source contacts. The economic mechanism is procurement-risk reduction, not a claimed guaranteed savings or resale margin.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "physical_distribution",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Choose one mineral and one local feedstock class, beginning with tungsten-bearing cutting tools or vanadium-bearing industrial residues because USGS explicitly identifies secondary production as the only domestic source for some minerals. Build a list of ten potential feedstock owners from public business directories and waste or procurement records, then ask for assay availability, minimum lot size, current disposal route, and whether material is already contracted. Lowest-cost falsification: obtain one independent assay or processor quote and one written indication that a feedstock owner can release material; stop if no material owner can verify composition, volume, or availability.",
+      "current_thesis": "The actionable wedge is a narrowly scoped feedstock and buyer-screening service for a specific recovery stream, such as tungsten-bearing scrap, vanadium-bearing residues, or other documented secondary materials. The public evidence supports supply vulnerability and the existence of secondary production, but does not establish that a particular waste stream is profitable or that a buyer is available.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Critical-mineral disruption screening for recovery and processing projects",
+      "opportunity_id": "opp_ed9cf83d2dd23881e939",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Compare local product availability to supplier catalogs and independent consumer interest.",
+        "Check import, tax, return, certification and delivery economics before estimating margin.",
+        "Try a legitimate pre-order/waitlist test with transparent fulfillment conditions."
+      ],
+      "supporting_source_urls": [
+        "https://pubs.usgs.gov/publication/ofr20251047/full",
+        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Paid identification and qualification of recoverable feedstock, processor matching, or procurement intelligence for recyclers, fabricators, waste owners, or processors. No sale, buyer, price, or margin is assumed.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -9780,7 +9853,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-07T06:13:46.536955+00:00",
+  "generated_at": "2026-12-07T21:25:13.734169+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

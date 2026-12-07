@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-07T06:13:45.960054+00:00
+Generated: 2026-12-07T21:25:13.595846+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 257 (0 HQ survivors, 257 watches)
-- Rejected opportunities excluded: 150
+- Active research: 259 (0 HQ survivors, 259 watches)
+- Rejected opportunities excluded: 151
 - Critic-and-judge reviewed: 112
 - Autonomous execution authorization: 0
 
@@ -1173,6 +1173,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html
 
+### Battery-market participation readiness and telemetry/compliance wedge in ISO-NE [opp_fbf64a46f28f5380e142]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | New England, United States
+- Thesis: The opportunity is not a generic battery investment thesis. It is a testable operational wedge: help an already-constructed or contracted storage owner verify market-readiness, telemetry, state-of-charge controls, bidding configuration, and settlement reconciliation before entering or expanding participation. Falling historical revenue makes the falsification requirement important; technical readiness alone does not prove profitability.
+- Value capture: A paid readiness audit, data-validation project, or subcontracted implementation task for a storage owner, optimizer, aggregator, or qualified market participant. No buyer, fee, margin, or permission is assumed.
+- Participation hypothesis: Use ISO-NE public participant materials to create a checklist covering registration, telemetry, bidding fields, state-of-charge constraints, and settlement data. Identify storage projects or market participants with publicly disclosed ISO-NE assets, then offer a narrowly scoped fixed deliverable: identify missing fields and reconcile one month of public or client-provided dispatch/settlement data. Lowest-cost falsification: ask three identifiable storage operators, aggregators, or engineering firms whether they will provide a redacted sample or
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.iso-ne.com/static-assets/documents/100041/2026-summer-quarterly-markets-report.pdf; https://www.iso-ne.com/participate/support/participant-readiness-outlook; https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf
+
 ### BESS dispatch, curtailment and performance-validation wedge in Chile [opp_d8375e0bd32f09de7100]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile, especially solar-congested northern nodes
 - Thesis: A concrete independent-operator wedge is a low-capital validation package for BESS owners or EPCs: reconcile meter, inverter and dispatch data to identify unavailable capacity, incorrect state-of-charge assumptions, missed arbitrage windows or curtailment-related operating losses. The underlying cash-flow source would be improved project availability or dispatch economics, but the value and payer are not yet verified for small providers.
@@ -2003,6 +2013,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary; https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security/executive-summary
 
+### Critical-mineral disruption screening for recovery and processing projects [opp_ed9cf83d2dd23881e939]
+- Status: WATCH_REQUIRES_VALIDATION | physical_distribution | United States
+- Thesis: The actionable wedge is a narrowly scoped feedstock and buyer-screening service for a specific recovery stream, such as tungsten-bearing scrap, vanadium-bearing residues, or other documented secondary materials. The public evidence supports supply vulnerability and the existence of secondary production, but does not establish that a particular waste stream is profitable or that a buyer is available.
+- Value capture: Paid identification and qualification of recoverable feedstock, processor matching, or procurement intelligence for recyclers, fabricators, waste owners, or processors. No sale, buyer, price, or margin is assumed.
+- Participation hypothesis: Choose one mineral and one local feedstock class, beginning with tungsten-bearing cutting tools or vanadium-bearing industrial residues because USGS explicitly identifies secondary production as the only domestic source for some minerals. Build a list of ten potential feedstock owners from public business directories and waste or procurement records, then ask for assay availability, minimum lot size, current disposal route, and whether material is already contracted. Lowest-cost falsification: obtain one independent assay or processor quote and
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://pubs.usgs.gov/publication/ofr20251047/full; https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf
+
 ### Domestic-equivalent sourcing for DOE industrial-control components [opp_1c5c5c8315b4b0ca7bb0]
 - Status: WATCH_REQUIRES_VALIDATION | physical_distribution | United States; Oak Ridge, Tennessee
 - Thesis: A small distributor or technically qualified reseller could assemble a compliant domestic-equivalent bill of materials, document substitutions, and monitor similar laboratory or DOE procurements where buyers need non-brand or domestic alternatives.
@@ -2042,6 +2062,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/mesc/industrial-research-and-assessment-center-implementation-grant-awards; https://www.energy.gov/sites/default/files/2023-08/CX-028489.pdf
+
+### Grid-resilience grant application and equipment-reuse wedge for small utilities [opp_33e0b39937391ad67cf7]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
+- Thesis: A small operator cannot capture the federal award directly without an eligible project structure, but can test a narrowly defined application-support, equipment-sourcing, or refurbishment-coordination offer around utilities, cooperatives, municipalities, tribes, or manufacturers preparing eligible projects. The verifiable cash-flow catalyst is the public funding timetable and the requirement for eligible subawards or project partners.
+- Value capture: Paid project-preparation or sourcing work for an existing eligible applicant; alternatively, a referral or subcontracting role with a utility, engineering firm, equipment refurbisher, or manufacturer. No buyer, fee, margin, or award is assumed.
+- Participation hypothesis: Build a one-page project-screening memo using one public utility/cooperative or municipal target identified from DOE subaward records. Map its existing transformer, reconductoring, microgrid, storage, or monitoring needs against the published eligibility categories. Send a factual expression of interest offering a fixed-scope needs assessment or vendor-sourcing pilot, without claiming grant eligibility or guaranteed funding. Lowest-cost falsification: contact five eligible organizations or their publicly listed procurement/grants offices and co
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid; https://www.energy.gov/documents/formula-grant-program-infographic
 
 ### High-density data-center infrastructure exposure with contracted customer capacity [opp_ff7664e6668a555ae59f]
 - Status: WATCH_REQUIRES_VALIDATION | public_markets | United States
@@ -2352,16 +2382,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
-
-### Pre-implementation testing asset for Chile Open Finance integrations [opp_962e03a6a16029e4f872]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: A narrowly scoped reusable asset could be a versioned conformance-test workbook or sandbox test harness for prospective participants and software vendors: endpoint cases, consent-flow checks, error fixtures and release-difference logs. The mechanism is pre-implementation risk reduction, not access to live customer financial data.
-- Value capture: Sell a fixed-price test pack or license it to fintech integrators, banks, payment firms or software vendors preparing for OFS participation. Buyer identity, price, procurement route and permission to reuse CMF materials remain unverified.
-- Participation hypothesis: Use only publicly available CMF specifications and clearly separate original analysis/code from copied regulatory text. Build a small test harness covering five documented API/error cases. Ask three Chilean fintech or banking-infrastructure firms whether they would review it and pay for a pilot or code review; do not represent the asset as CMF-approved or offer regulated implementation advice. Lowest-cost falsification is a public Git repository with five tests and direct outreach to prospective implementers. Kill the test if no technically res
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812
 
 ### Pre-spin-off event-driven position in Flex’s Cloud and Power Infrastructure separation [opp_ec860c3b7cc73965afb4]
 - Status: WATCH_REQUIRES_VALIDATION | public_markets | United States

@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 257
+Candidates: 259
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -400,6 +400,18 @@ Candidates: 257
 - Possible initial budget:
 - Source URLs: https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing; https://www.energy.gov/cmei/articles/does-office-critical-minerals-and-energy-innovation-unveils-new-strategy-and
 
+## Battery-market participation readiness and telemetry/compliance wedge in ISO-NE
+- Status: watch | energy_infrastructure
+- Current idea: The opportunity is not a generic battery investment thesis. It is a testable operational wedge: help an already-constructed or contracted storage owner verify market-readiness, telemetry, state-of-charge controls, bidding configuration, and settlement reconciliation before entering or expanding participation. Falling historical revenue makes the falsification requirement important; technical readiness alone does not prove profitability.
+- Potential economic capture: A paid readiness audit, data-validation project, or subcontracted implementation task for a storage owner, optimizer, aggregator, or qualified market participant. No buyer, fee, margin, or permission is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.iso-ne.com/static-assets/documents/100041/2026-summer-quarterly-markets-report.pdf; https://www.iso-ne.com/participate/support/participant-readiness-outlook; https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf
+
 ## Battery-materials grant application and partner-screening support around DOE processing and recycling awards
 - Status: watch | energy_infrastructure
 - Current idea: The verifiable cash-flow source is federal project funding, but eligibility and project scale make direct participation unsuitable for most independents. A narrower wedge is evidence-backed partner, feedstock, equipment, or permitting research for applicants and selected project developers.
@@ -603,6 +615,18 @@ Candidates: 257
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.energy.gov/mesc/industrial-research-and-assessment-center-implementation-grant-awards; https://www.energy.gov/sites/default/files/2023-08/CX-028489.pdf
+
+## Grid-resilience grant application and equipment-reuse wedge for small utilities
+- Status: watch | energy_infrastructure
+- Current idea: A small operator cannot capture the federal award directly without an eligible project structure, but can test a narrowly defined application-support, equipment-sourcing, or refurbishment-coordination offer around utilities, cooperatives, municipalities, tribes, or manufacturers preparing eligible projects. The verifiable cash-flow catalyst is the public funding timetable and the requirement for eligible subawards or project partners.
+- Potential economic capture: Paid project-preparation or sourcing work for an existing eligible applicant; alternatively, a referral or subcontracting role with a utility, engineering firm, equipment refurbisher, or manufacturer. No buyer, fee, margin, or award is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid; https://www.energy.gov/documents/formula-grant-program-infographic
 
 ## Interconnection-queue heatmap and cluster-readiness screening dataset for battery and solar developers
 - Status: watch | energy_infrastructure
@@ -2380,18 +2404,6 @@ Candidates: 257
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html
 
-## Pre-implementation testing asset for Chile Open Finance integrations
-- Status: watch | open_finance_chile
-- Current idea: A narrowly scoped reusable asset could be a versioned conformance-test workbook or sandbox test harness for prospective participants and software vendors: endpoint cases, consent-flow checks, error fixtures and release-difference logs. The mechanism is pre-implementation risk reduction, not access to live customer financial data.
-- Potential economic capture: Sell a fixed-price test pack or license it to fintech integrators, banks, payment firms or software vendors preparing for OFS participation. Buyer identity, price, procurement route and permission to reuse CMF materials remain unverified.
-- **Research routes to test (NOT validated claims):**
-  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
-  - Check license perimeter, API access, legal compliance and competitor pricing.
-  - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812
-
 ## Pre-registration and interoperability testing kit for Chilean Open Finance participants
 - Status: watch | open_finance_chile
 - Current idea: Small regulated entities and prospective participants face a concrete integration and testing requirement before production participation. A narrowly scoped implementation asset could reduce the cost of validating APIs, directory interoperability and required test evidence; this is an implementation wedge, not proof of recurring software demand.
@@ -2487,6 +2499,18 @@ Candidates: 257
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary; https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security/executive-summary
+
+## Critical-mineral disruption screening for recovery and processing projects
+- Status: watch | physical_distribution
+- Current idea: The actionable wedge is a narrowly scoped feedstock and buyer-screening service for a specific recovery stream, such as tungsten-bearing scrap, vanadium-bearing residues, or other documented secondary materials. The public evidence supports supply vulnerability and the existence of secondary production, but does not establish that a particular waste stream is profitable or that a buyer is available.
+- Potential economic capture: Paid identification and qualification of recoverable feedstock, processor matching, or procurement intelligence for recyclers, fabricators, waste owners, or processors. No sale, buyer, price, or margin is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Compare local product availability to supplier catalogs and independent consumer interest.
+  - Check import, tax, return, certification and delivery economics before estimating margin.
+  - Try a legitimate pre-order/waitlist test with transparent fulfillment conditions.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://pubs.usgs.gov/publication/ofr20251047/full; https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf
 
 ## Domestic-equivalent sourcing for DOE industrial-control components
 - Status: watch | physical_distribution

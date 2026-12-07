@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-07T06:13:45.960054+00:00",
+  "generated_at": "2026-12-07T21:25:13.595846+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 106,
+      "other_cards_in_theme": 105,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -21,7 +21,7 @@
     },
     {
       "opportunity_id": "opp_7ea6a495427da87c8c5c",
-      "other_cards_in_theme": 27,
+      "other_cards_in_theme": 29,
       "reviewed": true,
       "status": "watch",
       "theme": "energy_infrastructure",
@@ -103,15 +103,15 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 107,
-      "share": 0.416,
+      "cards": 106,
+      "share": 0.409,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 104,
+  "theme_count": 105,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -194,7 +194,6 @@
         "opp_0e376520007ff15ddff6",
         "opp_993ac5d080c7042af44c",
         "opp_82f282d8dc0896390ee7",
-        "opp_962e03a6a16029e4f872",
         "opp_2eab3c54ff3018b1187b",
         "opp_d6ffaf44890e8156d04e",
         "opp_8c21e3ab01eded9b19de",
@@ -223,7 +222,7 @@
         "opp_f29eafd1adb3c963842f",
         "opp_9ddb6b98eca555f03277"
       ],
-      "count": 107,
+      "count": 106,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 65,
       "theme": "chile_open_finance"
@@ -244,6 +243,7 @@
         "opp_be96f644fc5f681b8c7f",
         "opp_d8375e0bd32f09de7100",
         "opp_768bc288d6304ea468f4",
+        "opp_fbf64a46f28f5380e142",
         "opp_7b3f746b484aac912c2b",
         "opp_1ea90f46c4dff6ae0e7e",
         "opp_99cbde4d890de7c2b82f",
@@ -257,9 +257,10 @@
         "opp_5e6b2a2d2d3d586c5432",
         "opp_72cb7e3a8238e9525cdb",
         "opp_694eafd609a3c4b801d4",
-        "opp_ea7c6177f803c409dc74"
+        "opp_ea7c6177f803c409dc74",
+        "opp_33e0b39937391ad67cf7"
       ],
-      "count": 28,
+      "count": 30,
       "representative_id": "opp_7ea6a495427da87c8c5c",
       "reviewed_count": 10,
       "theme": "energy_infrastructure"
@@ -925,6 +926,15 @@
     },
     {
       "all_opportunity_ids": [
+        "opp_ed9cf83d2dd23881e939"
+      ],
+      "count": 1,
+      "representative_id": "opp_ed9cf83d2dd23881e939",
+      "reviewed_count": 0,
+      "theme": "physical_distribution:critical_mineral_disruption"
+    },
+    {
+      "all_opportunity_ids": [
         "opp_1c5c5c8315b4b0ca7bb0"
       ],
       "count": 1,
@@ -1203,6 +1213,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 257,
+  "total_original_cards": 259,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }
