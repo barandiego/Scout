@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-06T22:38:59.852345+00:00
+Generated: 2026-12-07T06:13:45.552092+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['geographic_arbitrage', 'ai_open_source', 'public_markets']
-- raw_candidates: 1
-- parseable_candidates: 1
-- normalized_candidates: 1
+- lenses: ['physical_commerce', 'regulation_infrastructure', 'robotics_automation']
+- raw_candidates: 3
+- parseable_candidates: 3
+- normalized_candidates: 3
 - normalization_rejected: 0
-- grounded_sources: 3
+- grounded_sources: 5
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
 - critic_reviews: 1
 - judge_reviews: 1
 - survivors: 0
-- watches: 2
-- rejected: 0
+- watches: 0
+- rejected: 3
 - errors_by_stage: {}
-- rejection_reasons: {}
-- cost_usd: 0.04357885
+- rejection_reasons: {'discarded_ungrounded_url': 1, 'insufficient_unique_evidence': 1, 'not_actionable': 1}
+- cost_usd: 0.04076105
 - cost_uncertain: False
-- budget_remaining_usd: 0.03642115
+- budget_remaining_usd: 0.03923895
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -56,7 +56,7 @@ No survivors. Scout does not manufacture a daily winner.
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
+    "deep_review_lane=fresh",
     "research_queue_unreviewed=131"
   ],
   "stages": [
@@ -65,36 +65,29 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 28,
+      "grounded_source_count": 21,
       "search_source_urls": [
-        "https://aeropost.com/SCL/en/rates",
-        "https://apnews.com/article/1f4168dca0060353b3766f0924d9c7da",
-        "https://apnews.com/article/2b64f3bcc607ed85b09592515479a9a7",
-        "https://apnews.com/article/7db914b38a80284f803067be78df5404",
-        "https://cases.stretto.com/public/x511/14517/PLEADINGS/1451703162680000000002.pdf",
-        "https://es.wikipedia.org/wiki/Shopee",
-        "https://github.com/abilityai/trinity",
-        "https://github.com/awesome-llms-labs/awesome-multi-agents-workflow",
-        "https://github.com/langchain-ai/deepagents",
-        "https://github.com/microsoft/agent-lightning",
-        "https://github.com/wanxingai/LightAgent",
-        "https://infobydata.com/en/marketing/compras-en-temu-shein-y-aliexpress-cuanto-compran-los-chilenos-en-plataformas-extranjeras-y-que-impuestos-pagan",
-        "https://www.axios.com/newsletters/axios-pro-rata-c9b5580d-fe42-4bf9-b1e5-1b769c7cf924",
-        "https://www.axios.com/newsletters/axios-pro-rata-ee2bb87d-7727-42df-84ba-01f8e9c2ce65",
+        "https://ifr.org/downloads/press_docs/2025-09-25-IFR_press_release_Americas_in_English.pdf",
+        "https://ifr.org/downloads/press_docs/2026_06_24_IFR_Executive_Roundtable_market_presentation.pdf",
+        "https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years/",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/news/global-robot-demand-in-factories-doubles-over-10-years/1",
+        "https://www.cbp.gov/sites/default/files/2025-08/factsheet_suspension_of_duty-free_de_minimis_treatment.pdf",
+        "https://www.cbp.gov/sites/default/files/2025-08/factsheet_suspension_of_duty-free_de_minimis_treatment.pdf",
+        "https://www.cmfchile.cl/educa/621/w3-article-85048.html",
+        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
         "https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html",
         "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
         "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=6478dda17297672085fb49eb6ad0fda4VFdwQmVVNXFRVEZOUkUweFQxUmpkMDlCUFQwPQ%3D%3D&secuencia=-1&t=1781887982",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf",
-        "https://www.reddit.com/r/internationalshopper/comments/1xlg3r3/looking_to_buy_cd_from_chile/",
-        "https://www.sec.gov/Archives/edgar/data/1333274/000119312526454094/d112556dex991.htm",
-        "https://www.techradar.com/pro/whats-the-most-affordable-shipping-solution",
-        "https://www.tured.com/compras-internacionales-chile/",
-        "https://www.youtube.com/watch?v=TBGzqDH8RmE",
-        "https://www.youtube.com/watch?v=fF92BuMemPk"
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48738.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=65a5bba4562baee1f1870a0468f56d1fVFdwQmVVNUVRVE5OUkUwd1QwUk5NazVSUFQwPQ%3D%3D&secuencia=-1&t=1720024671",
+        "https://www.help.cbp.gov/s/article/Article-1050",
+        "https://www.help.cbp.gov/s/article/Article-1915?language=es"
       ]
     },
     {
@@ -109,54 +102,78 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 3,
+      "grounded_sources": 2,
+      "retry_justified": false
+    },
+    {
+      "index": 1,
+      "stage": "normalization",
+      "outcome": "accepted",
+      "reasons": [
+        "discarded_ungrounded_url"
+      ],
+      "changes": [
+        "contrary_evidence:list_sanitized",
+        "major_risks:list_sanitized",
+        "unknowns:list_sanitized",
+        "falsification_conditions:list_sanitized",
+        "material_update:unknown_false"
+      ],
+      "grounded_sources": 1,
+      "retry_justified": false
+    },
+    {
+      "index": 2,
+      "stage": "normalization",
+      "outcome": "accepted",
+      "reasons": [],
+      "changes": [
+        "contrary_evidence:list_sanitized",
+        "major_risks:list_sanitized",
+        "unknowns:list_sanitized",
+        "falsification_conditions:list_sanitized",
+        "material_update:unknown_false"
+      ],
+      "grounded_sources": 2,
       "retry_justified": false
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_ed6870a3272f346bc0b3",
+      "candidate_id": "opp_339af54d0fbb82ed1c4f",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 28,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://banky.cl/",
-        "https://cincodias.elpais.com/companias/2025-04-23/nalba-advisors-entra-en-la-fiebre-de-compras-de-consultoras-tecnologicas-al-hacerse-con-deep-payments.html",
-        "https://cmfchile.cl/portal/principal/613/articles-76009_recurso_1.pdf",
-        "https://developers.sensedia.com/en/products/open-finance-chile",
-        "https://elpais.com/america/termometro-social/2024-10-07/digitalizacion-financiera-en-america-latina-enfrenta-nueva-era-de-transformacion-y-oportunidades.html",
-        "https://elpais.com/chile/2025-07-04/los-pagos-con-tarjetas-telefonos-y-plataformas-digitales-ganan-terreno-en-chile.html",
-        "https://elpais.com/chile/2025-08-14/un-plan-para-robustecer-la-seguridad-bancaria-en-chile-revela-un-viejo-problema-la-brecha-digital.html",
-        "https://elpais.com/chile/branded/2026-09-29/la-velocidad-del-dinero-digital-pone-a-prueba-los-controles-contra-el-blanqueo.html",
-        "https://en.wikipedia.org/wiki/Open_finance",
-        "https://es.wikipedia.org/wiki/Fapro",
-        "https://es.wikipedia.org/wiki/Tecnolog%C3%ADa_financiera",
-        "https://ozoneapi.com/blog/the-status-of-open-finance-in-latin-america-2026-regional-report/",
-        "https://synaptic.cl/",
-        "https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-112955.html?trk=public_post_comment-text",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/articles-78894_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-96504_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-108561.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-60920.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-76009.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48739.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.youtube.com/watch?v=9X_OGTRZcfU",
-        "https://www.youtube.com/watch?v=LZ4jF1VLsng"
+        "https://cbpcomplaints.cbp.gov/s/article/Article-1128?language=en_US",
+        "https://www.cbp.gov/sites/default/files/2025-06/trade_information_notice_cbp-209_508c_0.pdf",
+        "https://www.cbp.gov/sites/default/files/2025-08/20250820_tariff_factsheet_0.pdf",
+        "https://www.cbp.gov/sites/default/files/2025-08/factsheet_suspension_of_duty-free_de_minimis_treatment.pdf",
+        "https://www.cbp.gov/sites/default/files/2025-09/vol_59_no._38_complete.pdf",
+        "https://www.help.cbp.gov/s/article/Article-1050",
+        "https://www.help.cbp.gov/s/article/Article-1160?language=en_US&os=xd4wd",
+        "https://www.help.cbp.gov/s/article/Article-1225?language=en_US",
+        "https://www.help.cbp.gov/s/article/Article-1712",
+        "https://www.help.cbp.gov/s/article/Article-1915?language=es",
+        "https://www.help.cbp.gov/s/article/Article-1919?language=en_US",
+        "https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-is-protecting-the-united-states-national-security-and-economy-by-suspending-the-de-minimis-exemption-for-commercial-shipments-globally/?cst=&trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-president-donald-j-trump-imposes-a-temporary-import-duty-to-address-fundamental-international-payment-problems/?_hsmi=404851664",
+        "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-strengthens-customs-enforcement/",
+        "https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries/?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.whitehouse.gov/presidential-actions/2026/02/imposing-a-temporary-import-surcharge-to-address-fundamental-international-payments-problems/?_hsmi=2&cst=",
+        "https://www.whitehouse.gov/wp-content/uploads/2026/02/2026ContinuingDiMinimis.ANNEX_.FINAL-002.pdf",
+        "https://www.whitehouse.gov/wp-content/uploads/2026/02/eo-14388.pdf"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_ed6870a3272f346bc0b3",
-      "coercions": []
+      "candidate_id": "opp_339af54d0fbb82ed1c4f",
+      "coercions": [
+        "contrary_evidence"
+      ]
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_ed6870a3272f346bc0b3",
+      "candidate_id": "opp_339af54d0fbb82ed1c4f",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -164,7 +181,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_ed6870a3272f346bc0b3",
+      "candidate_id": "opp_339af54d0fbb82ed1c4f",
       "coercions": []
     }
   ],
@@ -172,44 +189,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 163,
-      "cache_write_tokens": 5417,
+      "reasoning_tokens": 229,
+      "cache_write_tokens": 5505,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01405345,
+      "cumulative_cost_usd": 0.01529665,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13951,
+      "input_tokens": 13845,
       "cached_tokens": 0,
-      "output_tokens": 827,
+      "output_tokens": 1877,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01405345
+      "estimated_cost_usd": 0.01529665
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 141,
-      "cache_write_tokens": 5268,
+      "reasoning_tokens": 154,
+      "cache_write_tokens": 5328,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02873985,
+      "cumulative_cost_usd": 0.02978105,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13679,
+      "input_tokens": 13638,
       "cached_tokens": 0,
-      "output_tokens": 1406,
+      "output_tokens": 1242,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0146864
+      "estimated_cost_usd": 0.0144844
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 58,
-      "cache_write_tokens": 3250,
+      "reasoning_tokens": 0,
+      "cache_write_tokens": 2556,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.04357885,
+      "cumulative_cost_usd": 0.04076105,
       "model": "gpt-5.6-terra",
-      "input_tokens": 3253,
+      "input_tokens": 2559,
       "cached_tokens": 0,
-      "output_tokens": 559,
+      "output_tokens": 382,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.014839
+      "estimated_cost_usd": 0.01098
     }
   ]
 }

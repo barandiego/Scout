@@ -18027,13 +18027,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-06T22:39:00.309204+00:00",
+  "generated_at": "2026-12-07T06:13:45.960054+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 147,
+  "rejected_excluded": 150,
   "reviewed_cards": 112,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 404,
+  "total_distinct_opportunities": 407,
   "watch": 257
 }
