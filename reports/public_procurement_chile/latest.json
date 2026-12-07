@@ -1,97 +1,6 @@
 {
-  "active_candidates": [
-    {
-      "available_budget_clp": 180524.0,
-      "buyer": "Servicio de Biodiversidad y Áreas Protegidas",
-      "closes_at": "2026-12-07T20:00:00",
-      "code": "1490609-39-COT26",
-      "estimated_budget": 180524.0,
-      "name": "TERMINOS DE REFERENCIA PARA LA ADQUISICIÓN DE MATERIALES DE ASEO, SERVICIO DE  BIODIVERSIDAD Y ÁREAS PROTEGIDAS (SBAP) REGION DE LA ARAUCANIA",
-      "products": 2,
-      "region": "Región de la Araucanía"
-    },
-    {
-      "available_budget_clp": 250281.0,
-      "buyer": "DEPARTAMENTO PROVINCIAL DE EDUCACIÓN DE RANCO",
-      "closes_at": "2026-12-07T19:30:00",
-      "code": "5795-167-COT26",
-      "estimated_budget": 250281.0,
-      "name": "AGENDA PLANIFICADORA",
-      "products": 1,
-      "region": "Región de Los Ríos"
-    },
-    {
-      "available_budget_clp": 50000.0,
-      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE COELEMU",
-      "closes_at": "2026-12-08T09:00:00",
-      "code": "1057506-444-COT26",
-      "estimated_budget": 50000.0,
-      "name": "GRADILLAS PARA TUBOS DE ENSAYO",
-      "products": 1,
-      "region": "Región del Ñuble"
-    },
-    {
-      "available_budget_clp": 1200000.0,
-      "buyer": "I MUNICIPALIDAD DE LA CALERA",
-      "closes_at": "2026-12-07T19:05:00",
-      "code": "3560-347-COT26",
-      "estimated_budget": 1200000.0,
-      "name": "GALVANOS PARA PREMIACION FUNCIONARIOS",
-      "products": 1,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 750000.0,
-      "buyer": "UNIVERSIDAD DE LA FRONTERA",
-      "closes_at": "2026-12-09T03:04:00",
-      "code": "5586-3454-COT26",
-      "estimated_budget": 750000.0,
-      "name": "S/C REACTIVOS",
-      "products": 1,
-      "region": "Región de la Araucanía"
-    },
-    {
-      "available_budget_clp": 4746142.0,
-      "buyer": "SERVICIO LOCAL DE EDUCACION DE CHINCHORRO",
-      "closes_at": "2026-12-08T05:55:00",
-      "code": "1110404-375-COT26",
-      "estimated_budget": 4746142.0,
-      "name": "ADQUISICIÓN DE JUEGOS RECREATIVOS, DE PSICOMOTRICIDAD Y PATIO ESCOLAR PARA LICEO BICENTENARIO JOVINA NARANJO FERNÁNDEZ Y ESCUELA TUCAPEL DEL SLEP DE CHINCHORRO.",
-      "products": 1,
-      "region": "Región de Arica y Parinacota"
-    },
-    {
-      "available_budget_clp": 1000000.0,
-      "buyer": "I MUNICIPALIDAD DE JUAN FERNANDEZ",
-      "closes_at": "2026-12-07T19:12:00",
-      "code": "2920-244-COT26",
-      "estimated_budget": 1000000.0,
-      "name": "SERVICIO BANQUETERIA - FESTIVAL DE LA LANGOSTA 2026",
-      "products": 1,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 3680000.0,
-      "buyer": "UNIVERSIDAD DE LA FRONTERA",
-      "closes_at": "2026-12-09T01:52:00",
-      "code": "5586-3460-COT26",
-      "estimated_budget": 3680000.0,
-      "name": "S/C REACTIVOS DE LABORATORIO (MEDIOS DE CULTIVO CELULAR)",
-      "products": 1,
-      "region": "Región de la Araucanía"
-    },
-    {
-      "available_budget_clp": 295855.0,
-      "buyer": "Servicio de Biodiversidad y Áreas Protegidas",
-      "closes_at": "2026-12-07T20:00:00",
-      "code": "1490609-38-COT26",
-      "estimated_budget": 295855.0,
-      "name": "ADQUISICIÓN COMPLEMENTARIA DE ARTÍCULOS DE OFICINA, SERVICIO DE BIODIVERSIDAD Y ÁREAS PROTEGIDAS (SBAP) REGIÓN DE LA ARAUCANÍA",
-      "products": 1,
-      "region": "Región de la Araucanía"
-    }
-  ],
-  "active_structurally_reconstructable_count": 9,
+  "active_candidates": [],
+  "active_structurally_reconstructable_count": 0,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -109,7 +18,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-06T22:50:11Z",
+  "generated_at": "2026-12-07T08:35:00Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -117,16 +26,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 5
+      "no_observable_competitive_prices": 8
     },
-    "resolved": 11,
-    "structurally_reconstructable": 15,
-    "with_observable_quote_totals": 6,
-    "with_purchase_order_indicator": 2
+    "resolved": 20,
+    "structurally_reconstructable": 12,
+    "with_observable_quote_totals": 12,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-06T22:50:11Z"
+    "changed_to": "2026-12-07T08:35:00Z"
   }
 }
