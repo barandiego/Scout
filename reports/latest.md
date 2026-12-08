@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-07T21:25:13.259464+00:00
+Generated: 2026-12-08T09:50:18.292680+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['energy_industrial', 'mining_materials', 'tokenization_finance']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['business_model_migration', 'cost_curve', 'open_finance_chile']
+- raw_candidates: 1
+- parseable_candidates: 1
+- normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 7
+- grounded_sources: 3
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 0
 - critic_reviews: 1
 - judge_reviews: 0
 - survivors: 0
-- watches: 3
+- watches: 0
 - rejected: 1
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.02999015
+- cost_usd: 0.0288813
 - cost_uncertain: False
-- budget_remaining_usd: 0.05000985
+- budget_remaining_usd: 0.0511187
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -56,7 +56,7 @@ No survivors. Scout does not manufacture a daily winner.
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
+    "deep_review_lane=fresh",
     "research_queue_unreviewed=133"
   ],
   "stages": [
@@ -67,24 +67,24 @@ No survivors. Scout does not manufacture a daily winner.
       "incomplete_reason": "",
       "grounded_source_count": 18,
       "search_source_urls": [
-        "https://pubs.usgs.gov/of/2025/1047/ofr20251047.pdf",
-        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
-        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf",
-        "https://pubs.usgs.gov/publication/ofr20251047",
-        "https://pubs.usgs.gov/publication/ofr20251047/full",
-        "https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid",
-        "https://www.energy.gov/documents/formula-grant-program-infographic",
-        "https://www.energy.gov/edf/pattern-puerto-rico",
-        "https://www.energy.gov/energy-storage-grand-challenge/funding-opportunities",
-        "https://www.energy.gov/mesc/funding",
-        "https://www.energy.gov/oe/funding-opportunities-and-requests-information",
-        "https://www.iso-ne.com/about/public-affairs/new-england-state-profiles",
-        "https://www.iso-ne.com/participate/support/participant-readiness-outlook",
-        "https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf",
-        "https://www.iso-ne.com/static-assets/documents/100041/2026-summer-quarterly-markets-report.pdf",
-        "https://www.usgs.gov/news/science-snippet/department-interior-releases-draft-2025-list-critical-minerals",
-        "https://www.usgs.gov/news/science-snippet/interior-department-releases-final-2025-list-critical-minerals",
-        "https://www.usgs.gov/programs/mineral-resources-program/science/about-2025-list-critical-minerals"
+        "https://cmfchile.cl/portal/principal/613/articles-59919_doc_pdf.pdf",
+        "https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/index_API_sec1_es.htm",
+        "https://www.cmfchile.cl/educa/621/w3-article-85048.html",
+        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa2.php?numero=530&tiponorma=NCG",
+        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
+        "https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-89581_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-100482.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-102547.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-77135.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-96458.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48738.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=65a5bba4562baee1f1870a0468f56d1fVFdwQmVVNUVRVE5OUkUwd1QwUk5NazVSUFQwPQ%3D%3D&secuencia=-1&t=1720024671",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=65a5bba4562baee1f1870a0468f56d1fVFdwQmVVNUVRVE5OUkUwd1QwUk5NazVSUFQwPQ%3D%3D&secuencia=-1&t=1770321641",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d28f25a53a1129d6f6781b4a0d9d281dVFdwQmVVNXFRVEpOUkUweVRYcEpNMDFSUFQwPQ%3D%3D&secuencia=-1&t=1781695927"
       ]
     },
     {
@@ -99,103 +99,74 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
       "grounded_sources": 3,
       "retry_justified": false
     },
     {
-      "index": 2,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
       "stage": "critic",
-      "candidate_id": "opp_962e03a6a16029e4f872",
+      "candidate_id": "opp_75a25ca2d024aeab0ea2",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 21,
+      "grounded_source_count": 20,
       "search_source_urls": [
-        "https://cmfchile.cl/portal/principal/613/articles-82752_recurso_1.pdf",
-        "https://es.wikipedia.org/wiki/Fapro",
+        "https://elpais.com/america/termometro-social/2024-10-07/digitalizacion-financiera-en-america-latina-enfrenta-nueva-era-de-transformacion-y-oportunidades.html",
         "https://fycom.cl/en/atena-how-can-financial-institutions-prepare-for-the-open-finance-system/",
+        "https://microservicio-documentos.senado.cl/v1/archivos/3d10572e-6b70-49cb-9248-e384696195f5?includeContent=true",
         "https://www.carey.cl/en/cmf-amends-ncg-no-514-and-incorporates-technical-standards-for-the-implementation-of-the-open-finance-system",
         "https://www.cgap.org/research/publication/open-finance-oversight-and-supervision-emerging-practices-and-early-lessons",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-73477_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-102547.html",
+        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
+        "https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html",
+        "https://www.cmfchile.cl/portal/prensa/615/articles-86462_doc_pdf.pdf",
         "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-115287.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html",
+        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-92394_recurso_2.pdf",
         "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
         "https://www.cmfchile.cl/portal/principal/623/w4-article-102557.html",
         "https://www.cmfchile.cl/portal/principal/623/w4-article-108561.html",
         "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
         "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-80196.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.youtube.com/watch?v=9X_OGTRZcfU",
-        "https://www.youtube.com/watch?v=LZ4jF1VLsng"
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d28f25a53a1129d6f6781b4a0d9d281dVFdwQmVVNXFRVEpOUkUweVRYcEpNMDFSUFQwPQ%3D%3D&secuencia=-1&t=1781695927",
+        "https://www.youtube.com/watch?v=BJFN-A2l-Bs"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_962e03a6a16029e4f872",
-      "coercions": []
+      "candidate_id": "opp_75a25ca2d024aeab0ea2",
+      "coercions": [
+        "contrary_evidence"
+      ]
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 149,
-      "cache_write_tokens": 5523,
+      "reasoning_tokens": 232,
+      "cache_write_tokens": 5581,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01538015,
+      "cumulative_cost_usd": 0.01419185,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13724,
+      "input_tokens": 13912,
       "cached_tokens": 0,
-      "output_tokens": 1966,
+      "output_tokens": 942,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01538015
+      "estimated_cost_usd": 0.01419185
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 140,
-      "cache_write_tokens": 5304,
+      "reasoning_tokens": 143,
+      "cache_write_tokens": 5557,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02999015,
+      "cumulative_cost_usd": 0.0288813,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13648,
+      "input_tokens": 14024,
       "cached_tokens": 0,
-      "output_tokens": 1346,
+      "output_tokens": 1339,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01461
+      "estimated_cost_usd": 0.01468945
     }
   ]
 }
