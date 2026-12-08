@@ -13499,6 +13499,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-08T23:06:14.995866+00:00",
+      "discovery_lens": "adoption_lag",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "On June 1, 2026, CMF incorporated technical specifications for interoperability and payment initiation, added a technological sandbox and simplified participation, and postponed entry into force until July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
+        },
+        {
+          "claim": "The July 3, 2024 regulation defines the Open Finance System, requires secure information sharing with customer authorization, and establishes technical and implementation requirements for participating entities.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF issues regulation governing the Open Finance System as part of the Fintech Act",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-82752.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.88,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_c7cf8a9bb7cffa19be70",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-08T23:06:15.061397+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Build a minimal Chile-specific test harness from the CMF technical annex and developer-portal materials, without accessing production financial data. Contact 10 entities listed or identifiable as prospective OFS participants and ask whether they would pay for a pre-certification test or pilot. The lowest-cost falsification step is a landing page plus a five-case executable demo covering consent, account-data retrieval, API failure handling, authentication and audit logging; require at least two written requests for a paid pilot before adding broader functionality. Confirm regulatory scope and any required registration with CMF or qualified counsel before commercial deployment.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrowly scoped implementation asset could reduce the engineering and compliance work required for smaller fintechs or other prospective participants to test API consent flows, data schemas, authentication, error handling and payment-initiation readiness. This is a development/compliance tooling opportunity, not evidence of guaranteed customer demand.",
+      "title": "Chile Open Finance conformance harness for small fintech participants",
+      "type": "software_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Sell a fixed-scope conformance test pack, sandbox adapter or self-hosted test harness to an eligible fintech or financial institution; alternatively use paid implementation pilots. No price, buyer commitment or margin was independently verified.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-01T14:44:41.511010+00:00",
       "discovery_lens": "asset_ownership",
       "estimated_capital": "",
@@ -17441,60 +17495,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-24T08:38:52.197691+00:00",
-      "discovery_lens": "fixed_scope_paid_research_asset",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "The service states that it provides an API for current Chilean taxpayer information, including legal name, RUT, economic activities, DTE email, resolution and business activity; it advertises a public token with 200 daily queries and paid higher-volume plans.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Servicio de Registro de Empresas — API pública de información de contribuyentes chilenos",
-          "url": "https://www.sre.cl/"
-        },
-        {
-          "claim": "The documentation describes API endpoints for Chilean companies, taxpayers and economic activities published by SII, confirming an existing technical route for reproducible company-data retrieval.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Documentación API RutAPI",
-          "url": "https://rutapi.cl/documentacion"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.72,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_40dcdc904cd9586f5e77",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-24T08:38:52.255488+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Use only provider-authorized API access and confirm redistribution/derived-report rights before selling. Build a no-code or script prototype for 20 public-company records using the free quota. Contact five Chilean accounting, procurement or compliance firms with a sample report and ask whether they will pay for a one-month pilot; do not collect client credentials or promise regulated compliance outcomes. Kill the test if fewer than two firms request a paid pilot or if the API terms prohibit the proposed report. Lowest-cost falsification is a manually prepared sample plus five buyer interviews, before purchasing a paid plan.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A reproducible asset could monitor a defined list of Chilean companies for changes in business activity, tax-resolution status or published DTE contact data, producing a dated CSV/PDF exception report rather than manual research. The evidence supports data availability and paid API infrastructure, but does not establish willingness to pay, legal permission to redistribute the resulting data, or sufficient margin.",
-      "title": "SII company-record change monitor for accounting and compliance firms",
-      "type": "fixed_scope_paid_research_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "Fixed-price monitoring pack or recurring report for an accounting, procurement or compliance operator that already maintains a company watchlist. Revenue, pricing and buyer conversion are unverified.",
-      "verified_sales": null,
-      "vertical": "chile_localization",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-12T05:45:27.083099+00:00",
       "discovery_lens": "cost_curve",
       "estimated_capital": "",
@@ -18142,13 +18142,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-08T09:50:18.705778+00:00",
+  "generated_at": "2026-12-08T23:06:32.666188+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 152,
+  "rejected_excluded": 153,
   "reviewed_cards": 112,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 411,
+  "total_distinct_opportunities": 412,
   "watch": 259
 }

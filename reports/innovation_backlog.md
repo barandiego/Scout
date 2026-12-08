@@ -256,18 +256,6 @@ Candidates: 259
 - Possible initial budget:
 - Source URLs: https://www.odepa.gob.cl/publicaciones/boletines/boletin-de-hortalizas-enero-2026; https://www.odepa.gob.cl/publicaciones/boletines/boletin-de-hortalizas-septiembre-2026
 
-## SII company-record change monitor for accounting and compliance firms
-- Status: watch | chile_localization
-- Current idea: A reproducible asset could monitor a defined list of Chilean companies for changes in business activity, tax-resolution status or published DTE contact data, producing a dated CSV/PDF exception report rather than manual research. The evidence supports data availability and paid API infrastructure, but does not establish willingness to pay, legal permission to redistribute the resulting data, or sufficient margin.
-- Potential economic capture: Fixed-price monitoring pack or recurring report for an accounting, procurement or compliance operator that already maintains a company watchlist. Revenue, pricing and buyer conversion are unverified.
-- **Research routes to test (NOT validated claims):**
-  - Find the smallest Chilean workflow whose economics differ from the original geography.
-  - Secure lawful access, partners and after-sales support rather than copy protected technology.
-  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.sre.cl/; https://rutapi.cl/documentacion
-
 ## Spanish (Chile) AI-training evaluation work through Outlier
 - Status: watch | chile_localization
 - Current idea: A qualified Chilean Spanish writer, editor, translator, journalist, technical writer, or relevant humanities graduate can test access to paid evaluation work without purchasing equipment beyond a computer and internet connection. The opportunity is an application route, not evidence of earned income.
@@ -1323,6 +1311,18 @@ Candidates: 259
 - Critical gaps: Whether CMF schemas, sandbox behavior, certification tests, error semantics, and consent requirements are complete and stable enough to reproduce locally.; Whether regulated entities are authorized and willing to use third-party validators or must rely on approved/internal controls.; Number of entities required to participate, their implementation budgets, and the proportion outsourcing conformance work.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html
+
+## Chile Open Finance conformance harness for small fintech participants
+- Status: watch | open_finance_chile
+- Current idea: A narrowly scoped implementation asset could reduce the engineering and compliance work required for smaller fintechs or other prospective participants to test API consent flows, data schemas, authentication, error handling and payment-initiation readiness. This is a development/compliance tooling opportunity, not evidence of guaranteed customer demand.
+- Potential economic capture: Sell a fixed-scope conformance test pack, sandbox adapter or self-hosted test harness to an eligible fintech or financial institution; alternatively use paid implementation pilots. No price, buyer commitment or margin was independently verified.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-82752.html
 
 ## Chile Open Finance conformance kit for small Group 2 participants
 - Status: watch | open_finance_chile

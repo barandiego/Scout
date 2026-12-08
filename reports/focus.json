@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-08T09:50:18.705778+00:00",
+  "generated_at": "2026-12-08T23:06:32.666188+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 105,
+      "other_cards_in_theme": 106,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -103,15 +103,15 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 106,
-      "share": 0.409,
+      "cards": 107,
+      "share": 0.413,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 105,
+  "theme_count": 104,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -220,9 +220,10 @@
         "opp_055205e89629470e8300",
         "opp_0ae27c80ee88613962bd",
         "opp_f29eafd1adb3c963842f",
-        "opp_9ddb6b98eca555f03277"
+        "opp_9ddb6b98eca555f03277",
+        "opp_c7cf8a9bb7cffa19be70"
       ],
-      "count": 106,
+      "count": 107,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 65,
       "theme": "chile_open_finance"
@@ -464,15 +465,6 @@
       "representative_id": "opp_28a28a78d13e47dc25c3",
       "reviewed_count": 0,
       "theme": "chile_localization:processed_vegetable_or"
-    },
-    {
-      "all_opportunity_ids": [
-        "opp_40dcdc904cd9586f5e77"
-      ],
-      "count": 1,
-      "representative_id": "opp_40dcdc904cd9586f5e77",
-      "reviewed_count": 0,
-      "theme": "chile_localization:sii_company_record"
     },
     {
       "all_opportunity_ids": [

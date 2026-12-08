@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-08T09:50:18.705778+00:00
+Generated: 2026-12-08T23:06:32.666188+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 259 (0 HQ survivors, 259 watches)
-- Rejected opportunities excluded: 152
+- Rejected opportunities excluded: 153
 - Critic-and-judge reviewed: 112
 - Autonomous execution authorization: 0
 
@@ -1743,6 +1743,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/w3-article-82752.html
 
+### Chile Open Finance conformance harness for small fintech participants [opp_c7cf8a9bb7cffa19be70]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A narrowly scoped implementation asset could reduce the engineering and compliance work required for smaller fintechs or other prospective participants to test API consent flows, data schemas, authentication, error handling and payment-initiation readiness. This is a development/compliance tooling opportunity, not evidence of guaranteed customer demand.
+- Value capture: Sell a fixed-scope conformance test pack, sandbox adapter or self-hosted test harness to an eligible fintech or financial institution; alternatively use paid implementation pilots. No price, buyer commitment or margin was independently verified.
+- Participation hypothesis: Build a minimal Chile-specific test harness from the CMF technical annex and developer-portal materials, without accessing production financial data. Contact 10 entities listed or identifiable as prospective OFS participants and ask whether they would pay for a pre-certification test or pilot. The lowest-cost falsification step is a landing page plus a five-case executable demo covering consent, account-data retrieval, API failure handling, authentication and audit logging; require at least two written requests for a paid pilot before adding br
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-82752.html
+
 ### Chile Open Finance conformance sandbox for small participating entities [opp_e7a9536d3f60729fe159]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: The delay creates a defined pre-production window in which smaller regulated or participating entities may need repeatable testing, consent-flow documentation, API conformance checks, and implementation evidence before production obligations begin.
@@ -2472,16 +2482,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://roxver.com/?order=pilot; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
-
-### SII company-record change monitor for accounting and compliance firms [opp_40dcdc904cd9586f5e77]
-- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
-- Thesis: A reproducible asset could monitor a defined list of Chilean companies for changes in business activity, tax-resolution status or published DTE contact data, producing a dated CSV/PDF exception report rather than manual research. The evidence supports data availability and paid API infrastructure, but does not establish willingness to pay, legal permission to redistribute the resulting data, or sufficient margin.
-- Value capture: Fixed-price monitoring pack or recurring report for an accounting, procurement or compliance operator that already maintains a company watchlist. Revenue, pricing and buyer conversion are unverified.
-- Participation hypothesis: Use only provider-authorized API access and confirm redistribution/derived-report rights before selling. Build a no-code or script prototype for 20 public-company records using the free quota. Contact five Chilean accounting, procurement or compliance firms with a sample report and ask whether they will pay for a one-month pilot; do not collect client credentials or promise regulated compliance outcomes. Kill the test if fewer than two firms request a paid pilot or if the API terms prohibit the proposed report. Lowest-cost falsification is a ma
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.sre.cl/; https://rutapi.cl/documentacion
 
 ### Small commercial battery dispatch and savings-validation pilot using lower-cost LFP storage [opp_2238894712733ab551db]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
