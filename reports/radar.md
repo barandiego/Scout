@@ -1,14 +1,14 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-08T02:24:59.391638+00:00
+Generated: 2026-12-08T15:45:40.097757+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 231
+- New this cycle: 196
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
-- Categories: agriculture 720, ai 96, commerce 2, energy 598, robotics 384
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 727, ai 92, commerce 2, energy 606, robotics 373
 
 ## Recently encountered signals
 
