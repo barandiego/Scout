@@ -1,16 +1,40 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-07T08:42:51.022532+00:00
+Generated: 2026-12-08T02:24:59.391638+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 184
+- New this cycle: 231
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 714, ai 87, commerce 2, energy 611, robotics 386
+- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
+- Categories: agriculture 720, ai 96, commerce 2, energy 598, robotics 384
 
 ## Recently encountered signals
+
+### adabalaarchana74-create/AI-Powered-Smart-Agriculture-Guidance-Application
+- Source: https://github.com/adabalaarchana74-create/AI-Powered-Smart-Agriculture-Guidance-Application
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Raushan10012/Privacy-Preserving-Smart-Agriculture-System
+- Source: https://github.com/Raushan10012/Privacy-Preserving-Smart-Agriculture-System
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Ritik-006/JAL-SMART-AI2.0
+- Source: https://github.com/Ritik-006/JAL-SMART-AI2.0
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### ahmadzubairebadi/agrinova-flutter-smart-farming-app
+- Source: https://github.com/ahmadzubairebadi/agrinova-flutter-smart-farming-app
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### sandeep52003/Hydroponics-IoT-Based-Farming
 - Source: https://github.com/sandeep52003/Hydroponics-IoT-Based-Farming
@@ -434,30 +458,6 @@ Generated: 2026-12-07T08:42:51.022532+00:00
 
 ### Ja1Pedro00/CerradoShift
 - Source: https://github.com/Ja1Pedro00/CerradoShift
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### BabyVS-09/CropYield-Prediction-Using-XGBoost
-- Source: https://github.com/BabyVS-09/CropYield-Prediction-Using-XGBoost
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Integration of Battery Energy Storage Systems with Solar PV Plants for Grid Stabilization and Power Factor Improvement
-- Source: https://doi.org/10.17977/um048v8.i1.2026.18-32
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Siri-B88/Field-Shift
-- Source: https://github.com/Siri-B88/Field-Shift
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### divy151005/KrishiGuard_AI
-- Source: https://github.com/divy151005/KrishiGuard_AI
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
