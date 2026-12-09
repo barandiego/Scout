@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-08T15:45:40.097757+00:00
+Generated: 2026-12-09T01:58:40.206915+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 196
+- New this cycle: 215
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 727, ai 92, commerce 2, energy 606, robotics 373
+- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 726, ai 92, commerce 2, energy 611, robotics 369
 
 ## Recently encountered signals
+
+### Controlled Comparison of Regional Battery Sizing in Electricity-Heat Integrated Energy Systems with Fixed Thermal Storage
+- Source: https://doi.org/10.1109/acfpe71811.2026.11810348
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Modified reduced order generalised differentiator based control scheme for addressing power quality issues in grid-interfaced solar photovoltaic-battery energy storage system
+- Source: https://doi.org/10.1016/j.est.2026.126215
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
 
 ### adabalaarchana74-create/AI-Powered-Smart-Agriculture-Guidance-Application
 - Source: https://github.com/adabalaarchana74-create/AI-Powered-Smart-Agriculture-Guidance-Application
@@ -446,18 +458,6 @@ Generated: 2026-12-08T15:45:40.097757+00:00
 
 ### nagasi8282/AgriAI-Smart-Agriculture-Intelligence-Platform
 - Source: https://github.com/nagasi8282/AgriAI-Smart-Agriculture-Intelligence-Platform
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### kirupasri05/Smart-Agriculture-Management-System
-- Source: https://github.com/kirupasri05/Smart-Agriculture-Management-System
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Ja1Pedro00/CerradoShift
-- Source: https://github.com/Ja1Pedro00/CerradoShift
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
