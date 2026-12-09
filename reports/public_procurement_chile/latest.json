@@ -1,133 +1,185 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 818478.0,
-      "buyer": "Servicio de Salud del Reloncaví",
-      "closes_at": "2026-12-09T22:56:00",
-      "code": "2139-177-COT26",
-      "estimated_budget": 818478.0,
-      "name": "Compra Servicios Auxiliar para apoyo en dependencias Hospital Palena",
+      "available_budget_clp": 615900.0,
+      "buyer": "Dirección Regional de Gendarmeria - Coyhaique",
+      "closes_at": "2026-12-10T15:00:00",
+      "code": "1403-577-COT26",
+      "estimated_budget": 615900.0,
+      "name": "COMPRA DE VENTILADORES PARA DEPENDENCIAS DEL CRS COYHAIQUE",
+      "products": 3,
+      "region": "Región Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "available_budget_clp": 2000000.0,
+      "buyer": "SERVICIO NACIONAL DE REINSERCION SOCIAL JUVENIL",
+      "closes_at": "2026-12-10T18:00:00",
+      "code": "1346279-96-COT26",
+      "estimated_budget": 2000000.0,
+      "name": "P02 EPS NORMALIZACIÓN ELÉCTRICA E INSTALACIÓN DE LUMINARIAS ANTIVANDÁLICAS IP-IRC ARICA",
+      "products": 3,
+      "region": "Región de Arica y Parinacota"
+    },
+    {
+      "available_budget_clp": 600000.0,
+      "buyer": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+      "closes_at": "2026-12-11T08:00:00",
+      "code": "1181-39-COT26",
+      "estimated_budget": 600000.0,
+      "name": "Adquisición artículos de escritorio",
+      "products": 12,
+      "region": "Región de Coquimbo"
+    },
+    {
+      "available_budget_clp": 3200000.0,
+      "buyer": "Jefatura Adm. y Log. Campo Militar \"Antofagasta\"",
+      "closes_at": "2026-12-14T10:00:00",
+      "code": "1013609-118-COT26",
+      "estimated_budget": 3200000.0,
+      "name": "adquisición de elementos de aseo para el casino de oficiales",
+      "products": 18,
+      "region": "Región de Antofagasta"
+    },
+    {
+      "available_budget_clp": 3407895.0,
+      "buyer": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+      "closes_at": "2026-12-10T15:00:00",
+      "code": "1126922-1210-COT26",
+      "estimated_budget": 3407895.0,
+      "name": "RBDS 7977 7975 22022 SEP PG02 ADQUISICIÓN OTROS RECURSOS PARA VARIOS EE COMUNA FRUTILLAR",
+      "products": 23,
+      "region": "Región de los Lagos"
+    },
+    {
+      "available_budget_clp": 2563776.0,
+      "buyer": "I MUNICIPALIDAD DE PUERTO MONTT",
+      "closes_at": "2026-12-10T15:00:00",
+      "code": "2328-1527-COT26",
+      "estimated_budget": 2563776.0,
+      "name": "ADQUISICION PROYECTOR, SOPORTE DE PARED, ESCUELA ALERCE HISTORICO/DAEM 24839",
+      "products": 2,
+      "region": "Región de los Lagos"
+    },
+    {
+      "available_budget_clp": 7000000.0,
+      "buyer": "SUBSECRETARÍA DE LAS CULTURAS Y LAS ARTES",
+      "closes_at": "2026-12-10T15:00:00",
+      "code": "1725-288-COT26",
+      "estimated_budget": 7000000.0,
+      "name": "COTIZADOR COMPRA AGIL 0.51/1373 - Servicio medición de impacto festival Rockódromo 2026",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 6000000.0,
+      "buyer": "Comando de Personal",
+      "closes_at": "2026-12-10T16:00:00",
+      "code": "761391-1023-COT26",
+      "estimated_budget": 6000000.0,
+      "name": "BAEB-PM/191/2026/SERVICIO DE TALA DE ARBOLES DE LA BAEB",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 181500.0,
+      "buyer": "UNIVERSIDAD DE TALCA",
+      "closes_at": "2026-12-10T15:00:00",
+      "code": "1469-4630-COT26",
+      "estimated_budget": 181500.0,
+      "name": "2000045222 Artículos de Aseo",
+      "products": 7,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 5000000.0,
+      "buyer": "I MUNICIPALIDAD DE PUERTO MONTT",
+      "closes_at": "2026-12-11T08:00:00",
+      "code": "2324-1405-COT26",
+      "estimated_budget": 5000000.0,
+      "name": "SERVICIO DE MANTENCIÓN DE LA CHIPEADORA MORBARK TWISTER M-106 / DIR. DE OPERACIONES - DPTO. DE MANTENIMIENTO",
       "products": 1,
       "region": "Región de los Lagos"
     },
     {
-      "available_budget_clp": 1100000.0,
-      "buyer": "UNIVERSIDAD ARTURO PRAT",
-      "closes_at": "2026-12-09T22:30:00",
-      "code": "2013-2373-COT26",
-      "estimated_budget": 1100000.0,
-      "name": "ADQUISICIÓN DE PC ALL IN ONE 27\" PARA VICERRECTORÍA DE INVESTIGACIÓN E INNOVACIÓN",
-      "products": 1,
-      "region": "Región de Tarapacá"
-    },
-    {
-      "available_budget_clp": 46950.0,
-      "buyer": "I MUNICIPALIDAD DE LO PRADO",
-      "closes_at": "2026-12-10T09:00:00",
-      "code": "2412-645-COT26",
-      "estimated_budget": 46950.0,
-      "name": "ALARGADOR Y CINTA GAFFER (CIP N° 477 CDP N°454- EXP. N° 22569)",
-      "products": 2,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 1418320.0,
-      "buyer": "I MUNICIPALIDAD DE LO PRADO",
-      "closes_at": "2026-12-10T09:30:00",
-      "code": "2412-644-COT26",
-      "estimated_budget": 1418320.0,
-      "name": "PINTURAS Y OTROS (CIP N°468 CDP N°439 EXP:22665)",
-      "products": 15,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 1364310.0,
-      "buyer": "I MUNICIPALIDAD DE LO PRADO",
-      "closes_at": "2026-12-10T09:00:00",
-      "code": "2412-643-COT26",
-      "estimated_budget": 1364310.0,
-      "name": "LICENCIAS OFFICE (CIP N°489 CDP N°472 EXP:22963)",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 7200000.0,
-      "buyer": "Subsecretaria de las Culturas y las Artes Region de la Araucania",
-      "closes_at": "2026-12-11T09:31:00",
-      "code": "4887-61-COT26",
-      "estimated_budget": 7200000.0,
-      "name": "SERVICIOS   DE MANTENIMIENTO Y REPARACION DE INMUEBLE CORRESPONDIENTE A  DEPENDENCIAS, DE LA SECRETARÍA REGIONAL MINISTERIAL DE LAS CULTURAS Y LAS ARTES, DE LA ARAUCANÍA.",
-      "products": 1,
-      "region": "Región de la Araucanía"
-    },
-    {
-      "available_budget_clp": 1029960.0,
-      "buyer": "I MUNICIPALIDAD DE LO PRADO",
-      "closes_at": "2026-12-10T09:00:00",
-      "code": "2412-642-COT26",
-      "estimated_budget": 1029960.0,
-      "name": "DISPOSITIVOS INFORMÁTICOS (CIP N°489 CDP N°472 EXP:22963)",
-      "products": 2,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 127640.0,
-      "buyer": "I MUNICIPALIDAD DE LO PRADO",
-      "closes_at": "2026-12-10T09:30:00",
-      "code": "2412-641-COT26",
-      "estimated_budget": 127640.0,
-      "name": "PIZARRAS (CIP N°476 CDP N°453 EXP:22502)",
+      "available_budget_clp": 100317.0,
+      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE CORONEL",
+      "closes_at": "2026-12-10T15:10:00",
+      "code": "1058035-413-COT26",
+      "estimated_budget": 100317.0,
+      "name": "FARMACOS (SOLICITUD DE COMPRA N° 473)... (FAVOR ADJUNTAR FICHA TECNICA DE LO OFERTADO)",
       "products": 3,
+      "region": "Región del Biobío"
+    },
+    {
+      "available_budget_clp": 5100000.0,
+      "buyer": "SERVICIO DE SALUD DEL MAULE HOSPITAL DE CURICO",
+      "closes_at": "2026-12-10T15:30:00",
+      "code": "4465-216-COT26",
+      "estimated_budget": 5100000.0,
+      "name": "COMPRA DETERMINACIONES DE EXAMENES UMT",
+      "products": 6,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 2500000.0,
+      "buyer": "UNIVERSIDAD DE ANTOFAGASTA",
+      "closes_at": "2026-12-11T09:00:00",
+      "code": "4291-1993-COT26",
+      "estimated_budget": 2500000.0,
+      "name": "PELLET DE RATA",
+      "products": 1,
+      "region": "Región de Antofagasta"
+    },
+    {
+      "available_budget_clp": 600000.0,
+      "buyer": "Universidad de Chile",
+      "closes_at": "2026-12-10T17:00:00",
+      "code": "824773-232-COT26",
+      "estimated_budget": 600000.0,
+      "name": "SUSCRIPCIÓN OpenAI (GPT)",
+      "products": 1,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 4746142.0,
-      "buyer": "SERVICIO LOCAL DE EDUCACION DE CHINCHORRO",
-      "closes_at": "2026-12-10T09:00:00",
-      "code": "1110404-382-COT26",
-      "estimated_budget": 4746142.0,
-      "name": "ADQUISICIÓN DE JUEGOS RECREATIVOS, DE PSICOMOTRICIDAD Y PATIO ESCOLAR PARA LICEO BICENTENARIO JOVINA NARANJO FERNÁNDEZ Y ESCUELA TUCAPEL DEL SLEP DE CHINCHORRO.",
+      "available_budget_clp": 7244000.0,
+      "buyer": "Escuela de Gendarmería",
+      "closes_at": "2026-12-11T12:00:00",
+      "code": "1250357-122-COT26",
+      "estimated_budget": 7244000.0,
+      "name": "CONTRATACION DE SISTEMA DE BODEGA PARA LA ESCUELA DE GENDARMERIA DE CHILE POR 24 MESES",
       "products": 1,
-      "region": "Región de Arica y Parinacota"
-    },
-    {
-      "available_budget_clp": 1450000.0,
-      "buyer": "I MUNICIPALIDAD DE LO PRADO",
-      "closes_at": "2026-12-10T09:30:00",
-      "code": "2412-640-COT26",
-      "estimated_budget": 1450000.0,
-      "name": "AYUDAS TÉCNICAS PARA PERSONAS CON DISCAPACIDAD (CIP N° 444 CDP N°379 EXP:21302)",
-      "products": 4,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 200000.0,
-      "buyer": "ILUSTRE MUNICIPALIDAD DE CAMINA",
-      "closes_at": "2026-12-10T09:00:00",
-      "code": "4030-293-COT26",
-      "estimated_budget": 200000.0,
-      "name": "MANTENCION DE CAMIONETA CHEVROLET",
+      "available_budget_clp": 180000.0,
+      "buyer": "SERVICIO DE SALUD COQUIMBO HOSPITAL DE O",
+      "closes_at": "2026-12-10T15:05:00",
+      "code": "1058045-684-COT26",
+      "estimated_budget": 180000.0,
+      "name": "BUPIVACAINA",
       "products": 1,
-      "region": "Región de Tarapacá"
+      "region": "Región de Coquimbo"
     },
     {
-      "available_budget_clp": 119080.0,
-      "buyer": "Dirección Regional de Gendarmeria - Iquique",
-      "closes_at": "2026-12-10T11:00:00",
-      "code": "1407-279-COT26",
-      "estimated_budget": 119080.0,
-      "name": "DIRREG Tpca/adquisicion de medicamentos para el area de salud",
-      "products": 1,
-      "region": "Región de Tarapacá"
+      "available_budget_clp": 497073.0,
+      "buyer": "HOSPITAL CLINICO DE LA FUERZA AEREA GRAL DR RAUL YAZIGI JAUREGUI",
+      "closes_at": "2026-12-10T15:00:00",
+      "code": "3328-1764-COT26",
+      "estimated_budget": 497073.0,
+      "name": "VAG/228276/ADQ. MATERIALES FERRETERIA/DAG",
+      "products": 5,
+      "region": "Región Metropolitana de Santiago"
     }
   ],
-  "active_structurally_reconstructable_count": 12,
+  "active_structurally_reconstructable_count": 17,
   "diagnostics": {
-    "api_failures": {},
+    "api_failures": {
+      "api_rate_limited": 3
+    },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 20,
+    "details_fetched": 17,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -139,24 +191,22 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-09T01:56:44Z",
-  "inserted_history": 20,
+  "generated_at": "2026-12-09T18:01:59Z",
+  "inserted_history": 17,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
+  "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 20,
-    "rejection_reasons": {
-      "no_observable_competitive_prices": 3
-    },
-    "resolved": 8,
+    "records": 17,
+    "rejection_reasons": {},
+    "resolved": 0,
     "structurally_reconstructable": 17,
-    "with_observable_quote_totals": 5,
-    "with_purchase_order_indicator": 1
+    "with_observable_quote_totals": 0,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-09T01:56:44Z"
+    "changed_to": "2026-12-09T18:01:59Z"
   }
 }
