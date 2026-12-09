@@ -1,16 +1,52 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-09T01:58:40.206915+00:00
+Generated: 2026-12-09T18:10:36.353997+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 215
+- New this cycle: 240
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 726, ai 92, commerce 2, energy 611, robotics 369
+- Categories: agriculture 723, ai 97, commerce 2, energy 614, robotics 364
 
 ## Recently encountered signals
+
+### GAHANAPS7/Smart-Agricultural-Advisor
+- Source: https://github.com/GAHANAPS7/Smart-Agricultural-Advisor
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Stochastic energy management of a grid-connected microgrid with lifecycle-aware Na–NiCl2 battery storage
+- Source: https://doi.org/10.1186/s44147-026-01337-4
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Integrated control of a grid connected photovoltaic battery energy storage system with hybrid maximum power point tracking
+- Source: https://doi.org/10.1038/s41598-026-78271-1
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### bsr11457/KrishiMitra-AI
+- Source: https://github.com/bsr11457/KrishiMitra-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### divyasri-24/AgriMind-AI
+- Source: https://github.com/divyasri-24/AgriMind-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Dhanush-Maturi/KRISHMITRA
+- Source: https://github.com/Dhanush-Maturi/KRISHMITRA
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Controlled Comparison of Regional Battery Sizing in Electricity-Heat Integrated Energy Systems with Fixed Thermal Storage
 - Source: https://doi.org/10.1109/acfpe71811.2026.11810348
@@ -422,42 +458,6 @@ Generated: 2026-12-09T01:58:40.206915+00:00
 
 ### Blessymary2007/GREEN-AI
 - Source: https://github.com/Blessymary2007/GREEN-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Blessymary2007/GREEN-AI-Project
-- Source: https://github.com/Blessymary2007/GREEN-AI-Project
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### bmmc0100032025-web/Kilimo-AI
-- Source: https://github.com/bmmc0100032025-web/Kilimo-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### atishay5845/khet-sathi-ai
-- Source: https://github.com/atishay5845/khet-sathi-ai
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### SOH-Aware Energy Management of Li-Ion Battery Storage in Off-Grid Microgrids Using a Hybrid Physics-Data Framework
-- Source: https://doi.org/10.20944/preprints202611.1537.v1
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### VivehaSri/FarmSense
-- Source: https://github.com/VivehaSri/FarmSense
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### nagasi8282/AgriAI-Smart-Agriculture-Intelligence-Platform
-- Source: https://github.com/nagasi8282/AgriAI-Smart-Agriculture-Intelligence-Platform
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
