@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 259
+Candidates: 260
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1383,6 +1383,18 @@ Candidates: 259
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html
+
+## Chile Open Finance conformance-test harness for fintech integrations
+- Status: watch | open_finance_chile
+- Current idea: Fintechs, payment providers, and other prospective participants have a defined technical target and a time-bound implementation milestone. A narrowly scoped test harness that validates API enrollment, consent, security, error handling, and interoperability against the published specifications could reduce failed integration cycles before production.
+- Potential economic capture: Sell a fixed-scope downloadable validator or paid test execution: ingest a participant’s API implementation, run repeatable checks against the CMF technical specifications, and produce a remediation report. The mechanism is payment for integration-readiness testing, not a claim of regulatory approval or guaranteed compliance.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Whether ATENA exposes sufficient automated test coverage, machine-readable results, negative cases, performance checks, and repeatable CI/CD execution to leave a meaningful product gap.; Whether ATENA access is open to all relevant firms, requires registration or approval, has usage limits, or can be used for commercial testing on behalf of clients.; The number of institutions that will actually need to build or expose covered APIs, by participant category and implementation deadline.
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
 
 ## Chile Open Finance conformance-test harness for fintech/API teams
 - Status: watch | open_finance_chile

@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-08T23:06:32.666188+00:00",
+  "generated_at": "2026-12-09T09:40:17.546415+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 106,
+      "other_cards_in_theme": 107,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -103,8 +103,8 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 107,
-      "share": 0.413,
+      "cards": 108,
+      "share": 0.415,
       "theme": "chile_open_finance"
     }
   ],
@@ -180,6 +180,7 @@
         "opp_e3d49fc15d0234dda9d7",
         "opp_d517e62db4fe61e88e71",
         "opp_622921c1d4d434f9828e",
+        "opp_7d0460a8723f281057ca",
         "opp_72a43af466b08d9345bd",
         "opp_feeb29504969ee6e91ea",
         "opp_68b251b56fcd3101a22e",
@@ -223,9 +224,9 @@
         "opp_9ddb6b98eca555f03277",
         "opp_c7cf8a9bb7cffa19be70"
       ],
-      "count": 107,
+      "count": 108,
       "representative_id": "opp_e65bfa2752c716623239",
-      "reviewed_count": 65,
+      "reviewed_count": 66,
       "theme": "chile_open_finance"
     },
     {
@@ -1205,6 +1206,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 259,
+  "total_original_cards": 260,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

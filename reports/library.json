@@ -4011,6 +4011,92 @@
     {
       "ai_leverage": "",
       "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": true,
+      "discovered_at": "2026-12-09T09:39:47.303658+00:00",
+      "discovery_lens": "market_positioning",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The CMF published the technical annex and developer portal on June 1, 2026, and postponed entry into force until July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System and incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
+        },
+        {
+          "claim": "ATENA enables institutions to test integrations, directory interoperability, and business models before the Open Finance System enters into force in July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [
+        "Five or more relevant Chilean fintech, payment, banking, or compliance contacts confirm that ATENA and existing vendors already cover the proposed checks and none identifies a material unmet testing problem.",
+        "No qualified prospect agrees to run a pilot or pay for a narrowly defined validation engagement after reviewing a working prototype.",
+        "ATENA provides equivalent or better automated conformance testing, diagnostics, reporting, and repeatability for the target API flows.",
+        "Prospects consistently classify the problem as general integration consulting rather than a productized testing need, with no willingness to purchase a standalone tool.",
+        "The reachable buyer population is too small to support the required localization, maintenance, and sales effort at plausible pricing.",
+        "CMF materially delays, simplifies, or changes the relevant technical requirements before a paid pilot can be completed.",
+        "Incumbent API-management or systems-integration providers bundle equivalent testing at no separately visible cost.",
+        "A prototype cannot test real or authorized sandbox integrations because access, credentials, certificates, directory connectivity, or legal permissions are unavailable.",
+        "The product requires client-specific manual work for every engagement, eliminating software-like gross margins.",
+        "No defensible advantage emerges beyond a collection of scripts that a prospect can reproduce internally or obtain from its integration vendor."
+      ],
+      "geography": "Chile",
+      "id": "opp_7d0460a8723f281057ca",
+      "judge_reviewed": true,
+      "judgment": "Official CMF sources in the provided provenance support that Chile’s Open Finance System has a published technical annex/developer environment and that ATENA exists ahead of production rollout; therefore the regulatory-change premise is not inherently unverified or misread. A narrowly framed implementation-readiness testing workflow appears legally plausible because it evaluates a client’s authorized implementation rather than collecting consumer financial data or representing regulatory approval. However, the core feasibility and value-capture assumptions remain unproven: ATENA may already provide materially equivalent testing, and access/credential rules may prevent an independent vendor from executing useful tests for clients. The likely Chile-only buyer pool is narrow, regulated buyers may procure bundled integration services from incumbents, and staggered deadlines weaken urgency. This is HQ-worthy only as a tightly bounded validation research wedge, not as a conclusion to build a platform.",
+      "last_record_updated_at": "2026-12-09T09:40:16.598860+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether ATENA exposes sufficient automated test coverage, machine-readable results, negative cases, performance checks, and repeatable CI/CD execution to leave a meaningful product gap.",
+        "Whether ATENA access is open to all relevant firms, requires registration or approval, has usage limits, or can be used for commercial testing on behalf of clients.",
+        "The number of institutions that will actually need to build or expose covered APIs, by participant category and implementation deadline.",
+        "Whether affected institutions already have contracts with API gateways, systems integrators, cybersecurity firms, or compliance consultants that include this testing work.",
+        "Buyer willingness to pay for a fixed-scope validator rather than using internal engineering resources, ATENA, or a larger implementation provider."
+      ],
+      "participation_path": "Use only the public CMF developer documentation and ATENA environment to build a minimal validator for one API flow, initially enrollment plus consent/error cases. Publish a free sample test suite and contact publicly listed fintech or payment companies that identify themselves as prospective Open Finance participants. Ask for a paid pilot only after a prospect confirms that the test output maps to an integration problem they currently need to solve. The lowest-cost falsification step is to implement 10-20 specification checks, run them against publicly documented examples or a self-created mock server, and request feedback from five Chilean fintech engineering/compliance contacts; stop if none will test the artifact or identify a paid use case. No buyer, price, access permission, or regulatory acceptance is assumed.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Fintechs, payment providers, and other prospective participants have a defined technical target and a time-bound implementation milestone. A narrowly scoped test harness that validates API enrollment, consent, security, error handling, and interoperability against the published specifications could reduce failed integration cycles before production.",
+      "title": "Chile Open Finance conformance-test harness for fintech integrations",
+      "type": "compliance_software",
+      "unknowns": [
+        "Whether ATENA exposes sufficient automated test coverage, machine-readable results, negative cases, performance checks, and repeatable CI/CD execution to leave a meaningful product gap.",
+        "Whether ATENA access is open to all relevant firms, requires registration or approval, has usage limits, or can be used for commercial testing on behalf of clients.",
+        "The number of institutions that will actually need to build or expose covered APIs, by participant category and implementation deadline.",
+        "Whether affected institutions already have contracts with API gateways, systems integrators, cybersecurity firms, or compliance consultants that include this testing work.",
+        "Buyer willingness to pay for a fixed-scope validator rather than using internal engineering resources, ATENA, or a larger implementation provider.",
+        "Acceptable pricing, sales-cycle length, procurement requirements, and whether regulated firms require local Chilean presence or Spanish-language support.",
+        "Stability of the technical specifications and whether future CMF amendments will create substantial maintenance costs.",
+        "Whether the product would need to test only a client's implementation or also interactions with multiple counterparties, directory states, consent journeys, certificates, identity providers, and payment rails.",
+        "Whether test results generated by an independent vendor would be accepted as useful evidence by boards, auditors, counterparties, or the CMF.",
+        "The practical size of the Chilean market after excluding institutions that are not required to implement immediately or that will outsource integration work.",
+        "Whether ATENA offers automated reusable conformance suites, negative-path testing, CI/CD integration, machine-readable diagnostics, performance/security coverage, and exportable evidence comparable to the proposed harness.",
+        "Exact ATENA eligibility, onboarding requirements, commercial-use restrictions, permitted delegation to vendors, credential/certificate requirements, and available interfaces.",
+        "Which participant categories must implement which interfaces, their actual deadlines, and the number of reachable near-term buyers.",
+        "Whether a third-party test result is valued by prospects or accepted in internal control, audit, and counterparty processes.",
+        "Whether five or more target engineering/compliance buyers identify a specific coverage or workflow deficiency in ATENA and incumbent offerings, and whether at least one will fund a pilot.",
+        "Pricing, procurement cycle, local-presence expectations, data-processing obligations, and liability requirements for serving regulated Chilean firms.",
+        "Whether the testing can be conducted entirely with synthetic/sandbox data and authorized client systems, avoiding any need to handle regulated customer financial data."
+      ],
+      "value_capture_mechanism": "Sell a fixed-scope downloadable validator or paid test execution: ingest a participant’s API implementation, run repeatable checks against the CMF technical specifications, and produce a remediation report. The mechanism is payment for integration-readiness testing, not a claim of regulatory approval or guaranteed compliance.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
       "contrary_evidence": [
         "The CMF's ATENA sandbox is explicitly intended to let institutions test integrations, verify technical adequacy, test against the participant directory, and validate business models before July 2027. This is close to the proposed product's core value proposition. Source: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
         "The CMF developer portal and Technical Annex 3 already provide technical documentation, developer resources, testing areas, functional tests, certificates, and reporting requirements. A basic validator may therefore be perceived as redundant rather than essential. Source: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html ; https://www.cmfchile.cl/portal/prensa/615/articles-100979_doc_pdf.pdf",
@@ -18142,13 +18228,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-08T23:06:32.666188+00:00",
+  "generated_at": "2026-12-09T09:40:17.546415+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 153,
-  "reviewed_cards": 112,
+  "reviewed_cards": 113,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 412,
-  "watch": 259
+  "total_distinct_opportunities": 413,
+  "watch": 260
 }

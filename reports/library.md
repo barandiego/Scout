@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-08T23:06:32.666188+00:00
+Generated: 2026-12-09T09:40:17.546415+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 259 (0 HQ survivors, 259 watches)
+- Active research: 260 (0 HQ survivors, 260 watches)
 - Rejected opportunities excluded: 153
-- Critic-and-judge reviewed: 112
+- Critic-and-judge reviewed: 113
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -450,6 +450,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Participation hypothesis: Use the public CMF developer materials and ATENA environment to implement only the highest-risk flows: consent lifecycle, participant-directory interaction, confirmation of funds, and one payment-initiation path. Recruit 3–5 Chilean fintech or payment-software teams from public participant lists, industry events, or direct outreach and offer a free diagnostic against their sandbox integration. Falsification threshold: stop if at least 3 technically relevant prospects will not provide a test endpoint, accept a diagnostic, or identify a concrete
 - Critic/judge: The regulatory trigger is sufficiently grounded in CMF primary sources: a Technical Annex, developer materials, ATENA interoperability testing, and a July 2027 implementation entry point support a real implementation need. The proposed product is research-worthy as a narrow, non-regulated developer/compliance tool rather than a financial-service provider, and public technical materials plus a regulator sandbox indicate that initial deve
 - Next evidence gaps: How many entities will be obligated or commercially motivated to participate by July 2027, segmented by role and implementation phase.; Whether ATENA includes sufficiently complete automated conformance coverage, reporting, fixtures, negative tests, payment-initiation scenarios, and regression testin; Whether CMF, banks, or certification bodies will recognize or rely on evidence exports from a third-party tool.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
+
+### Chile Open Finance conformance-test harness for fintech integrations [opp_7d0460a8723f281057ca]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Fintechs, payment providers, and other prospective participants have a defined technical target and a time-bound implementation milestone. A narrowly scoped test harness that validates API enrollment, consent, security, error handling, and interoperability against the published specifications could reduce failed integration cycles before production.
+- Value capture: Sell a fixed-scope downloadable validator or paid test execution: ingest a participant’s API implementation, run repeatable checks against the CMF technical specifications, and produce a remediation report. The mechanism is payment for integration-readiness testing, not a claim of regulatory approval or guaranteed compliance.
+- Participation hypothesis: Use only the public CMF developer documentation and ATENA environment to build a minimal validator for one API flow, initially enrollment plus consent/error cases. Publish a free sample test suite and contact publicly listed fintech or payment companies that identify themselves as prospective Open Finance participants. Ask for a paid pilot only after a prospect confirms that the test output maps to an integration problem they currently need to solve. The lowest-cost falsification step is to implement 10-20 specification checks, run them against
+- Critic/judge: Official CMF sources in the provided provenance support that Chile’s Open Finance System has a published technical annex/developer environment and that ATENA exists ahead of production rollout; therefore the regulatory-change premise is not inherently unverified or misread. A narrowly framed implementation-readiness testing workflow appears legally plausible because it evaluates a client’s authorized implementation rather than collectin
+- Next evidence gaps: Whether ATENA exposes sufficient automated test coverage, machine-readable results, negative cases, performance checks, and repeatable CI/CD execution to leave a mea; Whether ATENA access is open to all relevant firms, requires registration or approval, has usage limits, or can be used for commercial testing on behalf of clients.; The number of institutions that will actually need to build or expose covered APIs, by participant category and implementation deadline.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
 

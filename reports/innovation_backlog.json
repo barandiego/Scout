@@ -4325,6 +4325,46 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use only the public CMF developer documentation and ATENA environment to build a minimal validator for one API flow, initially enrollment plus consent/error cases. Publish a free sample test suite and contact publicly listed fintech or payment companies that identify themselves as prospective Open Finance participants. Ask for a paid pilot only after a prospect confirms that the test output maps to an integration problem they currently need to solve. The lowest-cost falsification step is to implement 10-20 specification checks, run them against publicly documented examples or a self-created mock server, and request feedback from five Chilean fintech engineering/compliance contacts; stop if none will test the artifact or identify a paid use case. No buyer, price, access permission, or regulatory acceptance is assumed.",
+      "current_thesis": "Fintechs, payment providers, and other prospective participants have a defined technical target and a time-bound implementation milestone. A narrowly scoped test harness that validates API enrollment, consent, security, error handling, and interoperability against the published specifications could reduce failed integration cycles before production.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Whether ATENA exposes sufficient automated test coverage, machine-readable results, negative cases, performance checks, and repeatable CI/CD execution to leave a meaningful product gap.",
+        "Whether ATENA access is open to all relevant firms, requires registration or approval, has usage limits, or can be used for commercial testing on behalf of clients.",
+        "The number of institutions that will actually need to build or expose covered APIs, by participant category and implementation deadline.",
+        "Whether affected institutions already have contracts with API gateways, systems integrators, cybersecurity firms, or compliance consultants that include this testing work.",
+        "Buyer willingness to pay for a fixed-scope validator rather than using internal engineering resources, ATENA, or a larger implementation provider.",
+        "Acceptable pricing, sales-cycle length, procurement requirements, and whether regulated firms require local Chilean presence or Spanish-language support.",
+        "Stability of the technical specifications and whether future CMF amendments will create substantial maintenance costs."
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance conformance-test harness for fintech integrations",
+      "opportunity_id": "opp_7d0460a8723f281057ca",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a fixed-scope downloadable validator or paid test execution: ingest a participant’s API implementation, run repeatable checks against the CMF technical specifications, and produce a remediation report. The mechanism is payment for integration-readiness testing, not a claim of regulatory approval or guaranteed compliance.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Build a narrow prototype from the CMF technical annex and developer-portal specifications. Publish a demo validator for one information-sharing flow, then contact entities listed or expected to participate through the CMF ecosystem and ask for a paid pilot or written commitment before expanding. Lowest-cost falsification: implement 10-20 conformance checks and request three paid pilot quotes or deposits; stop if prospects will only provide informal interest or require permissions/data unavailable to the operator.",
       "current_thesis": "A reusable local test harness could reduce integration and certification risk before mandatory participation begins. The opportunity is time-bounded by the July 2027 implementation milestone, but demand and willingness to pay are not yet verified.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9853,7 +9893,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-08T23:06:32.807174+00:00",
+  "generated_at": "2026-12-09T09:40:17.759057+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
