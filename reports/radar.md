@@ -1,16 +1,52 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-09T18:10:36.353997+00:00
+Generated: 2026-12-10T08:57:07.495738+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 240
+- New this cycle: 192
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 723, ai 97, commerce 2, energy 614, robotics 364
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 727, ai 99, commerce 2, energy 613, robotics 359
 
 ## Recently encountered signals
+
+### shwetapawar272006/AGROMIND-AI
+- Source: https://github.com/shwetapawar272006/AGROMIND-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### KARTHIK122635/Rythu-Krishi
+- Source: https://github.com/KARTHIK122635/Rythu-Krishi
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### The role of battery energy storage systems in power grids: A systematic review of control strategies, functional applications, and system configurations
+- Source: https://doi.org/10.1016/j.jer.2026.12.009
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Bensonbora24/agro-doctor-ai
+- Source: https://github.com/Bensonbora24/agro-doctor-ai
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Response Time Separated Robust Predictive Control of Hydrogen and Battery Storage for Grid Supporting Renewable Microgrids
+- Source: https://doi.org/10.1109/repe71718.2026.11817570
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### peterojnn-ui/The-NJAZ-Agri-tech-solutions
+- Source: https://github.com/peterojnn-ui/The-NJAZ-Agri-tech-solutions
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### GAHANAPS7/Smart-Agricultural-Advisor
 - Source: https://github.com/GAHANAPS7/Smart-Agricultural-Advisor
@@ -422,42 +458,6 @@ Generated: 2026-12-09T18:10:36.353997+00:00
 
 ### likilikhit7136-cloud/AgroMind
 - Source: https://github.com/likilikhit7136-cloud/AgroMind
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### suryamalladi22-alt/AI-Agriculture-Intelligence-Agentt
-- Source: https://github.com/suryamalladi22-alt/AI-Agriculture-Intelligence-Agentt
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### reshma598/AI-Agriculture-Intelligent-Agent
-- Source: https://github.com/reshma598/AI-Agriculture-Intelligent-Agent
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### omkarcdeshmukh28/Project
-- Source: https://github.com/omkarcdeshmukh28/Project
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### avishkargorad60-dot/AgriSense-AI
-- Source: https://github.com/avishkargorad60-dot/AgriSense-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### sarthakmanavug25-gif/gram-web
-- Source: https://github.com/sarthakmanavug25-gif/gram-web
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Blessymary2007/GREEN-AI
-- Source: https://github.com/Blessymary2007/GREEN-AI
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
