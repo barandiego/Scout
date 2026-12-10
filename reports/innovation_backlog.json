@@ -5579,43 +5579,6 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Build a local prototype against the public NCG 514 requirements and any CMF technical materials currently available; implement only non-sensitive mock data and consent flows. Contact publicly listed Chilean fintechs, payment providers, banks or industry associations to request five short discovery interviews, explicitly asking which SFA interface or consent tests they must evidence and whether they would pay for a sandbox validation run. Falsify the opportunity if at least two likely participants cannot identify a concrete test obligation, lack an internal owner/budget, or reject a paid one-day validation using the prototype. Do not represent the prototype as CMF-approved or offer regulated financial services.",
-      "current_thesis": "Banks, account providers, fintech participants and other regulated institutions will need to validate consent handling, directory participation, API behavior, security controls and data exchange before or during staged onboarding. A reusable test asset could reduce repeated manual integration and compliance-validation work, but the exact mandatory test requirements remain dependent on technical specifications.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Chile SFA consent-and-API conformance test harness for early participants",
-      "opportunity_id": "opp_72a43af466b08d9345bd",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
-        "Check license perimeter, API access, legal compliance and competitor pricing.",
-        "Test buyer procurement and technical access before writing integration infrastructure."
-      ],
-      "supporting_source_urls": [
-        "https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html",
-        "https://www.bcentral.cl/documents/33528/7849961/Informe%2Bde%2BEstabilidad%2BFinanciera%2BSegundo%2BSemestre%2B2025.pdf/15e2cf9a-a349-21e8-9989-7660445cddf6?t=1763148232836"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "A narrowly scoped paid test package or software asset: automated mock-provider endpoints, consent-state test cases, schema/field validation, negative tests for unauthorized access, audit-log checks and exportable evidence packs. The economic mechanism is selling reduced integration and pre-certification effort rather than selling financial intermediation or customer data.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "open_finance_chile",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Lowest-cost falsification: obtain the operative CMF SFA technical requirements and public product-data interfaces, then build a small test harness covering authentication/consent, schema validation, rate/error handling and reconciliation for one narrow product class. Approach three identifiable Chilean fintechs or bank-technology vendors with a non-binding demonstration and ask whether they would pay for a time-boxed pilot or instead build internally. Do not handle consumer financial data or represent the prototype as regulated advice or a certified SFA service. Proceed only if at least one target requests a scoped paid proposal or supplies test requirements.",
       "current_thesis": "The immediate value redistribution is not generic fintech demand; it is implementation work and reusable infrastructure for firms that must normalize institution-level product data, consent flows, access controls, error handling and API conformance before or during participation in the SFA. A narrow wedge is a test harness plus normalized public product/fee dataset, rather than attempting to become a regulated financial provider.",
       "founder_hours_initial_unverified_estimate": "",
@@ -8351,6 +8314,42 @@
       "category": "physical_distribution",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Lowest-cost falsification: create one Chile-localized sample listing and landing page showing a tag at or below the observed CLP 12,990–15,990 price range, then approach 10 independent pet groomers, veterinarians, shelters, or pet-supply stores with a physical sample and a preorder or consignment request. Record whether any party accepts a paid preorder, requests a trial batch, or permits a customer survey. Do not buy inventory until at least three unrelated prospects place deposits or one distributor agrees in writing to test the product. A second test is to compare conversion between NFC-only messaging and NFC-plus-QR lost-pet recovery messaging.",
+      "current_thesis": "A small operator could test a narrowly targeted pet-safety product rather than compete broadly in NFC business cards. The economic mechanism is a one-time hardware sale, potentially combined with optional paid replacement, engraving, or profile-management services. Existing prices show customer-facing willingness to pay, but do not establish achievable margin or demand for a new entrant.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "No-app NFC lost-pet identification tags for Chilean pet-service distribution",
+      "opportunity_id": "opp_87a7640317fea2e03b93",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Compare local product availability to supplier catalogs and independent consumer interest.",
+        "Check import, tax, return, certification and delivery economics before estimating margin.",
+        "Try a legitimate pre-order/waitlist test with transparent fulfillment conditions."
+      ],
+      "supporting_source_urls": [
+        "https://www.smartnfc.cl/",
+        "https://tarjetas-nfc.com/precios"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a configured NFC/QR pet tag containing a mobile lost-pet profile, with the tag remaining useful if the NFC function is unavailable through a printed QR fallback. Possible additional value capture is from local configuration, engraving, replacement tags, or distribution commissions; no margin or recurring revenue is assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "physical_distribution",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Assemble a public-source dossier for 10 announced non-China rare-earth refining or magnet projects, including ownership, stage, stated capacity, processing location, offtake disclosures, permitting evidence and unresolved chain-of-custody gaps. Publish a free two-project sample and send it to procurement or supply-chain contacts at magnet-consuming manufacturers. Falsification test: before building software or paid reports, ask 15 identifiable procurement, compliance or engineering contacts whether they would pay for a current supplier-verification file or provide a specific qualification question; stop if there is no concrete request or paid pilot.",
       "current_thesis": "Manufacturers seeking diversified supply may need evidence covering mine origin, separation, metallisation, alloy production, magnet manufacturing, export controls and chain-of-custody gaps before qualifying alternative suppliers.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9893,7 +9892,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-09T09:40:17.759057+00:00",
+  "generated_at": "2026-12-10T02:24:36.929404+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

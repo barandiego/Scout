@@ -10898,67 +10898,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-25T03:12:13.882291+00:00",
-      "discovery_lens": "open_finance_chile",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "CMF lists NCG 514 as the vigente regulation governing Chile’s Sistema de Finanzas Abiertas, dated July 3, 2024.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Norma de Carácter General N°514: Norma que regula el Sistema de Finanzas Abiertas",
-          "url": "https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html"
-        },
-        {
-          "claim": "CMF describes mandatory information/account-provider participation, voluntary information-based and payment-initiation providers, remote automated interfaces, consent requirements, staged implementation and future technical manuals.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF publica norma que regula el Sistema de Finanzas Abiertas en el marco de la Ley Fintec",
-          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html"
-        },
-        {
-          "claim": "Banco Central de Chile reports that CMF continued implementation of SFA technical aspects, including a 2025 consultation on participant directory, security, interface operation and user-consent administration, with subsequent implementation periods.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Informe de Estabilidad Financiera, Segundo Semestre 2025",
-          "url": "https://www.bcentral.cl/documents/33528/7849961/Informe%2Bde%2BEstabilidad%2BFinanciera%2BSegundo%2BSemestre%2B2025.pdf/15e2cf9a-a349-21e8-9989-7660445cddf6?t=1763148232836"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.82,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_72a43af466b08d9345bd",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-25T03:12:13.927889+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Build a local prototype against the public NCG 514 requirements and any CMF technical materials currently available; implement only non-sensitive mock data and consent flows. Contact publicly listed Chilean fintechs, payment providers, banks or industry associations to request five short discovery interviews, explicitly asking which SFA interface or consent tests they must evidence and whether they would pay for a sandbox validation run. Falsify the opportunity if at least two likely participants cannot identify a concrete test obligation, lack an internal owner/budget, or reject a paid one-day validation using the prototype. Do not represent the prototype as CMF-approved or offer regulated financial services.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "Banks, account providers, fintech participants and other regulated institutions will need to validate consent handling, directory participation, API behavior, security controls and data exchange before or during staged onboarding. A reusable test asset could reduce repeated manual integration and compliance-validation work, but the exact mandatory test requirements remain dependent on technical specifications.",
-      "title": "Chile SFA consent-and-API conformance test harness for early participants",
-      "type": "compliance_software_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "A narrowly scoped paid test package or software asset: automated mock-provider endpoints, consent-state test cases, schema/field validation, negative tests for unauthorized access, audit-log checks and exportable evidence packs. The economic mechanism is selling reduced integration and pre-certification effort rather than selling financial intermediation or customer data.",
-      "verified_sales": null,
-      "vertical": "open_finance_chile",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-10-31T23:05:04.911508+00:00",
       "discovery_lens": "open_finance_chile",
       "estimated_capital": "",
@@ -16285,6 +16224,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-10T02:24:20.610949+00:00",
+      "discovery_lens": "nfc_smart_commerce",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "A Chilean provider offers NFC pet tags from CLP 12,990, with a pet profile, no app installation, lost mode, and direct contact with the owner; the page states that a mandatory subscription is not required.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "SmartNFC Personas — NFC pet tag and pricing",
+          "url": "https://www.smartnfc.cl/"
+        },
+        {
+          "claim": "A Chilean NFC seller publicly lists physical NFC products with virtual profiles from CLP 9,990 to CLP 28,790, including tags, cards, and business signage, demonstrating observable local customer-facing price points.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Precios Tarjetas NFC Chile — local NFC product pricing",
+          "url": "https://tarjetas-nfc.com/precios"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_87a7640317fea2e03b93",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-10T02:24:20.675982+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Lowest-cost falsification: create one Chile-localized sample listing and landing page showing a tag at or below the observed CLP 12,990–15,990 price range, then approach 10 independent pet groomers, veterinarians, shelters, or pet-supply stores with a physical sample and a preorder or consignment request. Record whether any party accepts a paid preorder, requests a trial batch, or permits a customer survey. Do not buy inventory until at least three unrelated prospects place deposits or one distributor agrees in writing to test the product. A second test is to compare conversion between NFC-only messaging and NFC-plus-QR lost-pet recovery messaging.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A small operator could test a narrowly targeted pet-safety product rather than compete broadly in NFC business cards. The economic mechanism is a one-time hardware sale, potentially combined with optional paid replacement, engraving, or profile-management services. Existing prices show customer-facing willingness to pay, but do not establish achievable margin or demand for a new entrant.",
+      "title": "No-app NFC lost-pet identification tags for Chilean pet-service distribution",
+      "type": "product_offer",
+      "unknowns": [],
+      "value_capture_mechanism": "Sell a configured NFC/QR pet tag containing a mobile lost-pet profile, with the tag remaining useful if the NFC function is unavailable through a printed QR fallback. Possible additional value capture is from local configuration, engraving, replacement tags, or distribution commissions; no margin or recurring revenue is assumed.",
+      "verified_sales": null,
+      "vertical": "physical_distribution",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-25T03:22:21.494578+00:00",
       "discovery_lens": "mining_materials",
       "estimated_capital": "",
@@ -18228,13 +18221,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-09T09:40:17.546415+00:00",
+  "generated_at": "2026-12-10T02:24:36.798798+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 153,
+  "rejected_excluded": 154,
   "reviewed_cards": 113,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 413,
+  "total_distinct_opportunities": 414,
   "watch": 260
 }

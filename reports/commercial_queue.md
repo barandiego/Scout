@@ -2,7 +2,7 @@
 
 Research assignment only. **Zero verified buyers, sales, or execution permissions.**
 
-- Generated: 2026-12-09T09:40:17.546415+00:00
+- Generated: 2026-12-10T02:24:36.798798+00:00
 - Research cards reviewed: 260
 - Narrow ideas selected for founder review: 4
 - Verified third-party receipts: **none**

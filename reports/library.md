@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-09T09:40:17.546415+00:00
+Generated: 2026-12-10T02:24:36.798798+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 260 (0 HQ survivors, 260 watches)
-- Rejected opportunities excluded: 153
+- Rejected opportunities excluded: 154
 - Critic-and-judge reviewed: 113
 - Autonomous execution authorization: 0
 
@@ -1293,16 +1293,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/normativa/ncg_514_2024.pdf; https://www.cmfchile.cl/educa/621/w3-article-85051.html
 
-### Chile SFA consent-and-API conformance test harness for early participants [opp_72a43af466b08d9345bd]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: Banks, account providers, fintech participants and other regulated institutions will need to validate consent handling, directory participation, API behavior, security controls and data exchange before or during staged onboarding. A reusable test asset could reduce repeated manual integration and compliance-validation work, but the exact mandatory test requirements remain dependent on technical specifications.
-- Value capture: A narrowly scoped paid test package or software asset: automated mock-provider endpoints, consent-state test cases, schema/field validation, negative tests for unauthorized access, audit-log checks and exportable evidence packs. The economic mechanism is selling reduced integration and pre-certification effort rather than selling financial intermediation or customer data.
-- Participation hypothesis: Build a local prototype against the public NCG 514 requirements and any CMF technical materials currently available; implement only non-sensitive mock data and consent flows. Contact publicly listed Chilean fintechs, payment providers, banks or industry associations to request five short discovery interviews, explicitly asking which SFA interface or consent tests they must evidence and whether they would pay for a sandbox validation run. Falsify the opportunity if at least two likely participants cannot identify a concrete test obligation, lack
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html; https://www.bcentral.cl/documents/33528/7849961/Informe%2Bde%2BEstabilidad%2BFinanciera%2BSegundo%2BSemestre%2B2025.pdf/15e2cf9a-a349-21e8-9989-7660445cddf6?t=1763148232836
-
 ### Chile SFA technical-conformance test harness for July 2027 implementation [opp_fb3cadb8fae90ba9ffb4]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Financial institutions and regulated SFA participants have a defined implementation deadline and technical requirements. A reusable conformance and regression-testing asset could reduce integration rework before production participation; this is narrower and more executable than general fintech consulting.
@@ -2252,6 +2242,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.aither.cl/tap/; https://pymevisible.cl/productos
+
+### No-app NFC lost-pet identification tags for Chilean pet-service distribution [opp_87a7640317fea2e03b93]
+- Status: WATCH_REQUIRES_VALIDATION | physical_distribution | Chile
+- Thesis: A small operator could test a narrowly targeted pet-safety product rather than compete broadly in NFC business cards. The economic mechanism is a one-time hardware sale, potentially combined with optional paid replacement, engraving, or profile-management services. Existing prices show customer-facing willingness to pay, but do not establish achievable margin or demand for a new entrant.
+- Value capture: Sell a configured NFC/QR pet tag containing a mobile lost-pet profile, with the tag remaining useful if the NFC function is unavailable through a printed QR fallback. Possible additional value capture is from local configuration, engraving, replacement tags, or distribution commissions; no margin or recurring revenue is assumed.
+- Participation hypothesis: Lowest-cost falsification: create one Chile-localized sample listing and landing page showing a tag at or below the observed CLP 12,990–15,990 price range, then approach 10 independent pet groomers, veterinarians, shelters, or pet-supply stores with a physical sample and a preorder or consignment request. Record whether any party accepts a paid preorder, requests a trial batch, or permits a customer survey. Do not buy inventory until at least three unrelated prospects place deposits or one distributor agrees in writing to test the product. A se
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.smartnfc.cl/; https://tarjetas-nfc.com/precios
 
 ### Non-China rare-earth magnet supply-chain traceability dossier [opp_3af35ecb2f9f45fcd171]
 - Status: WATCH_REQUIRES_VALIDATION | physical_distribution | United States, Europe, Japan, Australia

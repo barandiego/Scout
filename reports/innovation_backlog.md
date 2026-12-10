@@ -1768,18 +1768,6 @@ Candidates: 260
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html
 
-## Chile SFA consent-and-API conformance test harness for early participants
-- Status: watch | open_finance_chile
-- Current idea: Banks, account providers, fintech participants and other regulated institutions will need to validate consent handling, directory participation, API behavior, security controls and data exchange before or during staged onboarding. A reusable test asset could reduce repeated manual integration and compliance-validation work, but the exact mandatory test requirements remain dependent on technical specifications.
-- Potential economic capture: A narrowly scoped paid test package or software asset: automated mock-provider endpoints, consent-state test cases, schema/field validation, negative tests for unauthorized access, audit-log checks and exportable evidence packs. The economic mechanism is selling reduced integration and pre-certification effort rather than selling financial intermediation or customer data.
-- **Research routes to test (NOT validated claims):**
-  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
-  - Check license perimeter, API access, legal compliance and competitor pricing.
-  - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html; https://www.bcentral.cl/documents/33528/7849961/Informe%2Bde%2BEstabilidad%2BFinanciera%2BSegundo%2BSemestre%2B2025.pdf/15e2cf9a-a349-21e8-9989-7660445cddf6?t=1763148232836
-
 ## Chile SFA data-access conformance and product-comparison asset
 - Status: watch | open_finance_chile
 - Current idea: The immediate value redistribution is not generic fintech demand; it is implementation work and reusable infrastructure for firms that must normalize institution-level product data, consent flows, access controls, error handling and API conformance before or during participation in the SFA. A narrow wedge is a test harness plus normalized public product/fee dataset, rather than attempting to become a regulated financial provider.
@@ -2631,6 +2619,18 @@ Candidates: 260
 - Critical gaps: Actual landed unit cost, customization cost, installation time, delivery cost, payment fees, defect/replacement rate, and gross margin at pilot scale.; Whether venues will pay materially more than the direct prices offered by existing Chilean suppliers.; Incremental conversion from plate exposure to completed reviews, bookings, menu views, orders, or revenue by venue type.
 - Possible initial budget:
 - Source URLs: https://tarjetas-nfc.com/; https://www.tuk.cl/es-cl/pages/para-empresas; https://linkd.cl/
+
+## No-app NFC lost-pet identification tags for Chilean pet-service distribution
+- Status: watch | physical_distribution
+- Current idea: A small operator could test a narrowly targeted pet-safety product rather than compete broadly in NFC business cards. The economic mechanism is a one-time hardware sale, potentially combined with optional paid replacement, engraving, or profile-management services. Existing prices show customer-facing willingness to pay, but do not establish achievable margin or demand for a new entrant.
+- Potential economic capture: Sell a configured NFC/QR pet tag containing a mobile lost-pet profile, with the tag remaining useful if the NFC function is unavailable through a printed QR fallback. Possible additional value capture is from local configuration, engraving, replacement tags, or distribution commissions; no margin or recurring revenue is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Compare local product availability to supplier catalogs and independent consumer interest.
+  - Check import, tax, return, certification and delivery economics before estimating margin.
+  - Try a legitimate pre-order/waitlist test with transparent fulfillment conditions.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.smartnfc.cl/; https://tarjetas-nfc.com/precios
 
 ## Non-China rare-earth magnet supply-chain traceability dossier
 - Status: watch | physical_distribution
