@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-10T02:24:36.798798+00:00",
+  "generated_at": "2026-12-10T19:14:11.500033+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -104,14 +104,14 @@
   "high_concentration": [
     {
       "cards": 107,
-      "share": 0.412,
+      "share": 0.41,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 104,
+  "theme_count": 105,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -820,6 +820,15 @@
     },
     {
       "all_opportunity_ids": [
+        "opp_c6342b530180e8dad9a4"
+      ],
+      "count": 1,
+      "representative_id": "opp_c6342b530180e8dad9a4",
+      "reviewed_count": 0,
+      "theme": "geographic_arbitrage:spanish_ai_trainer"
+    },
+    {
+      "all_opportunity_ids": [
         "opp_334ae5f622cc6493bb21"
       ],
       "count": 1,
@@ -1206,6 +1215,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 260,
+  "total_original_cards": 261,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

@@ -3317,6 +3317,42 @@
       "category": "geographic_arbitrage",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Submit one application through the employer-hosted Greenhouse application page. Before doing unpaid qualification work beyond a reasonable screening exercise, ask for written confirmation of: Chile eligibility, final rate, minimum/expected task volume, whether payment is hourly or task-based, approval/rejection rules, payment method, payout timing and tax/contractor documentation. Lowest-cost falsification: complete the application and request those terms; abandon if Chile is excluded, the rate is materially below the stated range, work is unavailable, or any fee/deposit is requested. A separate OneForma listing illustrates the key risk: comparable language-evaluation work may be paid per approved task rather than hourly, with variable availability and twice-monthly payment processing. ([job-boards.greenhouse.io](https://job-boards.greenhouse.io/agency/jobs/4655007101?utm_source=openai))",
+      "current_thesis": "This is an executable application route rather than proof of income: the operator may convert Chilean Spanish and English/linguistic-review skills into paid contractor work, but selection, task allocation, final rate and volume remain unverified.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile; remote",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Spanish (Chile) AI trainer and linguistic evaluator contract application",
+      "opportunity_id": "opp_c6342b530180e8dad9a4",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Test a foreign-proven product with verifiable Chilean competitor coverage and local price/feature comparisons.",
+        "Localise distribution, after-sales support or financing rather than merely translating a product.",
+        "Use an authorised small supplier quote and real buyer signal before import."
+      ],
+      "supporting_source_urls": [
+        "https://job-boards.greenhouse.io/agency/jobs/4655007101",
+        "https://cl.linkedin.com/jobs/view/bilingual-translation-quality-rater-at-oneforma-4487896570"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Apply directly to the listed contract role, complete any screening or qualification process, and accept only work with written confirmation of approved-task rules, final hourly rate, payment schedule, contractor terms and Chile eligibility. Do not treat the advertised range as realized earnings.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "geographic_arbitrage",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Apply through the employer's Greenhouse application using evidence of Chilean Spanish fluency plus relevant translation, teaching, editing, linguistics, or localization experience. Before investing substantial time, confirm in writing the exact rate, whether work is paid hourly or per accepted task, expected task availability, age and identity requirements, contractor tax/payment method, and whether applicants resident in Chile are currently eligible. Lowest-cost falsification test: submit the application and ask the recruiter one concise question about guaranteed task availability and payment basis; treat the opportunity as zero income until a written offer and paid task are received. Do not pay any fee or deposit.",
       "current_thesis": "A qualified Chilean Spanish speaker can access a dollar-denominated contractor application without paying an application fee, but the economic value is contingent on passing screening and receiving tasks; the published range is not evidence of realized earnings.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9892,7 +9928,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-10T02:24:36.929404+00:00",
+  "generated_at": "2026-12-10T19:14:11.637583+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

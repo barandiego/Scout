@@ -1,10 +1,10 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-10T02:24:36.398738+00:00
+Generated: 2026-12-10T19:14:11.148414+00:00
 
-- outcome: SUCCESS
+- outcome: DEGRADED_SUCCESS
 - ok: True
-- lenses: ['asset_ownership', 'nfc_smart_commerce', 'vertical_farming_economics']
+- lenses: ['energy_localization', 'wildcard', 'remote_paid_evaluation']
 - raw_candidates: 1
 - parseable_candidates: 1
 - normalized_candidates: 1
@@ -17,12 +17,12 @@ Generated: 2026-12-10T02:24:36.398738+00:00
 - judge_reviews: 0
 - survivors: 0
 - watches: 1
-- rejected: 1
-- errors_by_stage: {}
+- rejected: 0
+- errors_by_stage: {'critic': 1}
 - rejection_reasons: {}
-- cost_usd: 0.0288694
+- cost_usd: 0.02793505
 - cost_uncertain: False
-- budget_remaining_usd: 0.0511306
+- budget_remaining_usd: 0.05206495
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Apply to TELUS Digital Online Data Analyst — Chile: deferred_by_review_cap
 - Marketplace price-and-buy-box monitoring as a narrow validation service: deferred_by_review_cap
 - Residential netbilling verification calculator for Chilean solar customers: deferred_by_review_cap
 - Local, CPU-first document extraction pack for Chilean procurement and accounting PDFs: deferred_by_review_cap
@@ -51,13 +50,15 @@ No survivors. Scout does not manufacture a daily winner.
 - Chile Open Finance conformance harness for small fintech participants: deferred_by_review_cap
 - Chile Open Finance conformance-test harness for fintech integrations: Official CMF sources in the provided provenance support that Chile’s Open Finance System has a published technical annex/developer environment and that ATENA exists ahead of production rollout; therefore the regulatory-change premise is not inherently unverified or misread. A narrowly framed implementation-readiness testing workflow appears legally plausible because it evaluates a client’s authorized implementation rather than collecting consumer financial data or representing regulatory approval. However, the core feasibility and value-capture assumptions remain unproven: ATENA may already provide materially equivalent testing, and access/credential rules may prevent an independent vendor from executing useful tests for clients. The likely Chile-only buyer pool is narrow, regulated buyers may procure bundled integration services from incumbents, and staggered deadlines weaken urgency. This is HQ-worthy only as a tightly bounded validation research wedge, not as a conclusion to build a platform.
 - No-app NFC lost-pet identification tags for Chilean pet-service distribution: deferred_by_review_cap
+- Spanish (Chile) AI trainer and linguistic evaluator contract application: critic_invalid_output
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
-    "research_queue_unreviewed=133"
+    "deep_review_lane=fresh",
+    "research_queue_unreviewed=133",
+    "critic:invalid_decision"
   ],
   "stages": [
     {
@@ -65,40 +66,43 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 32,
+      "grounded_source_count": 35,
       "search_source_urls": [
-        "https://ageyetech.com/es/faq",
-        "https://agris.fao.org/search/en/providers/122535/records/65df43b8b766d82b180100a7",
-        "https://arxiv.org/abs/2507.18419",
-        "https://arxiv.org/abs/2607.26968",
-        "https://credencialeschile.cl/categoria-producto/nfc/",
-        "https://d-nb.info/1371588600/34",
-        "https://elpais.com/chile/2025-07-04/los-pagos-con-tarjetas-telefonos-y-plataformas-digitales-ganan-terreno-en-chile.html",
-        "https://en.wikipedia.org/wiki/Hydrofarm",
-        "https://en.wikipedia.org/wiki/IFarm",
-        "https://en.wikipedia.org/wiki/Stacked_Farm",
-        "https://linkd.cl/",
-        "https://linkin.cl/catalogo?categoria=negocios",
-        "https://oes.chileanjar.cl/files/CJAR240420-85-3-2025.pdf",
-        "https://ojs.bonviewpress.com/index.php/GLCE/article/download/6983/1840/62858",
-        "https://paymentscmi.com/pcmi-presentations/2025_PCMI_LAC-The-One-Thing-Payment-Trends_Report-version.pdf",
-        "https://popl.cl/es/",
-        "https://pymevisible.cl/productos/tarjeta-personalizada",
-        "https://tarjetas-nfc.com/precios",
-        "https://time.com/6232722/chile-drought-evaporation-climate-change/",
-        "https://www.axios.com/local/chicago/2026/08/10/downtown-vertical-farming-venture-takes-root",
-        "https://www.axios.com/local/tampa-bay/2023/07/03/magical-grow-garyn-angel-hydroponic-medical-marijuana",
-        "https://www.citytap.cl/pdf/CITYTAP_TARJETAYDOMO_LEADNET.pdf",
-        "https://www.gardeningknowhow.com/garden-how-to/shop/best-indoor-garden-systems",
-        "https://www.gardeningknowhow.com/ideas-inspiration/zooey-deschanel-hydroponics",
-        "https://www.mdpi.com/2311-7524/12/8/972",
-        "https://www.mdpi.com/2311-7524/12/8/972/pdf?version=1785896872",
-        "https://www.reddit.com/r/NFC/comments/1vw9yun/nfc_business_cards_without_a_subscription_honest/",
-        "https://www.sciencedirect.com/science/article/pii/S0196890425011707",
-        "https://www.smartnfc.cl/",
-        "https://www.smartnfc.cl/personas",
-        "https://www.youtube.com/watch?v=429kkdsnywk",
-        "https://www.youtube.com/watch?v=jSJUrcZA7VQ"
+        "https://apnews.com/article/267c7040d4e5c4b1b7149ea69a68654b",
+        "https://cdn.careers.sh/en/company/telus-digital-ai-community/jobs/546034",
+        "https://cincodias.elpais.com/companias/2026-03-03/la-espanola-solarig-cierra-un-acuerdo-con-tesla-para-el-mantenimiento-de-sus-baterias-estacionarias-en-chile.html",
+        "https://cl.indeed.com/Empleos-de-English-remote-en-Santiago",
+        "https://cl.linkedin.com/jobs/view/bilingual-translation-quality-rater-at-oneforma-4487896570",
+        "https://cl.linkedin.com/jobs/view/online-rater-for-ai-models-spanish-chile-and-english-remote-part-time-work-from-home-at-rws-3908896832",
+        "https://documents1.worldbank.org/curated/en/099633510062660084/pdf/IDU-e1981281-cc99-4f84-b343-ed2f8292b62d.pdf",
+        "https://elpais.com/chile/2026-09-12/economia-incomoda.html",
+        "https://elpais.com/chile/2026-11-15/tecnicamente-hablando.html",
+        "https://elpais.com/chile/2026-12-04/la-ocde-pronostica-una-caida-del-06-del-pib-de-chile-en-2026.html",
+        "https://elpais.com/chile/2026-12-05/desempleo-la-cuenta-que-no-cuadra.html",
+        "https://elpais.com/chile/2026-12-06/reducir-la-inversion-publica-en-recesion-cual-es-la-escuela-economica-detras.html",
+        "https://elpais.com/chile/2026-12-07/la-inflacion-en-chile-se-acelera-mas-de-lo-esperado-en-noviembre-y-llega-a-un-48-anual.html",
+        "https://en.wikipedia.org/wiki/Economy_of_Chile",
+        "https://job-boards.greenhouse.io/agency/jobs/4655007101",
+        "https://job-boards.greenhouse.io/agency/jobs/4655007101",
+        "https://lemonr.careers-page.com/jobs/51c79bdb-c61d-43b9-856b-2cc5bf4cffca",
+        "https://raterdesk.com/es/jobs/country/chile",
+        "https://www.bcentral.cl/contenido/-/details/publicaciones/politica-monetaria/ipom-septiembre-2026",
+        "https://www.bcentral.cl/documents/33528/8073461/Informe%2Bde%2BPol%C3%ADtica%2BMonetaria%2BSeptiembre%2B2026%2B%28Bradesco%29%2B-%2BKevin%2BCowan%2C%2BConsejero.pdf/18f6e2db-1c60-7885-4c39-d8b84a0675b5?t=1790081376702",
+        "https://www.bcentral.cl/documents/33528/8574507/Cuentas%2BNacionales%2BSegundo%2BTrimestre%2B2026.pdf/c0ddf85e-8630-321e-7a23-9b6a9cac5118?t=1792619855648",
+        "https://www.bcentral.cl/documents/33528/8616225/Banco%2BCentral%2Bpublica%2Bel%2BInforme%2Bde%2BPol%C3%ADtica%2BMonetaria%2B%28IPoM%29%2Bde%2Bseptiembre%2Bde%2B2026.pdf/05ccc75d-0352-0135-612e-083c8c83ae0e?t=1788977355314",
+        "https://www.bcentral.cl/documents/33528/8616225/Box%2BI.3%2BIPoM%2BSeptember%2B2026.pdf/99c6d815-67c1-cbf8-6c92-8eee5e2f59f2?t=1790205874201",
+        "https://www.bcentral.cl/documents/33528/8616225/Monetary%2BPolicy%2BReport%2BSeptember%2B2026.pdf/04b3c662-752a-3ae5-3adb-87ca35ad980b?t=1790205942504",
+        "https://www.hirexlabs.com/jobs/spanish-chile-linguistic-expert/",
+        "https://www.mercadopublico.cl/Home/PlanDeCompra?esNuevaHome=true",
+        "https://www.metaintro.com/job/spanish-ai-data-rater-at-welocalize-d351379c-6203-57e6-bb1e-a6cb46114975",
+        "https://www.reddit.com/r/AIJobs/comments/1xyxwzy/hiring_ai_evaluation_rubric_auditors_6085hr/",
+        "https://www.reddit.com/r/AIdatatrainingjobs/comments/1uax4hh/hiring_internetnative_bilingual_evaluator_expert/",
+        "https://www.reddit.com/r/RemoteJobs/comments/wy39tk",
+        "https://www.reddit.com/r/freelance_forhire/comments/1ruguil/hiring_work_from_anywhere_multiple_remote_roles/",
+        "https://www.reddit.com/r/jobhuntify/comments/1wv053q/remote_job_appen_remote_work_from_home_record/",
+        "https://www.youtube.com/watch?v=XUzhzCPtelw",
+        "https://www.youtube.com/watch?v=qthg14VQ-HM",
+        "https://yoailabs.com/remote-jobs/chile/"
       ]
     },
     {
@@ -118,67 +122,46 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_72a43af466b08d9345bd",
+      "candidate_id": "opp_c6342b530180e8dad9a4",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
-      "search_source_urls": [
-        "https://openfinancechile.atlassian.net/wiki/spaces/OFAC/pages/706413375/Entidad%2BFinanciera%2BSimulada%2BSandbox%2BEFS",
-        "https://sfasandbox.cl/",
-        "https://sfasandbox.cl/docs.php",
-        "https://www.3htp.com/2026/",
-        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa2.php?entidad_web=RGAGF&hidden_mercado=V",
-        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
-        "https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html",
-        "https://www.cmfchile.cl/portal/prensa/615/articles-86462_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-100345_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-102547_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-96819_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-115287.html",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
-      ]
+      "grounded_source_count": 0,
+      "search_source_urls": []
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_72a43af466b08d9345bd",
-      "coercions": [
-        "contrary_evidence"
-      ]
+      "candidate_id": "opp_c6342b530180e8dad9a4",
+      "coercions": []
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 327,
-      "cache_write_tokens": 5568,
+      "reasoning_tokens": 237,
+      "cache_write_tokens": 5569,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0141682,
+      "cumulative_cost_usd": 0.01409865,
       "model": "gpt-5.6-luna",
-      "input_tokens": 14079,
+      "input_tokens": 14109,
       "cached_tokens": 0,
-      "output_tokens": 895,
+      "output_tokens": 832,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0141682
+      "estimated_cost_usd": 0.01409865
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 207,
-      "cache_write_tokens": 5656,
+      "reasoning_tokens": 130,
+      "cache_write_tokens": 5344,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0288694,
+      "cumulative_cost_usd": 0.02793505,
       "model": "gpt-5.6-luna",
-      "input_tokens": 14166,
+      "input_tokens": 11570,
       "cached_tokens": 0,
-      "output_tokens": 1321,
+      "output_tokens": 1046,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0147012
+      "estimated_cost_usd": 0.0138364
     }
   ]
 }

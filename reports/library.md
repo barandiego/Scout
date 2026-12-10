@@ -1,10 +1,10 @@
 # Scout — opportunity library
 
-Generated: 2026-12-10T02:24:36.798798+00:00
+Generated: 2026-12-10T19:14:11.500033+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 260 (0 HQ survivors, 260 watches)
+- Active research: 261 (0 HQ survivors, 261 watches)
 - Rejected opportunities excluded: 154
 - Critic-and-judge reviewed: 113
 - Autonomous execution authorization: 0
@@ -2522,6 +2522,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://agritechobservatory.review.fao.org/fr/farmdroid-fd20
+
+### Spanish (Chile) AI trainer and linguistic evaluator contract application [opp_c6342b530180e8dad9a4]
+- Status: WATCH_REQUIRES_VALIDATION | geographic_arbitrage | Chile; remote
+- Thesis: This is an executable application route rather than proof of income: the operator may convert Chilean Spanish and English/linguistic-review skills into paid contractor work, but selection, task allocation, final rate and volume remain unverified.
+- Value capture: Apply directly to the listed contract role, complete any screening or qualification process, and accept only work with written confirmation of approved-task rules, final hourly rate, payment schedule, contractor terms and Chile eligibility. Do not treat the advertised range as realized earnings.
+- Participation hypothesis: Submit one application through the employer-hosted Greenhouse application page. Before doing unpaid qualification work beyond a reasonable screening exercise, ask for written confirmation of: Chile eligibility, final rate, minimum/expected task volume, whether payment is hourly or task-based, approval/rejection rules, payment method, payout timing and tax/contractor documentation. Lowest-cost falsification: complete the application and request those terms; abandon if Chile is excluded, the rate is materially below the stated range, work is unav
+- Critic/judge: critic_invalid_output
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://job-boards.greenhouse.io/agency/jobs/4655007101; https://cl.linkedin.com/jobs/view/bilingual-translation-quality-rater-at-oneforma-4487896570
 
 ### Spanish (Chile) AI-training evaluation work through Outlier [opp_4112cb1232648624dc0b]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile

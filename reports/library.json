@@ -17736,6 +17736,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-10T19:13:59.492309+00:00",
+      "discovery_lens": "remote_paid_evaluation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Active application page describing a remote contract role for Spanish (Chile) language experts, responsibilities, qualifications and an advertised USD 8–65/hour range subject to experience, expertise and geographic review.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Spanish (Chile) Language Expert - Freelance AI Trainer Project",
+          "url": "https://job-boards.greenhouse.io/agency/jobs/4655007101"
+        },
+        {
+          "claim": "Comparable remote language-evaluation work is task-based, paid per approved task in USD, subject to project availability and mandatory certifications; payments are described as twice monthly.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Bilingual Translation Quality Rater — OneForma Chile",
+          "url": "https://cl.linkedin.com/jobs/view/bilingual-translation-quality-rater-at-oneforma-4487896570"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [],
+      "geography": "Chile; remote",
+      "id": "opp_c6342b530180e8dad9a4",
+      "judge_reviewed": false,
+      "judgment": "critic_invalid_output",
+      "last_record_updated_at": "2026-12-10T19:14:10.927605+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Submit one application through the employer-hosted Greenhouse application page. Before doing unpaid qualification work beyond a reasonable screening exercise, ask for written confirmation of: Chile eligibility, final rate, minimum/expected task volume, whether payment is hourly or task-based, approval/rejection rules, payment method, payout timing and tax/contractor documentation. Lowest-cost falsification: complete the application and request those terms; abandon if Chile is excluded, the rate is materially below the stated range, work is unavailable, or any fee/deposit is requested. A separate OneForma listing illustrates the key risk: comparable language-evaluation work may be paid per approved task rather than hourly, with variable availability and twice-monthly payment processing. ([job-boards.greenhouse.io](https://job-boards.greenhouse.io/agency/jobs/4655007101?utm_source=openai))",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "This is an executable application route rather than proof of income: the operator may convert Chilean Spanish and English/linguistic-review skills into paid contractor work, but selection, task allocation, final rate and volume remain unverified.",
+      "title": "Spanish (Chile) AI trainer and linguistic evaluator contract application",
+      "type": "paid_remote_evaluation",
+      "unknowns": [],
+      "value_capture_mechanism": "Apply directly to the listed contract role, complete any screening or qualification process, and accept only work with written confirmation of approved-task rules, final hourly rate, payment schedule, contractor terms and Chile eligibility. Do not treat the advertised range as realized earnings.",
+      "verified_sales": null,
+      "vertical": "geographic_arbitrage",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-02T04:26:20.166711+00:00",
       "discovery_lens": "remote_paid_evaluation",
       "estimated_capital": "",
@@ -18221,13 +18275,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-10T02:24:36.798798+00:00",
+  "generated_at": "2026-12-10T19:14:11.500033+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 154,
   "reviewed_cards": 113,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 414,
-  "watch": 260
+  "total_distinct_opportunities": 415,
+  "watch": 261
 }
