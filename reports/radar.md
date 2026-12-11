@@ -1,16 +1,40 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-10T08:57:07.495738+00:00
+Generated: 2026-12-11T06:01:01.513895+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 192
+- New this cycle: 209
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 727, ai 99, commerce 2, energy 613, robotics 359
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid, chile_nfc_commerce_news:unavailable_or_invalid
+- Categories: agriculture 737, ai 100, commerce 2, energy 602, robotics 359
 
 ## Recently encountered signals
+
+### StoneRangerHoist/smart-farming-iot-system
+- Source: https://github.com/StoneRangerHoist/smart-farming-iot-system
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### venky143-tech/Cloud-Hosted-AI-Decision-Support-System-for-Precision-Agriculture-and-Fertilizer-Recommendation
+- Source: https://github.com/venky143-tech/Cloud-Hosted-AI-Decision-Support-System-for-Precision-Agriculture-and-Fertilizer-Recommendation
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Cybersenki/Ai-fog-to-farm
+- Source: https://github.com/Cybersenki/Ai-fog-to-farm
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### yadavakash33133-pixel/airbots-smart-farming
+- Source: https://github.com/yadavakash33133-pixel/airbots-smart-farming
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### shwetapawar272006/AGROMIND-AI
 - Source: https://github.com/shwetapawar272006/AGROMIND-AI
@@ -434,30 +458,6 @@ Generated: 2026-12-10T08:57:07.495738+00:00
 
 ### sidsaxenaa/smart-crop-plannerr
 - Source: https://github.com/sidsaxenaa/smart-crop-plannerr
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### agrifuturelab/agrifuturelab.github.io
-- Source: https://github.com/agrifuturelab/agrifuturelab.github.io
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Boddupalli-Yashwanth/-RythuMitra-AI
-- Source: https://github.com/Boddupalli-Yashwanth/-RythuMitra-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### rohitrajethombre-sudo/Agrifuture-lab
-- Source: https://github.com/rohitrajethombre-sudo/Agrifuture-lab
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### likilikhit7136-cloud/AgroMind
-- Source: https://github.com/likilikhit7136-cloud/AgroMind
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
