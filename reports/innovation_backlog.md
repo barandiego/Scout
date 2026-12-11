@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 261
+Candidates: 262
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1552,6 +1552,18 @@ Candidates: 261
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
 
+## Chile Open Finance pre-conformance test pack for fintech teams
+- Status: watch | open_finance_chile
+- Current idea: A narrow, reproducible asset could help prospective participants identify integration and consent-flow gaps before formal testing. The opportunity is for a testable compliance-preparation wedge, not a claim that customers will pay or that the operator can certify compliance.
+- Potential economic capture: Potential sale of a downloadable, versioned test-fixture package plus a fixed-scope review session covering publicly documented API, consent, directory, and interoperability requirements. Price, buyer budget, permissions to redistribute technical material, and certification authority are unknown and must be validated before development.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System
+
 ## Chile Open Finance sandbox-readiness testing wedge
 - Status: watch | open_finance_chile
 - Current idea: Participating financial institutions and fintechs need to validate interoperability, directory integration, technical conformance, and payment/data-exchange workflows before production participation. A narrowly scoped reusable test harness, conformance checklist, or synthetic-data test suite could become a small software asset rather than a general consulting practice.
@@ -2352,7 +2364,7 @@ Candidates: 261
   - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
   - Check license perimeter, API access, legal compliance and competitor pricing.
   - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Critical gaps: Whether regulated participants have allocated budgets for external pre-compliance implementation support.; Which entities are eligible, actively preparing, and willing to buy from a new foreign or small provider.; Whether ATENA and CMF documentation are complete, stable, accessible, and reproducible without privileged onboarding.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/articles-82752_recurso_1.pdf; https://www.cmfchile.cl/portal/prensa/615/articles-99083_doc_pdf.pdf
 

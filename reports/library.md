@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-10T19:14:11.500033+00:00
+Generated: 2026-12-11T09:59:33.074387+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 261 (0 HQ survivors, 261 watches)
+- Active research: 262 (0 HQ survivors, 262 watches)
 - Rejected opportunities excluded: 154
-- Critic-and-judge reviewed: 113
+- Critic-and-judge reviewed: 114
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -242,6 +242,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether ATENA is sufficiently complete, stable, and accessible for all relevant participant categories, or whether it leaves substantial testing and observability ga; The number and identity of likely paying participants, their implementation budgets, procurement timelines, and willingness to hire a new foreign or unreferenced pro; Whether CMF will publish certification tooling, conformance suites, test fixtures, sandbox environments, or other free assets that eliminate the proposed product gap
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.cl/portal/principal/613/w3-article-92556.html
+
+### Pre-compliance implementation and sandbox testing for Chile Open Finance participants [opp_feeb29504969ee6e91ea]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: The actionable wedge is not launching an unlicensed financial product. It is a narrowly scoped implementation asset: API conformance checklists, test fixtures, consent-flow documentation and sandbox integration support for entities preparing before the regulatory start date. The timing creates a defined external milestone, but commercial demand and pricing remain unverified.
+- Value capture: Charge for a fixed-scope technical readiness assessment or implementation package only after identifying an entity that is permitted to participate and confirms a concrete integration need. Do not handle financial credentials, provide regulated advice or represent regulatory approval.
+- Participation hypothesis: Use the CMF developer portal and published technical materials to build a small demonstrator that validates one documented test flow without using real customer data. Identify 10 entities listed or described by CMF as potential participants, technology providers or affected institutions, and ask for a paid discovery or permission to test against their non-production environment. The lowest-cost falsification is to complete the demonstrator and seek one written statement of scope, access and payment from an eligible entity; stop if the CMF mater
+- Critic/judge: The regulatory premise is sufficiently grounded in CMF primary materials: Chile’s Open Finance System has published technical specifications and a regulator-supported sandbox/preparation path, with an effective-date milestone stated as July 2027. A narrowly limited, non-production implementation-readiness service can plausibly avoid the licensed financial-product perimeter if it does not initiate payments, access customer financial data
+- Next evidence gaps: Whether regulated participants have allocated budgets for external pre-compliance implementation support.; Which entities are eligible, actively preparing, and willing to buy from a new foreign or small provider.; Whether ATENA and CMF documentation are complete, stable, accessible, and reproducible without privileged onboarding.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/articles-82752_recurso_1.pdf; https://www.cmfchile.cl/portal/prensa/615/articles-99083_doc_pdf.pdf
 
 ### Pre-compliance monitoring for Chile’s Open Finance implementation [opp_8c5a7467be93278a7fb8]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -1503,16 +1513,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://pymevisible.cl/productos/tarjeta-google; https://tarjetas-nfc.com/precios; https://www.ondda.cl/
 
-### Pre-compliance implementation and sandbox testing for Chile Open Finance participants [opp_feeb29504969ee6e91ea]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: The actionable wedge is not launching an unlicensed financial product. It is a narrowly scoped implementation asset: API conformance checklists, test fixtures, consent-flow documentation and sandbox integration support for entities preparing before the regulatory start date. The timing creates a defined external milestone, but commercial demand and pricing remain unverified.
-- Value capture: Charge for a fixed-scope technical readiness assessment or implementation package only after identifying an entity that is permitted to participate and confirms a concrete integration need. Do not handle financial credentials, provide regulated advice or represent regulatory approval.
-- Participation hypothesis: Use the CMF developer portal and published technical materials to build a small demonstrator that validates one documented test flow without using real customer data. Identify 10 entities listed or described by CMF as potential participants, technology providers or affected institutions, and ask for a paid discovery or permission to test against their non-production environment. The lowest-cost falsification is to complete the demonstrator and seek one written statement of scope, access and payment from an eligible entity; stop if the CMF mater
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/articles-82752_recurso_1.pdf; https://www.cmfchile.cl/portal/prensa/615/articles-99083_doc_pdf.pdf
-
 ### Pre-registration and interoperability testing kit for Chilean Open Finance participants [opp_0e376520007ff15ddff6]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Small regulated entities and prospective participants face a concrete integration and testing requirement before production participation. A narrowly scoped implementation asset could reduce the cost of validating APIs, directory interoperability and required test evidence; this is an implementation wedge, not proof of recurring software demand.
@@ -1792,6 +1792,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
+
+### Chile Open Finance pre-conformance test pack for fintech teams [opp_a98d73b42bdcbea76925]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A narrow, reproducible asset could help prospective participants identify integration and consent-flow gaps before formal testing. The opportunity is for a testable compliance-preparation wedge, not a claim that customers will pay or that the operator can certify compliance.
+- Value capture: Potential sale of a downloadable, versioned test-fixture package plus a fixed-scope review session covering publicly documented API, consent, directory, and interoperability requirements. Price, buyer budget, permissions to redistribute technical material, and certification authority are unknown and must be validated before development.
+- Participation hypothesis: First, contact 8–12 Chilean fintechs, payment providers, lenders, data aggregators, and software vendors that publicly mention Fintech Act or Open Finance work; ask whether they already have an internal conformance checklist and whether they would review a two-page prototype. Separately, use only CMF-published specifications and original test fixtures, and request written clarification from CMF or legal counsel before redistributing any specification-derived material. Lowest-cost falsification: produce a 5–10 item checklist from public requirem
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System
 
 ### Chile Open Finance technical-conformance test harness for prospective participants [opp_92eda67d89877601fa5b]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-10T19:14:11.500033+00:00",
+  "generated_at": "2026-12-11T09:59:33.074387+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 106,
+      "other_cards_in_theme": 107,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -103,8 +103,8 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 107,
-      "share": 0.41,
+      "cards": 108,
+      "share": 0.412,
       "theme": "chile_open_finance"
     }
   ],
@@ -120,6 +120,7 @@
         "opp_8c5a7467be93278a7fb8",
         "opp_de6bbd059c9fa7fd72e5",
         "opp_19c39afc662c8bd68101",
+        "opp_feeb29504969ee6e91ea",
         "opp_0780c88e2a2577968655",
         "opp_1d8f6f3afd8ddd0f71ad",
         "opp_3d005ec125b4af90afb1",
@@ -181,7 +182,6 @@
         "opp_d517e62db4fe61e88e71",
         "opp_622921c1d4d434f9828e",
         "opp_7d0460a8723f281057ca",
-        "opp_feeb29504969ee6e91ea",
         "opp_68b251b56fcd3101a22e",
         "opp_1e211b9f8b40a404bf8c",
         "opp_fb3cadb8fae90ba9ffb4",
@@ -221,11 +221,12 @@
         "opp_0ae27c80ee88613962bd",
         "opp_f29eafd1adb3c963842f",
         "opp_9ddb6b98eca555f03277",
-        "opp_c7cf8a9bb7cffa19be70"
+        "opp_c7cf8a9bb7cffa19be70",
+        "opp_a98d73b42bdcbea76925"
       ],
-      "count": 107,
+      "count": 108,
       "representative_id": "opp_e65bfa2752c716623239",
-      "reviewed_count": 66,
+      "reviewed_count": 67,
       "theme": "chile_open_finance"
     },
     {
@@ -1215,6 +1216,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 261,
+  "total_original_cards": 262,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

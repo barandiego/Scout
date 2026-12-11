@@ -4871,6 +4871,42 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "First, contact 8–12 Chilean fintechs, payment providers, lenders, data aggregators, and software vendors that publicly mention Fintech Act or Open Finance work; ask whether they already have an internal conformance checklist and whether they would review a two-page prototype. Separately, use only CMF-published specifications and original test fixtures, and request written clarification from CMF or legal counsel before redistributing any specification-derived material. Lowest-cost falsification: produce a 5–10 item checklist from public requirements, offer it privately to the identified firms at no charge, and require at least two concrete expressions of interest or one paid pilot before building software. Do not represent the asset as CMF-approved, a certification, or access to ATENA unless permission is confirmed.",
+      "current_thesis": "A narrow, reproducible asset could help prospective participants identify integration and consent-flow gaps before formal testing. The opportunity is for a testable compliance-preparation wedge, not a claim that customers will pay or that the operator can certify compliance.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance pre-conformance test pack for fintech teams",
+      "opportunity_id": "opp_a98d73b42bdcbea76925",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential sale of a downloadable, versioned test-fixture package plus a fixed-scope review session covering publicly documented API, consent, directory, and interoperability requirements. Price, buyer budget, permissions to redistribute technical material, and certification authority are unknown and must be validated before development.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Build a minimal synthetic-data test harness against the publicly available SFA technical specifications and document which tests can be run in ATENA. Then contact five identifiable Chilean fintechs or implementation vendors through public channels, offering a no-cost compatibility screen and asking whether they would pay for a repeatable test pack or implementation artifact. Stop if the sandbox or developer materials are inaccessible, the tests cannot be automated, or none of five prospects confirms a concrete pre-production problem.",
       "current_thesis": "Participating financial institutions and fintechs need to validate interoperability, directory integration, technical conformance, and payment/data-exchange workflows before production participation. A narrowly scoped reusable test harness, conformance checklist, or synthetic-data test suite could become a small software asset rather than a general consulting practice.",
       "founder_hours_initial_unverified_estimate": "",
@@ -7443,9 +7479,13 @@
       "founder_hours_ongoing_unverified_estimate": "",
       "geography": "Chile",
       "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
+        "Whether regulated participants have allocated budgets for external pre-compliance implementation support.",
+        "Which entities are eligible, actively preparing, and willing to buy from a new foreign or small provider.",
+        "Whether ATENA and CMF documentation are complete, stable, accessible, and reproducible without privileged onboarding.",
+        "The exact scope of authorization, registration, security, privacy, and local-presence requirements for the proposed provider.",
+        "Number and capability of incumbent consulting firms, core-banking vendors, API providers, and Chilean fintech specialists competing for this work.",
+        "Expected contract values, sales-cycle duration, procurement requirements, and payment terms.",
+        "Whether the relevant integration work is one-time compliance labor or recurring operational support."
       ],
       "investment_authorized": false,
       "name": "Pre-compliance implementation and sandbox testing for Chile Open Finance participants",
@@ -9928,7 +9968,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-10T19:14:11.637583+00:00",
+  "generated_at": "2026-12-11T09:59:33.262463+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
