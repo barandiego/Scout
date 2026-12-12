@@ -1,55 +1,23 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 5500000.0,
-      "buyer": "CORPORACION MUNICIPAL DE ISLA DE PASCUA",
-      "closes_at": "2026-12-14T09:00:00",
-      "code": "1242159-39-COT26",
-      "estimated_budget": 5500000.0,
-      "name": "PRODUCTOS DE MERCHANDEISSING DESTINADOS A LA PRODUCCION Y DIFUCION DE LA IDENTIDAD CULTURAL DEL TAPATI RAPA NUI 2027.",
-      "products": 1,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 4000000.0,
-      "buyer": "HOSPITAL DR GUSTAVO FRICKE DE VINA DEL MAR",
+      "available_budget_clp": 6764500.0,
+      "buyer": "Servicio Local de Educación Pública Magallanes",
       "closes_at": "2026-12-14T12:00:00",
-      "code": "608-7582-COT26",
-      "estimated_budget": 4000000.0,
-      "name": "(TTV) INSUMO EQUIVALENTE A SUTURA ESTERIL COMPUESTA TRENZADA SINTETICA DE POLIDIOXANONA ABSORBIBLE (PDS) TEÑIDA Y POLIETILENO NO ABSORBIBLE NO TEÑIDO (SUTURA ORTHOCORD)",
-      "products": 1,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 4100000.0,
-      "buyer": "CORPORACION CULTURAL DE LA MUNICIPALIDAD DE PICHIDEGUA",
-      "closes_at": "2026-12-14T09:00:00",
-      "code": "1305313-39-COT26",
-      "estimated_budget": 4100000.0,
-      "name": "ADQUISICION DE EQUIPOS DE AUDIO E ILUMINACION",
-      "products": 3,
-      "region": "Región del Libertador General Bernardo O´Higgins"
-    },
-    {
-      "available_budget_clp": 250000.0,
-      "buyer": "UNIVERSIDAD DE CHILE",
-      "closes_at": "2026-12-14T10:30:00",
-      "code": "5613-526-COT26",
-      "estimated_budget": 250000.0,
-      "name": "EXTRACTORES EÓLICOS DE 20 PULGADAS Y PIEZAS DE TRANSICIÓN - CC1197",
-      "products": 2,
-      "region": "Región Metropolitana de Santiago"
+      "code": "1233613-583-COT26",
+      "estimated_budget": 6764500.0,
+      "name": "ADQUISICIÓN DE INSUMOS DE ENFERMERIA PARA LICEOS TÉCNICOS",
+      "products": 18,
+      "region": "Región de Magallanes y de la Antártica"
     }
   ],
-  "active_structurally_reconstructable_count": 4,
+  "active_structurally_reconstructable_count": 1,
   "diagnostics": {
-    "api_failures": {
-      "api_rate_limited": 4
-    },
+    "api_failures": {},
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 16,
+    "details_fetched": 20,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -61,24 +29,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-12T01:39:47Z",
-  "inserted_history": 16,
+  "generated_at": "2026-12-12T19:50:02Z",
+  "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_API_ERRORS",
+  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
   "phase1": {
-    "records": 16,
+    "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 2
+      "no_observable_competitive_prices": 8
     },
-    "resolved": 12,
-    "structurally_reconstructable": 14,
-    "with_observable_quote_totals": 10,
-    "with_purchase_order_indicator": 7
+    "resolved": 19,
+    "structurally_reconstructable": 12,
+    "with_observable_quote_totals": 11,
+    "with_purchase_order_indicator": 2
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-12T01:39:47Z"
+    "changed_to": "2026-12-12T19:50:02Z"
   }
 }
