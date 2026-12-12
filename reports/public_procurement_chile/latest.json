@@ -1,33 +1,55 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 1000000.0,
-      "buyer": "ILUSTRE TERCER TRIBUNAL AMBIENTAL",
-      "closes_at": "2026-12-14T10:00:00",
-      "code": "780724-90-COT26",
-      "estimated_budget": 1000000.0,
-      "name": "Suministro e instalación de cortinas roller blackout y  semitrasparente tipo sunscreen, para una oficina del Tribunal.",
+      "available_budget_clp": 5500000.0,
+      "buyer": "CORPORACION MUNICIPAL DE ISLA DE PASCUA",
+      "closes_at": "2026-12-14T09:00:00",
+      "code": "1242159-39-COT26",
+      "estimated_budget": 5500000.0,
+      "name": "PRODUCTOS DE MERCHANDEISSING DESTINADOS A LA PRODUCCION Y DIFUCION DE LA IDENTIDAD CULTURAL DEL TAPATI RAPA NUI 2027.",
       "products": 1,
-      "region": "Región de Los Ríos"
+      "region": "Región de Valparaíso"
     },
     {
-      "available_budget_clp": 1730000.0,
-      "buyer": "I MUNICIPALIDAD DE VALLENAR",
-      "closes_at": "2026-12-14T10:00:00",
-      "code": "2322-919-COT26",
-      "estimated_budget": 1730000.0,
-      "name": "Adquisición materiales y herramientas para mejoramiento, reparación y mantención de juegos infantiles",
+      "available_budget_clp": 4000000.0,
+      "buyer": "HOSPITAL DR GUSTAVO FRICKE DE VINA DEL MAR",
+      "closes_at": "2026-12-14T12:00:00",
+      "code": "608-7582-COT26",
+      "estimated_budget": 4000000.0,
+      "name": "(TTV) INSUMO EQUIVALENTE A SUTURA ESTERIL COMPUESTA TRENZADA SINTETICA DE POLIDIOXANONA ABSORBIBLE (PDS) TEÑIDA Y POLIETILENO NO ABSORBIBLE NO TEÑIDO (SUTURA ORTHOCORD)",
       "products": 1,
-      "region": "Región de Atacama"
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 4100000.0,
+      "buyer": "CORPORACION CULTURAL DE LA MUNICIPALIDAD DE PICHIDEGUA",
+      "closes_at": "2026-12-14T09:00:00",
+      "code": "1305313-39-COT26",
+      "estimated_budget": 4100000.0,
+      "name": "ADQUISICION DE EQUIPOS DE AUDIO E ILUMINACION",
+      "products": 3,
+      "region": "Región del Libertador General Bernardo O´Higgins"
+    },
+    {
+      "available_budget_clp": 250000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-14T10:30:00",
+      "code": "5613-526-COT26",
+      "estimated_budget": 250000.0,
+      "name": "EXTRACTORES EÓLICOS DE 20 PULGADAS Y PIEZAS DE TRANSICIÓN - CC1197",
+      "products": 2,
+      "region": "Región Metropolitana de Santiago"
     }
   ],
-  "active_structurally_reconstructable_count": 2,
+  "active_structurally_reconstructable_count": 4,
   "diagnostics": {
-    "api_failures": {},
+    "api_failures": {
+      "api_rate_limited": 4
+    },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 20,
+    "details_fetched": 16,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -39,24 +61,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-11T05:58:46Z",
-  "inserted_history": 20,
+  "generated_at": "2026-12-12T01:39:47Z",
+  "inserted_history": 16,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
+  "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 20,
+    "records": 16,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 3
+      "no_observable_competitive_prices": 2
     },
-    "resolved": 18,
-    "structurally_reconstructable": 17,
-    "with_observable_quote_totals": 15,
-    "with_purchase_order_indicator": 0
+    "resolved": 12,
+    "structurally_reconstructable": 14,
+    "with_observable_quote_totals": 10,
+    "with_purchase_order_indicator": 7
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-11T05:58:46Z"
+    "changed_to": "2026-12-12T01:39:47Z"
   }
 }
