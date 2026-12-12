@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-12T01:44:00.126685+00:00
+Generated: 2026-12-12T19:55:52.034362+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 249
+- New this cycle: 192
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 734, ai 106, commerce 2, energy 600, robotics 358
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 746, ai 102, commerce 2, energy 593, robotics 357
 
 ## Recently encountered signals
+
+### gokulsivakumar4119-tech/Formsathi-AI
+- Source: https://github.com/gokulsivakumar4119-tech/Formsathi-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### gedelarohithkumar/SMART-IRRIGATION
+- Source: https://github.com/gedelarohithkumar/SMART-IRRIGATION
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### piramanayagam-web/Smart-farming-
 - Source: https://github.com/piramanayagam-web/Smart-farming-
@@ -446,18 +458,6 @@ Generated: 2026-12-12T01:44:00.126685+00:00
 
 ### ASAD1960/TERRAVANT
 - Source: https://github.com/ASAD1960/TERRAVANT
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### NithishG04/Smart_Agri_AI
-- Source: https://github.com/NithishG04/Smart_Agri_AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### ganeshghayal86-ai/Smart-Agriculture-Management-System
-- Source: https://github.com/ganeshghayal86-ai/Smart-Agriculture-Management-System
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
