@@ -1384,18 +1384,6 @@ Candidates: 263
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640
 
-## Chile Open Finance conformance-test harness for early sandbox participants
-- Status: watch | open_finance_chile
-- Current idea: Institutions preparing for participation will need repeatable integration, regression, and evidence-generation workflows rather than one-off manual testing. A narrowly scoped software asset could reduce repeated compliance-testing effort across multiple implementations.
-- Potential economic capture: A subscription or fixed-fee license for a reusable test harness covering API conformance, directory registration, version-diff detection, request/response logging, and exportable test evidence. The evidence does not establish a market price, procurement commitment, or willingness to pay.
-- **Research routes to test (NOT validated claims):**
-  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
-  - Check license perimeter, API access, legal compliance and competitor pricing.
-  - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html
-
 ## Chile Open Finance conformance-test harness for fintech integrations
 - Status: watch | open_finance_chile
 - Current idea: Fintechs, payment providers, and other prospective participants have a defined technical target and a time-bound implementation milestone. A narrowly scoped test harness that validates API enrollment, consent, security, error handling, and interoperability against the published specifications could reduce failed integration cycles before production.
@@ -2967,6 +2955,18 @@ Candidates: 263
 - Critical gaps: Number, size, crop mix, and geographic concentration of existing Chilean indoor or hydroponic growers that use artificial lighting.; Actual Chilean electricity tariffs, demand charges, time-of-use pricing, and renewable-energy arrangements applicable to target facilities.; Lighting, HVAC, pumping, dehumidification, and refrigeration shares of total site electricity consumption.
 - Possible initial budget:
 - Source URLs: https://arxiv.org/abs/2507.18419; https://arxiv.org/abs/2510.03686; https://ers.usda.gov/sites/default/files/_laserfiche/publications/108221/EIB-264.pdf
+
+## Low-cost open-source robot-arm assembly and validation kits around Seeed reBot B601
+- Status: watch | robotics_agritech
+- Current idea: The price and documentation reduce the hardware barrier for small robotics labs, educators and developers, but leave a concrete implementation gap: sourcing the BOM, assembling the arm, validating calibration, and producing a repeatable camera/teleoperation setup. The opportunity is not generic robotics consulting; it is a standardized, reproducible physical kit and acceptance-test asset.
+- Potential economic capture: Offer a narrowly defined reBot B601 parts-and-validation package: sourced BOM, assembly, calibration report, ROS2/LeRobot smoke test, and a documented camera-and-clamp configuration. The economic mechanism is payment for reducing procurement and setup friction relative to buying or independently assembling the system. No buyer, margin, or resale permission is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.seeedstudio.com/blog/2026/04/20/seeed-studio-launches-rebot-arm-b601-a-fully-open-source-robotic-arm-built-for-physical-ai/; https://wiki.seeedstudio.com/robotics/rebot_physical_ai_course_chapter_3/
 
 ## Low-cost orchard maturity and yield-scanning service using commercially available sensors
 - Status: watch | robotics_agritech

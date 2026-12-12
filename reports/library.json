@@ -13662,60 +13662,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-25T15:33:47.778670+00:00",
-      "discovery_lens": "asset_ownership",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "CMF states that ATENA enables institutions to test integrations, interoperability with the Directory of Participants, and preparation for technical compliance before the Open Finance System enters into force in July 2027.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
-          "url": "https://cmfchile.cl/portal/principal/623/w4-article-113974.html"
-        },
-        {
-          "claim": "CMF describes the 2026 amendment to General Rule No. 514 and incorporation of the technical annex governing implementation of Chile’s Open Finance System.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
-          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.88,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_2eab3c54ff3018b1187b",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-25T15:33:47.835282+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Build a minimal local harness against publicly available ATENA/Open Finance technical specifications and test it with one consenting fintech, bank, or technology provider. Falsify cheaply by asking five prospective participants whether they can run the test suite without procurement approval and whether at least one would pay for a pilot; stop if the specifications are inaccessible, sandbox access is unavailable, or no participant identifies a recurring testing burden. Do not represent the tool as CMF-approved or use production financial data without authorization.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "Institutions preparing for participation will need repeatable integration, regression, and evidence-generation workflows rather than one-off manual testing. A narrowly scoped software asset could reduce repeated compliance-testing effort across multiple implementations.",
-      "title": "Chile Open Finance conformance-test harness for early sandbox participants",
-      "type": "reusable_software_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "A subscription or fixed-fee license for a reusable test harness covering API conformance, directory registration, version-diff detection, request/response logging, and exportable test evidence. The evidence does not establish a market price, procurement commitment, or willingness to pay.",
-      "verified_sales": null,
-      "vertical": "open_finance_chile",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-12-12T05:06:52.259052+00:00",
       "discovery_lens": "ai_open_source",
       "estimated_capital": "",
@@ -16030,6 +15976,60 @@
       "value_capture_mechanism": "A fixed-scope inspection feasibility study consisting of sample-image collection, baseline model or rule-based detector, false-positive/false-negative measurement, and an installation-risk assessment. A later purchase order, retrofit, or integration fee is possible but not evidenced and must not be assumed.",
       "verified_sales": null,
       "vertical": "innovation_adoption",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-12T23:42:25.846015+00:00",
+      "discovery_lens": "robotics_automation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Seeed describes the B601 as fully open source, with CAD, BOM and assembly guides, and gives a target build cost below $1,000.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Seeed Studio Launches reBot Arm B601",
+          "url": "https://www.seeedstudio.com/blog/2026/04/20/seeed-studio-launches-rebot-arm-b601-a-fully-open-source-robotic-arm-built-for-physical-ai/"
+        },
+        {
+          "claim": "Seeed documents the reBot arm as required course hardware and identifies associated power, camera, mounting and clamping components.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Chapter 3 - Hardware Selection for Courses",
+          "url": "https://wiki.seeedstudio.com/robotics/rebot_physical_ai_course_chapter_3/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.88,
+      "falsification_conditions": [],
+      "geography": "United States",
+      "id": "opp_69de13877f3ba84ecfbb",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-12T23:42:25.978536+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use the public BOM and documentation to build one demonstrator only after confirming component availability and license/commercial-use constraints. Publish a fixed-scope quotation or refundable preorder for one assembled-and-tested unit, then contact robotics educators, university labs and independent developers whose public projects use reBot/ROS2/LeRobot. Treat the listed $1,197-$1,499 arm prices as a verifiable purchase-price benchmark, not as evidence of achievable margin. Falsification test: spend only enough to prepare a one-page specification and a sample calibration report; send it to 10 identifiable prospective users and require at least one paid deposit or written request for a quote before purchasing inventory or tooling.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The price and documentation reduce the hardware barrier for small robotics labs, educators and developers, but leave a concrete implementation gap: sourcing the BOM, assembling the arm, validating calibration, and producing a repeatable camera/teleoperation setup. The opportunity is not generic robotics consulting; it is a standardized, reproducible physical kit and acceptance-test asset.",
+      "title": "Low-cost open-source robot-arm assembly and validation kits around Seeed reBot B601",
+      "type": "hardware_service_wedge",
+      "unknowns": [],
+      "value_capture_mechanism": "Offer a narrowly defined reBot B601 parts-and-validation package: sourced BOM, assembly, calibration report, ROS2/LeRobot smoke test, and a documented camera-and-clamp configuration. The economic mechanism is payment for reducing procurement and setup friction relative to buying or independently assembling the system. No buyer, margin, or resale permission is assumed.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -18413,13 +18413,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-12T05:07:08.404061+00:00",
+  "generated_at": "2026-12-12T23:42:40.842858+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 155,
+  "rejected_excluded": 156,
   "reviewed_cards": 114,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 418,
+  "total_distinct_opportunities": 419,
   "watch": 263
 }

@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-12T05:07:08.404061+00:00
+Generated: 2026-12-12T23:42:40.842858+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 263 (0 HQ survivors, 263 watches)
-- Rejected opportunities excluded: 155
+- Rejected opportunities excluded: 156
 - Critic-and-judge reviewed: 114
 - Autonomous execution authorization: 0
 
@@ -1763,16 +1763,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html
 
-### Chile Open Finance conformance-test harness for early sandbox participants [opp_2eab3c54ff3018b1187b]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: Institutions preparing for participation will need repeatable integration, regression, and evidence-generation workflows rather than one-off manual testing. A narrowly scoped software asset could reduce repeated compliance-testing effort across multiple implementations.
-- Value capture: A subscription or fixed-fee license for a reusable test harness covering API conformance, directory registration, version-diff detection, request/response logging, and exportable test evidence. The evidence does not establish a market price, procurement commitment, or willingness to pay.
-- Participation hypothesis: Build a minimal local harness against publicly available ATENA/Open Finance technical specifications and test it with one consenting fintech, bank, or technology provider. Falsify cheaply by asking five prospective participants whether they can run the test suite without procurement approval and whether at least one would pay for a pilot; stop if the specifications are inaccessible, sandbox access is unavailable, or no participant identifies a recurring testing burden. Do not represent the tool as CMF-approved or use production financial data w
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html
-
 ### Chile Open Finance implementation testing as a narrow compliance-integration asset [opp_229ba3103220a352ab91]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: The regulatory timetable creates a concrete, finite integration-testing need: organizations that expect to participate must validate API interoperability, directory interactions, consent/data flows and payment-initiation behavior before the implementation deadline. This is narrower and more testable than a generic fintech-consulting thesis.
@@ -2202,6 +2192,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://rellingsystems.com/resources/blog/machine-vision-system-cost; https://dev-aspire.imgix.net/files/base/ebm/controldesign/document/2025/08/6890f0a086dd7abaec512356-wp_022_avs_vision.pdf?dl=6890f0a086dd7abaec512356-wp_022_avs_vision.pdf
+
+### Low-cost open-source robot-arm assembly and validation kits around Seeed reBot B601 [opp_69de13877f3ba84ecfbb]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States
+- Thesis: The price and documentation reduce the hardware barrier for small robotics labs, educators and developers, but leave a concrete implementation gap: sourcing the BOM, assembling the arm, validating calibration, and producing a repeatable camera/teleoperation setup. The opportunity is not generic robotics consulting; it is a standardized, reproducible physical kit and acceptance-test asset.
+- Value capture: Offer a narrowly defined reBot B601 parts-and-validation package: sourced BOM, assembly, calibration report, ROS2/LeRobot smoke test, and a documented camera-and-clamp configuration. The economic mechanism is payment for reducing procurement and setup friction relative to buying or independently assembling the system. No buyer, margin, or resale permission is assumed.
+- Participation hypothesis: Use the public BOM and documentation to build one demonstrator only after confirming component availability and license/commercial-use constraints. Publish a fixed-scope quotation or refundable preorder for one assembled-and-tested unit, then contact robotics educators, university labs and independent developers whose public projects use reBot/ROS2/LeRobot. Treat the listed $1,197-$1,499 arm prices as a verifiable purchase-price benchmark, not as evidence of achievable margin. Falsification test: spend only enough to prepare a one-page specific
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.seeedstudio.com/blog/2026/04/20/seeed-studio-launches-rebot-arm-b601-a-fully-open-source-robotic-arm-built-for-physical-ai/; https://wiki.seeedstudio.com/robotics/rebot_physical_ai_course_chapter_3/
 
 ### Lower-cost orchard automation wedge focused on one labor-intensive operation [opp_06119586462e850260cf]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States specialty-crop regions

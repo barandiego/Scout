@@ -4325,42 +4325,6 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Build a minimal local harness against publicly available ATENA/Open Finance technical specifications and test it with one consenting fintech, bank, or technology provider. Falsify cheaply by asking five prospective participants whether they can run the test suite without procurement approval and whether at least one would pay for a pilot; stop if the specifications are inaccessible, sandbox access is unavailable, or no participant identifies a recurring testing burden. Do not represent the tool as CMF-approved or use production financial data without authorization.",
-      "current_thesis": "Institutions preparing for participation will need repeatable integration, regression, and evidence-generation workflows rather than one-off manual testing. A narrowly scoped software asset could reduce repeated compliance-testing effort across multiple implementations.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Chile Open Finance conformance-test harness for early sandbox participants",
-      "opportunity_id": "opp_2eab3c54ff3018b1187b",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
-        "Check license perimeter, API access, legal compliance and competitor pricing.",
-        "Test buyer procurement and technical access before writing integration infrastructure."
-      ],
-      "supporting_source_urls": [
-        "https://cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "A subscription or fixed-fee license for a reusable test harness covering API conformance, directory registration, version-diff detection, request/response logging, and exportable test evidence. The evidence does not establish a market price, procurement commitment, or willingness to pay.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "open_finance_chile",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Use only the public CMF developer documentation and ATENA environment to build a minimal validator for one API flow, initially enrollment plus consent/error cases. Publish a free sample test suite and contact publicly listed fintech or payment companies that identify themselves as prospective Open Finance participants. Ask for a paid pilot only after a prospect confirms that the test output maps to an integration problem they currently need to solve. The lowest-cost falsification step is to implement 10-20 specification checks, run them against publicly documented examples or a self-created mock server, and request feedback from five Chilean fintech engineering/compliance contacts; stop if none will test the artifact or identify a paid use case. No buyer, price, access permission, or regulatory acceptance is assumed.",
       "current_thesis": "Fintechs, payment providers, and other prospective participants have a defined technical target and a time-bound implementation milestone. A narrowly scoped test harness that validates API enrollment, consent, security, error handling, and interoperability against the published specifications could reduce failed integration cycles before production.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9414,6 +9378,42 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use the public BOM and documentation to build one demonstrator only after confirming component availability and license/commercial-use constraints. Publish a fixed-scope quotation or refundable preorder for one assembled-and-tested unit, then contact robotics educators, university labs and independent developers whose public projects use reBot/ROS2/LeRobot. Treat the listed $1,197-$1,499 arm prices as a verifiable purchase-price benchmark, not as evidence of achievable margin. Falsification test: spend only enough to prepare a one-page specification and a sample calibration report; send it to 10 identifiable prospective users and require at least one paid deposit or written request for a quote before purchasing inventory or tooling.",
+      "current_thesis": "The price and documentation reduce the hardware barrier for small robotics labs, educators and developers, but leave a concrete implementation gap: sourcing the BOM, assembling the arm, validating calibration, and producing a repeatable camera/teleoperation setup. The opportunity is not generic robotics consulting; it is a standardized, reproducible physical kit and acceptance-test asset.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Low-cost open-source robot-arm assembly and validation kits around Seeed reBot B601",
+      "opportunity_id": "opp_69de13877f3ba84ecfbb",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://www.seeedstudio.com/blog/2026/04/20/seeed-studio-launches-rebot-arm-b601-a-fully-open-source-robotic-arm-built-for-physical-ai/",
+        "https://wiki.seeedstudio.com/robotics/rebot_physical_ai_course_chapter_3/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Offer a narrowly defined reBot B601 parts-and-validation package: sourced BOM, assembly, calibration report, ROS2/LeRobot smoke test, and a documented camera-and-clamp configuration. The economic mechanism is payment for reducing procurement and setup friction relative to buying or independently assembling the system. No buyer, margin, or resale permission is assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Select one crop and one measurable output, such as apple counts by block or maturity distribution. Use a low-cost camera mounted on an ATV, utility vehicle or handheld rig, process a small sample and compare predictions with the grower's eventual harvest or packhouse records. Approach growers, extension contacts or packhouses only with a paid or unpaid sample protocol, without claiming validated commercial accuracy. Falsify cheaply by testing three blocks and abandoning the offer if measurement error is not useful for an actual scheduling decision or if no operator will permit a small trial.",
       "current_thesis": "The narrow wedge is not selling a full harvesting robot. It is collecting orchard blocks' fruit-count, maturity or yield-estimate data before harvest so growers can improve harvest scheduling, labor allocation and packhouse planning. This can be tested with a rented or owner-operated camera/vehicle setup before any capital-intensive robotics deployment.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10004,7 +10004,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-12T05:07:08.557417+00:00",
+  "generated_at": "2026-12-12T23:42:41.052840+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

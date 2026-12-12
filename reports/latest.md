@@ -1,15 +1,15 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-12T05:07:08.019585+00:00
+Generated: 2026-12-12T23:42:40.344493+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['ai_open_source', 'public_markets', 'physical_commerce']
-- raw_candidates: 2
-- parseable_candidates: 2
-- normalized_candidates: 2
+- lenses: ['regulation_infrastructure', 'robotics_automation', 'energy_industrial']
+- raw_candidates: 1
+- parseable_candidates: 1
+- normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 4
+- grounded_sources: 2
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 0
@@ -19,10 +19,10 @@ Generated: 2026-12-12T05:07:08.019585+00:00
 - watches: 1
 - rejected: 1
 - errors_by_stage: {}
-- rejection_reasons: {}
-- cost_usd: 0.0409286
+- rejection_reasons: {'discarded_ungrounded_url': 1}
+- cost_usd: 0.0407614
 - cost_uncertain: False
-- budget_remaining_usd: 0.0390714
+- budget_remaining_usd: 0.0392386
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Local, CPU-first document extraction pack for Chilean procurement and accounting PDFs: deferred_by_review_cap
 - Chile Open-Finance readiness test for consented account-data products: The narrow, public-documentation-based readiness research wedge is legally feasible without accessing customer financial data or operating an SFA integration, and official CMF sources in the supplied provenance support that Chile's SFA rulemaking, technical annex, and ATENA testing environment are real. However, the stated timing premise is materially misread: October 2026 is described by the critic as a voluntary pre-registration/testing milestone, while entry into force is July 3, 2027. That weakens urgency but does not invalidate a narrowly scoped demand test. The decisive issue is commercial differentiation: official CMF documentation, the developer portal, ATENA, internal teams, integrators, and incumbent API/advisory vendors may make a standalone checklist/fixture pack low-value. No buyer, budget, procurement path, price, or evidence of willingness to pay is established. Treat this only as a pre-build validation hypothesis; do not infer demand from regulatory activity alone.
 - Chile SFA/API conformance test harness for small fintech participants: deferred_by_review_cap
 - Chile Open Finance interoperability test harness for smaller regulated participants: deferred_by_review_cap
@@ -51,12 +50,13 @@ No survivors. Scout does not manufacture a daily winner.
 - Spanish (Chile) AI trainer and linguistic evaluator contract application: critic_invalid_output
 - Chile Open Finance pre-conformance test pack for fintech teams: deferred_by_review_cap
 - Chile Open Finance implementation testing as a narrow compliance-integration asset: deferred_by_review_cap
+- Low-cost open-source robot-arm assembly and validation kits around Seeed reBot B601: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
+    "deep_review_lane=backlog",
     "research_queue_unreviewed=134"
   ],
   "stages": [
@@ -67,64 +67,51 @@ No survivors. Scout does not manufacture a daily winner.
       "incomplete_reason": "",
       "grounded_source_count": 36,
       "search_source_urls": [
-        "https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf",
-        "https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf",
-        "https://cdn.openai.com/pdf/419b6906-9da6-406c-a19d-1bb078ac7637/oai_gpt-oss_model_card.pdf",
-        "https://cdn.openai.com/pdf/419b6906-9da6-406c-a19d-1bb078ac7637/oai_gpt-oss_model_card.pdf.",
-        "https://github.com/HomoLapis/justae-flow/blob/main/docs/GUIDE.md",
-        "https://github.com/ai-native-engineer/openai-mirror/blob/main/help.openai.com/en/articles/11870455-openai-open-weight-models-gpt-oss.md",
-        "https://github.com/openai/gpt-oss",
-        "https://github.com/openai/gpt-oss/blob/main/README.md",
-        "https://github.com/openai/gpt-oss/blob/main/pyproject.toml",
-        "https://github.com/wexloops/openfield/blob/main/THIRD_PARTY_NOTICES.md",
-        "https://help-lb.openai.com/en/articles/11870455-openai-open-weight-models-gpt-oss",
-        "https://help.openai.com/en/articles/11870455-openai-open-weight-models-gpt-oss",
-        "https://huggingface.co/api/resolve-cache/models/nvidia/gpt-oss-120b-Eagle3-long-context/633caf45f31288cbb70ee237f7c939db707ecc94/LICENSE.pdf?download=true&etag=%22c39166a4ac12d8596ddf3c8960f63b56fb883916%22",
-        "https://huggingface.co/api/resolve-cache/models/nvidia/gpt-oss-120b-Eagle3-long-context/633caf45f31288cbb70ee237f7c939db707ecc94/LICENSE.pdf?download=true&etag=%22c39166a4ac12d8596ddf3c8960f63b56fb883916%22",
-        "https://huggingface.co/openai/gpt-oss-120b?inference_api=true&inference_provider=deepinfra",
-        "https://huggingface.co/openai/gpt-oss-120b?local-app=vllm",
-        "https://openai.com/index/gpt-oss-model-card/",
-        "https://openai.com/index/introducing-gpt-oss/",
-        "https://openai.com/index/introducing-gpt-oss/?trk=public_post_comment-text",
-        "https://openai.com/open-models/",
-        "https://openai.com/open-models/?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fferc.gov%2Fsites%2Fdefault%2Ffiles%2F2020-12%2FOrder-No-841.pdf",
+        "https://files.seeedstudio.com/wiki/wiki-platform/2026_Seeed_Studio_Catalog.pdf",
+        "https://github.com/AryanMadhavVerma/grippybot",
+        "https://github.com/Grkila/Adaptive-Gripper-with-Micro-Vibration-Based-Slip-Detection",
+        "https://github.com/RhizomaticRobin/DexiGrab-Robot-Hand",
+        "https://github.com/Seeed-Projects/reBot-DevArm/",
+        "https://github.com/Source-Robotics",
+        "https://github.com/adafruit/awesome-open-source-robotic-arms/blob/main/README.md",
+        "https://github.com/fendouai/awesome-embodied-ai/blob/main/lists/hardware.md",
+        "https://github.com/khalilothmani/NeuralSync_AI-Powered-Prosthetic-Hand",
+        "https://github.com/murobotics-ai/handumi-hw",
+        "https://github.com/pollen-robotics/PincOpen/blob/main/README.md",
+        "https://github.com/topics/gripper",
+        "https://source-robotics.com/products/compliant-gripper",
+        "https://wiki.seeedstudio.com/robotics/rebot_physical_ai_course_chapter_2/",
+        "https://wiki.seeedstudio.com/robotics/rebot_physical_ai_course_chapter_3/",
         "https://www.cmfchile.cl/portal/prensa/625/articles-99098_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.sec.gov/Archives/edgar/data/1357615/000135761526000196/R26.htm",
-        "https://www.sec.gov/Archives/edgar/data/1511001/000092189526003246/ex991dfan10152005_11232026.pdf",
-        "https://www.sec.gov/Archives/edgar/data/1567892/000110465925109241/tm2530694d1_ex99-1.htm",
-        "https://www.sec.gov/Archives/edgar/data/1854270/000162828026048249/exhibit991-pressrelease.htm",
-        "https://www.sec.gov/Archives/edgar/data/1854270/000162828026048249/snti2026entryintomerger202.htm",
-        "https://www.sec.gov/Archives/edgar/data/2041777/000204177726000005/Ascent_Letter_INV_Board.pdf",
-        "https://www.sec.gov/Archives/edgar/data/2108359/000121390026094153/ea030290601ex99-1.htm",
-        "https://www.sec.gov/Archives/edgar/data/67347/000110465926108614/tm2625565d1_ex99-1.htm",
-        "https://www.sec.gov/Archives/edgar/data/773840/000077384026000031/hon2025annualreport.pdf",
-        "https://www.sec.gov/Archives/edgar/data/866374/000086637426000009/flexex992-3312026.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000130817926000368/flex015484-ars.pdf",
-        "https://www.sec.gov/Archives/edgar/data/866374/000130817926000368/flex015484-ars.pdf"
+        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
+        "https://www.energy.gov/cmei/femp/articles/battery-energy-storage-system-procurement-checklist",
+        "https://www.energy.gov/documents/motion-intervene-and-petition-rehearing-states-minnesota-illinois-and-wisconsin-and-2",
+        "https://www.energy.gov/documents/motion-intervene-and-request-rehearing-and-stay-public-interest-organizations-202-26-29-7",
+        "https://www.energy.gov/energy-storage-grand-challenge/funding-opportunities",
+        "https://www.energy.gov/oe/funding-opportunities-and-requests-information",
+        "https://www.energy.gov/sites/default/files/2023-04/Solar_Storage_Power_Purchase_Agreements_v02_508.pdf",
+        "https://www.energy.gov/sites/default/files/2026-07/FINAL%20-%20BABA%202026-07%20DE-GD0000015-004-IN_JCREMC%20Waiver.pdf",
+        "https://www.ferc.gov/media/order-no-841?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.ferc.gov/sites/default/files/2020-05/2017StateoftheMarketsReport.pdf",
+        "https://www.ferc.gov/sites/default/files/2020-07/10-2019-E-2.pdf",
+        "https://www.ferc.gov/sites/default/files/2020-09/W1-B-2-Singhal.pdf",
+        "https://www.ferc.gov/sites/default/files/2021-05/FERC_FY%2022%20Congressional%20Justification_Final%205-28-2021.pdf",
+        "https://www.seeedstudio.com/blog/2026/04/20/seeed-studio-launches-rebot-arm-b601-a-fully-open-source-robotic-arm-built-for-physical-ai/",
+        "https://www.seeedstudio.com/blog/2026/04/20/seeed-studio-launches-rebot-arm-b601-a-fully-open-source-robotic-arm-built-for-physical-ai/",
+        "https://www.seeedstudio.com/blog/2026/06/16/rebot-rs-newly-launched-more-stable-control-more-accurate-positioning/",
+        "https://www.seeedstudio.com/blog/2026/07/14/rebot-arm-b601-rs-is-now-open-source-rs-vs-dm-which-6-dof-robot-arm-should-you-choose/",
+        "https://www.seeedstudio.com/blog/2026/07/19/elementor-130227/",
+        "https://www.seeedstudio.com/blog/2026/12/04/how-to-choose-a-robot-arm-for-imitation-learning/"
       ]
     },
     {
       "index": 0,
       "stage": "normalization",
       "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
+      "reasons": [
+        "discarded_ungrounded_url"
       ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
       "changes": [
         "contrary_evidence:list_sanitized",
         "major_risks:list_sanitized",
@@ -137,41 +124,40 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_e391f958bca839bd0159",
+      "candidate_id": "opp_2eab3c54ff3018b1187b",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 25,
+      "grounded_source_count": 24,
       "search_source_urls": [
-        "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000866374/3179e088-2ddc-49ef-8842-c711731ed45d.pdf",
-        "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000866374/4cea9f27-b4c1-46b2-9ef1-5f464b0a3850.pdf",
-        "https://flex.com/transaction-resources",
-        "https://investors.flex.com/news/",
-        "https://s202.q4cdn.com/732614612/files/doc_financials/2026/ar/FLEX-2026-Form-10-K-FYE-3-31-2026-for-Web-bookmarked.pdf",
-        "https://www.axios.com/2026/09/16/tech-giants-launch-flexible-power-coalition-data-centers",
-        "https://www.axios.com/newsletters/axios-closer-80160f95-345e-42ec-b15d-0c078f268edd",
-        "https://www.axios.com/newsletters/axios-pro-rata-3e3edfc3-b0fd-4ff0-9d16-92a53a295ec9",
-        "https://www.axios.com/newsletters/axios-pro-rata-b2e94153-6323-4bce-95e2-440045b50509",
-        "https://www.reddit.com/r/Wiseek/comments/1w6itj8/flex_flex_to_acquire_epc_power_adding_ai_data/",
-        "https://www.sec.gov/Archives/edgar/data/866374/000086637426000009/flexex992-3312026.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000086637426000012/R9.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000086637426000012/flex-20260331.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000086637426000027/flex-20260729.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000086637426000039/flexex991-9252026.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000119312526308088/d81863ddefa14a.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000119312526382492/d108491d8k.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000119312526413181/d123485ddefa14a.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000119312526413189/d79728ddef14a.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000130817926000365/flex015484-def14a.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000130817926000368/flex015484-ars.pdf",
-        "https://www.sec.gov/Archives/edgar/data/866374/000130817926000368/flex015484-ars.pdf",
-        "https://www.sec.gov/Archives/edgar/data/866374/000130817926000368/flex015484-ars.pdf",
-        "https://www.youtube.com/watch?v=YUdsIgdUscc",
-        "https://www.youtube.com/watch?v=oz0El5MAD0Y"
+        "https://elpais.com/america/termometro-social/2024-10-07/digitalizacion-financiera-en-america-latina-enfrenta-nueva-era-de-transformacion-y-oportunidades.html",
+        "https://elpais.com/chile/2025-07-04/los-pagos-con-tarjetas-telefonos-y-plataformas-digitales-ganan-terreno-en-chile.html",
+        "https://en.wikipedia.org/wiki/Open_finance",
+        "https://openfinance.institute/noticias/ncg-514-sistema-de-finanzas-abiertas",
+        "https://www.cmfchile.cl/cmf/prensa/Agenda-2026/",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/110881%3ACMF-modifica-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas-e-incorpora-anexo-tecnico",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/102557%3ACMF-publishes-for-consultation-amendments-to-Technical-Annex-of-regulation-on-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/96504%3ACMF-publishes-for-consultation-regulation-adding-Technical-Annex-updating-Open-Finance-System-framework",
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Fintec-tecnologia-financiera/113806%3AGuia-de-acceso-al-Sandbox-tecnologico",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
+        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-96504_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.techradar.com/pro/how-fintech-designed-interoperable-systems-that-actually-work",
+        "https://www.youtube.com/watch?v=9X_OGTRZcfU",
+        "https://www.youtube.com/watch?v=LZ4jF1VLsng"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_e391f958bca839bd0159",
+      "candidate_id": "opp_2eab3c54ff3018b1187b",
       "coercions": []
     }
   ],
@@ -179,30 +165,30 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 405,
-      "cache_write_tokens": 5512,
+      "reasoning_tokens": 489,
+      "cache_write_tokens": 5504,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0261656,
+      "cumulative_cost_usd": 0.0261742,
       "model": "gpt-5.6-luna",
-      "input_tokens": 20204,
+      "input_tokens": 21971,
       "cached_tokens": 0,
-      "output_tokens": 1541,
+      "output_tokens": 1254,
       "web_search_calls": 2,
-      "estimated_cost_usd": 0.0261656
+      "estimated_cost_usd": 0.0261742
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 159,
-      "cache_write_tokens": 5344,
+      "reasoning_tokens": 115,
+      "cache_write_tokens": 5256,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0409286,
+      "cumulative_cost_usd": 0.0407614,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13779,
+      "input_tokens": 13666,
       "cached_tokens": 0,
-      "output_tokens": 1450,
+      "output_tokens": 1326,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.014763
+      "estimated_cost_usd": 0.0145872
     }
   ]
 }
