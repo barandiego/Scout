@@ -1,16 +1,34 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-11T06:01:01.513895+00:00
+Generated: 2026-12-12T01:44:00.126685+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 209
+- New this cycle: 249
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid, chile_nfc_commerce_news:unavailable_or_invalid
-- Categories: agriculture 737, ai 100, commerce 2, energy 602, robotics 359
+- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 734, ai 106, commerce 2, energy 600, robotics 358
 
 ## Recently encountered signals
+
+### piramanayagam-web/Smart-farming-
+- Source: https://github.com/piramanayagam-web/Smart-farming-
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### aayushivasoya-jpg/AgriSmart-AI-Intelligent-Agriculture-Precision-Farming-System
+- Source: https://github.com/aayushivasoya-jpg/AgriSmart-AI-Intelligent-Agriculture-Precision-Farming-System
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### piramanayagam-web/Smart-farming
+- Source: https://github.com/piramanayagam-web/Smart-farming
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### StoneRangerHoist/smart-farming-iot-system
 - Source: https://github.com/StoneRangerHoist/smart-farming-iot-system
@@ -440,24 +458,6 @@ Generated: 2026-12-11T06:01:01.513895+00:00
 
 ### ganeshghayal86-ai/Smart-Agriculture-Management-System
 - Source: https://github.com/ganeshghayal86-ai/Smart-Agriculture-Management-System
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### rohit25bcon1979-arch/agrisense-ai
-- Source: https://github.com/rohit25bcon1979-arch/agrisense-ai
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### codewithjahnavi/AI-Smart-agricultural-Assistant
-- Source: https://github.com/codewithjahnavi/AI-Smart-agricultural-Assistant
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### sidsaxenaa/smart-crop-plannerr
-- Source: https://github.com/sidsaxenaa/smart-crop-plannerr
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
