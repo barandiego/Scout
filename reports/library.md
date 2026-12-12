@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-11T09:59:33.074387+00:00
+Generated: 2026-12-12T05:07:08.404061+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 262 (0 HQ survivors, 262 watches)
-- Rejected opportunities excluded: 154
+- Active research: 263 (0 HQ survivors, 263 watches)
+- Rejected opportunities excluded: 155
 - Critic-and-judge reviewed: 114
 - Autonomous execution authorization: 0
 
@@ -1772,6 +1772,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html
+
+### Chile Open Finance implementation testing as a narrow compliance-integration asset [opp_229ba3103220a352ab91]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: The regulatory timetable creates a concrete, finite integration-testing need: organizations that expect to participate must validate API interoperability, directory interactions, consent/data flows and payment-initiation behavior before the implementation deadline. This is narrower and more testable than a generic fintech-consulting thesis.
+- Value capture: Build a reusable conformance-test harness, fixture dataset and documentation pack for one narrowly defined API flow—such as account transactions or participant-directory interoperability—and distribute it as a paid software download, implementation component or technical training module. The evidence confirms the technical environment and implementation schedule, but does not confirm that any particular institution will purchase an inde
+- Participation hypothesis: Start with the CMF developer portal and ATENA materials, implement one documented endpoint or interoperability test using synthetic data, and publish a free command-line test that produces a machine-readable pass/fail report. Approach prospective regulated participants or technology vendors only after the artifact demonstrates a measurable reduction in integration-test effort. Falsification step: determine whether the public technical materials are sufficiently complete to reproduce one end-to-end test without privileged access; if not, stop an
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
 
 ### Chile Open Finance interoperability test harness for smaller regulated participants [opp_0ae27c80ee88613962bd]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

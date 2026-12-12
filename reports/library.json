@@ -13716,6 +13716,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-12T05:06:52.259052+00:00",
+      "discovery_lens": "ai_open_source",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The CMF stated that the amendment includes technical specifications for the Open Finance System, a developer portal and a postponed entry into force in July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex"
+        },
+        {
+          "claim": "The CMF described ATENA as a controlled environment for testing integrations and interoperability before the scheduled July 2027 entry into force.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.91,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_229ba3103220a352ab91",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-12T05:06:52.379203+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Start with the CMF developer portal and ATENA materials, implement one documented endpoint or interoperability test using synthetic data, and publish a free command-line test that produces a machine-readable pass/fail report. Approach prospective regulated participants or technology vendors only after the artifact demonstrates a measurable reduction in integration-test effort. Falsification step: determine whether the public technical materials are sufficiently complete to reproduce one end-to-end test without privileged access; if not, stop and do not claim a sellable compliance product. Do not assume sandbox access, customer permissions, certification status or paid demand.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The regulatory timetable creates a concrete, finite integration-testing need: organizations that expect to participate must validate API interoperability, directory interactions, consent/data flows and payment-initiation behavior before the implementation deadline. This is narrower and more testable than a generic fintech-consulting thesis.",
+      "title": "Chile Open Finance implementation testing as a narrow compliance-integration asset",
+      "type": "regulatory_implementation_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Build a reusable conformance-test harness, fixture dataset and documentation pack for one narrowly defined API flow—such as account transactions or participant-directory interoperability—and distribute it as a paid software download, implementation component or technical training module. The evidence confirms the technical environment and implementation schedule, but does not confirm that any particular institution will purchase an independent tool.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-04T10:06:46.355454+00:00",
       "discovery_lens": "tokenization_finance",
       "estimated_capital": "",
@@ -18359,13 +18413,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-11T09:59:33.074387+00:00",
+  "generated_at": "2026-12-12T05:07:08.404061+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 154,
+  "rejected_excluded": 155,
   "reviewed_cards": 114,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 416,
-  "watch": 262
+  "total_distinct_opportunities": 418,
+  "watch": 263
 }

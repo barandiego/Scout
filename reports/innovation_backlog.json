@@ -4602,6 +4602,42 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Start with the CMF developer portal and ATENA materials, implement one documented endpoint or interoperability test using synthetic data, and publish a free command-line test that produces a machine-readable pass/fail report. Approach prospective regulated participants or technology vendors only after the artifact demonstrates a measurable reduction in integration-test effort. Falsification step: determine whether the public technical materials are sufficiently complete to reproduce one end-to-end test without privileged access; if not, stop and do not claim a sellable compliance product. Do not assume sandbox access, customer permissions, certification status or paid demand.",
+      "current_thesis": "The regulatory timetable creates a concrete, finite integration-testing need: organizations that expect to participate must validate API interoperability, directory interactions, consent/data flows and payment-initiation behavior before the implementation deadline. This is narrower and more testable than a generic fintech-consulting thesis.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance implementation testing as a narrow compliance-integration asset",
+      "opportunity_id": "opp_229ba3103220a352ab91",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Build a reusable conformance-test harness, fixture dataset and documentation pack for one narrowly defined API flow—such as account transactions or participant-directory interoperability—and distribute it as a paid software download, implementation component or technical training module. The evidence confirms the technical environment and implementation schedule, but does not confirm that any particular institution will purchase an independent tool.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Build a local prototype using only the publicly available CMF technical annex and developer-portal materials. Select 5-10 Chilean fintechs, payment providers, accounting platforms, or bank-integration vendors from public directories; do not imply endorsement or regulated status. Offer each a free 30-minute review of one consent or API-flow artifact and ask whether they would pay for a fixed-price readiness report. Falsify if fewer than 2 of 10 relevant operators will provide a real artifact, take a review call, or state a concrete implementation problem. Do not connect to financial accounts or handle user financial data during the test.",
       "current_thesis": "A time-bounded compliance and integration window exists before mandatory participation. A narrowly scoped tool that converts the technical annex into endpoint checks, consent-flow tests, directory-readiness checks, and evidence reports could reduce implementation uncertainty without attempting to become a regulated financial-data intermediary.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9968,7 +10004,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-11T09:59:33.262463+00:00",
+  "generated_at": "2026-12-12T05:07:08.557417+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

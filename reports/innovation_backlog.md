@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 262
+Candidates: 263
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1467,6 +1467,18 @@ Candidates: 262
 - Critical gaps: Which entities are legally required to participate in each implementation phase and when each phase becomes operational.; Whether the CMF technical annex, developer portal, schemas, authentication rules, and certification requirements are complete and stable enough to support a commercial product.; The number of Chilean institutions that will buy third-party validation rather than use internal engineering, auditors, core-banking vendors, aggregators, or consulting firms.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html
+
+## Chile Open Finance implementation testing as a narrow compliance-integration asset
+- Status: watch | open_finance_chile
+- Current idea: The regulatory timetable creates a concrete, finite integration-testing need: organizations that expect to participate must validate API interoperability, directory interactions, consent/data flows and payment-initiation behavior before the implementation deadline. This is narrower and more testable than a generic fintech-consulting thesis.
+- Potential economic capture: Build a reusable conformance-test harness, fixture dataset and documentation pack for one narrowly defined API flow—such as account transactions or participant-directory interoperability—and distribute it as a paid software download, implementation component or technical training module. The evidence confirms the technical environment and implementation schedule, but does not confirm that any particular institution will purchase an independent tool.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
 
 ## Chile Open Finance implementation-readiness scanner for small fintechs and accounting platforms
 - Status: watch | open_finance_chile
