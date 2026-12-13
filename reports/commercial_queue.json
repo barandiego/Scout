@@ -1,9 +1,9 @@
 {
   "buyer_qualified_count": 0,
-  "excluded_from_first_dollar_queue": 259,
+  "excluded_from_first_dollar_queue": 260,
   "first_dollar_verified": false,
-  "generated_at": "2026-12-12T23:42:40.842858+00:00",
-  "opportunity_count_reviewed": 263,
+  "generated_at": "2026-12-13T11:42:04.814736+00:00",
+  "opportunity_count_reviewed": 264,
   "revenue_usd_verified": null,
   "schema_version": 1,
   "selected": [

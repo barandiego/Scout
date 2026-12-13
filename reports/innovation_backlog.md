@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 263
+Candidates: 264
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -723,6 +723,18 @@ Candidates: 263
 - Critical gaps: Whether identifiable Chilean PMGD, commercial, or industrial sites will provide interval generation, consumption, tariff, and connection data to an external provider.; The number of sites with curtailment or connection constraints that can actually be improved by behind-the-meter or co-located storage rather than by network reinforcement or operating restrictions.; Customer willingness to pay for a fixed-scope screening package and the achievable price.
 - Possible initial budget:
 - Source URLs: https://energia.gob.cl/consultas-publicas/modificaciones-al-reglamento-ds-ndeg88-para-medios-de-generacion-de-pequena-escala; https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf; https://energia.gob.cl/iniciativas/rebaja-del-umbral-para-optar-al-regimen-de-clientes-libres
+
+## Supplier or deployment partner for federally supported critical-materials recycling projects
+- Status: watch | energy_infrastructure
+- Current idea: The evidence supports a project-supply-chain opportunity rather than a commodity bet: small operators may test whether funded facilities need a specialized service or component such as feedstock characterization, sampling, traceability, maintenance tooling or waste-stream logistics.
+- Potential economic capture: Potential cash flow would come from procurement by a selected project, engineering contractor or recycling facility. The sources do not identify an open purchase order, accepted vendor list, price or guaranteed demand.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing; https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants
 
 ## AI and data-center growth are making electricity and grid access a binding cost constraint
 - Status: watch | general

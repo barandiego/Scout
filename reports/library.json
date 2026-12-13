@@ -18090,6 +18090,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-13T11:41:50.482583+00:00",
+      "discovery_lens": "mining_materials",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "DOE announced a funding opportunity of up to $500 million for critical-mineral processing, recycling and derivative battery manufacturing.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Energy Department Announces $500 Million to Strengthen Domestic Critical Materials Processing and Manufacturing",
+          "url": "https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing"
+        },
+        {
+          "claim": "DOE reports $1.82 billion awarded to 14 projects involving domestic extraction, processing, component manufacturing and recycling of lithium, graphite and other battery materials.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Battery Manufacturing and Recycling Grants",
+          "url": "https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.7,
+      "falsification_conditions": [],
+      "geography": "United States",
+      "id": "opp_338c87fdcdd791f8737d",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-13T11:41:50.660326+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Choose one service that can be delivered with existing equipment and publish a narrowly defined qualification package: sample format, turnaround time, chain-of-custody method and deliverable. Identify DOE-selected projects and their prime contractors, then request vendor qualification or a paid sample test without representing that permission or procurement is assured. Lowest-cost falsification: send the qualification package to 10 named project or contractor procurement contacts and require either a technical data request, sample request or vendor-registration invitation; abandon if none responds with a concrete qualification step.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The evidence supports a project-supply-chain opportunity rather than a commodity bet: small operators may test whether funded facilities need a specialized service or component such as feedstock characterization, sampling, traceability, maintenance tooling or waste-stream logistics.",
+      "title": "Supplier or deployment partner for federally supported critical-materials recycling projects",
+      "type": "project-supply-chain participation",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential cash flow would come from procurement by a selected project, engineering contractor or recycling facility. The sources do not identify an open purchase order, accepted vendor list, price or guaranteed demand.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-10-27T09:36:23.911695+00:00",
       "discovery_lens": "chile_technology_import",
       "estimated_capital": "",
@@ -18413,13 +18467,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-12T23:42:40.842858+00:00",
+  "generated_at": "2026-12-13T11:42:04.814736+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 156,
+  "rejected_excluded": 158,
   "reviewed_cards": 114,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 419,
-  "watch": 263
+  "total_distinct_opportunities": 422,
+  "watch": 264
 }

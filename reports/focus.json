@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-12T23:42:40.842858+00:00",
+  "generated_at": "2026-12-13T11:42:04.814736+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -104,14 +104,14 @@
   "high_concentration": [
     {
       "cards": 108,
-      "share": 0.411,
+      "share": 0.409,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 106,
+  "theme_count": 107,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -638,6 +638,15 @@
       "representative_id": "opp_3fc8fe5d5af829de71b9",
       "reviewed_count": 1,
       "theme": "energy_infrastructure:small_scale_storage"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_338c87fdcdd791f8737d"
+      ],
+      "count": 1,
+      "representative_id": "opp_338c87fdcdd791f8737d",
+      "reviewed_count": 0,
+      "theme": "energy_infrastructure:supplier_or_deployment"
     },
     {
       "all_opportunity_ids": [
@@ -1225,6 +1234,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 263,
+  "total_original_cards": 264,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-12T23:42:40.842858+00:00
+Generated: 2026-12-13T11:42:04.814736+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 263 (0 HQ survivors, 263 watches)
-- Rejected opportunities excluded: 156
+- Active research: 264 (0 HQ survivors, 264 watches)
+- Rejected opportunities excluded: 158
 - Critic-and-judge reviewed: 114
 - Autonomous execution authorization: 0
 
@@ -2582,6 +2582,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://job-boards.greenhouse.io/agency/jobs/4655007101; https://aitrainer.jobs/jobs/124039-spanish-chile-linguistic-expert-mercor
+
+### Supplier or deployment partner for federally supported critical-materials recycling projects [opp_338c87fdcdd791f8737d]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
+- Thesis: The evidence supports a project-supply-chain opportunity rather than a commodity bet: small operators may test whether funded facilities need a specialized service or component such as feedstock characterization, sampling, traceability, maintenance tooling or waste-stream logistics.
+- Value capture: Potential cash flow would come from procurement by a selected project, engineering contractor or recycling facility. The sources do not identify an open purchase order, accepted vendor list, price or guaranteed demand.
+- Participation hypothesis: Choose one service that can be delivered with existing equipment and publish a narrowly defined qualification package: sample format, turnaround time, chain-of-custody method and deliverable. Identify DOE-selected projects and their prime contractors, then request vendor qualification or a paid sample test without representing that permission or procurement is assured. Lowest-cost falsification: send the qualification package to 10 named project or contractor procurement contacts and require either a technical data request, sample request or ve
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing; https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants
 
 ### Supply and support an agricultural spraying drone for INIA/Atacama public procurement [opp_28d6d6ee064292c6d3a4]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile, Atacama

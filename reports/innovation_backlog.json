@@ -2217,6 +2217,42 @@
     },
     {
       "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Choose one service that can be delivered with existing equipment and publish a narrowly defined qualification package: sample format, turnaround time, chain-of-custody method and deliverable. Identify DOE-selected projects and their prime contractors, then request vendor qualification or a paid sample test without representing that permission or procurement is assured. Lowest-cost falsification: send the qualification package to 10 named project or contractor procurement contacts and require either a technical data request, sample request or vendor-registration invitation; abandon if none responds with a concrete qualification step.",
+      "current_thesis": "The evidence supports a project-supply-chain opportunity rather than a commodity bet: small operators may test whether funded facilities need a specialized service or component such as feedstock characterization, sampling, traceability, maintenance tooling or waste-stream logistics.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Supplier or deployment partner for federally supported critical-materials recycling projects",
+      "opportunity_id": "opp_338c87fdcdd791f8737d",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing",
+        "https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential cash flow would come from procurement by a selected project, engineering contractor or recycling facility. The sources do not identify an open purchase order, accepted vendor list, price or guaranteed demand.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
       "category": "general",
       "commercially_validated": false,
       "competition_confirmed": false,
@@ -10004,7 +10040,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-12T23:42:41.052840+00:00",
+  "generated_at": "2026-12-13T11:42:05.009151+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
