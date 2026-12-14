@@ -1,6 +1,27 @@
 {
-  "active_candidates": [],
-  "active_structurally_reconstructable_count": 0,
+  "active_candidates": [
+    {
+      "available_budget_clp": 4000000.0,
+      "buyer": "Servicio de Registro Civil e Identificación",
+      "closes_at": "2026-12-16T16:00:00",
+      "code": "1354-38-COT26",
+      "estimated_budget": 4000000.0,
+      "name": "ADQUISICION DE BANQUETAS Y ESTANTES OPERATIVOS",
+      "products": 2,
+      "region": "Región de Antofagasta"
+    },
+    {
+      "available_budget_clp": 987000.0,
+      "buyer": "Dirección Regional de Gendarmeria - Metropolitana",
+      "closes_at": "2026-12-15T10:00:00",
+      "code": "1411-1760-COT26",
+      "estimated_budget": 987000.0,
+      "name": "GENDARMERIA COLINA I COMPRA DE COMBUSTIBLE DIESEL",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    }
+  ],
+  "active_structurally_reconstructable_count": 2,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -18,7 +39,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-13T08:43:32Z",
+  "generated_at": "2026-12-14T03:51:50Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -28,14 +49,14 @@
     "rejection_reasons": {
       "no_observable_competitive_prices": 2
     },
-    "resolved": 20,
+    "resolved": 18,
     "structurally_reconstructable": 18,
-    "with_observable_quote_totals": 18,
-    "with_purchase_order_indicator": 0
+    "with_observable_quote_totals": 16,
+    "with_purchase_order_indicator": 1
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-13T08:43:32Z"
+    "changed_to": "2026-12-14T03:51:50Z"
   }
 }
