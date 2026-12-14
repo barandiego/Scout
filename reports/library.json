@@ -16052,6 +16052,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-14T20:25:48.898825+00:00",
+      "discovery_lens": "chile_technology_import",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "VIC Robotics identifies itself as an official PUDU distributor in Chile and advertises robot-as-a-service from UF 25 per month with installation, maintenance and local support.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Nosotros — Empresa de Robótica Autónoma en Chile | VIC Robotics Chile",
+          "url": "https://www.vicrobotics.com/about"
+        },
+        {
+          "claim": "Dintass publicly advertises industrial and collaborative robots with installation, commissioning and operator training across Chile.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Robots industriales y cobots en Chile | Dintass",
+          "url": "https://dintass.cl/collections/robots-industriales"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.84,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_2dc89ec88a95e4381c9c",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-14T20:25:49.032367+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use the public distributor and integrator contact routes to ask whether they outsource site surveys, commissioning, preventive maintenance or operator training in regions they do not directly cover. Prepare a one-page checklist and fixed-price pilot scope for one robot model. Falsification step: contact both firms and five facilities that publicly operate large commercial premises; stop if no party confirms a specific recurring task, access route and paid pilot structure.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The commercially verified opportunity is not importing a new robot or claiming unmet demand; it is testing a narrow local implementation layer around already-sold systems, such as site surveys, floor-map preparation, operator training, preventive checks or overflow field support. Existing distributors may already cover this, so the wedge requires direct falsification.",
+      "title": "Local implementation and maintenance subcontracting around autonomous cleaning robots",
+      "type": "service_and_asset_localization",
+      "unknowns": [],
+      "value_capture_mechanism": "Per-site commissioning, training or maintenance subcontracting paid by distributors or end users. No independent evidence verified open subcontractor demand, buyer budget or permission to represent either distributor.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-18T16:56:54.585236+00:00",
       "discovery_lens": "cost_curve",
       "estimated_capital": "",
@@ -16314,6 +16368,60 @@
       "value_capture_mechanism": "Potential one-off payment for a manually prepared competitive-price report or recurring monitoring arrangement from an existing marketplace seller. Buyer identity, budget, conversion impact, and permissible data-collection method remain unverified.",
       "verified_sales": null,
       "vertical": "chile_localization",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-14T20:25:48.898278+00:00",
+      "discovery_lens": "underserved_buyers",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Chile's competition authority reports high price comparison, delivery sensitivity, seller dependence on platforms and increasing importance of platform commerce.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "FNE Publishes Preliminary Report of E-Commerce Market Study",
+          "url": "https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las-plataformas/"
+        },
+        {
+          "claim": "The U.S. Commercial Service reports substantial Chilean e-commerce activity, high mobile usage and significant online purchase volume across several product categories.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Chile - eCommerce",
+          "url": "https://www.trade.gov/country-commercial-guides/chile-ecommerce"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.87,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_0942b576d27cd29e6e91",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-14T20:25:49.032231+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Select one comuna and one durable, non-regulated product category. Identify 20 active Mercado Libre or other marketplace listings whose delivery promises are materially slower or more expensive than local delivery. Offer three sellers a seven-day, prepaid fulfillment test using rented storage or seller-provided inventory. Measure incremental orders, delivery cost, handling time and seller willingness to continue. Falsification step: stop if fewer than three sellers agree to provide inventory or if the test cannot produce a positive contribution after packaging, transport and platform fees.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A small operator could test a narrow fulfillment service for one dense locality and one product class where faster or cheaper dispatch changes marketplace conversion. The evidence supports a measurable fulfillment problem, but does not prove a profitable warehouse business or seller scarcity.",
+      "title": "Micro-warehouse and local-fulfillment wedge for marketplace sellers exposed to delivery-price competition",
+      "type": "fulfillment_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Charge per-order pick, pack and handoff fees to existing marketplace sellers, or operate a small inventory consignment pilot. Cash flow would come from participating sellers only if they agree to pay; no seller, fee level or margin was verified.",
+      "verified_sales": null,
+      "vertical": "physical_distribution",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -18589,13 +18697,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-14T03:16:10.763535+00:00",
+  "generated_at": "2026-12-14T20:26:05.508925+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 159,
+  "rejected_excluded": 160,
   "reviewed_cards": 114,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 425,
-  "watch": 266
+  "total_distinct_opportunities": 428,
+  "watch": 268
 }

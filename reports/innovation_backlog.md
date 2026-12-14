@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 266
+Candidates: 268
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -2584,6 +2584,18 @@ Candidates: 266
 - Possible initial budget:
 - Source URLs: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf; https://www.usgs.gov/news/national-news-release/value-us-mineral-production-rose-last-year-driven-precious-metals-prices
 
+## Micro-warehouse and local-fulfillment wedge for marketplace sellers exposed to delivery-price competition
+- Status: watch | physical_distribution
+- Current idea: A small operator could test a narrow fulfillment service for one dense locality and one product class where faster or cheaper dispatch changes marketplace conversion. The evidence supports a measurable fulfillment problem, but does not prove a profitable warehouse business or seller scarcity.
+- Potential economic capture: Charge per-order pick, pack and handoff fees to existing marketplace sellers, or operate a small inventory consignment pilot. Cash flow would come from participating sellers only if they agree to pay; no seller, fee level or margin was verified.
+- **Research routes to test (NOT validated claims):**
+  - Compare local product availability to supplier catalogs and independent consumer interest.
+  - Check import, tax, return, certification and delivery economics before estimating margin.
+  - Try a legitimate pre-order/waitlist test with transparent fulfillment conditions.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las-plataformas/; https://www.trade.gov/country-commercial-guides/chile-ecommerce
+
 ## Natura Chile catalog and corporate-gifting wedge across Natura.cl and Falabella.com
 - Status: watch | physical_distribution
 - Current idea: The testable opportunity is not generic private label: it is a narrow price, availability, and assortment comparison for selected Natura products, followed by a compliant corporate-gifting or local fulfillment offer if the operator can obtain permission to resell or refer customers. The observable mechanism is channel fragmentation and promotional price variation, but no arbitrage profit should be assumed until checkout-level costs and marketplace rules are verified.
@@ -2991,6 +3003,18 @@ Candidates: 266
 - Critical gaps: Number, size, crop mix, and geographic concentration of existing Chilean indoor or hydroponic growers that use artificial lighting.; Actual Chilean electricity tariffs, demand charges, time-of-use pricing, and renewable-energy arrangements applicable to target facilities.; Lighting, HVAC, pumping, dehumidification, and refrigeration shares of total site electricity consumption.
 - Possible initial budget:
 - Source URLs: https://arxiv.org/abs/2507.18419; https://arxiv.org/abs/2510.03686; https://ers.usda.gov/sites/default/files/_laserfiche/publications/108221/EIB-264.pdf
+
+## Local implementation and maintenance subcontracting around autonomous cleaning robots
+- Status: watch | robotics_agritech
+- Current idea: The commercially verified opportunity is not importing a new robot or claiming unmet demand; it is testing a narrow local implementation layer around already-sold systems, such as site surveys, floor-map preparation, operator training, preventive checks or overflow field support. Existing distributors may already cover this, so the wedge requires direct falsification.
+- Potential economic capture: Per-site commissioning, training or maintenance subcontracting paid by distributors or end users. No independent evidence verified open subcontractor demand, buyer budget or permission to represent either distributor.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.vicrobotics.com/about; https://dintass.cl/collections/robots-industriales
 
 ## Low-cost open-source robot-arm assembly and validation kits around Seeed reBot B601
 - Status: watch | robotics_agritech

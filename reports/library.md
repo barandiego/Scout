@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-14T03:16:10.763535+00:00
+Generated: 2026-12-14T20:26:05.508925+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 266 (0 HQ survivors, 266 watches)
-- Rejected opportunities excluded: 159
+- Active research: 268 (0 HQ survivors, 268 watches)
+- Rejected opportunities excluded: 160
 - Critic-and-judge reviewed: 114
 - Autonomous execution authorization: 0
 
@@ -2203,6 +2203,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://github.com/sarcascoder/dacu; https://github.com/MorpheusEMH/kreuzberg
 
+### Local implementation and maintenance subcontracting around autonomous cleaning robots [opp_2dc89ec88a95e4381c9c]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile
+- Thesis: The commercially verified opportunity is not importing a new robot or claiming unmet demand; it is testing a narrow local implementation layer around already-sold systems, such as site surveys, floor-map preparation, operator training, preventive checks or overflow field support. Existing distributors may already cover this, so the wedge requires direct falsification.
+- Value capture: Per-site commissioning, training or maintenance subcontracting paid by distributors or end users. No independent evidence verified open subcontractor demand, buyer budget or permission to represent either distributor.
+- Participation hypothesis: Use the public distributor and integrator contact routes to ask whether they outsource site surveys, commissioning, preventive maintenance or operator training in regions they do not directly cover. Prepare a one-page checklist and fixed-price pilot scope for one robot model. Falsification step: contact both firms and five facilities that publicly operate large commercial premises; stop if no party confirms a specific recurring task, access route and paid pilot structure.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.vicrobotics.com/about; https://dintass.cl/collections/robots-industriales
+
 ### Low-cost machine-vision retrofit feasibility audit [opp_edcd6651a34780c06646]
 - Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | United States
 - Thesis: A small operator can test whether a single repetitive inspection task is technically feasible before proposing a full retrofit. The economic wedge is a paid feasibility artifact or prototype for one defect class, not a generic AI-vision agency.
@@ -2252,6 +2262,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las; https://developers.mercadolibre.cl/es_cl/referencias-de-precios
+
+### Micro-warehouse and local-fulfillment wedge for marketplace sellers exposed to delivery-price competition [opp_0942b576d27cd29e6e91]
+- Status: WATCH_REQUIRES_VALIDATION | physical_distribution | Chile
+- Thesis: A small operator could test a narrow fulfillment service for one dense locality and one product class where faster or cheaper dispatch changes marketplace conversion. The evidence supports a measurable fulfillment problem, but does not prove a profitable warehouse business or seller scarcity.
+- Value capture: Charge per-order pick, pack and handoff fees to existing marketplace sellers, or operate a small inventory consignment pilot. Cash flow would come from participating sellers only if they agree to pay; no seller, fee level or margin was verified.
+- Participation hypothesis: Select one comuna and one durable, non-regulated product category. Identify 20 active Mercado Libre or other marketplace listings whose delivery promises are materially slower or more expensive than local delivery. Offer three sellers a seven-day, prepaid fulfillment test using rented storage or seller-provided inventory. Measure incremental orders, delivery cost, handling time and seller willingness to continue. Falsification step: stop if fewer than three sellers agree to provide inventory or if the test cannot produce a positive contribution
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las; https://www.trade.gov/country-commercial-guides/chile-ecommerce
 
 ### Narrow project-origination and qualification service for BESS at curtailment-constrained Chilean nodes [opp_ea7c6177f803c409dc74]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile, especially northern Antofagasta and Atacama nodes
