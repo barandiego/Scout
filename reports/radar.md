@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-13T08:47:28.314759+00:00
+Generated: 2026-12-14T03:54:11.460887+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 189
+- New this cycle: 193
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 746, ai 100, commerce 2, energy 594, robotics 358
+- Categories: agriculture 752, ai 103, commerce 2, energy 592, robotics 351
 
 ## Recently encountered signals
+
+### nandhuk2108/Smart-Agriculture-Monitoring-System
+- Source: https://github.com/nandhuk2108/Smart-Agriculture-Monitoring-System
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### kushitha23/CROPGPT
+- Source: https://github.com/kushitha23/CROPGPT
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### HarshithhKumar/Farming-agricultural-app-krishiAi
 - Source: https://github.com/HarshithhKumar/Farming-agricultural-app-krishiAi
@@ -446,18 +458,6 @@ Generated: 2026-12-13T08:47:28.314759+00:00
 
 ### Tejas253/Kisan-Sahayak
 - Source: https://github.com/Tejas253/Kisan-Sahayak
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Rajput12-2/TerraVault---AI-Based-Smart-Agriculture
-- Source: https://github.com/Rajput12-2/TerraVault---AI-Based-Smart-Agriculture
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### manaswihota09/HarvestIQ
-- Source: https://github.com/manaswihota09/HarvestIQ
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
