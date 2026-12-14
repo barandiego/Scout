@@ -1,33 +1,185 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 4000000.0,
-      "buyer": "Servicio de Registro Civil e Identificación",
-      "closes_at": "2026-12-16T16:00:00",
-      "code": "1354-38-COT26",
-      "estimated_budget": 4000000.0,
-      "name": "ADQUISICION DE BANQUETAS Y ESTANTES OPERATIVOS",
+      "available_budget_clp": 7200000.0,
+      "buyer": "MINISTERIO PUBLICO",
+      "closes_at": "2026-12-16T18:00:00",
+      "code": "5148-244-COT26",
+      "estimated_budget": 7200000.0,
+      "name": "Tarjeta Gift Card de Alimentación",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 2000000.0,
+      "buyer": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
+      "closes_at": "2026-12-16T08:00:00",
+      "code": "2177-131-COT26",
+      "estimated_budget": 2000000.0,
+      "name": "ADQUISICIÓN DE UPS PARA SALAS DE AUDIENCIA Y SALAS DE ENLACE",
+      "products": 2,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 1500000.0,
+      "buyer": "SENADO DE LA REPUBLICA",
+      "closes_at": "2026-12-16T11:30:00",
+      "code": "4803-223-COT26",
+      "estimated_budget": 1500000.0,
+      "name": "Charla especializada en salud mental con enfoque de género.",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 80000.0,
+      "buyer": "CORPORACION CULTURAL DE MOSTAZAL",
+      "closes_at": "2026-12-16T12:00:00",
+      "code": "1284047-58-COT26",
+      "estimated_budget": 80000.0,
+      "name": "ADQUISICIÓN DE RECARGAS DE AGUA PURIFICADA",
+      "products": 1,
+      "region": "Región del Libertador General Bernardo O´Higgins"
+    },
+    {
+      "available_budget_clp": 7200000.0,
+      "buyer": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+      "closes_at": "2026-12-15T18:10:00",
+      "code": "993-87-COT26",
+      "estimated_budget": 7200000.0,
+      "name": "Elementos Varios",
+      "products": 14,
+      "region": "Región de Antofagasta"
+    },
+    {
+      "available_budget_clp": 2339300.0,
+      "buyer": "I MUNICIPALIDAD DE TALCA",
+      "closes_at": "2026-12-16T08:00:00",
+      "code": "2291-1337-COT26",
+      "estimated_budget": 2339300.0,
+      "name": "NP 88  DESARROLLO ADQ. COMPUTADORES Y LICENCIAS, COTIZAR DETALLADAMENTE CADA PRODUCTO, SEGUN ADJUNTO",
+      "products": 2,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 650000.0,
+      "buyer": "I.MUNICIPALIDAD DE ROMERAL",
+      "closes_at": "2026-12-15T18:10:00",
+      "code": "4473-413-COT26",
+      "estimated_budget": 650000.0,
+      "name": "ADQUISICIÓN DE BASE STABILIZADO Y MAICILLO",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 1000000.0,
+      "buyer": "I.MUNICIPALIDAD DE LOTA - SALUD",
+      "closes_at": "2026-12-16T08:00:00",
+      "code": "3019-917-COT26",
+      "estimated_budget": 1000000.0,
+      "name": "TELA ADHESIVA, SOLICITUD 208, SAR - INSUMOS",
+      "products": 1,
+      "region": "Región del Biobío"
+    },
+    {
+      "available_budget_clp": 3999590.0,
+      "buyer": "I MUNICIPALIDAD DE ANTOFAGASTA",
+      "closes_at": "2026-12-16T11:00:00",
+      "code": "2430-308-COT26",
+      "estimated_budget": 3999590.0,
+      "name": "ADQUISICIÓN DE MATERIAL PUBLICITARIO Y PROMOCIONAL TURÍSTICO, PARA TURISMO Y CULTURA",
+      "products": 5,
+      "region": "Región de Antofagasta"
+    },
+    {
+      "available_budget_clp": 568000.0,
+      "buyer": "UNIVERSIDAD DE ANTOFAGASTA",
+      "closes_at": "2026-12-15T18:10:00",
+      "code": "4291-2076-COT26",
+      "estimated_budget": 568000.0,
+      "name": "Adquisición de insumos y reactivos químicos",
       "products": 2,
       "region": "Región de Antofagasta"
     },
     {
-      "available_budget_clp": 987000.0,
-      "buyer": "Dirección Regional de Gendarmeria - Metropolitana",
-      "closes_at": "2026-12-15T10:00:00",
-      "code": "1411-1760-COT26",
-      "estimated_budget": 987000.0,
-      "name": "GENDARMERIA COLINA I COMPRA DE COMBUSTIBLE DIESEL",
+      "available_budget_clp": 500000.0,
+      "buyer": "CORP MUNICIPAL DE ISLA DE MAIPO PARA L",
+      "closes_at": "2026-12-16T10:00:00",
+      "code": "578459-1076-COT26",
+      "estimated_budget": 500000.0,
+      "name": "2 CAMILLAS GINECOLOGICAS PORTATILES- MEMO 731/26-PROGRAMA CECOSF- JOSE IGNACIO FUENTES-CECOSF SAN VICENTE",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 400000.0,
+      "buyer": "I MUNICIPALIDAD DE PERQUENCO",
+      "closes_at": "2026-12-16T09:30:00",
+      "code": "4322-736-COT26",
+      "estimated_budget": 400000.0,
+      "name": "Adquisicion Timbre institucionales",
+      "products": 1,
+      "region": "Región de la Araucanía"
+    },
+    {
+      "available_budget_clp": 1547405.0,
+      "buyer": "Dirección Regional de Gendarmeria - Puerto Montt",
+      "closes_at": "2026-12-15T18:10:00",
+      "code": "1413-685-COT26",
+      "estimated_budget": 1547405.0,
+      "name": "DIRREG LOS LAGOS REQUIERE ADQUIRIR LINTERNAS.",
+      "products": 1,
+      "region": "Región de los Lagos"
+    },
+    {
+      "available_budget_clp": 7219611.0,
+      "buyer": "SERVICIO DE SALUD METROPOLI CENTRAL DIRECCION DE ATENCION PRIMARIA",
+      "closes_at": "2026-12-15T18:30:00",
+      "code": "1655-210-COT26",
+      "estimated_budget": 7219611.0,
+      "name": "FOLIO N°182+ BATERIA PARA APLICACION DEL EEDP+ BATERIA PARA APLICACION DEL TEPSI+AGM",
+      "products": 2,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 2800000.0,
+      "buyer": "SERVICIO DE SALUD HOSPITAL DE PICHILEMU",
+      "closes_at": "2026-12-15T18:10:00",
+      "code": "2207-918-COT26",
+      "estimated_budget": 2800000.0,
+      "name": "PROGRAMA DE EVALUACION EXTERNA DE HEMATOLOGIA",
+      "products": 1,
+      "region": "Región del Libertador General Bernardo O´Higgins"
+    },
+    {
+      "available_budget_clp": 150000.0,
+      "buyer": "SUBSECRETARIA DEL MEDIO AMBIENTE",
+      "closes_at": "2026-12-15T18:15:00",
+      "code": "614795-31-COT26",
+      "estimated_budget": 150000.0,
+      "name": "ARRIENDO DE VEHÍCULO PARA LA SEREMI DEL MEDIO AMBIENTE DE LA REGIÓN DE VALPARAÍSO POR 1 DIA",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 2400000.0,
+      "buyer": "I MUNICIPALIDAD DE ISLA DE PASCUA",
+      "closes_at": "2026-12-16T06:00:00",
+      "code": "4044-831-COT26",
+      "estimated_budget": 2400000.0,
+      "name": "ADQUISICION INSUMOS DE PINTURA PARA ESCENOGRAFIA FESTIVIDAD TAPATI RAPA NUI - SOLICITA TAPATI RAPA NUI",
+      "products": 39,
+      "region": "Región de Valparaíso"
     }
   ],
-  "active_structurally_reconstructable_count": 2,
+  "active_structurally_reconstructable_count": 17,
   "diagnostics": {
-    "api_failures": {},
+    "api_failures": {
+      "api_rate_limited": 3
+    },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 20,
+    "details_fetched": 17,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -39,24 +191,22 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-14T03:51:50Z",
-  "inserted_history": 20,
+  "generated_at": "2026-12-14T21:11:12Z",
+  "inserted_history": 17,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
+  "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 20,
-    "rejection_reasons": {
-      "no_observable_competitive_prices": 2
-    },
-    "resolved": 18,
-    "structurally_reconstructable": 18,
-    "with_observable_quote_totals": 16,
-    "with_purchase_order_indicator": 1
+    "records": 17,
+    "rejection_reasons": {},
+    "resolved": 0,
+    "structurally_reconstructable": 17,
+    "with_observable_quote_totals": 0,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-14T03:51:50Z"
+    "changed_to": "2026-12-14T21:11:12Z"
   }
 }
