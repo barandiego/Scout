@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 264
+Candidates: 266
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -39,18 +39,6 @@ Candidates: 264
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://app.outlier.ai/login?job_post_id=4476998005; https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence
-
-## Apply to TELUS Digital Online Data Analyst — Chile
-- Status: watch | chile_localization
-- Current idea: A Chile-based applicant may be able to earn contractor income by completing data-quality or search-relevance evaluation work, subject to screening and available task volume. Application is not evidence of income.
-- Potential economic capture: Hourly or task-based contractor payments from TELUS Digital, if the applicant passes screening and receives assignments; exact rate and payment conditions remain unverified.
-- **Research routes to test (NOT validated claims):**
-  - Find the smallest Chilean workflow whose economics differ from the original geography.
-  - Secure lawful access, partners and after-sales support rather than copy protected technology.
-  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence; https://www.sii.cl/destacados/iva_bienes/plataformas_inscritas/
 
 ## Apply to TELUS Digital Online Data Analyst — Chile
 - Status: watch | chile_localization
@@ -303,6 +291,18 @@ Candidates: 264
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://docs.cloud.google.com/docs/compute-area/gpus; https://cloud.google.com/products/compute/gpus-pricing?hl=en
+
+## Grant-linked manufacturing automation project design and procurement support
+- Status: watch | competitive_positioning
+- Current idea: For a small operator, the executable wedge is grant-compliant project scoping and vendor-neutral documentation for a specific manufacturer—not generic consulting. The mechanism is helping an eligible manufacturer convert a real automation or efficiency need into an application-ready, commercially sourced project before the purchase deadline.
+- Potential economic capture: Concrete offer: fixed-fee pre-application package containing a process baseline, equipment alternatives, vendor quotations, implementation schedule, measurement plan and grant-compliance checklist. Payer is the manufacturer only if it agrees to pay; grant reimbursement is not assumed and the operator should not imply that its fee is eligible without confirmation.
+- **Research routes to test (NOT validated claims):**
+  - Segment the incumbent market by customers who pay too much or wait too long for one outcome.
+  - Offer materially different positioning, delivery, price or specialisation with clear unit economics.
+  - Test switching and repeat purchase evidence before scaling acquisition.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://opportunityiowa.gov/business/financial-assistance/manufacturing-40-technology-investment; https://opportunityiowa.gov/media/9000/download?inline=
 
 ## Task-specific automation retrofit discovery for small manufacturers
 - Status: watch | competitive_positioning
@@ -1840,6 +1840,18 @@ Candidates: 264
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/index_API_sec1_es.htm
 
+## Chile SFA implementation creates a paid conformance/integration wedge for smaller financial institutions
+- Status: watch | open_finance_chile
+- Current idea: The immediate economic opportunity is not a generic fintech app; it is narrowly scoped implementation work for regulated entities and registered participants that must connect, test, document and monitor SFA interfaces before their applicable deadlines. Value is redistributed toward vendors able to reduce failed certification, integration and operational-compliance work.
+- Potential economic capture: A small operator could sell a fixed-scope SFA readiness package: requirements mapping against the applicable NCG 514/569 annex, API test harnesses using publicly available specifications when released, consent-flow test cases, evidence-pack preparation and monitoring prototypes. Payer would need to be an institution or regulated participant with an actual SFA implementation obligation; no buyer or price is assumed here.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/111273%3ANorma-de-Caracter-General-N-569; https://www.cmfchile.cl/educa/621/w3-article-85051.html; https://www.cmfchile.cl/portal/prensa/625/articles-84294_doc_pdf.pdf
+
 ## Chile SFA implementation moves from rulemaking to build phase, but go-live is deferred to July 2027
 - Status: watch | open_finance_chile
 - Current idea: Value is shifting toward firms that can reduce implementation and compliance costs for banks, account-information providers, payment-initiation providers and smaller participants. The delay creates a longer pre-revenue integration window but also lowers immediate execution pressure.
@@ -2883,6 +2895,18 @@ Candidates: 264
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://recalar.cl/categorias/robots-industriales-otros/; https://robusto.cl/en/about/
+
+## Farm-robot deployment brokerage and field-integration testing for specialty growers
+- Status: watch | robotics_agritech
+- Current idea: The adoption bottleneck is capital risk and operational fit, not merely awareness. A small operator can test whether growers will pay for site qualification, vendor comparison, deployment coordination and a limited field trial before purchasing a robot. The economic mechanism is reducing failed equipment purchases and integration downtime; no labor-savings claim is assumed.
+- Potential economic capture: Potential offer: a paid crop/field suitability audit plus vendor-neutral trial coordination for one robot task, such as intra-row weeding in a defined specialty-crop block. Cash-flow source would be the grower, farm cooperative, dealer or equipment vendor only if one explicitly contracts for the service. Do not assume referral commissions, exclusivity or resale rights.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://www.haggertyagrobotics.com/farmdroid-fd20; https://www.nedo.go.jp/content/100981086.pdf
 
 ## Independent deployment and service layer for agricultural field robots
 - Status: watch | robotics_agritech

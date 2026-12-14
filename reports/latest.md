@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-13T11:42:04.331118+00:00
+Generated: 2026-12-14T03:16:10.392367+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['mining_materials', 'tokenization_finance', 'business_model_migration']
+- lenses: ['cost_curve', 'open_finance_chile', 'adoption_lag']
 - raw_candidates: 3
 - parseable_candidates: 3
 - normalized_candidates: 3
 - normalization_rejected: 0
-- grounded_sources: 5
+- grounded_sources: 8
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 0
+- judge_attempts: 1
 - critic_reviews: 1
-- judge_reviews: 0
+- judge_reviews: 1
 - survivors: 0
-- watches: 1
-- rejected: 2
+- watches: 3
+- rejected: 1
 - errors_by_stage: {}
-- rejection_reasons: {'discarded_ungrounded_url': 1, 'insufficient_unique_evidence': 1}
-- cost_usd: 0.0296802
+- rejection_reasons: {}
+- cost_usd: 0.0475911
 - cost_uncertain: False
-- budget_remaining_usd: 0.0503198
+- budget_remaining_usd: 0.0324089
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,9 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Chile SFA/API conformance test harness for small fintech participants: deferred_by_review_cap
-- Chile Open Finance interoperability test harness for smaller regulated participants: deferred_by_review_cap
-- Permissioned liquidity and post-trade tooling for tokenized U.S. equities: deferred_by_review_cap
 - Chile SFA data-access conformance and product-comparison asset: deferred_by_review_cap
 - Shared-use pilot and service route for small specialty-crop growers priced out of agribots: critic_invalid_output
 - Chile SFA sandbox adapter for small fintechs and account-information providers: deferred_by_review_cap
@@ -51,13 +48,16 @@ No survivors. Scout does not manufacture a daily winner.
 - Chile Open Finance implementation testing as a narrow compliance-integration asset: deferred_by_review_cap
 - Low-cost open-source robot-arm assembly and validation kits around Seeed reBot B601: deferred_by_review_cap
 - Supplier or deployment partner for federally supported critical-materials recycling projects: deferred_by_review_cap
+- Chile SFA implementation creates a paid conformance/integration wedge for smaller financial institutions: deferred_by_review_cap
+- Grant-linked manufacturing automation project design and procurement support: deferred_by_review_cap
+- Farm-robot deployment brokerage and field-integration testing for specialty growers: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
-    "research_queue_unreviewed=135"
+    "deep_review_lane=backlog",
+    "research_queue_unreviewed=137"
   ],
   "stages": [
     {
@@ -65,29 +65,36 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 21,
+      "grounded_source_count": 28,
       "search_source_urls": [
-        "https://cronologiabancaria.cmfchile.cl/sbifweb/servlet/Noticia?idContenido=12048&indice=2.1",
-        "https://www.ams.usda.gov/services/grants",
-        "https://www.ams.usda.gov/services/grants/scmp",
-        "https://www.ams.usda.gov/sites/default/files/media/SCBGP_FY26%20State_Requests_for_Proposals_accessible.pdf",
-        "https://www.ams.usda.gov/sites/default/files/media/SCBGP_NOFO_FY26_Final.pdf",
-        "https://www.ams.usda.gov/sites/default/files/media/SCMP%20NOFO%20Approved%20Final.pdf",
-        "https://www.cmfchile.cl/institucional/inc/dictamenes.php?aa=2026",
-        "https://www.cmfchile.cl/institucional/inc/dictamenes_muestra_doc.php?nro_docto=2026040287358&nro_oficio=76656",
-        "https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing",
-        "https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing",
-        "https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants",
-        "https://www.fsa.usda.gov/news-events/news/05-29-2026/usda-announces-enrollment-period-payment-rates-specialty-crop-farmers",
-        "https://www.fsa.usda.gov/resources/programs/assistance-specialty-crop-farmers-ascf-program",
-        "https://www.nifa.usda.gov/about-nifa/impacts/automation-specialty-crops",
-        "https://www.nifa.usda.gov/about-nifa/impacts/automation-specialty-crops",
-        "https://www.sec.gov/about/crypto-task-force/written-submission/cft-written-wall-street-blockchain-august-2026",
-        "https://www.sec.gov/files/cft-written-wall-street-blockchain-august-2026.pdf?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.sec.gov/files/rules/sro/nyse/2026/34-105260.pdf",
-        "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities?_bhlid=e11ccec8dca9a67c466c91bee9c1b066f060ac7c",
-        "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities?_bhlid=e11ccec8dca9a67c466c91bee9c1b066f060ac7c",
-        "https://www.sec.gov/newsroom/speeches-statements/peirce-statement-tokenized-securities-070925"
+        "https://ag-alert.production.brws.cloud/california-ag-news/archives/november-19-2025/farm-tech-focuses-on-robotic-weeding-in-vegetables/",
+        "https://apnews.com/article/7d542b5ee92caa9d79efa28de89afbbe",
+        "https://conexusindiana.com/drive-industry-success/manufacturing-readiness-grants-mrg/",
+        "https://en.wikipedia.org/wiki/Agricultural_robot",
+        "https://en.wikipedia.org/wiki/FarmWise",
+        "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/",
+        "https://hesconet.com/ccat-grant-funding-for-connecticut-manufacturers/",
+        "https://manufacturingequip.commerceri.com/_files/public/MEGP_FAQ_2.18.25.pdf",
+        "https://opportunityiowa.gov/business/financial-assistance/manufacturing-40-technology-investment",
+        "https://opportunityiowa.gov/media/9000/download?inline=",
+        "https://time.com/7094876/guardian-agriculture-sc1/",
+        "https://www.axios.com/2023/04/25/crop-dusting-drone",
+        "https://www.axios.com/2024/04/28/robot-grass-lawn-mower-wars-american-market",
+        "https://www.bcentral.cl/documents/33528/133214/pgs06042022_comentarios.pdf/ce2ee2aa-6c0f-dfb9-95c1-4e44b57cccbc?t=1649268026557",
+        "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/111273%3ANorma-de-Caracter-General-N-569",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/80365%3ACMF-pone-en-consulta-publica-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas-SFA-de-la-Ley-Fintec",
+        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-84294_doc_pdf.pdf",
+        "https://www.haggertyagrobotics.com/farmdroid-fd20",
+        "https://www.michiganbusiness.org/industry4-0/grant/",
+        "https://www.nedo.go.jp/content/100981086.pdf",
+        "https://www.njeda.gov/wp-content/uploads/2025/02/NJMVP-FAQ-Phase-3-4-8-25.pdf",
+        "https://www.pse.com/en/business-incentives/commercial-industrial-programs/Industrial-custom-capital-grants",
+        "https://www.roboticsreviewed.com/research/agricultural-robot-cost/",
+        "https://www.t3.com/home-living/garden/worxos-a-robot-thats-not-confined-to-the-lawn",
+        "https://www.techradar.com/pro/the-farmer-isnt-disappearing-theyre-moving-up-the-stack-how-ai-is-reshaping-the-role-of-modern-agriculture",
+        "https://www.youtube.com/watch?v=o9JWDaHR3cE",
+        "https://www.youtube.com/watch?v=qfByu7AUjDc"
       ]
     },
     {
@@ -102,16 +109,14 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
       "index": 1,
       "stage": "normalization",
       "outcome": "accepted",
-      "reasons": [
-        "discarded_ungrounded_url"
-      ],
+      "reasons": [],
       "changes": [
         "contrary_evidence:list_sanitized",
         "major_risks:list_sanitized",
@@ -119,7 +124,7 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 1,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
@@ -139,38 +144,70 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_ba4780c5065fc30fb0f4",
+      "candidate_id": "opp_78e3949cb81b530dd931",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 22,
+      "grounded_source_count": 39,
       "search_source_urls": [
-        "https://www.ams.usda.gov/content/usda-announces-1009-million-grant-funding-available-projects-support-specialty-crop",
-        "https://www.ams.usda.gov/services/grants/contacts",
-        "https://www.ams.usda.gov/services/grants/scbgp",
-        "https://www.ams.usda.gov/services/grants/scbgp/awards",
-        "https://www.ams.usda.gov/services/grants/scmp",
-        "https://www.ams.usda.gov/services/grants/scmp",
-        "https://www.ams.usda.gov/services/grants/scmp/administer",
-        "https://www.ams.usda.gov/services/grants/scmp/awarded-grants",
-        "https://www.ams.usda.gov/services/grants/scmp/how-to-apply",
-        "https://www.ams.usda.gov/services/grants/scmp/states",
-        "https://www.ams.usda.gov/services/grants/scmp/states-contacts",
-        "https://www.ams.usda.gov/sites/default/files/media/SCBGP_NOFO_FY26_Final.pdf",
-        "https://www.ams.usda.gov/sites/default/files/media/SCMP%20NOFO%20Approved%20Final.pdf",
-        "https://www.ams.usda.gov/sites/default/files/media/SCMP%20NOFO%20Approved%20Final.pdf",
-        "https://www.ams.usda.gov/sites/default/files/media/SCMP%20NOFO%20Approved%20Final.pdf",
-        "https://www.ams.usda.gov/sites/default/files/media/SCMP%20NOFO%20Approved%20Final.pdf",
-        "https://www.ams.usda.gov/sites/default/files/media/SCMP_Participating%20States%20Instructions_030526_compliant.pdf",
-        "https://www.ams.usda.gov/sites/default/files/media/SCMP_Participating%20States%20Instructions_030526_compliant.pdf",
-        "https://www.ams.usda.gov/sites/default/files/media/SCMP_Participating%20States%20Instructions_030526_compliant.pdf",
-        "https://www.nifa.usda.gov/about-nifa/blogs/automation-helps-solve-specialty-crop-challenges",
-        "https://www.nifa.usda.gov/about-nifa/impacts/automation-specialty-crops",
-        "https://www.nifa.usda.gov/about-nifa/impacts/automation-specialty-crops"
+        "https://assets.ctfassets.net/3viuren4us1n/1KbphM7Cm5cQARhdPT4vcO/8f1378e21e38bf929d8a55c2d7676c77/TIXT_Q1_2025_Earnings_Release_EN.pdf",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-chile-at-telus-digital-4458161707",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-cl-at-telus-digital-ai-community-4494496233",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-cl-at-telus-digital-ai-community-4494496233",
+        "https://downloads.ctfassets.net/fltupc9ltp8m/1qP2lBgvqJ4eHTXdjo3Aim/1a7040e3ddb242f541a830156a597607/TELUS_2023-Annual-Report_EN.pdf",
+        "https://fair.work/wp-content/uploads/sites/17/2026/01/Fairwork-Chile-Report-2025-ENGLISH.pdf",
+        "https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile",
+        "https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile",
+        "https://jobs.telusdigital.com/search/cfm3/kyrgyz-spanish/jobs/in/chile?ns_category=artificial-intelligence",
+        "https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/chile?ns_category=artificial-intelligence",
+        "https://jobs.telusdigital.com/search/cfm3/spanish/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site",
+        "https://jobs.telusdigital.com/search/cfm5/ai-community-artificial-intelligence/jobs/in/chile?ns_category=artificial-intelligence",
+        "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site",
+        "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site",
+        "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/country/chile-vietnam?ns_category=artificial-intelligence",
+        "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/country/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site",
+        "https://jobs.telusdigital.com/search/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site",
+        "https://jobs.telusdigital.com/search/jobs/in/country/chile",
+        "https://time.com/7295662/ai-workers-safety-rules/",
+        "https://www.inesdi.com/sites/default/files/2025-04/INESDI-OBS_Top%20Perfiles%20Digitales%202025_.pdf",
+        "https://www.inesdi.com/sites/default/files/2025-04/INESDI-OBS_Top%20Perfiles%20Digitales%202025_.pdf",
+        "https://www.lemonde.fr/pixels/article/2025/05/25/les-pratiques-sociales-douteuses-de-telus-un-des-principaux-sous-traitants-de-google-meta-et-tiktok_6608378_4408996.html",
+        "https://www.reddit.com/r/AskArgentina/comments/1atbhnt/alguno_trabaja_remotamente_para_telus/",
+        "https://www.reddit.com/r/MLjobs/comments/1ttu1bl/parttime_opportunity_online_data_analyst/",
+        "https://www.reddit.com/r/TELUSinternational/comments/192jsiy",
+        "https://www.reddit.com/r/TELUSinternational/comments/1avkgvr",
+        "https://www.reddit.com/r/TELUSinternational/comments/1c1k4jx",
+        "https://www.reddit.com/r/TELUSinternational/comments/1ehji2b",
+        "https://www.reddit.com/r/TELUSinternational/comments/1f9dgkw",
+        "https://www.reddit.com/r/TELUSinternational/comments/1jp4l0r",
+        "https://www.reddit.com/r/TELUSinternational/comments/1m20paf",
+        "https://www.reddit.com/r/TELUSinternational/comments/1ugdgnw/pay/",
+        "https://www.reddit.com/r/TELUSinternational/comments/1ugdgnw/pay/",
+        "https://www.reddit.com/r/TELUSinternational/comments/yzfutu/how_long_have_you_worked_for_telus/",
+        "https://www.reddit.com/r/TELUSinternational/comments/z7o4tk",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/t/TSX_T_2018.pdf",
+        "https://www.techradar.com/pro/security/telus-digital-confirms-breach-hackers-allegedly-stole-almost-1-petabyte-of-data",
+        "https://www.youtube.com/watch?v=f50LXvDfpio",
+        "https://www.youtube.com/watch?v=hgDqiYPUDrc"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_ba4780c5065fc30fb0f4",
+      "candidate_id": "opp_78e3949cb81b530dd931",
+      "coercions": [
+        "critic_case"
+      ]
+    },
+    {
+      "stage": "judge",
+      "candidate_id": "opp_78e3949cb81b530dd931",
+      "response_status": "completed",
+      "incomplete_reason": "",
+      "grounded_source_count": 0,
+      "search_source_urls": []
+    },
+    {
+      "stage": "judge",
+      "candidate_id": "opp_78e3949cb81b530dd931",
       "coercions": []
     }
   ],
@@ -178,30 +215,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 356,
-      "cache_write_tokens": 5550,
+      "reasoning_tokens": 138,
+      "cache_write_tokens": 5434,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0153571,
+      "cumulative_cost_usd": 0.0154469,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13950,
+      "input_tokens": 13918,
       "cached_tokens": 0,
-      "output_tokens": 1908,
+      "output_tokens": 1993,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0153571
+      "estimated_cost_usd": 0.0154469
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 134,
-      "cache_write_tokens": 5242,
+      "reasoning_tokens": 110,
+      "cache_write_tokens": 5212,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0296802,
+      "cumulative_cost_usd": 0.0299251,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13399,
+      "input_tokens": 13642,
       "cached_tokens": 0,
-      "output_tokens": 1151,
+      "output_tokens": 1241,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0143231
+      "estimated_cost_usd": 0.0144782
+    },
+    {
+      "stage": "judge",
+      "available": true,
+      "reasoning_tokens": 226,
+      "cache_write_tokens": 3488,
+      "accounting_notes": [],
+      "cumulative_cost_usd": 0.0475911,
+      "model": "gpt-5.6-terra",
+      "input_tokens": 3491,
+      "cached_tokens": 0,
+      "output_tokens": 745,
+      "web_search_calls": 0,
+      "estimated_cost_usd": 0.017666
     }
   ]
 }

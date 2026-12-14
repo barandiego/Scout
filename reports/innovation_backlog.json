@@ -121,42 +121,6 @@
       "category": "chile_localization",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Apply through TELUS Digital’s official Chile job page without paying any fee. Before investing substantial time, capture the full application terms and ask support or the contract portal to confirm rate basis, minimum task availability, payout method, tax treatment, age eligibility, and whether Chile residence is sufficient. Lowest-cost falsification: complete the application and stop if the role is closed, Chile eligibility is rejected, or compensation/payment terms are not disclosed before acceptance.",
-      "current_thesis": "A Chile-based applicant may be able to earn contractor income by completing data-quality or search-relevance evaluation work, subject to screening and available task volume. Application is not evidence of income.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Apply to TELUS Digital Online Data Analyst — Chile",
-      "opportunity_id": "opp_78e3949cb81b530dd931",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Find the smallest Chilean workflow whose economics differ from the original geography.",
-        "Secure lawful access, partners and after-sales support rather than copy protected technology.",
-        "Run a buyer interview or mock listing to falsify assumptions before capital commitment."
-      ],
-      "supporting_source_urls": [
-        "https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence",
-        "https://www.sii.cl/destacados/iva_bienes/plataformas_inscritas/"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Hourly or task-based contractor payments from TELUS Digital, if the applicant passes screening and receives assignments; exact rate and payment conditions remain unverified.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "chile_localization",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Apply only through TELUS Digital’s official Chile listing, using a current CV and accurate Chile residence, language, device, and availability information. Complete the required language, critical-thinking, and role-specific assessments if invited. Before accepting any work, verify the written rate, billable definition, payment method, payment schedule, minimum threshold, contractor tax obligations, and whether work is actually available. Lowest-cost falsification: submit the application at no cost and ask support/recruiting for the missing rate and payout terms; treat the opportunity as zero income unless accepted and paid for completed tasks. Do not pay a fee or deposit.",
       "current_thesis": "This is a concrete application route for Chile-based bilingual evaluators, but an application is not evidence of accepted work or income. The absence of a public rate and task-volume guarantee makes expected earnings unverified.",
       "founder_hours_initial_unverified_estimate": "",
@@ -918,6 +882,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "A narrowly defined scheduler or managed batch-runner that accepts checkpointable jobs, selects among published GPU prices, retries interruptions and reports cost per completed job. The payer would need to be an existing workload owner; no buyer, savings percentage or procurement route is verified here.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "competitive_positioning",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Use Iowa’s published eligibility and timing rules to build a checklist, then approach a small manufacturer with one measurable bottleneck and ask for permission to prepare a paid pre-application scope. Obtain at least two real vendor quotations and verify that no purchase commitment has occurred before application. Falsify by testing whether one manufacturer will pay for the scoped package, whether the project qualifies under the program, and whether vendors will provide quotes without a purchase order. Do not promise grant approval.",
+      "current_thesis": "For a small operator, the executable wedge is grant-compliant project scoping and vendor-neutral documentation for a specific manufacturer—not generic consulting. The mechanism is helping an eligible manufacturer convert a real automation or efficiency need into an application-ready, commercially sourced project before the purchase deadline.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Iowa, United States",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Grant-linked manufacturing automation project design and procurement support",
+      "opportunity_id": "opp_540a88e8ca5991dfed96",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Segment the incumbent market by customers who pay too much or wait too long for one outcome.",
+        "Offer materially different positioning, delivery, price or specialisation with clear unit economics.",
+        "Test switching and repeat purchase evidence before scaling acquisition."
+      ],
+      "supporting_source_urls": [
+        "https://opportunityiowa.gov/business/financial-assistance/manufacturing-40-technology-investment",
+        "https://opportunityiowa.gov/media/9000/download?inline="
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Concrete offer: fixed-fee pre-application package containing a process baseline, equipment alternatives, vendor quotations, implementation schedule, measurement plan and grant-compliance checklist. Payer is the manufacturer only if it agrees to pay; grant reimbursement is not assumed and the operator should not imply that its fee is eligible without confirmation.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -5800,6 +5800,43 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "First, identify Chilean institutions or prospective participant categories with a stated implementation deadline and ask whether they will accept a paid diagnostic or technical discovery engagement. Before building production software, create a 1-week gap-assessment template from the official NCG and test it against one institution’s public API, developer, security or procurement material. Falsify by checking whether target institutions already have an incumbent implementation provider, whether specifications are unavailable, or whether no one will pay for a paid diagnostic. Do not represent the operator as a regulated participant or access customer data without explicit authorization.",
+      "current_thesis": "The immediate economic opportunity is not a generic fintech app; it is narrowly scoped implementation work for regulated entities and registered participants that must connect, test, document and monitor SFA interfaces before their applicable deadlines. Value is redistributed toward vendors able to reduce failed certification, integration and operational-compliance work.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile SFA implementation creates a paid conformance/integration wedge for smaller financial institutions",
+      "opportunity_id": "opp_cc2a00eedc350241f089",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/111273%3ANorma-de-Caracter-General-N-569",
+        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-84294_doc_pdf.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A small operator could sell a fixed-scope SFA readiness package: requirements mapping against the applicable NCG 514/569 annex, API test harnesses using publicly available specifications when released, consent-flow test cases, evidence-pack preparation and monitoring prototypes. Payer would need to be an institution or regulated participant with an actual SFA implementation obligation; no buyer or price is assumed here.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Build against the CMF developer portal and technical annex; target pilot or sandbox participation; offer a narrow integration product to one regulated institution or smaller participant before the July 2027 operating deadline.",
       "current_thesis": "Value is shifting toward firms that can reduce implementation and compliance costs for banks, account-information providers, payment-initiation providers and smaller participants. The delay creates a longer pre-revenue integration window but also lowers immediate execution pressure.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9147,6 +9184,43 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Select one crop and a local production cluster. Contact five growers and two dealers with a one-page trial protocol specifying field geometry, crop spacing, operating hours, intervention rules and measurement criteria. Ask for a paid site assessment or a written trial commitment before purchasing equipment. Falsify at the lowest cost by seeking deposits or signed trial dates; stop if growers will only accept free demonstrations, the crop layout is incompatible, or no dealer will allow a supervised trial. Avoid operating machinery without the owner’s permission, insurance and required safety arrangements.",
+      "current_thesis": "The adoption bottleneck is capital risk and operational fit, not merely awareness. A small operator can test whether growers will pay for site qualification, vendor comparison, deployment coordination and a limited field trial before purchasing a robot. The economic mechanism is reducing failed equipment purchases and integration downtime; no labor-savings claim is assumed.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States specialty-crop regions",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Farm-robot deployment brokerage and field-integration testing for specialty growers",
+      "opportunity_id": "opp_24a39e9439651503c0e1",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/",
+        "https://www.haggertyagrobotics.com/farmdroid-fd20",
+        "https://www.nedo.go.jp/content/100981086.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential offer: a paid crop/field suitability audit plus vendor-neutral trial coordination for one robot task, such as intra-row weeding in a defined specialty-crop block. Cash-flow source would be the grower, farm cooperative, dealer or equipment vendor only if one explicitly contracts for the service. Do not assume referral commissions, exclusivity or resale rights.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Do not purchase a robot initially. Select one crop cluster, interview growers and crop consultants, and obtain written demand for a paid scouting or mapping trial using an existing commercially available platform or manual baseline. Compare the customer’s current cost and decision output with one defined robot-enabled task. Falsify if at least three growers will not commit to a paid trial, deposit, or access to a field under their existing operating permissions.",
       "current_thesis": "The testable wedge is not inventing a robot. It is validating whether a local operator can sell crop-specific deployment, mapping, monitoring or seasonal access around an existing robot to growers who cannot justify ownership. The capital intensity and agronomic integration risk make a broker/operator model more falsifiable than buying equipment first.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10040,7 +10114,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-13T11:42:05.009151+00:00",
+  "generated_at": "2026-12-14T03:16:10.902499+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

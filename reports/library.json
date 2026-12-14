@@ -10989,6 +10989,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-14T03:15:41.122050+00:00",
+      "discovery_lens": "open_finance_chile",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF records NCG 569 as vigente, dated June 1, 2026, modifying NCG 514 and incorporating Annex 3 for the SFA.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Norma de Carácter General N°569",
+          "url": "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/111273%3ANorma-de-Caracter-General-N-569"
+        },
+        {
+          "claim": "CMF describes consent-based information exchange through remote automated interfaces and identifies information providers, information-based financial service providers and payment-initiation providers.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "¿Qué son las finanzas abiertas?",
+          "url": "https://www.cmfchile.cl/educa/621/w3-article-85051.html"
+        },
+        {
+          "claim": "CMF implementation timeline identifies July 2026 entry into force, January 2028 group-1 deadline and July 2029 group-2 deadline.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Los próximos de implementación del Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/articles-84294_doc_pdf.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.93,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_cc2a00eedc350241f089",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-14T03:15:41.250164+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "First, identify Chilean institutions or prospective participant categories with a stated implementation deadline and ask whether they will accept a paid diagnostic or technical discovery engagement. Before building production software, create a 1-week gap-assessment template from the official NCG and test it against one institution’s public API, developer, security or procurement material. Falsify by checking whether target institutions already have an incumbent implementation provider, whether specifications are unavailable, or whether no one will pay for a paid diagnostic. Do not represent the operator as a regulated participant or access customer data without explicit authorization.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The immediate economic opportunity is not a generic fintech app; it is narrowly scoped implementation work for regulated entities and registered participants that must connect, test, document and monitor SFA interfaces before their applicable deadlines. Value is redistributed toward vendors able to reduce failed certification, integration and operational-compliance work.",
+      "title": "Chile SFA implementation creates a paid conformance/integration wedge for smaller financial institutions",
+      "type": "regulatory_implementation",
+      "unknowns": [],
+      "value_capture_mechanism": "A small operator could sell a fixed-scope SFA readiness package: requirements mapping against the applicable NCG 514/569 annex, API test harnesses using publicly available specifications when released, consent-flow test cases, evidence-pack preparation and monitoring prototypes. Payer would need to be an institution or regulated participant with an actual SFA implementation obligation; no buyer or price is assumed here.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-10-31T23:05:04.911508+00:00",
       "discovery_lens": "open_finance_chile",
       "estimated_capital": "",
@@ -11652,6 +11713,67 @@
       "value_capture_mechanism": "Potential cash-flow sources are paid access, one-off diligence exports, or sponsorship/listing fees; none are established by the evidence. The defensible asset would be the normalized historical dataset, source lineage, and screening rules rather than generic acquisition consulting.",
       "verified_sales": null,
       "vertical": "general",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-14T03:15:41.122775+00:00",
+      "discovery_lens": "adoption_lag",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "University of Georgia extension material reports agricultural robot prices around $20,000 at baseline and up to more than $400,000 for specialized systems, while noting commercialization barriers for small and medium growers.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Agribots: Autonomous Ground Robots for Specialty Crops",
+          "url": "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/"
+        },
+        {
+          "claim": "A dealer lists the FD20 at CAD 156,488 and describes autonomous seeding and intra-row/inter-row weeding with deployment support.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "FarmDroid FD20",
+          "url": "https://www.haggertyagrobotics.com/farmdroid-fd20"
+        },
+        {
+          "claim": "Japan’s NEDO technology survey lists commercial farm robots, operating capabilities and indicative prices including FarmDroid FD20 at approximately EUR 97,000 and Naio TED at approximately EUR 200,000.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Autonomous Farm Machineries",
+          "url": "https://www.nedo.go.jp/content/100981086.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [],
+      "geography": "United States specialty-crop regions",
+      "id": "opp_24a39e9439651503c0e1",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-14T03:15:41.250471+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Select one crop and a local production cluster. Contact five growers and two dealers with a one-page trial protocol specifying field geometry, crop spacing, operating hours, intervention rules and measurement criteria. Ask for a paid site assessment or a written trial commitment before purchasing equipment. Falsify at the lowest cost by seeking deposits or signed trial dates; stop if growers will only accept free demonstrations, the crop layout is incompatible, or no dealer will allow a supervised trial. Avoid operating machinery without the owner’s permission, insurance and required safety arrangements.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The adoption bottleneck is capital risk and operational fit, not merely awareness. A small operator can test whether growers will pay for site qualification, vendor comparison, deployment coordination and a limited field trial before purchasing a robot. The economic mechanism is reducing failed equipment purchases and integration downtime; no labor-savings claim is assumed.",
+      "title": "Farm-robot deployment brokerage and field-integration testing for specialty growers",
+      "type": "equipment_deployment",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential offer: a paid crop/field suitability audit plus vendor-neutral trial coordination for one robot task, such as intra-row weeding in a defined specialty-crop block. Cash-flow source would be the grower, farm cooperative, dealer or equipment vendor only if one explicitly contracts for the service. Do not assume referral commissions, exclusivity or resale rights.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -12788,60 +12910,6 @@
       "type": "paid_remote_assignment",
       "unknowns": [],
       "value_capture_mechanism": "Weekly contractor payments for accepted AI-training tasks, if the applicant passes onboarding and receives work; exact compensation is unknown from the public application page.",
-      "verified_sales": null,
-      "vertical": "chile_localization",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
-      "discovered_at": "2026-10-25T22:18:12.767515+00:00",
-      "discovery_lens": "remote_paid_evaluation",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "TELUS Digital’s official jobs page lists one remote, part-time Online Data Analyst role in Chile with Spanish-language classification.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Online Data Analyst - Chile",
-          "url": "https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence"
-        },
-        {
-          "claim": "Chile’s SII explains current tax treatment for certain remote purchases and registered platforms; this does not verify TELUS compensation, so payment and tax conditions must be confirmed in the employer contract.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "IVA Bienes | Plataformas Inscritas",
-          "url": "https://www.sii.cl/destacados/iva_bienes/plataformas_inscritas/"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.86,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_78e3949cb81b530dd931",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-25T22:18:12.824739+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Apply through TELUS Digital’s official Chile job page without paying any fee. Before investing substantial time, capture the full application terms and ask support or the contract portal to confirm rate basis, minimum task availability, payout method, tax treatment, age eligibility, and whether Chile residence is sufficient. Lowest-cost falsification: complete the application and stop if the role is closed, Chile eligibility is rejected, or compensation/payment terms are not disclosed before acceptance.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A Chile-based applicant may be able to earn contractor income by completing data-quality or search-relevance evaluation work, subject to screening and available task volume. Application is not evidence of income.",
-      "title": "Apply to TELUS Digital Online Data Analyst — Chile",
-      "type": "paid_remote_assignment",
-      "unknowns": [],
-      "value_capture_mechanism": "Hourly or task-based contractor payments from TELUS Digital, if the applicant passes screening and receives assignments; exact rate and payment conditions remain unverified.",
       "verified_sales": null,
       "vertical": "chile_localization",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
@@ -15382,6 +15450,60 @@
       "value_capture_mechanism": "Revenue from equipment procurement, installation, commissioning, and documented savings or grant-compliance support. The evidence does not establish a standard price, margin, or guaranteed customer conversion.",
       "verified_sales": null,
       "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-14T03:15:41.123443+00:00",
+      "discovery_lens": "cost_curve",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Iowa states that its program supports small and mid-sized manufacturers adopting smart technologies, including collaborative robotics, advanced robotics and process-improvement equipment, with applications scheduled for January 4–29, 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Manufacturing 4.0 Technology Investment",
+          "url": "https://opportunityiowa.gov/business/financial-assistance/manufacturing-40-technology-investment"
+        },
+        {
+          "claim": "The guide describes design-assistance grants of up to $1,000–$5,000 and project funding of $15,000–$500,000 for eligible Iowa industrial, manufacturing and agricultural applicants, with commercially available measures required.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Iowa Industrial Efficiency Grant Program Policies and Procedures Guide – June 2026",
+          "url": "https://opportunityiowa.gov/media/9000/download?inline="
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.9,
+      "falsification_conditions": [],
+      "geography": "Iowa, United States",
+      "id": "opp_540a88e8ca5991dfed96",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-14T03:15:41.250330+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use Iowa’s published eligibility and timing rules to build a checklist, then approach a small manufacturer with one measurable bottleneck and ask for permission to prepare a paid pre-application scope. Obtain at least two real vendor quotations and verify that no purchase commitment has occurred before application. Falsify by testing whether one manufacturer will pay for the scoped package, whether the project qualifies under the program, and whether vendors will provide quotes without a purchase order. Do not promise grant approval.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "For a small operator, the executable wedge is grant-compliant project scoping and vendor-neutral documentation for a specific manufacturer—not generic consulting. The mechanism is helping an eligible manufacturer convert a real automation or efficiency need into an application-ready, commercially sourced project before the purchase deadline.",
+      "title": "Grant-linked manufacturing automation project design and procurement support",
+      "type": "capital_access_and_implementation",
+      "unknowns": [],
+      "value_capture_mechanism": "Concrete offer: fixed-fee pre-application package containing a process baseline, equipment alternatives, vendor quotations, implementation schedule, measurement plan and grant-compliance checklist. Payer is the manufacturer only if it agrees to pay; grant reimbursement is not assumed and the operator should not imply that its fee is eligible without confirmation.",
+      "verified_sales": null,
+      "vertical": "competitive_positioning",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -18467,13 +18589,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-13T11:42:04.814736+00:00",
+  "generated_at": "2026-12-14T03:16:10.763535+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 158,
+  "rejected_excluded": 159,
   "reviewed_cards": 114,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 422,
-  "watch": 264
+  "total_distinct_opportunities": 425,
+  "watch": 266
 }

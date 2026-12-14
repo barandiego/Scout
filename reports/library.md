@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-13T11:42:04.814736+00:00
+Generated: 2026-12-14T03:16:10.763535+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 264 (0 HQ survivors, 264 watches)
-- Rejected opportunities excluded: 158
+- Active research: 266 (0 HQ survivors, 266 watches)
+- Rejected opportunities excluded: 159
 - Critic-and-judge reviewed: 114
 - Autonomous execution authorization: 0
 
@@ -1303,6 +1303,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/normativa/ncg_514_2024.pdf; https://www.cmfchile.cl/educa/621/w3-article-85051.html
 
+### Chile SFA implementation creates a paid conformance/integration wedge for smaller financial institutions [opp_cc2a00eedc350241f089]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: The immediate economic opportunity is not a generic fintech app; it is narrowly scoped implementation work for regulated entities and registered participants that must connect, test, document and monitor SFA interfaces before their applicable deadlines. Value is redistributed toward vendors able to reduce failed certification, integration and operational-compliance work.
+- Value capture: A small operator could sell a fixed-scope SFA readiness package: requirements mapping against the applicable NCG 514/569 annex, API test harnesses using publicly available specifications when released, consent-flow test cases, evidence-pack preparation and monitoring prototypes. Payer would need to be an institution or regulated participant with an actual SFA implementation obligation; no buyer or price is assumed here.
+- Participation hypothesis: First, identify Chilean institutions or prospective participant categories with a stated implementation deadline and ask whether they will accept a paid diagnostic or technical discovery engagement. Before building production software, create a 1-week gap-assessment template from the official NCG and test it against one institution’s public API, developer, security or procurement material. Falsify by checking whether target institutions already have an incumbent implementation provider, whether specifications are unavailable, or whether no one
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/111273%3ANorma-de-Caracter-General-N-569; https://www.cmfchile.cl/educa/621/w3-article-85051.html; https://www.cmfchile.cl/portal/prensa/625/articles-84294_doc_pdf.pdf
+
 ### Chile SFA technical-conformance test harness for July 2027 implementation [opp_fb3cadb8fae90ba9ffb4]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Financial institutions and regulated SFA participants have a defined implementation deadline and technical requirements. A reusable conformance and regression-testing asset could reduce integration rework before production participation; this is narrower and more executable than general fintech consulting.
@@ -1412,6 +1422,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://acquisitions.com/data/asking-multiples/; https://www.acquirescout.com/resources/finding-deals/tools-for-buying-a-business; https://appstock.com/comps/
+
+### Farm-robot deployment brokerage and field-integration testing for specialty growers [opp_24a39e9439651503c0e1]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States specialty-crop regions
+- Thesis: The adoption bottleneck is capital risk and operational fit, not merely awareness. A small operator can test whether growers will pay for site qualification, vendor comparison, deployment coordination and a limited field trial before purchasing a robot. The economic mechanism is reducing failed equipment purchases and integration downtime; no labor-savings claim is assumed.
+- Value capture: Potential offer: a paid crop/field suitability audit plus vendor-neutral trial coordination for one robot task, such as intra-row weeding in a defined specialty-crop block. Cash-flow source would be the grower, farm cooperative, dealer or equipment vendor only if one explicitly contracts for the service. Do not assume referral commissions, exclusivity or resale rights.
+- Participation hypothesis: Select one crop and a local production cluster. Contact five growers and two dealers with a one-page trial protocol specifying field geometry, crop spacing, operating hours, intervention rules and measurement criteria. Ask for a paid site assessment or a written trial commitment before purchasing equipment. Falsify at the lowest cost by seeking deposits or signed trial dates; stop if growers will only accept free demonstrations, the crop layout is incompatible, or no dealer will allow a supervised trial. Avoid operating machinery without the ow
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://www.haggertyagrobotics.com/farmdroid-fd20; https://www.nedo.go.jp/content/100981086.pdf
 
 ### Independent field-service and leasing wedge around autonomous agricultural robots [opp_6ec905db3915e1dcfb85]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States
@@ -1602,16 +1622,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://app.outlier.ai/login?job_post_id=4476998005; https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence
-
-### Apply to TELUS Digital Online Data Analyst — Chile [opp_78e3949cb81b530dd931]
-- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
-- Thesis: A Chile-based applicant may be able to earn contractor income by completing data-quality or search-relevance evaluation work, subject to screening and available task volume. Application is not evidence of income.
-- Value capture: Hourly or task-based contractor payments from TELUS Digital, if the applicant passes screening and receives assignments; exact rate and payment conditions remain unverified.
-- Participation hypothesis: Apply through TELUS Digital’s official Chile job page without paying any fee. Before investing substantial time, capture the full application terms and ask support or the contract portal to confirm rate basis, minimum task availability, payout method, tax treatment, age eligibility, and whether Chile residence is sufficient. Lowest-cost falsification: complete the application and stop if the role is closed, Chile eligibility is rejected, or compensation/payment terms are not disclosed before acceptance.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence; https://www.sii.cl/destacados/iva_bienes/plataformas_inscritas/
 
 ### Apply to TELUS Digital Online Data Analyst — Chile [opp_c93bc90fc5dd0033eb36]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
@@ -2082,6 +2092,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/mesc/industrial-research-and-assessment-center-implementation-grant-awards; https://www.energy.gov/sites/default/files/2023-08/CX-028489.pdf
+
+### Grant-linked manufacturing automation project design and procurement support [opp_540a88e8ca5991dfed96]
+- Status: WATCH_REQUIRES_VALIDATION | competitive_positioning | Iowa, United States
+- Thesis: For a small operator, the executable wedge is grant-compliant project scoping and vendor-neutral documentation for a specific manufacturer—not generic consulting. The mechanism is helping an eligible manufacturer convert a real automation or efficiency need into an application-ready, commercially sourced project before the purchase deadline.
+- Value capture: Concrete offer: fixed-fee pre-application package containing a process baseline, equipment alternatives, vendor quotations, implementation schedule, measurement plan and grant-compliance checklist. Payer is the manufacturer only if it agrees to pay; grant reimbursement is not assumed and the operator should not imply that its fee is eligible without confirmation.
+- Participation hypothesis: Use Iowa’s published eligibility and timing rules to build a checklist, then approach a small manufacturer with one measurable bottleneck and ask for permission to prepare a paid pre-application scope. Obtain at least two real vendor quotations and verify that no purchase commitment has occurred before application. Falsify by testing whether one manufacturer will pay for the scoped package, whether the project qualifies under the program, and whether vendors will provide quotes without a purchase order. Do not promise grant approval.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://opportunityiowa.gov/business/financial-assistance/manufacturing-40-technology-investment; https://opportunityiowa.gov/media/9000/download?inline=
 
 ### Grid-resilience grant application and equipment-reuse wedge for small utilities [opp_33e0b39937391ad67cf7]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
