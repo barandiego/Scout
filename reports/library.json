@@ -12453,6 +12453,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-15T18:19:58.237024+00:00",
+      "discovery_lens": "early_adoption_investing",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Core Scientific disclosed 15-year agreements covering approximately 530 MW, potential contracted revenue exceeding $14 billion, and billing for 437 MW representing approximately $635 million in annualized colocation GAAP revenue as of mid-July 2026.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Core Scientific Announces Second Quarter 2026 Results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000013/q22026corescientificinc-ea.htm"
+        },
+        {
+          "claim": "The filing states that AMD and neocloud leases cover approximately 530 MW for fifteen years, may begin in phases from 2027, had not commenced or recognized revenue as of September 30, 2026, and include a reservation right for an additional 1,925 MW.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Core Scientific Form 10-Q for quarter ended September 30, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/core-20260930.htm"
+        },
+        {
+          "claim": "Core Scientific reported billing for 485 MW as of September 30, 2026, representing over $700 million in average annualized colocation GAAP revenue.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Core Scientific Announces Third Quarter 2026 Results",
+          "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/q32026corescientificinc-ea.htm"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.9,
+      "falsification_conditions": [],
+      "geography": "United States",
+      "id": "opp_e7a5a6fff0dd02fe68ae",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-15T18:19:58.382933+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use NASDAQ-listed CORZ as the accessible participation vehicle, but define a falsifiable event checklist: quarterly billing MW, recognized colocation revenue from the AMD/neocloud leases, construction milestones and incremental financing. Lowest-cost test: paper-trade or buy only a very small position after building a filing-based model, then invalidate the thesis if the next relevant filings show missed delivery, material dilution or no progress toward lease commencement; this is not evidence of a favorable price.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The security is a listed vehicle for participating in the conversion of power capacity from cryptocurrency mining toward high-density AI colocation. The catalyst is measurable delivery and billing of contracted capacity rather than an AI narrative. Downside includes construction and lease-commencement delays, customer concentration, financing needs, power costs and execution risk; the September 2026 filing states that none of the AMD leases had commenced or produced recognized revenue as of September 30.",
+      "title": "Public-market exposure to contracted AI-colocation conversion, with delivery-risk downside",
+      "type": "public_equity",
+      "unknowns": [],
+      "value_capture_mechanism": "Purchase or short the publicly listed common equity only after independently modeling debt, dilution, lease commencement, capex and customer concentration. A smaller operator can also use the filings as a monitoring asset rather than invest. No return, valuation edge or margin is established by the evidence.",
+      "verified_sales": null,
+      "vertical": "asymmetric_investing",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-24T04:36:34.580118+00:00",
       "discovery_lens": "geographic_arbitrage",
       "estimated_capital": "",
@@ -12892,8 +12953,8 @@
       "geography": "Chile",
       "id": "opp_93e4ca60385e20e286ec",
       "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-25T22:18:12.825002+00:00",
+      "judgment": "critic_invalid_output",
+      "last_record_updated_at": "2026-12-15T18:20:09.433714+00:00",
       "material_update": false,
       "missing_execution_proof": [
         "independent_critic_and_judge",
@@ -14154,6 +14215,60 @@
       "value_capture_mechanism": "Per-site commissioning or troubleshooting, paid operator training, preventive-maintenance visits, and sourcing of replacement components. Actual attainable prices, margins and authorization requirements remain unknown and must be verified with equipment owners and manufacturers.",
       "verified_sales": null,
       "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-15T18:19:58.235932+00:00",
+      "discovery_lens": "asset_ownership",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that ATENA is a controlled environment for testing integrations and developments for SFA participation, with entry into force planned for July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF lanza Sandbox Tecnológico ATENA para la implementación del Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html"
+        },
+        {
+          "claim": "CMF states that SFA data access must use APIs and specifies minimum API availability requirements of 95% daily and 99% monthly for specified datasets.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Norma de Carácter General N° 569 de 2026",
+          "url": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.87,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_e9f5355b086d6a1bb605",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-15T18:19:58.383141+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Build the lowest-cost proof of concept around the publicly available CMF SFA requirements and any ATENA-accessible test specifications. Submit or run a minimal integration against the sandbox if access is available, then ask several regulated institutions or SFA technology providers whether the test report would be useful before building production features. Falsification step: spend no more than one week implementing five to ten conformance checks and seek written confirmation from potential users that they would run the checks or introduce the tool to procurement; abandon if no qualified user agrees to test it.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrowly scoped reusable test harness could reduce integration and conformance-testing work for institutions preparing SFA APIs. The economic mechanism is sale or licensing of software that runs interoperability, uptime, schema, authentication and error-response tests; no evidence was found here that a specific institution has already agreed to pay.",
+      "title": "Chile SFA API conformance harness for ATENA and NCG 514 testing",
+      "type": "software_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "License a self-hosted or hosted automated test suite, initially covering the publicly documented API and interoperability requirements. A second asset could be a versioned test-case library tracking CMF rule changes. Pricing, buyer budget and procurement route remain unverified.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -18697,13 +18812,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-14T20:26:05.508925+00:00",
+  "generated_at": "2026-12-15T18:20:10.177712+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 160,
   "reviewed_cards": 114,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 428,
-  "watch": 268
+  "total_distinct_opportunities": 430,
+  "watch": 270
 }

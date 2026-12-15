@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 268
+Candidates: 270
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -15,6 +15,18 @@ Candidates: 268
 - Critical gaps: The issuer associated with CIK 2110029 is not identified by name in the opportunity record, making independent issuer-level analysis incomplete.; Powell's exact data-center revenue, backlog percentage, customer concentration, contract cancellation provisions, payment milestones, gross margins, and expected conversion schedule are unknown.; The identity and credit quality of the customer behind the $400 million-plus order are undisclosed.
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/80420/000008042026000063/ex991-powlq2xfy2026earning.htm; https://www.sec.gov/Archives/edgar/data/2110029/000119312526249668/d12401ds1a.htm
+
+## Public-market exposure to contracted AI-colocation conversion, with delivery-risk downside
+- Status: watch | asymmetric_investing
+- Current idea: The security is a listed vehicle for participating in the conversion of power capacity from cryptocurrency mining toward high-density AI colocation. The catalyst is measurable delivery and billing of contracted capacity rather than an AI narrative. Downside includes construction and lease-commencement delays, customer concentration, financing needs, power costs and execution risk; the September 2026 filing states that none of the AMD leases had commenced or produced recognized revenue as of September 30.
+- Potential economic capture: Purchase or short the publicly listed common equity only after independently modeling debt, dilution, lease commencement, capex and customer concentration. A smaller operator can also use the filings as a monitoring asset rather than invest. No return, valuation edge or margin is established by the evidence.
+- **Research routes to test (NOT validated claims):**
+  - Form an early-adoption or balance-sheet hypothesis with dated primary disclosures.
+  - Contrast current valuation with realistic downside dilution, illiquidity and contrary catalysts.
+  - Build a watchlist of falsifiable milestones; never buy from an unreviewed alert.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.sec.gov/Archives/edgar/data/1839341/000183934126000013/q22026corescientificinc-ea.htm; https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/core-20260930.htm; https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/q32026corescientificinc-ea.htm
 
 ## Apply for Spanish (Chile) freelance AI-evaluation/writing tasks through Outlier; treat approval and task allocation as unverified until paid work occurs
 - Status: watch | chile_localization
@@ -1719,6 +1731,18 @@ Candidates: 268
 - Critical gaps: The number of entities that will actually need external conformance tooling, rather than using ATENA, internal engineering, vendors, or consultants.; Whether ATENA provides equivalent automated endpoint, consent, security, and evidence-reporting functionality or only a basic testing environment.; Whether CMF will require a formally accredited or recognized certification artifact, which could make an independent report commercially insufficient.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC/pages/267649439/API%2BCuentas%2BOpen%2BFinance%2BChile%2Bv1.0.0
+
+## Chile SFA API conformance harness for ATENA and NCG 514 testing
+- Status: watch | open_finance_chile
+- Current idea: A narrowly scoped reusable test harness could reduce integration and conformance-testing work for institutions preparing SFA APIs. The economic mechanism is sale or licensing of software that runs interoperability, uptime, schema, authentication and error-response tests; no evidence was found here that a specific institution has already agreed to pay.
+- Potential economic capture: License a self-hosted or hosted automated test suite, initially covering the publicly documented API and interoperability requirements. A second asset could be a versioned test-case library tracking CMF rule changes. Pricing, buyer budget and procurement route remain unverified.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/normativa/ncg_569_2026.pdf
 
 ## Chile SFA API-conformance and consent-audit test harness
 - Status: watch | open_finance_chile

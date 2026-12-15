@@ -1,10 +1,10 @@
 # Scout — opportunity library
 
-Generated: 2026-12-14T20:26:05.508925+00:00
+Generated: 2026-12-15T18:20:10.177712+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 268 (0 HQ survivors, 268 watches)
+- Active research: 270 (0 HQ survivors, 270 watches)
 - Rejected opportunities excluded: 160
 - Critic-and-judge reviewed: 114
 - Autonomous execution authorization: 0
@@ -1543,6 +1543,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640
 
+### Public-market exposure to contracted AI-colocation conversion, with delivery-risk downside [opp_e7a5a6fff0dd02fe68ae]
+- Status: WATCH_REQUIRES_VALIDATION | asymmetric_investing | United States
+- Thesis: The security is a listed vehicle for participating in the conversion of power capacity from cryptocurrency mining toward high-density AI colocation. The catalyst is measurable delivery and billing of contracted capacity rather than an AI narrative. Downside includes construction and lease-commencement delays, customer concentration, financing needs, power costs and execution risk; the September 2026 filing states that none of the AMD leases had commenced or produced recognized revenue as of September 30.
+- Value capture: Purchase or short the publicly listed common equity only after independently modeling debt, dilution, lease commencement, capex and customer concentration. A smaller operator can also use the filings as a monitoring asset rather than invest. No return, valuation edge or margin is established by the evidence.
+- Participation hypothesis: Use NASDAQ-listed CORZ as the accessible participation vehicle, but define a falsifiable event checklist: quarterly billing MW, recognized colocation revenue from the AMD/neocloud leases, construction milestones and incremental financing. Lowest-cost test: paper-trade or buy only a very small position after building a filing-based model, then invalidate the thesis if the next relevant filings show missed delivery, material dilution or no progress toward lease commencement; this is not evidence of a favorable price.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/1839341/000183934126000013/q22026corescientificinc-ea.htm; https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/core-20260930.htm; https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/q32026corescientificinc-ea.htm
+
 ### Regional EV-charging procurement and installation bid-monitoring wedge [opp_a193543251a6c89867cc]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile
 - Thesis: The actionable opportunity is not owning charging assets on speculation; it is identifying, qualifying, and packaging small regional charger-installation opportunities for licensed electrical contractors, property owners, or equipment suppliers. The sources establish public-program and procurement activity, but not contract value, margins, or repeat demand.
@@ -1618,7 +1628,7 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Thesis: A qualified Spanish-speaking Chile-based coder may obtain paid AI-training evaluation assignments after screening, but the economic opportunity is contingent and should not be treated as present income before a contract and payable task are issued.
 - Value capture: Weekly contractor payments for accepted AI-training tasks, if the applicant passes onboarding and receives work; exact compensation is unknown from the public application page.
 - Participation hypothesis: Apply only through Outlier’s official application page and do not pay deposits or access fees. During onboarding, verify the written rate, payable activity, payout method, dispute rules, contractor status, age requirement, and Chile availability. Lowest-cost falsification: submit the application using existing credentials and discontinue if the role is unavailable, the applicant is ineligible, or compensation terms are withheld until after an extensive unpaid process.
-- Critic/judge: deferred_by_review_cap
+- Critic/judge: critic_invalid_output
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://app.outlier.ai/login?job_post_id=4476998005; https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence
@@ -1852,6 +1862,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://recalar.cl/categorias/robots-industriales-otros/; https://robusto.cl/en/about/
+
+### Chile SFA API conformance harness for ATENA and NCG 514 testing [opp_e9f5355b086d6a1bb605]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A narrowly scoped reusable test harness could reduce integration and conformance-testing work for institutions preparing SFA APIs. The economic mechanism is sale or licensing of software that runs interoperability, uptime, schema, authentication and error-response tests; no evidence was found here that a specific institution has already agreed to pay.
+- Value capture: License a self-hosted or hosted automated test suite, initially covering the publicly documented API and interoperability requirements. A second asset could be a versioned test-case library tracking CMF rule changes. Pricing, buyer budget and procurement route remain unverified.
+- Participation hypothesis: Build the lowest-cost proof of concept around the publicly available CMF SFA requirements and any ATENA-accessible test specifications. Submit or run a minimal integration against the sandbox if access is available, then ask several regulated institutions or SFA technology providers whether the test report would be useful before building production features. Falsification step: spend no more than one week implementing five to ten conformance checks and seek written confirmation from potential users that they would run the checks or introduce th
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/normativa/ncg_569_2026.pdf
 
 ### Chile SFA data-access conformance and product-comparison asset [opp_f29eafd1adb3c963842f]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

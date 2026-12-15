@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-14T20:26:05.508925+00:00",
+  "generated_at": "2026-12-15T18:20:10.177712+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 108,
+      "other_cards_in_theme": 109,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -103,7 +103,7 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 109,
+      "cards": 110,
       "share": 0.407,
       "theme": "chile_open_finance"
     }
@@ -111,7 +111,7 @@
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 111,
+  "theme_count": 112,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -223,9 +223,10 @@
         "opp_9ddb6b98eca555f03277",
         "opp_c7cf8a9bb7cffa19be70",
         "opp_a98d73b42bdcbea76925",
-        "opp_229ba3103220a352ab91"
+        "opp_229ba3103220a352ab91",
+        "opp_e9f5355b086d6a1bb605"
       ],
-      "count": 109,
+      "count": 110,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 67,
       "theme": "chile_open_finance"
@@ -332,6 +333,15 @@
       "representative_id": "opp_99de522ad05d0e01cebc",
       "reviewed_count": 1,
       "theme": "robotics_agritech:independent_field_service"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_e7a5a6fff0dd02fe68ae"
+      ],
+      "count": 1,
+      "representative_id": "opp_e7a5a6fff0dd02fe68ae",
+      "reviewed_count": 0,
+      "theme": "asymmetric_investing:public_market_exposure"
     },
     {
       "all_opportunity_ids": [
@@ -1270,6 +1280,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 268,
+  "total_original_cards": 270,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

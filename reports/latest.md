@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-14T20:26:05.151393+00:00
+Generated: 2026-12-15T18:20:09.734187+00:00
 
-- outcome: SUCCESS
+- outcome: DEGRADED_SUCCESS
 - ok: True
-- lenses: ['underserved_buyers', 'seller_supply_gap', 'chile_technology_import']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['early_adoption_investing', 'market_positioning', 'asset_ownership']
+- raw_candidates: 2
+- parseable_candidates: 2
+- normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 6
+- grounded_sources: 5
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 0
 - critic_reviews: 1
 - judge_reviews: 0
 - survivors: 0
-- watches: 2
-- rejected: 1
-- errors_by_stage: {}
+- watches: 3
+- rejected: 0
+- errors_by_stage: {'critic': 1}
 - rejection_reasons: {}
-- cost_usd: 0.0293505
+- cost_usd: 0.0400382
 - cost_uncertain: False
-- budget_remaining_usd: 0.0506495
+- budget_remaining_usd: 0.0399618
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,8 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Chile SFA sandbox adapter for small fintechs and account-information providers: deferred_by_review_cap
-- Curtailment-aware battery and flexible-load site screening for Chilean renewable projects: deferred_by_review_cap
 - Apply for Spanish (Chile) freelance AI-evaluation/writing tasks through Outlier; treat approval and task allocation as unverified until paid work occurs: This is a real, low-capital application funnel with primary evidence that Chile is eligible and that Outlier offers Spanish (Chile) AI-evaluation/writing work with stated payment rails. It can support a tightly bounded paid-task verification test, but it does not yet satisfy the full Chile-localization rubric as an HQ-worthy opportunity: there is no independent Chilean market/alternative-platform comparison, no verified effective net hourly economics, no demonstrated availability or continuity of work, and no documented resolution of Chilean contractor/tax and payout compatibility. The opportunity is best framed as contingent supplemental freelance income—not a dependable business or localization wedge—until a Chilean applicant completes paid work and receives payout.
 - Pre-registration and interoperability testing kit for Chilean Open Finance participants: deferred_by_review_cap
 - Grid-resilience grant application and equipment-reuse wedge for small utilities: deferred_by_review_cap
@@ -51,13 +49,16 @@ No survivors. Scout does not manufacture a daily winner.
 - Farm-robot deployment brokerage and field-integration testing for specialty growers: deferred_by_review_cap
 - Micro-warehouse and local-fulfillment wedge for marketplace sellers exposed to delivery-price competition: deferred_by_review_cap
 - Local implementation and maintenance subcontracting around autonomous cleaning robots: deferred_by_review_cap
+- Public-market exposure to contracted AI-colocation conversion, with delivery-risk downside: deferred_by_review_cap
+- Chile SFA API conformance harness for ATENA and NCG 514 testing: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
-    "research_queue_unreviewed=139"
+    "deep_review_lane=backlog",
+    "research_queue_unreviewed=140",
+    "critic:invalid_decision"
   ],
   "stages": [
     {
@@ -65,33 +66,43 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 25,
+      "grounded_source_count": 35,
       "search_source_urls": [
-        "https://apnews.com/article/39f2356b9c1e167d0985b821f70079c5",
-        "https://apnews.com/article/e78ccd51a7f66099d84fda885d2907a3",
-        "https://ciborg.cl/blog/cual-es-el-producto-mas-vendido-en-chile/",
-        "https://cnc.cl/wp-content/uploads/2026/05/Informalidad-en-el-Comercio-Electronico-I-trim-2026.pdf",
-        "https://dintass.cl/collections/robots-industriales",
-        "https://elpais.com/chile/2025-06-02/cyber-day-2025-en-chile-las-ofertas-y-las-marcas-que-participan-del-evento.html",
-        "https://elpais.com/chile/2025-07-04/los-pagos-con-tarjetas-telefonos-y-plataformas-digitales-ganan-terreno-en-chile.html",
-        "https://expandeonline.cl/blog/productos-vendidos-internet/",
-        "https://news.mercadolibre.com/productos-mas-buscados-en-mercado-libre-chile-2025",
-        "https://teclazo.com/en/blog/what-to-sell-on-mercado-libre-chile-2026",
-        "https://time.com/article/2026/07/23/unitree-china-human-robotics/",
-        "https://www.aam.cl/wp-content/uploads/2022/05/Reporte-de-industria-Chile-2022_compressed.pdf",
-        "https://www.ccs.cl/area-publicacion/comercio-electronico-y-economia-digital/",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
-        "https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las-plataformas/",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf",
-        "https://www.indexbox.io/store/chile-industrial-robots-for-multiple-uses-market-analysis-forecast-size-trends-and-insights/",
-        "https://www.techradar.com/pro/why-you-should-care-if-your-robot-is-a-copycat",
-        "https://www.trade.gov/country-commercial-guides/chile-ecommerce",
-        "https://www.vicrobotics.com/",
-        "https://www.vicrobotics.com/about",
-        "https://www.youtube.com/watch?v=Ne3HL05ISpc"
+        "https://ir.tesla.com/_flysystem/s3/sec/000162828026049213/tsla-20260722-gen.pdf?mod=article_inline",
+        "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://ir.tesla.com/_flysystem/s3/sec/000162828026066775/tsla-20260930-gen.pdf",
+        "https://ir.tesla.com/_flysystem/s3/sec/000162828026066775/tsla-20260930-gen.pdf",
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Fintec-tecnologia-financiera/",
+        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
+        "https://www.sec.gov/Archives/edgar/data/1031296/000103129626000142/ex992-3q26festrategicand.htm",
+        "https://www.sec.gov/Archives/edgar/data/1089819/000108981926000014/cnl-20260630.htm",
+        "https://www.sec.gov/Archives/edgar/data/1640384/000119312526414991/lmfa-20261006.htm",
+        "https://www.sec.gov/Archives/edgar/data/1640384/000119312526414991/lmfa-ex99_1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000122/exhibit992-3q26pumpinves.htm",
+        "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000039/lbrt-20260630.htm",
+        "https://www.sec.gov/Archives/edgar/data/1697500/000114036126012802/ny20062642x3_ars.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000114036126006037/ef20065947_8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000119312525065654/d932629dars.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000119312526134857/d119389ddef14a.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000119312526134881/d118783dars.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000119312526134881/d118783dars.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000119312526134881/d118783dars.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000119312526134881/d118783dars.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000119312526134881/d118783dars.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000012/amdpr.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000012/core-20260727.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000013/q22026corescientificinc-ea.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000014/0001839341-26-000014-index.html",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000014/core-20260630.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/q32026corescientificinc-ea.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/q3fy26earningsdeckvfinal.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/0001839341-26-000030-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/core-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/corescientificnovemberbr.htm",
+        "https://www.sec.gov/Archives/edgar/data/2028336/000119312526456806/R17.htm",
+        "https://www.sec.gov/Archives/edgar/data/2070542/000121390026110826/ea030897401ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/54507/000171126926000100/evrg-20260630.htm"
       ]
     },
     {
@@ -121,56 +132,20 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
-      "index": 2,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_e0ee3a0ef2fd1331ede2",
+      "candidate_id": "opp_93e4ca60385e20e286ec",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 20,
-      "search_source_urls": [
-        "https://fronterabanking.com/es/hot-topics/latam/open-finance-latin-america-compared/",
-        "https://fronterabanking.com/hot-topics/latam/open-finance-latin-america-compared/",
-        "https://openfinance.institute/regulacion/chile",
-        "https://openfinanceconnect.cl/",
-        "https://openfinanceconnect.cl/en/",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/100482%3ACMF-pone-en-consulta-publica-modificaciones-a-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas-SFA",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.cmfchile.cl/portal/principal/623/articles-100816_recurso_1.pdf?ts=1763666628",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000098/managementcommentary2q20.htm",
-        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000098/managementcommentary2q2026.pdf",
-        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000127/MNCsept26.pdf",
-        "https://www.youtube.com/watch?v=9X_OGTRZcfU",
-        "https://www.youtube.com/watch?v=LZ4jF1VLsng"
-      ]
+      "grounded_source_count": 0,
+      "search_source_urls": []
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_e0ee3a0ef2fd1331ede2",
+      "candidate_id": "opp_93e4ca60385e20e286ec",
       "coercions": []
     }
   ],
@@ -178,30 +153,30 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 186,
-      "cache_write_tokens": 5189,
+      "reasoning_tokens": 427,
+      "cache_write_tokens": 5426,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01493745,
+      "cumulative_cost_usd": 0.0263273,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13568,
+      "input_tokens": 20188,
       "cached_tokens": 0,
-      "output_tokens": 1637,
-      "web_search_calls": 1,
-      "estimated_cost_usd": 0.01493745
+      "output_tokens": 1682,
+      "web_search_calls": 2,
+      "estimated_cost_usd": 0.0263273
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 119,
-      "cache_write_tokens": 5305,
+      "reasoning_tokens": 155,
+      "cache_write_tokens": 5206,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0293505,
+      "cumulative_cost_usd": 0.0400382,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13713,
+      "input_tokens": 11595,
       "cached_tokens": 0,
-      "output_tokens": 1171,
+      "output_tokens": 943,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01441305
+      "estimated_cost_usd": 0.0137109
     }
   ]
 }

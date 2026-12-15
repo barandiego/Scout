@@ -42,6 +42,43 @@
     },
     {
       "capital_required_unverified_estimate": "",
+      "category": "asymmetric_investing",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Use NASDAQ-listed CORZ as the accessible participation vehicle, but define a falsifiable event checklist: quarterly billing MW, recognized colocation revenue from the AMD/neocloud leases, construction milestones and incremental financing. Lowest-cost test: paper-trade or buy only a very small position after building a filing-based model, then invalidate the thesis if the next relevant filings show missed delivery, material dilution or no progress toward lease commencement; this is not evidence of a favorable price.",
+      "current_thesis": "The security is a listed vehicle for participating in the conversion of power capacity from cryptocurrency mining toward high-density AI colocation. The catalyst is measurable delivery and billing of contracted capacity rather than an AI narrative. Downside includes construction and lease-commencement delays, customer concentration, financing needs, power costs and execution risk; the September 2026 filing states that none of the AMD leases had commenced or produced recognized revenue as of September 30.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Public-market exposure to contracted AI-colocation conversion, with delivery-risk downside",
+      "opportunity_id": "opp_e7a5a6fff0dd02fe68ae",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Form an early-adoption or balance-sheet hypothesis with dated primary disclosures.",
+        "Contrast current valuation with realistic downside dilution, illiquidity and contrary catalysts.",
+        "Build a watchlist of falsifiable milestones; never buy from an unreviewed alert."
+      ],
+      "supporting_source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000013/q22026corescientificinc-ea.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/core-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/q32026corescientificinc-ea.htm"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Purchase or short the publicly listed common equity only after independently modeling debt, dilution, lease commencement, capex and customer concentration. A smaller operator can also use the filings as a monitoring asset rather than invest. No return, valuation edge or margin is established by the evidence.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
       "category": "chile_localization",
       "commercially_validated": false,
       "competition_confirmed": false,
@@ -5406,6 +5443,42 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Build the lowest-cost proof of concept around the publicly available CMF SFA requirements and any ATENA-accessible test specifications. Submit or run a minimal integration against the sandbox if access is available, then ask several regulated institutions or SFA technology providers whether the test report would be useful before building production features. Falsification step: spend no more than one week implementing five to ten conformance checks and seek written confirmation from potential users that they would run the checks or introduce the tool to procurement; abandon if no qualified user agrees to test it.",
+      "current_thesis": "A narrowly scoped reusable test harness could reduce integration and conformance-testing work for institutions preparing SFA APIs. The economic mechanism is sale or licensing of software that runs interoperability, uptime, schema, authentication and error-response tests; no evidence was found here that a specific institution has already agreed to pay.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile SFA API conformance harness for ATENA and NCG 514 testing",
+      "opportunity_id": "opp_e9f5355b086d6a1bb605",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
+        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "License a self-hosted or hosted automated test suite, initially covering the publicly documented API and interoperability requirements. A second asset could be a versioned test-case library tracking CMF rule changes. Pricing, buyer budget and procurement route remain unverified.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Lowest-cost falsification: extract the mandatory fields and flows from CMF NCG 514, its FAQ, and the later technical-annex consultation; build a small local validator covering one consent flow, one account-information response, one revocation event, and threshold logging. Then send the validator to identifiable Chilean fintechs or financial institutions listed in CMF registries and ask whether they already possess equivalent tests, whether an external validator would be used in procurement or integration, and whether a paid pilot is permissible. Do not access live financial data or represent the tool as CMF-approved. Continue only if at least one real organization agrees to test it against a non-production API or sample payload; otherwise return zero.",
       "current_thesis": "A regulated or soon-to-be-integrated participant may need to prove that its API, consent lifecycle, authentication, revocation, error handling, and query-volume controls conform to the SFA specification. The economic mechanism is implementation and audit cost avoided, plus potentially fewer failed integrations or charge disputes. No evidence found that a particular customer or price already exists.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10186,7 +10259,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-14T20:26:05.655860+00:00",
+  "generated_at": "2026-12-15T18:20:10.377062+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
