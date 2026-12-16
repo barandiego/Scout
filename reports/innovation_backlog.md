@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 270
+Candidates: 273
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -196,6 +196,18 @@ Candidates: 270
 - Possible initial budget:
 - Source URLs: https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las-plataformas/; https://developers.mercadolibre.cl/es_cl/referencias-de-precios
 
+## NFC reputation-and-order touchpoints for Chilean restaurants and local service businesses
+- Status: watch | chile_localization
+- Current idea: A generic NFC card is unlikely to be novel. A narrower wedge is a physical, replaceable NFC/QR point-of-interaction product for restaurants, salons, tourism operators or market vendors where the destination is operationally useful: review request, WhatsApp ordering, menu/catalog or booking. The economic mechanism is a one-time hardware sale plus optional setup/design or replacement revenue; no recurring willingness to pay beyond listed offers is established.
+- Potential economic capture: Sell a locally customized NFC/QR sign, table card, counter stand or wearable tag using an existing hosted link or the customer's own destinations. Charge only for the physical item, configuration and delivery unless a separately verified subscription is requested. Do not assume conversion, review uplift or recurring revenue.
+- **Research routes to test (NOT validated claims):**
+  - Find the smallest Chilean workflow whose economics differ from the original geography.
+  - Secure lawful access, partners and after-sales support rather than copy protected technology.
+  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://linkin.cl/catalogo; https://www.aither.cl/tap/; https://www.tuk.cl/es-cl/pages/para-empresas
+
 ## NFC review-and-contact hardware reseller for Chilean service businesses
 - Status: watch | chile_localization
 - Current idea: A generic NFC tag is not an attractive standalone opportunity. A testable wedge is a standardized, industry-specific installation bundle—for example, a review/contact station for independently operated salons, restaurants, or accommodation properties—where the physical item is paired with placement instructions, destination configuration, and a measurable scan-to-contact or review workflow.
@@ -363,6 +375,18 @@ Candidates: 270
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://news.mercadolibre.com/tienda-oficial-natura-chile; https://falabellaretail.falabella.com/noticias/natura-llega-a-falabella-com-tienda-oficial-chile/; https://www.falabella.com/falabella-cl/seller/Natura
+
+## NFC opportunity narrowed to a testable Chilean product-discovery and ordering wedge
+- Status: watch | ecommerce_niches
+- Current idea: The only defensible near-term opportunity is distribution and packaging rather than invention: sell a single-purpose NFC/QR object at a location where customers already need to take an action, such as order, request a quote, book or leave a review. The testable economic mechanism is margin between sourced hardware/customization cost and an already observed retail price; actual margin must be measured from a real sample order.
+- Potential economic capture: Source or assemble one narrow product, such as an NFC/QR counter sign for WhatsApp ordering or a menu/review sign, and sell it with setup and delivery. Avoid claiming social identity, customer acquisition or conversion benefits until measured.
+- **Research routes to test (NOT validated claims):**
+  - Target a specific neglected customer subgroup with a measurable unmet product requirement.
+  - Compare imported/private-label, inventoryless fulfillment and existing domestic suppliers after landed costs.
+  - Test one narrower search/intention channel before expanding catalog or buying inventory.
+- Critical gaps: Actual landed cost for NFC tags, substrate, printing, assembly, packaging, shipping, taxes, and failed units.; Achievable selling price by segment and whether customers prefer NFC over a visibly printed QR code.; Gross margin after sales time, installation, design, account setup, support, replacements, and delivery.
+- Possible initial budget:
+- Source URLs: https://linkin.cl/catalogo; https://www.aither.cl/tap/; https://www.tuk.cl/es-cl
 
 ## 100 kW+ commercial battery enrollment pipeline for wholesale-market aggregators
 - Status: watch | energy_infrastructure
@@ -687,6 +711,18 @@ Candidates: 270
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.cne.cl/wp-content/uploads/2026/11/RMensual_ERNC_v202611.pdf; https://unopuntocinco.org/publicaciones/estado-del-netbilling-y-la-generacion-distribuida-para-el-autoconsumo-en-chile-2026
+
+## Screening and operating flexibility for Chilean solar sites exposed to curtailment
+- Status: watch | energy_infrastructure
+- Current idea: A small operator cannot economically build grid-scale batteries, but can test a lower-capital wedge: a paid screening package that identifies solar sites, industrial loads or storage locations where curtailment, zero/low nodal prices and evening demand may justify a flexibility project. The possible cash-flow sources are a fixed-fee feasibility study, a referral/origination fee if explicitly agreed, or project-development work; no buyer, fee or success rate is verified.
+- Potential economic capture: Aggregate public SEN/Coordinador data, generator disclosures and site constraints into a short, auditable opportunity memo: location, curtailment exposure, likely operating window, interconnection questions and candidate flexible loads. Monetization should begin with a fixed research or screening fee only after a real counterparty accepts the scope; do not assume access to confidential plant data or a transaction commission.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf; https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf; https://www.sciencedirect.com/science/article/abs/pii/S2352152X2604867X
 
 ## SEC-verified solar-plus-storage prequalification for Chilean small businesses
 - Status: watch | energy_infrastructure

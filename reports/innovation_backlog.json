@@ -601,6 +601,43 @@
       "category": "chile_localization",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use publicly listed Chilean products as sourcing and price benchmarks. Order one competing product, then make 3–5 prototypes aimed at one narrow use case such as QR/NFC review-and-WhatsApp signs for independent restaurants. Place them with businesses only through permission-based outreach or an existing local-market stall/partner. Test whether at least three prospects will pay the observed market range or place a deposit before buying inventory. Falsify if prospects prefer existing vendors, refuse deposits, or only request free setup.",
+      "current_thesis": "A generic NFC card is unlikely to be novel. A narrower wedge is a physical, replaceable NFC/QR point-of-interaction product for restaurants, salons, tourism operators or market vendors where the destination is operationally useful: review request, WhatsApp ordering, menu/catalog or booking. The economic mechanism is a one-time hardware sale plus optional setup/design or replacement revenue; no recurring willingness to pay beyond listed offers is established.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile, initially Santiago and other urban markets",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "NFC reputation-and-order touchpoints for Chilean restaurants and local service businesses",
+      "opportunity_id": "opp_6eeaeeb5a6e5ef8c8336",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Find the smallest Chilean workflow whose economics differ from the original geography.",
+        "Secure lawful access, partners and after-sales support rather than copy protected technology.",
+        "Run a buyer interview or mock listing to falsify assumptions before capital commitment."
+      ],
+      "supporting_source_urls": [
+        "https://linkin.cl/catalogo",
+        "https://www.aither.cl/tap/",
+        "https://www.tuk.cl/es-cl/pages/para-empresas"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a locally customized NFC/QR sign, table card, counter stand or wearable tag using an existing hosted link or the customer's own destinations. Charge only for the physical item, configuration and delivery unless a separately verified subscription is requested. Do not assume conversion, review uplift or recurring revenue.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "chile_localization",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Buy one existing Chilean unit at the advertised retail price, create a single industry-specific configuration, and offer a paid pilot to five nearby businesses through an existing merchant association, local supplier, or direct in-person outreach. Track installation acceptance and scans for two weeks. Falsify if businesses will not pay the prevailing hardware price, cannot identify a useful placement, or show no measurable usage; do not build software or inventory before that test.",
       "current_thesis": "A generic NFC tag is not an attractive standalone opportunity. A testable wedge is a standardized, industry-specific installation bundle—for example, a review/contact station for independently operated salons, restaurants, or accommodation properties—where the physical item is paired with placement instructions, destination configuration, and a measurable scan-to-contact or review workflow.",
       "founder_hours_initial_unverified_estimate": "",
@@ -1102,6 +1139,47 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "A small operator could sell a defined catalog-monitoring or marketplace-operations deliverable: weekly SKU/price/stock audits, competitor-price alerts, listing-error detection and conversion-oriented content changes. The economic mechanism is a paid operational service or performance-linked improvement, but willingness to pay and attribution are unverified.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "ecommerce_niches",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Purchase one benchmark product from Linkin, TUK or AITHER, record landed cost and setup time, then offer a functionally comparable prototype to local businesses only with permission. Ask for a paid trial or deposit at or below the publicly observed price. Measure whether the customer uses the destination and renews/reorders within 30 days. Falsify if no paid trial occurs, if the product requires unsupported claims to sell, or if sourcing plus delivery leaves no acceptable price room.",
+      "current_thesis": "The only defensible near-term opportunity is distribution and packaging rather than invention: sell a single-purpose NFC/QR object at a location where customers already need to take an action, such as order, request a quote, book or leave a review. The testable economic mechanism is margin between sourced hardware/customization cost and an already observed retail price; actual margin must be measured from a real sample order.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Actual landed cost for NFC tags, substrate, printing, assembly, packaging, shipping, taxes, and failed units.",
+        "Achievable selling price by segment and whether customers prefer NFC over a visibly printed QR code.",
+        "Gross margin after sales time, installation, design, account setup, support, replacements, and delivery.",
+        "Number of qualified Chilean prospects reachable without paid acquisition or an established distribution channel.",
+        "Conversion rate from outreach to paid deposit, and whether deposits convert to completed orders.",
+        "Whether NFC scans materially increase orders, quote requests, bookings, or reviews versus QR-only signage.",
+        "Who owns and maintains the destination link, analytics, WhatsApp number, menu, or profile after installation."
+      ],
+      "investment_authorized": false,
+      "name": "NFC opportunity narrowed to a testable Chilean product-discovery and ordering wedge",
+      "opportunity_id": "opp_ce69273ce3b3b5fec478",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Target a specific neglected customer subgroup with a measurable unmet product requirement.",
+        "Compare imported/private-label, inventoryless fulfillment and existing domestic suppliers after landed costs.",
+        "Test one narrower search/intention channel before expanding catalog or buying inventory."
+      ],
+      "supporting_source_urls": [
+        "https://linkin.cl/catalogo",
+        "https://www.aither.cl/tap/",
+        "https://www.tuk.cl/es-cl"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Source or assemble one narrow product, such as an NFC/QR counter sign for WhatsApp ordering or a menu/review sign, and sell it with setup and delivery. Avoid claiming social identity, customer acquisition or conversion benefits until measured.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -2094,6 +2172,43 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Sell a fixed-price bill-and-system feasibility report or license a calculator to solar installers as a pre-sales qualification tool. The evidence verifies the compensation mechanism and market activity, but does not verify installer willingness to pay or a viable price.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Start with public data from the Coordinador Eléctrico Nacional, IEA and independent curtailment analysis. Select one northern node and produce a no-cost sample memo using public information. Send it to a small, permission-based list of identifiable renewable developers, storage developers or industrial energy users found through public company channels, asking whether the memo answers a live siting or operating question. Falsify if no recipient confirms the issue, cannot identify a decision tied to the analysis, or will not pay for a narrowly scoped follow-up. Do not present this as a battery investment recommendation without site-level validation.",
+      "current_thesis": "A small operator cannot economically build grid-scale batteries, but can test a lower-capital wedge: a paid screening package that identifies solar sites, industrial loads or storage locations where curtailment, zero/low nodal prices and evening demand may justify a flexibility project. The possible cash-flow sources are a fixed-fee feasibility study, a referral/origination fee if explicitly agreed, or project-development work; no buyer, fee or success rate is verified.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Northern and central Chile, especially solar-rich regions connected to the SEN",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Screening and operating flexibility for Chilean solar sites exposed to curtailment",
+      "opportunity_id": "opp_468a49b986e575a7a434",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf",
+        "https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf",
+        "https://www.sciencedirect.com/science/article/abs/pii/S2352152X2604867X"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Aggregate public SEN/Coordinador data, generator disclosures and site constraints into a short, auditable opportunity memo: location, curtailment exposure, likely operating window, interconnection questions and candidate flexible loads. Monetization should begin with a fixed research or screening fee only after a real counterparty accepts the scope; do not assume access to confidential plant data or a transaction commission.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -10259,7 +10374,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-15T18:20:10.377062+00:00",
+  "generated_at": "2026-12-16T09:07:23.057696+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

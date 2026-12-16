@@ -1884,6 +1884,98 @@
       "ai_leverage": "",
       "authorized_for_execution": false,
       "contrary_evidence": [
+        "There is evidence of an existing Chilean market and observable price points. ChileQR lists digital-menu products from approximately CLP 28,700 to CLP 106,900 depending on plan (https://chileqr.cl/shop/). Several providers offer paid products with QR menus, analytics, WhatsApp links, ordering, or POS integration, indicating that some businesses do pay for adjacent functionality (https://buenu.cl/precios, https://elmenu.cl/precios, https://open-market.cl/para/restaurantes). The submitted evidence also indicates Chilean vendors publicly selling NFC products, which supports operational feasibility but not profitability. Free and inexpensive alternatives are simultaneously strong contrary evidence against a hardware-led premium: SimpleQr offers a permanent free plan, while Open Market advertises a CLP 6,990 monthly plan and Treggio advertises a free plan for basic use (https://www.simpleqr.cl/, https://open-market.cl/carta-digital, https://treggio.co/menu-digital-restaurante-chile/)."
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-12-16T09:07:02.305283+00:00",
+      "discovery_lens": "nfc_smart_commerce",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Public Chilean catalog shows multiple NFC/QR business products and exact retail prices for cards, keyrings, bracelets, signs and business packs.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Catálogo de tarjetas de presentación y productos NFC",
+          "url": "https://linkin.cl/catalogo"
+        },
+        {
+          "claim": "Public Chilean offer demonstrates a no-monthly-fee NFC/QR review, Instagram and WhatsApp product starting at CLP 34,990.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "AITHER TAP — NFC + QR para conectar con tus clientes",
+          "url": "https://www.aither.cl/tap/"
+        },
+        {
+          "claim": "Chile-based vendor publicly sells NFC digital business cards for CLP 18,990 and states that it ships nationally and supports business teams.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Tarjeta de presentación digital - Productos NFC",
+          "url": "https://www.tuk.cl/es-cl"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.74,
+      "falsification_conditions": [
+        "After testing at least 30 qualified local-business prospects across two or more segments, fewer than 3 agree to a paid trial or deposit at the proposed price.",
+        "A representative sample order shows contribution margin below 50% before owner compensation, or below the minimum margin required to cover customer acquisition and support.",
+        "At least 5 customers compare the offer against QR-only or free software alternatives and reject the product because NFC adds no perceived value.",
+        "The product cannot generate a measurable improvement in the targeted action versus a QR-only control within 30 days.",
+        "More than 20% of delivered units require replacement, reconfiguration, or support that materially undermines unit economics.",
+        "No customer reorders, refers another business, or pays for an ongoing service within 90 days, unless the model is explicitly validated as a profitable one-time-sale business.",
+        "The business depends on unsupported claims such as guaranteed conversion, customer acquisition, review growth, or increased sales to close deals.",
+        "A competing vendor or DIY alternative can reproduce the same customer outcome for less than 50% of the proposed price with no material loss of functionality."
+      ],
+      "geography": "Chile",
+      "id": "opp_ce69273ce3b3b5fec478",
+      "judge_reviewed": true,
+      "judgment": "A concrete, testable product/customer-job wedge exists: customized NFC/QR action signage for Chilean local businesses to route customers to ordering, WhatsApp, booking, quotes, or reviews. The supplied primary vendor pages support that comparable products are actively offered at observable Chilean retail prices, so the concept does not rely on fabricated demand or presumed absence of sellers. However, the required economics are absent: no representative landed cost, IVA/duty treatment, fulfillment/delivery, customization labor, failure/replacement allowance, or CAC is quantified. Differentiation is also weak because QR-only, free, and low-cost menu/link alternatives can reproduce much of the outcome. This is therefore a plausible low-cost validation experiment, not yet a survivor suitable for inventory commitment or an asserted supply gap.",
+      "last_record_updated_at": "2026-12-16T09:07:22.413756+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Actual landed cost for NFC tags, substrate, printing, assembly, packaging, shipping, taxes, and failed units.",
+        "Achievable selling price by segment and whether customers prefer NFC over a visibly printed QR code.",
+        "Gross margin after sales time, installation, design, account setup, support, replacements, and delivery.",
+        "Number of qualified Chilean prospects reachable without paid acquisition or an established distribution channel.",
+        "Conversion rate from outreach to paid deposit, and whether deposits convert to completed orders."
+      ],
+      "participation_path": "Purchase one benchmark product from Linkin, TUK or AITHER, record landed cost and setup time, then offer a functionally comparable prototype to local businesses only with permission. Ask for a paid trial or deposit at or below the publicly observed price. Measure whether the customer uses the destination and renews/reorders within 30 days. Falsify if no paid trial occurs, if the product requires unsupported claims to sell, or if sourcing plus delivery leaves no acceptable price room.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The only defensible near-term opportunity is distribution and packaging rather than invention: sell a single-purpose NFC/QR object at a location where customers already need to take an action, such as order, request a quote, book or leave a review. The testable economic mechanism is margin between sourced hardware/customization cost and an already observed retail price; actual margin must be measured from a real sample order.",
+      "title": "NFC opportunity narrowed to a testable Chilean product-discovery and ordering wedge",
+      "type": "market_validation_test",
+      "unknowns": [
+        "Actual landed cost for NFC tags, substrate, printing, assembly, packaging, shipping, taxes, and failed units.",
+        "Achievable selling price by segment and whether customers prefer NFC over a visibly printed QR code.",
+        "Gross margin after sales time, installation, design, account setup, support, replacements, and delivery.",
+        "Number of qualified Chilean prospects reachable without paid acquisition or an established distribution channel.",
+        "Conversion rate from outreach to paid deposit, and whether deposits convert to completed orders.",
+        "Whether NFC scans materially increase orders, quote requests, bookings, or reviews versus QR-only signage.",
+        "Who owns and maintains the destination link, analytics, WhatsApp number, menu, or profile after installation.",
+        "Reorder, referral, replacement, and retention behavior for a mostly one-time physical product.",
+        "Potential privacy, platform-dependency, or reputational issues if the object routes customers to WhatsApp, reviews, or third-party profiles.",
+        "Whether the observed vendor prices include IVA, delivery, installation, customization, and comparable service levels.",
+        "Representative all-in landed cost for tags, substrate, printing, assembly, packaging, inbound freight, taxes/duties, failed units, and local delivery.",
+        "Target segment, exact job, proposed bundle, tax-inclusive selling price, and the specific outcome that is materially better than QR-only.",
+        "Comparable competitor offer details and local listing/competition density for the selected city and segment.",
+        "Prospect-to-paid-deposit conversion, sales-cycle length, and CAC including owner labor.",
+        "Gross contribution after setup, support, replacements, refunds, payment processing, and fulfillment.",
+        "Whether customers use the destination and whether usage creates paid renewals, referrals, replacements, or a demonstrably profitable one-time-sale model."
+      ],
+      "value_capture_mechanism": "Source or assemble one narrow product, such as an NFC/QR counter sign for WhatsApp ordering or a menu/review sign, and sell it with setup and delivery. Avoid claiming social identity, customer acquisition or conversion benefits until measured.",
+      "verified_sales": null,
+      "vertical": "ecommerce_niches",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [
         "There is real product availability and observed market pricing in Chile: NFCtech advertises configured Google-review plates at $9,945 CLP per unit, with optional reporting at $5,000 CLP per month; this supports feasibility but also demonstrates direct competition and low price ceilings. Source: https://nfctech.cl/preguntas-frecuentes.html",
         "Tarjetas NFC Chile advertises a configured Google-review card at $11,990 CLP with no monthly fee and nationwide courier delivery. Source: https://tarjetas-nfc.com/producto/tarjeta-google",
         "Pyme Visible advertises a configured NFC-and-QR Google card at $10,000 CLP, with volume prices as low as $7,500 CLP. Source: https://pymevisible.cl/productos/tarjeta-google",
@@ -12209,6 +12301,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-16T09:07:02.303811+00:00",
+      "discovery_lens": "nfc_smart_commerce",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Chile-based vendor lists NFC cards, review/Instagram/WhatsApp signs and menus, including public prices such as CLP 2,990 monthly Pro, CLP 24,990 personalized NFC card, CLP 7,990 NFC keyring and CLP 67,990 complete business pack.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Catálogo de tarjetas de presentación y productos NFC",
+          "url": "https://linkin.cl/catalogo"
+        },
+        {
+          "claim": "Chile-based vendor offers a physical NFC+QR product for Google Reviews, Instagram or WhatsApp from CLP 34,990 without a stated monthly fee.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "AITHER TAP — NFC + QR para conectar con tus clientes",
+          "url": "https://www.aither.cl/tap/"
+        },
+        {
+          "claim": "Chile-based vendor states it provides made-in-Chile NFC products for companies, including customizable cards and contactless business solutions.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "NFC para empresas – Productos NFC personalizados",
+          "url": "https://www.tuk.cl/es-cl/pages/para-empresas"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.88,
+      "falsification_conditions": [],
+      "geography": "Chile, initially Santiago and other urban markets",
+      "id": "opp_6eeaeeb5a6e5ef8c8336",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-16T09:07:02.450493+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use publicly listed Chilean products as sourcing and price benchmarks. Order one competing product, then make 3–5 prototypes aimed at one narrow use case such as QR/NFC review-and-WhatsApp signs for independent restaurants. Place them with businesses only through permission-based outreach or an existing local-market stall/partner. Test whether at least three prospects will pay the observed market range or place a deposit before buying inventory. Falsify if prospects prefer existing vendors, refuse deposits, or only request free setup.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A generic NFC card is unlikely to be novel. A narrower wedge is a physical, replaceable NFC/QR point-of-interaction product for restaurants, salons, tourism operators or market vendors where the destination is operationally useful: review request, WhatsApp ordering, menu/catalog or booking. The economic mechanism is a one-time hardware sale plus optional setup/design or replacement revenue; no recurring willingness to pay beyond listed offers is established.",
+      "title": "NFC reputation-and-order touchpoints for Chilean restaurants and local service businesses",
+      "type": "physical_product_with_local_distribution",
+      "unknowns": [],
+      "value_capture_mechanism": "Sell a locally customized NFC/QR sign, table card, counter stand or wearable tag using an existing hosted link or the customer's own destinations. Charge only for the physical item, configuration and delivery unless a separately verified subscription is requested. Do not assume conversion, review uplift or recurring revenue.",
+      "verified_sales": null,
+      "vertical": "chile_localization",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-26T18:08:28.758036+00:00",
       "discovery_lens": "nfc_smart_commerce",
       "estimated_capital": "",
@@ -12565,6 +12718,67 @@
       "type": "procurement_enablement",
       "unknowns": [],
       "value_capture_mechanism": "Concrete offer: a paid or success-based tender-alert and bid-preparation service limited to EV-charging procurements, including eligibility extraction, site requirements, required certifications, and subcontractor matching. Possible cash-flow source: a contractor or supplier that chooses to bid; no fee, buyer, or award was verified.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-16T09:07:02.304623+00:00",
+      "discovery_lens": "energy_localization",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "IEA reports 15.1% of Chilean wind and solar generation was curtailed in 2024, with transmission congestion and insufficient local demand or storage identified as causes.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Renewables 2025 — Chile section",
+          "url": "https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf"
+        },
+        {
+          "claim": "Ember estimates 2,107 GWh curtailed from January through May 2025 and approximately USD 125 million in associated cost/value impact; it attributes the problem to limited transmission and storage.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Reducing curtailment in Chile: key to unlocking the full potential of renewable energy",
+          "url": "https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf"
+        },
+        {
+          "claim": "The study uses 2022–2025 SEN operating data and reports northern transmission congestion, zero/negative marginal-cost episodes during peak production and an estimated storage gap.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Renewable energy curtailment in a high-penetration linear power system: Technical drivers, nodal price decoupling, and equivalent storage requirements in Chile",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352152X2604867X"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.84,
+      "falsification_conditions": [],
+      "geography": "Northern and central Chile, especially solar-rich regions connected to the SEN",
+      "id": "opp_468a49b986e575a7a434",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-16T09:07:02.450665+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Start with public data from the Coordinador Eléctrico Nacional, IEA and independent curtailment analysis. Select one northern node and produce a no-cost sample memo using public information. Send it to a small, permission-based list of identifiable renewable developers, storage developers or industrial energy users found through public company channels, asking whether the memo answers a live siting or operating question. Falsify if no recipient confirms the issue, cannot identify a decision tied to the analysis, or will not pay for a narrowly scoped follow-up. Do not present this as a battery investment recommendation without site-level validation.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A small operator cannot economically build grid-scale batteries, but can test a lower-capital wedge: a paid screening package that identifies solar sites, industrial loads or storage locations where curtailment, zero/low nodal prices and evening demand may justify a flexibility project. The possible cash-flow sources are a fixed-fee feasibility study, a referral/origination fee if explicitly agreed, or project-development work; no buyer, fee or success rate is verified.",
+      "title": "Screening and operating flexibility for Chilean solar sites exposed to curtailment",
+      "type": "data_service_and_project_origination",
+      "unknowns": [],
+      "value_capture_mechanism": "Aggregate public SEN/Coordinador data, generator disclosures and site constraints into a short, auditable opportunity memo: location, curtailment exposure, likely operating window, interconnection questions and candidate flexible loads. Monetization should begin with a fixed research or screening fee only after a real counterparty accepts the scope; do not assume access to confidential plant data or a transaction commission.",
       "verified_sales": null,
       "vertical": "energy_infrastructure",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
@@ -18812,13 +19026,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-15T18:20:10.177712+00:00",
+  "generated_at": "2026-12-16T09:07:22.942211+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 160,
-  "reviewed_cards": 114,
+  "reviewed_cards": 115,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 430,
-  "watch": 270
+  "total_distinct_opportunities": 433,
+  "watch": 273
 }

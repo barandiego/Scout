@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-15T18:20:10.177712+00:00
+Generated: 2026-12-16T09:07:22.942211+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 270 (0 HQ survivors, 270 watches)
+- Active research: 273 (0 HQ survivors, 273 watches)
 - Rejected opportunities excluded: 160
-- Critic-and-judge reviewed: 114
+- Critic-and-judge reviewed: 115
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -212,6 +212,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Actual landed cost per plaque, including NFC tag, printing, finishing, packaging, delivery, installation, redesigns, and payment fees.; Gross margin at the proposed CLP 12,000–20,000 price range and the minimum order quantity required for acceptable economics.; Whether NFC produces materially more completed actions than a prominent QR code alone among Chilean restaurant customers.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://credencialeschile.cl/categoria-producto/nfc/; https://tarjetas-nfc.com/precios; https://linktap.cl/tarjeta-nfc/
+
+### NFC opportunity narrowed to a testable Chilean product-discovery and ordering wedge [opp_ce69273ce3b3b5fec478]
+- Status: WATCH_REQUIRES_VALIDATION | ecommerce_niches | Chile
+- Thesis: The only defensible near-term opportunity is distribution and packaging rather than invention: sell a single-purpose NFC/QR object at a location where customers already need to take an action, such as order, request a quote, book or leave a review. The testable economic mechanism is margin between sourced hardware/customization cost and an already observed retail price; actual margin must be measured from a real sample order.
+- Value capture: Source or assemble one narrow product, such as an NFC/QR counter sign for WhatsApp ordering or a menu/review sign, and sell it with setup and delivery. Avoid claiming social identity, customer acquisition or conversion benefits until measured.
+- Participation hypothesis: Purchase one benchmark product from Linkin, TUK or AITHER, record landed cost and setup time, then offer a functionally comparable prototype to local businesses only with permission. Ask for a paid trial or deposit at or below the publicly observed price. Measure whether the customer uses the destination and renews/reorders within 30 days. Falsify if no paid trial occurs, if the product requires unsupported claims to sell, or if sourcing plus delivery leaves no acceptable price room.
+- Critic/judge: A concrete, testable product/customer-job wedge exists: customized NFC/QR action signage for Chilean local businesses to route customers to ordering, WhatsApp, booking, quotes, or reviews. The supplied primary vendor pages support that comparable products are actively offered at observable Chilean retail prices, so the concept does not rely on fabricated demand or presumed absence of sellers. However, the required economics are absent:
+- Next evidence gaps: Actual landed cost for NFC tags, substrate, printing, assembly, packaging, shipping, taxes, and failed units.; Achievable selling price by segment and whether customers prefer NFC over a visibly printed QR code.; Gross margin after sales time, installation, design, account setup, support, replacements, and delivery.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://linkin.cl/catalogo; https://www.aither.cl/tap/; https://www.tuk.cl/es-cl
 
 ### NFC-enabled review and discovery cards for Chilean local merchants [opp_1003190617673d0a5401]
 - Status: WATCH_REQUIRES_VALIDATION | general | Chile
@@ -1503,6 +1513,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://news.mercadolibre.com/tienda-oficial-natura-chile; https://falabellaretail.falabella.com/noticias/natura-llega-a-falabella-com-tienda-oficial-chile/; https://www.falabella.com/falabella-cl/seller/Natura
 
+### NFC reputation-and-order touchpoints for Chilean restaurants and local service businesses [opp_6eeaeeb5a6e5ef8c8336]
+- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile, initially Santiago and other urban markets
+- Thesis: A generic NFC card is unlikely to be novel. A narrower wedge is a physical, replaceable NFC/QR point-of-interaction product for restaurants, salons, tourism operators or market vendors where the destination is operationally useful: review request, WhatsApp ordering, menu/catalog or booking. The economic mechanism is a one-time hardware sale plus optional setup/design or replacement revenue; no recurring willingness to pay beyond listed offers is established.
+- Value capture: Sell a locally customized NFC/QR sign, table card, counter stand or wearable tag using an existing hosted link or the customer's own destinations. Charge only for the physical item, configuration and delivery unless a separately verified subscription is requested. Do not assume conversion, review uplift or recurring revenue.
+- Participation hypothesis: Use publicly listed Chilean products as sourcing and price benchmarks. Order one competing product, then make 3–5 prototypes aimed at one narrow use case such as QR/NFC review-and-WhatsApp signs for independent restaurants. Place them with businesses only through permission-based outreach or an existing local-market stall/partner. Test whether at least three prospects will pay the observed market range or place a deposit before buying inventory. Falsify if prospects prefer existing vendors, refuse deposits, or only request free setup.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://linkin.cl/catalogo; https://www.aither.cl/tap/; https://www.tuk.cl/es-cl/pages/para-empresas
+
 ### NFC review-and-discovery displays for Chilean hospitality businesses [opp_afbd1209046c5dfe1383]
 - Status: WATCH_REQUIRES_VALIDATION | physical_distribution | Chile
 - Thesis: A small operator should not compete on generic NFC cards. The narrower executable wedge is a standardized pack for restaurants, salons or accommodation providers: table display plus Google-review destination, menu/product-discovery destination, QR fallback and a simple monthly scan/review report. The economic mechanism is one-time hardware revenue plus optional recurring reporting or replacement revenue; willingness to pay beyond existing one-time products remains unverified.
@@ -1562,6 +1582,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.cl/electromovilidad/; https://www.agenciase.org/concurso-carga-rapida-gef-7-2026/; https://buscalicitaciones.cl/compra-agil/1078113-14-COT26/adquisicion-e-instalacion-de-cargador-para-vehiculos-electricos-requerimiento-solicitado-por-la-unidad-de-sostenibilidad-e
+
+### Screening and operating flexibility for Chilean solar sites exposed to curtailment [opp_468a49b986e575a7a434]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Northern and central Chile, especially solar-rich regions connected to the SEN
+- Thesis: A small operator cannot economically build grid-scale batteries, but can test a lower-capital wedge: a paid screening package that identifies solar sites, industrial loads or storage locations where curtailment, zero/low nodal prices and evening demand may justify a flexibility project. The possible cash-flow sources are a fixed-fee feasibility study, a referral/origination fee if explicitly agreed, or project-development work; no buyer, fee or success rate is verified.
+- Value capture: Aggregate public SEN/Coordinador data, generator disclosures and site constraints into a short, auditable opportunity memo: location, curtailment exposure, likely operating window, interconnection questions and candidate flexible loads. Monetization should begin with a fixed research or screening fee only after a real counterparty accepts the scope; do not assume access to confidential plant data or a transaction commission.
+- Participation hypothesis: Start with public data from the Coordinador Eléctrico Nacional, IEA and independent curtailment analysis. Select one northern node and produce a no-cost sample memo using public information. Send it to a small, permission-based list of identifiable renewable developers, storage developers or industrial energy users found through public company channels, asking whether the memo answers a live siting or operating question. Falsify if no recipient confirms the issue, cannot identify a decision tied to the analysis, or will not pay for a narrowly s
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf; https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf; https://www.sciencedirect.com/science/article/abs/pii/S2352152X2604867X
 
 ### Small-grower mechanical-weeding pilot using a purchasable low-cost robot [opp_b8237dc109cf362e77c0]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States; potentially other row-crop markets subject to import and service feasibility
