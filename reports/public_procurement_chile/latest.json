@@ -1,27 +1,47 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 800000.0,
-      "buyer": "SERVICIO DE SALUD DEL MAULE HOSPITAL DE LINARES",
-      "closes_at": "2026-12-16T16:40:00",
-      "code": "2015-566-COT26",
-      "estimated_budget": 800000.0,
-      "name": "FRASCO DE SUCRALFATO SUSP. 10%. - 180-200 ML. APROX.",
-      "products": 1,
-      "region": "Región del Maule"
+      "available_budget_clp": 120000.0,
+      "buyer": "SERV NAC SALUD HOSPITAL DE LOS ANDES",
+      "closes_at": "2026-12-17T06:10:00",
+      "code": "617807-2985-COT26",
+      "estimated_budget": 120000.0,
+      "name": "HAAV COMPRA DE FORMULARIO 20261534",
+      "products": 4,
+      "region": "Región de Valparaíso"
     },
     {
-      "available_budget_clp": 480000.0,
-      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE T",
-      "closes_at": "2026-12-16T16:59:00",
-      "code": "1643-1057-COT26",
-      "estimated_budget": 480000.0,
-      "name": "Mantenimiento Correctivo para Mesa Quirúrgica Eléctrica",
+      "available_budget_clp": 200000.0,
+      "buyer": "SERV NAC SALUD HOSPITAL DE LOS ANDES",
+      "closes_at": "2026-12-17T05:30:00",
+      "code": "617807-2983-COT26",
+      "estimated_budget": 200000.0,
+      "name": "HAAV COCINILLA ELECTRICA MEMO N°17",
       "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 5000000.0,
+      "buyer": "SUBSECRETARIA DEL MEDIO AMBIENTE",
+      "closes_at": "2026-12-17T08:00:00",
+      "code": "610176-50-COT26",
+      "estimated_budget": 5000000.0,
+      "name": "Servicio de retiro, suministro, instalación y puesta en marcha de luminarias LED interiores y exteriores – SEREMI del Medio Ambiente Región de Atacama",
+      "products": 1,
+      "region": "Región de Atacama"
+    },
+    {
+      "available_budget_clp": 700000.0,
+      "buyer": "SERV NAC SALUD HOSPITAL DE LOS ANDES",
+      "closes_at": "2026-12-17T05:00:00",
+      "code": "617807-2982-COT26",
+      "estimated_budget": 700000.0,
+      "name": "HAAV COMPRA DE BAÑO MARIA MEMO N°131",
+      "products": 1,
+      "region": "Región de Valparaíso"
     }
   ],
-  "active_structurally_reconstructable_count": 2,
+  "active_structurally_reconstructable_count": 4,
   "diagnostics": {
     "api_failures": {
       "api_rate_limited": 3
@@ -41,7 +61,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-15T19:39:39Z",
+  "generated_at": "2026-12-16T09:14:14Z",
   "inserted_history": 17,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -49,16 +69,16 @@
   "phase1": {
     "records": 17,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 15
+      "no_observable_competitive_prices": 4
     },
-    "resolved": 15,
-    "structurally_reconstructable": 2,
-    "with_observable_quote_totals": 0,
-    "with_purchase_order_indicator": 0
+    "resolved": 13,
+    "structurally_reconstructable": 13,
+    "with_observable_quote_totals": 9,
+    "with_purchase_order_indicator": 1
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-15T19:39:39Z"
+    "changed_to": "2026-12-16T09:14:14Z"
   }
 }
