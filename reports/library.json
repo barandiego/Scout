@@ -10776,6 +10776,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-16T20:47:11.180360+00:00",
+      "discovery_lens": "inventoryless_product_validation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The article reports approximately 120,000 monthly searches, about 100 listings, and a median price near CLP 36,000 for agricultural work tools; these are third-party estimates requiring independent verification.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Qué vender en Mercado Libre Chile 2026: los nichos con más demanda y menos competencia",
+          "url": "https://teclazo.com/blog/que-vender-en-mercado-libre-chile-2026"
+        },
+        {
+          "claim": "Mercado Libre documents a weekly trends resource for Chile and describes fastest-growing, most-wanted, and popular-product criteria.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Trends",
+          "url": "https://developers.mercadolibre.cl/en_us/manage-project-apps/trends"
+        },
+        {
+          "claim": "Chile's competition authority reports strong buyer sensitivity to price and shipping cost or speed, relevant to testing a marketplace offer.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Informe Preliminar Mercado de Comercio Electrónico",
+          "url": "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.63,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_7d631ddb63a30b716e94",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-16T20:47:11.360730+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Do not buy inventory, launch ads, or build Shopify first. Select one tool from the reported category; manually obtain three Chilean supplier quotes including VAT, delivery, stock confirmation, warranty, and permission to resell; compare against current Mercado Libre Chile listings and all seller fees. Falsification test: publish a compliant interest/quote request or obtain at least five genuine buyer inquiries through an existing marketplace/social listing without holding stock, while clearly disclosing availability and delivery terms. Proceed only if a supplier confirms stock and the calculated post-fee, post-tax contribution remains positive; otherwise discard the wedge. No supplier integration, sale, buyer, or margin is established by the evidence.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The reported demand-to-listing ratio is a screening signal for a narrow product test, not proof of sales or margin. The main risk is that the third-party keyword estimates may be inaccurate and that shipping, marketplace fees, tax, returns, and supplier cost could eliminate contribution margin.",
+      "title": "Chile marketplace wedge: validate agro work tools before inventory purchase",
+      "type": "inventoryless_product_validation",
+      "unknowns": [],
+      "value_capture_mechanism": "Potentially earn a marketplace spread by listing one specific agricultural hand tool sourced from an existing Chilean wholesaler or distributor only after obtaining a written delivered-cost quote and confirming fulfilment terms.",
+      "verified_sales": null,
+      "vertical": "ecommerce_niches",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-25T23:59:20.930613+00:00",
       "discovery_lens": "adoption_lag",
       "estimated_capital": "",
@@ -15733,6 +15794,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-16T20:47:11.178887+00:00",
+      "discovery_lens": "remote_paid_evaluation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "OneForma lists Spanish (Chile), USD 15 per hour, no experience requirement, qualification and practice steps, approved-work payment, and Payoneer or PayPal payout.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Freya · Spanish (Chile)",
+          "url": "https://www.oneforma.com/join/freya/?loc=es_CL"
+        },
+        {
+          "claim": "OneForma's project page includes Spanish (Chile) among supported locales and states that payment follows approved work through the OneForma account.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Project Freya: Paid Podcast Transcription",
+          "url": "https://www.oneforma.com/freya-v2/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.94,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_8e64e5be3fd02d2feea0",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-16T20:47:11.360413+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Apply through OneForma Freya and complete the short qualification, practice file, and payment setup without paying a fee. Falsification test: complete the application and qualification only; before doing production work, verify the displayed project terms, approved-work definition, payout account availability from Chile, and whether tasks are actually released. Stop if the rate applies only to a different locale, if no tasks are available, or if payment setup requires an unexpected fee.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "This is a concrete, low-cost application route for Chile-based Spanish speakers, but compensation depends on passing the audio test, approval of files, and the availability of recordings; the headline rate is not a guaranteed hourly wage.",
+      "title": "Freya Spanish-Chile transcription and voice-labeling work",
+      "type": "remote_paid_evaluation",
+      "unknowns": [],
+      "value_capture_mechanism": "Transcribe real Spanish recordings, identify speakers, and flag synthetic voices; receive payment for approved work through the platform's stated payout channels.",
+      "verified_sales": null,
+      "vertical": "innovation_adoption",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-10-17T04:20:14.432726+00:00",
       "discovery_lens": "adoption_lag",
       "estimated_capital": "",
@@ -16319,60 +16434,6 @@
       "value_capture_mechanism": "A verified supplier-and-processor match with sampling, chain-of-custody, and indicative-bid documentation. Potential cash flow could come from a disclosed brokerage, sourcing, or logistics fee paid by a licensed recycler or industrial supplier; no buyer, fee, spread, or completed sale is assumed.",
       "verified_sales": null,
       "vertical": "physical_distribution",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
-      "discovered_at": "2026-10-26T03:13:17.688335+00:00",
-      "discovery_lens": "ai_open_source",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "The repository describes a self-hosted, API-compatible OCR/document-extraction service using local inference, with a claimed 16–40x lower cost than cloud alternatives and an optional human-review layer; these cost claims require independent benchmarking.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "GitHub - sarcascoder/dacu",
-          "url": "https://github.com/sarcascoder/dacu"
-        },
-        {
-          "claim": "The repository provides local document extraction across many formats, REST/API/CLI options, extensible OCR backends, and states that the framework is MIT licensed for commercial and closed-source use.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "GitHub - MorpheusEMH/kreuzberg",
-          "url": "https://github.com/MorpheusEMH/kreuzberg"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.83,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_1e56231188a972422e29",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-26T03:13:17.759143+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Select one document class and obtain 30–50 genuinely representative samples with written permission from a prospective user. Benchmark extraction against manually verified fields using local OCR/schema extraction, then price only after measuring error and review time. Falsification step: build a local prototype using the Apache-2.0 or MIT-licensed components, test 30 documents, and ask the document owner to compare it with their current process; abandon the wedge if field accuracy or review savings is not materially better than their current method. Do not claim compliance, accuracy, or savings before measurement.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A small operator can assemble a reproducible appliance for one document class—such as supplier invoices, import documents, or transport paperwork—without paying per-page cloud OCR or sending documents off-site. The economically testable wedge is not generic AI automation; it is a fixed deliverable that converts a defined folder of Spanish-language documents into validated fields plus an exception queue.",
-      "title": "Local document-extraction appliance for Chilean invoice and customs workflows",
-      "type": "fixed_scope_paid_research_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "Sell a narrowly scoped self-hosted package, installation, or annual update asset to a business that already processes repetitive documents. The sources establish technical capability and licenses, but do not establish a buyer, price, accuracy on Chilean documents, or permission to resell third-party components without checking each license and trademark condition.",
-      "verified_sales": null,
-      "vertical": "innovation_adoption",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -19026,13 +19087,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-16T09:07:22.942211+00:00",
+  "generated_at": "2026-12-16T20:47:24.598746+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 160,
+  "rejected_excluded": 162,
   "reviewed_cards": 115,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 433,
-  "watch": 273
+  "total_distinct_opportunities": 436,
+  "watch": 274
 }

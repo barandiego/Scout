@@ -1035,6 +1035,43 @@
       "category": "ecommerce_niches",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Do not buy inventory, launch ads, or build Shopify first. Select one tool from the reported category; manually obtain three Chilean supplier quotes including VAT, delivery, stock confirmation, warranty, and permission to resell; compare against current Mercado Libre Chile listings and all seller fees. Falsification test: publish a compliant interest/quote request or obtain at least five genuine buyer inquiries through an existing marketplace/social listing without holding stock, while clearly disclosing availability and delivery terms. Proceed only if a supplier confirms stock and the calculated post-fee, post-tax contribution remains positive; otherwise discard the wedge. No supplier integration, sale, buyer, or margin is established by the evidence.",
+      "current_thesis": "The reported demand-to-listing ratio is a screening signal for a narrow product test, not proof of sales or margin. The main risk is that the third-party keyword estimates may be inaccurate and that shipping, marketplace fees, tax, returns, and supplier cost could eliminate contribution margin.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile marketplace wedge: validate agro work tools before inventory purchase",
+      "opportunity_id": "opp_7d631ddb63a30b716e94",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Target a specific neglected customer subgroup with a measurable unmet product requirement.",
+        "Compare imported/private-label, inventoryless fulfillment and existing domestic suppliers after landed costs.",
+        "Test one narrower search/intention channel before expanding catalog or buying inventory."
+      ],
+      "supporting_source_urls": [
+        "https://teclazo.com/blog/que-vender-en-mercado-libre-chile-2026",
+        "https://developers.mercadolibre.cl/en_us/manage-project-apps/trends",
+        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potentially earn a marketplace spread by listing one specific agricultural hand tool sourced from an existing Chilean wholesaler or distributor only after obtaining a written delivered-cost quote and confirming fulfilment terms.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "ecommerce_niches",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Falsification test: buy a small batch of publicly listed NFC tags; create one demo that resolves to a legitimate test page or an authorized merchant’s existing link; ask three named small merchants for written permission to run a two-week comparison against their current sign or QR. Track scans and completed actions. Stop if merchants will not permit the test or if the NFC route adds no measurable usage over the existing QR/link. Do not represent the kit as a Transbank product or imply payment-processing approval beyond the merchant’s existing account.",
       "current_thesis": "The narrow testable offer is a low-cost merchant kit: a durable NFC/QR tabletop sign or product card that opens a merchant’s existing payment link, menu, booking page or review page, with setup and replacement included. The cash-flow source would be direct purchase by micro-merchants, but no buyer, conversion lift or recurring demand is verified.",
       "founder_hours_initial_unverified_estimate": "",
@@ -3613,6 +3650,42 @@
       "category": "innovation_adoption",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Apply through OneForma Freya and complete the short qualification, practice file, and payment setup without paying a fee. Falsification test: complete the application and qualification only; before doing production work, verify the displayed project terms, approved-work definition, payout account availability from Chile, and whether tasks are actually released. Stop if the rate applies only to a different locale, if no tasks are available, or if payment setup requires an unexpected fee.",
+      "current_thesis": "This is a concrete, low-cost application route for Chile-based Spanish speakers, but compensation depends on passing the audio test, approval of files, and the availability of recordings; the headline rate is not a guaranteed hourly wage.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Freya Spanish-Chile transcription and voice-labeling work",
+      "opportunity_id": "opp_8e64e5be3fd02d2feea0",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a real technical capability not yet adopted in one buyer's high-value workflow.",
+        "Create a repeatable owned product/data/workflow asset rather than one-off AI agency services.",
+        "Measure the fully loaded operating cost, human exceptions and distribution against the status quo."
+      ],
+      "supporting_source_urls": [
+        "https://www.oneforma.com/join/freya/?loc=es_CL",
+        "https://www.oneforma.com/freya-v2/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Transcribe real Spanish recordings, identify speakers, and flag synthetic voices; receive payment for approved work through the platform's stated payout channels.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "innovation_adoption",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Fork the openly licensed dataset, independently verify 20 records against their linked primary sources, add a deterministic JSONL test format, and release five example tests. Offer the pack to a small sample of agent-platform vendors, security consultancies, or internal developer-tool teams only as a time-boxed paid pilot if they request it; do not claim certification or regulatory sufficiency. Falsification threshold: if independent verification exposes material source-quality problems or no target user will run the five tests, stop. Lowest-cost test: produce a 20-record, one-risk-category benchmark and measure whether technically relevant users download, run, or request customization.",
       "current_thesis": "The immediately testable asset is not a generic AI-governance consultancy. It is a versioned incident corpus plus a machine-readable rule/evaluation pack for procurement teams, insurers, security vendors, and agent-platform builders that need regression tests for spending, data-loss, and unintended-action controls. The public evidence supports the existence of the dataset and an advertised hosted product, not recurring demand or profitability.",
       "founder_hours_initial_unverified_estimate": "",
@@ -3642,42 +3715,6 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Package normalized incident records, source provenance, severity labels, and replayable approval tests as a paid data feed or self-hosted evaluation bundle. A small operator can initially monetize a narrowly scoped dataset for one risk class, such as unauthorized purchases or destructive coding-agent actions, rather than attempting a full compliance platform.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "innovation_adoption",
-      "commercially_validated": false,
-      "competition_confirmed": false,
-      "current_participation_path": "Select one document class and obtain 30–50 genuinely representative samples with written permission from a prospective user. Benchmark extraction against manually verified fields using local OCR/schema extraction, then price only after measuring error and review time. Falsification step: build a local prototype using the Apache-2.0 or MIT-licensed components, test 30 documents, and ask the document owner to compare it with their current process; abandon the wedge if field accuracy or review savings is not materially better than their current method. Do not claim compliance, accuracy, or savings before measurement.",
-      "current_thesis": "A small operator can assemble a reproducible appliance for one document class—such as supplier invoices, import documents, or transport paperwork—without paying per-page cloud OCR or sending documents off-site. The economically testable wedge is not generic AI automation; it is a fixed deliverable that converts a defined folder of Spanish-language documents into validated fields plus an exception queue.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Local document-extraction appliance for Chilean invoice and customs workflows",
-      "opportunity_id": "opp_1e56231188a972422e29",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Identify a real technical capability not yet adopted in one buyer's high-value workflow.",
-        "Create a repeatable owned product/data/workflow asset rather than one-off AI agency services.",
-        "Measure the fully loaded operating cost, human exceptions and distribution against the status quo."
-      ],
-      "supporting_source_urls": [
-        "https://github.com/sarcascoder/dacu",
-        "https://github.com/MorpheusEMH/kreuzberg"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Sell a narrowly scoped self-hosted package, installation, or annual update asset to a business that already processes repetitive documents. The sources establish technical capability and licenses, but do not establish a buyer, price, accuracy on Chilean documents, or permission to resell third-party components without checking each license and trademark condition.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -10374,7 +10411,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-16T09:07:23.057696+00:00",
+  "generated_at": "2026-12-16T20:47:24.823299+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-16T09:07:22.942211+00:00",
+  "generated_at": "2026-12-16T20:47:24.598746+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -104,14 +104,14 @@
   "high_concentration": [
     {
       "cards": 110,
-      "share": 0.403,
+      "share": 0.401,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 113,
+  "theme_count": 115,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -315,16 +315,6 @@
       "representative_id": "opp_9806dd7c2bc14a3373b4",
       "reviewed_count": 2,
       "theme": "data_center_infrastructure"
-    },
-    {
-      "all_opportunity_ids": [
-        "opp_522cb8c36d847dd7dba3",
-        "opp_1e56231188a972422e29"
-      ],
-      "count": 2,
-      "representative_id": "opp_522cb8c36d847dd7dba3",
-      "reviewed_count": 0,
-      "theme": "document_extraction"
     },
     {
       "all_opportunity_ids": [
@@ -542,6 +532,24 @@
       "representative_id": "opp_06b910f70f74161042ec",
       "reviewed_count": 0,
       "theme": "competitive_positioning:task_specific_automation"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_522cb8c36d847dd7dba3"
+      ],
+      "count": 1,
+      "representative_id": "opp_522cb8c36d847dd7dba3",
+      "reviewed_count": 0,
+      "theme": "document_extraction"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_7d631ddb63a30b716e94"
+      ],
+      "count": 1,
+      "representative_id": "opp_7d631ddb63a30b716e94",
+      "reviewed_count": 0,
+      "theme": "ecommerce_niches:marketplace_wedge_validate"
     },
     {
       "all_opportunity_ids": [
@@ -884,6 +892,15 @@
       "representative_id": "opp_7cf1348126ab83c36294",
       "reviewed_count": 0,
       "theme": "innovation_adoption:confidence_gated_automation"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_8e64e5be3fd02d2feea0"
+      ],
+      "count": 1,
+      "representative_id": "opp_8e64e5be3fd02d2feea0",
+      "reviewed_count": 0,
+      "theme": "innovation_adoption:freya_spanish_transcription"
     },
     {
       "all_opportunity_ids": [
@@ -1291,6 +1308,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 273,
+  "total_original_cards": 274,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

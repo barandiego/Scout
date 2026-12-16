@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-16T09:07:22.942211+00:00
+Generated: 2026-12-16T20:47:24.598746+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 273 (0 HQ survivors, 273 watches)
-- Rejected opportunities excluded: 160
+- Active research: 274 (0 HQ survivors, 274 watches)
+- Rejected opportunities excluded: 162
 - Critic-and-judge reviewed: 115
 - Autonomous execution authorization: 0
 
@@ -1263,6 +1263,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://cochid.cl/es-latam/servicios/; https://recalar.cl/; https://www.mercadolibre.cl/mas-vendidos/MLC1423
 
+### Chile marketplace wedge: validate agro work tools before inventory purchase [opp_7d631ddb63a30b716e94]
+- Status: WATCH_REQUIRES_VALIDATION | ecommerce_niches | Chile
+- Thesis: The reported demand-to-listing ratio is a screening signal for a narrow product test, not proof of sales or margin. The main risk is that the third-party keyword estimates may be inaccurate and that shipping, marketplace fees, tax, returns, and supplier cost could eliminate contribution margin.
+- Value capture: Potentially earn a marketplace spread by listing one specific agricultural hand tool sourced from an existing Chilean wholesaler or distributor only after obtaining a written delivered-cost quote and confirming fulfilment terms.
+- Participation hypothesis: Do not buy inventory, launch ads, or build Shopify first. Select one tool from the reported category; manually obtain three Chilean supplier quotes including VAT, delivery, stock confirmation, warranty, and permission to resell; compare against current Mercado Libre Chile listings and all seller fees. Falsification test: publish a compliant interest/quote request or obtain at least five genuine buyer inquiries through an existing marketplace/social listing without holding stock, while clearly disclosing availability and delivery terms. Proceed
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://teclazo.com/blog/que-vender-en-mercado-libre-chile-2026; https://developers.mercadolibre.cl/en_us/manage-project-apps/trends; https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf
+
 ### Chile Open Finance conformance-test asset for pre-registration and sandbox integration [opp_606587550e22658b9edd]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Financial institutions and prospective SFA participants have a finite implementation window in which interoperability, consent, API, directory and payment-initiation defects can be discovered before production participation. A reusable conformance-test harness or narrowly scoped adapter for one participant class could reduce integration risk without requiring the operator to become a regulated financial institution.
@@ -2133,6 +2143,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://energia.gob.cl/iniciativas/rebaja-del-umbral-para-optar-al-regimen-de-clientes-libres; https://www.trade.gov/country-commercial-guides/chile-strategic-technologies
 
+### Freya Spanish-Chile transcription and voice-labeling work [opp_8e64e5be3fd02d2feea0]
+- Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Chile
+- Thesis: This is a concrete, low-cost application route for Chile-based Spanish speakers, but compensation depends on passing the audio test, approval of files, and the availability of recordings; the headline rate is not a guaranteed hourly wage.
+- Value capture: Transcribe real Spanish recordings, identify speakers, and flag synthetic voices; receive payment for approved work through the platform's stated payout channels.
+- Participation hypothesis: Apply through OneForma Freya and complete the short qualification, practice file, and payment setup without paying a fee. Falsification test: complete the application and qualification only; before doing production work, verify the displayed project terms, approved-work definition, payout account availability from Chile, and whether tasks are actually released. Stop if the rate applies only to a different locale, if no tasks are available, or if payment setup requires an unexpected fee.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.oneforma.com/join/freya/?loc=es_CL; https://www.oneforma.com/freya-v2/
+
 ### Grant-aligned VFD and process-sensor retrofit package for small manufacturers [opp_269134d5b04eaaaf0c33]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
 - Thesis: A small operator could sell a narrowly defined hardware-and-installation package that converts an already funded energy recommendation into an operating project, rather than selling an energy study or generic consulting.
@@ -2242,16 +2262,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf; https://www.usgs.gov/news/national-news-release/value-us-mineral-production-rose-last-year-driven-precious-metals-prices
-
-### Local document-extraction appliance for Chilean invoice and customs workflows [opp_1e56231188a972422e29]
-- Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Chile
-- Thesis: A small operator can assemble a reproducible appliance for one document class—such as supplier invoices, import documents, or transport paperwork—without paying per-page cloud OCR or sending documents off-site. The economically testable wedge is not generic AI automation; it is a fixed deliverable that converts a defined folder of Spanish-language documents into validated fields plus an exception queue.
-- Value capture: Sell a narrowly scoped self-hosted package, installation, or annual update asset to a business that already processes repetitive documents. The sources establish technical capability and licenses, but do not establish a buyer, price, accuracy on Chilean documents, or permission to resell third-party components without checking each license and trademark condition.
-- Participation hypothesis: Select one document class and obtain 30–50 genuinely representative samples with written permission from a prospective user. Benchmark extraction against manually verified fields using local OCR/schema extraction, then price only after measuring error and review time. Falsification step: build a local prototype using the Apache-2.0 or MIT-licensed components, test 30 documents, and ask the document owner to compare it with their current process; abandon the wedge if field accuracy or review savings is not materially better than their current me
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://github.com/sarcascoder/dacu; https://github.com/MorpheusEMH/kreuzberg
 
 ### Local implementation and maintenance subcontracting around autonomous cleaning robots [opp_2dc89ec88a95e4381c9c]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile

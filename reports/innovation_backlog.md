@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 273
+Candidates: 274
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -339,6 +339,18 @@ Candidates: 273
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://catalog.data.gov/dataset/results-from-a-2023-survey-of-manufacturing-automation-amongst-small-and-medium-enterprise; https://lead.nc.gov/employer-needs-survey/manufacturing/
+
+## Chile marketplace wedge: validate agro work tools before inventory purchase
+- Status: watch | ecommerce_niches
+- Current idea: The reported demand-to-listing ratio is a screening signal for a narrow product test, not proof of sales or margin. The main risk is that the third-party keyword estimates may be inaccurate and that shipping, marketplace fees, tax, returns, and supplier cost could eliminate contribution margin.
+- Potential economic capture: Potentially earn a marketplace spread by listing one specific agricultural hand tool sourced from an existing Chilean wholesaler or distributor only after obtaining a written delivered-cost quote and confirming fulfilment terms.
+- **Research routes to test (NOT validated claims):**
+  - Target a specific neglected customer subgroup with a measurable unmet product requirement.
+  - Compare imported/private-label, inventoryless fulfillment and existing domestic suppliers after landed costs.
+  - Test one narrower search/intention channel before expanding catalog or buying inventory.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://teclazo.com/blog/que-vender-en-mercado-libre-chile-2026; https://developers.mercadolibre.cl/en_us/manage-project-apps/trends; https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf
 
 ## Chile: NFC-enabled conversion kits for existing small merchants
 - Status: watch | ecommerce_niches
@@ -1156,6 +1168,18 @@ Candidates: 273
 - Possible initial budget:
 - Source URLs: https://arxiv.org/abs/2611.33394; https://arxiv.org/abs/2611.05392
 
+## Freya Spanish-Chile transcription and voice-labeling work
+- Status: watch | innovation_adoption
+- Current idea: This is a concrete, low-cost application route for Chile-based Spanish speakers, but compensation depends on passing the audio test, approval of files, and the availability of recordings; the headline rate is not a guaranteed hourly wage.
+- Potential economic capture: Transcribe real Spanish recordings, identify speakers, and flag synthetic voices; receive payment for approved work through the platform's stated payout channels.
+- **Research routes to test (NOT validated claims):**
+  - Identify a real technical capability not yet adopted in one buyer's high-value workflow.
+  - Create a repeatable owned product/data/workflow asset rather than one-off AI agency services.
+  - Measure the fully loaded operating cost, human exceptions and distribution against the status quo.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.oneforma.com/join/freya/?loc=es_CL; https://www.oneforma.com/freya-v2/
+
 ## Licensed AI-agent incident dataset with spend-control benchmark
 - Status: watch | innovation_adoption
 - Current idea: The immediately testable asset is not a generic AI-governance consultancy. It is a versioned incident corpus plus a machine-readable rule/evaluation pack for procurement teams, insurers, security vendors, and agent-platform builders that need regression tests for spending, data-loss, and unintended-action controls. The public evidence supports the existence of the dataset and an advertised hosted product, not recurring demand or profitability.
@@ -1167,18 +1191,6 @@ Candidates: 273
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://github.com/kindrat86/ai-agent-incident-database/blob/main/README.md; https://github.com/paolodm/ai-coding-agents-incidents
-
-## Local document-extraction appliance for Chilean invoice and customs workflows
-- Status: watch | innovation_adoption
-- Current idea: A small operator can assemble a reproducible appliance for one document class—such as supplier invoices, import documents, or transport paperwork—without paying per-page cloud OCR or sending documents off-site. The economically testable wedge is not generic AI automation; it is a fixed deliverable that converts a defined folder of Spanish-language documents into validated fields plus an exception queue.
-- Potential economic capture: Sell a narrowly scoped self-hosted package, installation, or annual update asset to a business that already processes repetitive documents. The sources establish technical capability and licenses, but do not establish a buyer, price, accuracy on Chilean documents, or permission to resell third-party components without checking each license and trademark condition.
-- **Research routes to test (NOT validated claims):**
-  - Identify a real technical capability not yet adopted in one buyer's high-value workflow.
-  - Create a repeatable owned product/data/workflow asset rather than one-off AI agency services.
-  - Measure the fully loaded operating cost, human exceptions and distribution against the status quo.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://github.com/sarcascoder/dacu; https://github.com/MorpheusEMH/kreuzberg
 
 ## Local, CPU-first document extraction pack for Chilean procurement and accounting PDFs
 - Status: watch | innovation_adoption
