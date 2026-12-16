@@ -1,55 +1,195 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 120000.0,
-      "buyer": "SERV NAC SALUD HOSPITAL DE LOS ANDES",
-      "closes_at": "2026-12-17T06:10:00",
-      "code": "617807-2985-COT26",
-      "estimated_budget": 120000.0,
-      "name": "HAAV COMPRA DE FORMULARIO 20261534",
-      "products": 4,
-      "region": "Región de Valparaíso"
+      "available_budget_clp": 300000.0,
+      "buyer": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE LINARES",
+      "closes_at": "2026-12-18T12:00:00",
+      "code": "2047-105-COT26",
+      "estimated_budget": 300000.0,
+      "name": "CONTRATACIÓN DE SERVICIO DE INTERNET SATELITAL ITINERANTE DPP. LINARES",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 1500000.0,
+      "buyer": "MUNICIPALIDAD DE CORRAL",
+      "closes_at": "2026-12-18T17:00:00",
+      "code": "3987-98-COT26",
+      "estimated_budget": 1500000.0,
+      "name": "EQUIPAMIENTO PROGRAMA SALUD MENTAL",
+      "products": 5,
+      "region": "Región de Los Ríos"
     },
     {
       "available_budget_clp": 200000.0,
-      "buyer": "SERV NAC SALUD HOSPITAL DE LOS ANDES",
-      "closes_at": "2026-12-17T05:30:00",
-      "code": "617807-2983-COT26",
+      "buyer": "CORPORACION REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGION COQUIMBO",
+      "closes_at": "2026-12-17T18:30:00",
+      "code": "1523828-86-COT26",
       "estimated_budget": 200000.0,
-      "name": "HAAV COCINILLA ELECTRICA MEMO N°17",
+      "name": "Insumos para Reuniones",
+      "products": 7,
+      "region": "Región de Coquimbo"
+    },
+    {
+      "available_budget_clp": 900000.0,
+      "buyer": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+      "closes_at": "2026-12-22T16:00:00",
+      "code": "1272-23-COT26",
+      "estimated_budget": 900000.0,
+      "name": "adquirir cinco (5) neumáticos nuevos, medida 225/60 R17, tipo MT, destinados al vehículo Subaru Crosstrek 2.0L 4x4, año 2026",
+      "products": 1,
+      "region": "Región Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "available_budget_clp": 338318.0,
+      "buyer": "SECRETARIA REGIONAL MINISTERIAL DE EDUCACION V REGIÓN",
+      "closes_at": "2026-12-17T18:07:00",
+      "code": "950-130-COT26",
+      "estimated_budget": 338318.0,
+      "name": "ADQUISICIÓN DE PACK TECLADO Y MOUSE ALÁMBRICO",
       "products": 1,
       "region": "Región de Valparaíso"
     },
     {
-      "available_budget_clp": 5000000.0,
-      "buyer": "SUBSECRETARIA DEL MEDIO AMBIENTE",
-      "closes_at": "2026-12-17T08:00:00",
-      "code": "610176-50-COT26",
-      "estimated_budget": 5000000.0,
-      "name": "Servicio de retiro, suministro, instalación y puesta en marcha de luminarias LED interiores y exteriores – SEREMI del Medio Ambiente Región de Atacama",
-      "products": 1,
-      "region": "Región de Atacama"
+      "available_budget_clp": 450000.0,
+      "buyer": "I MUNICIPALIDAD DE LOLOL",
+      "closes_at": "2026-12-17T18:30:00",
+      "code": "3016-221-COT26",
+      "estimated_budget": 450000.0,
+      "name": "Bienes Productivos para implementación del Fondo de Emprendimiento PMJH 2026",
+      "products": 3,
+      "region": "Región del Libertador General Bernardo O´Higgins"
     },
     {
-      "available_budget_clp": 700000.0,
-      "buyer": "SERV NAC SALUD HOSPITAL DE LOS ANDES",
-      "closes_at": "2026-12-17T05:00:00",
-      "code": "617807-2982-COT26",
-      "estimated_budget": 700000.0,
-      "name": "HAAV COMPRA DE BAÑO MARIA MEMO N°131",
+      "available_budget_clp": 111000.0,
+      "buyer": "Dirección Regional de Gendarmeria - Talca",
+      "closes_at": "2026-12-17T18:30:00",
+      "code": "1391-828-COT26",
+      "estimated_budget": 111000.0,
+      "name": "CCP DE CAUQUENES, FOSOAD Nº 367, ADQUISICIÓN DE GUANTES VINILO . E102RT9",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 822500.0,
+      "buyer": "Iluste Municipalidad de Huechuraba",
+      "closes_at": "2026-12-17T18:15:00",
+      "code": "2793-1237-COT26",
+      "estimated_budget": 822500.0,
+      "name": "Adquisición de elementos de protección para personal de Piscina Olímpica Municipal",
+      "products": 4,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 6000000.0,
+      "buyer": "I MUNICIPALIDAD DE QUINTERO",
+      "closes_at": "2026-12-17T18:15:00",
+      "code": "640840-276-COT26",
+      "estimated_budget": 6000000.0,
+      "name": "HORMIGON PREMEZCLADO G25",
       "products": 1,
       "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 650000.0,
+      "buyer": "I MUNICIPALIDAD DE CASABLANCA",
+      "closes_at": "2026-12-18T09:00:00",
+      "code": "3081-33-COT26",
+      "estimated_budget": 650000.0,
+      "name": "TERMO ELÉCTRICO DE 80 LITROS O SUPERIOR, CON INSTALACIÓN INCLUIDA",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 4480000.0,
+      "buyer": "UNIVERSIDAD DE TALCA",
+      "closes_at": "2026-12-17T18:15:00",
+      "code": "1469-4698-COT26",
+      "estimated_budget": 4480000.0,
+      "name": "2000046272 Compra de servicio de alimentación para  profesionales y alumnos ayudantes del Programa  PACE TAL2677 que participan en el proceso de  postulación y matrícula 2027, Universidad de  Talca.",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 6980000.0,
+      "buyer": "Ilustre Municipalidad de Cabo de Hornos",
+      "closes_at": "2026-12-18T17:00:00",
+      "code": "3704-265-COT26",
+      "estimated_budget": 6980000.0,
+      "name": "Adquirir pack toner Kyocera  originales",
+      "products": 1,
+      "region": "Región de Magallanes y de la Antártica"
+    },
+    {
+      "available_budget_clp": 150000.0,
+      "buyer": "CONSULTORIO GENERAL N°2 DE LOS ANDES",
+      "closes_at": "2026-12-17T18:20:00",
+      "code": "1108338-224-COT26",
+      "estimated_budget": 150000.0,
+      "name": "COTIZACION DE CAJA PORTAHERRAMIENTAS, MEDIDAS 65.6 X 44 X 36.5 CON RUEDAS RESISTENTES",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 4000000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-18T09:30:00",
+      "code": "5684-524-COT26",
+      "estimated_budget": 4000000.0,
+      "name": "Servicio de medición y análisis de calidad de energía",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 1000000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-17T18:10:00",
+      "code": "800-8269-COT26",
+      "estimated_budget": 1000000.0,
+      "name": "100246\tADAPTADOR DE VIA AEREA DE CO2 H900 N/P 281719",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 7140000.0,
+      "buyer": "HOSPITAL PADRE ALBERTO HURTADO",
+      "closes_at": "2026-12-17T18:30:00",
+      "code": "1057503-3234-COT26",
+      "estimated_budget": 7140000.0,
+      "name": "OP: DISEÑO E IMPLEMENTACION TRATAMIENTO DE AIRE PARA PABELLON AMBULATORIO N°1",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 400000.0,
+      "buyer": "SERVICIO NACIONAL PARA LA PREVENCION Y REHABILITACION DEL CONSUMO DE D",
+      "closes_at": "2026-12-21T17:00:00",
+      "code": "673440-18-COT26",
+      "estimated_budget": 400000.0,
+      "name": "Mantencion de Extintores",
+      "products": 1,
+      "region": "Región de Antofagasta"
+    },
+    {
+      "available_budget_clp": 240000.0,
+      "buyer": "I MUNICIPALIDAD DE RENGO",
+      "closes_at": "2026-12-17T18:10:00",
+      "code": "2776-1106-COT26",
+      "estimated_budget": 240000.0,
+      "name": "SP N°175934, DIDECO. CONTRATA SEGURO DE ACCIDENTES PERSONALES PARA 06 ASISTENTES DE CUIDADO DEL COMPONENTE DE SERVICIO DE ATENCIÓN DOMICILIARIA DEL PROGRAMA RED LOCAL DE APOYOS Y CUIDADOS, SEGUN LO ES",
+      "products": 1,
+      "region": "Región del Libertador General Bernardo O´Higgins"
     }
   ],
-  "active_structurally_reconstructable_count": 4,
+  "active_structurally_reconstructable_count": 18,
   "diagnostics": {
     "api_failures": {
-      "api_rate_limited": 3
+      "api_rate_limited": 1
     },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 17,
+    "details_fetched": 19,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -61,24 +201,22 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-16T09:14:14Z",
-  "inserted_history": 17,
+  "generated_at": "2026-12-16T21:14:25Z",
+  "inserted_history": 19,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
   "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 17,
-    "rejection_reasons": {
-      "no_observable_competitive_prices": 4
-    },
-    "resolved": 13,
-    "structurally_reconstructable": 13,
-    "with_observable_quote_totals": 9,
-    "with_purchase_order_indicator": 1
+    "records": 19,
+    "rejection_reasons": {},
+    "resolved": 1,
+    "structurally_reconstructable": 19,
+    "with_observable_quote_totals": 1,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-16T09:14:14Z"
+    "changed_to": "2026-12-16T21:14:25Z"
   }
 }
