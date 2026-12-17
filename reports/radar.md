@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-17T06:18:17.509509+00:00
+Generated: 2026-12-17T15:15:27.797437+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 172
+- New this cycle: 183
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 739, ai 99, commerce 1, energy 613, robotics 348
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 743, ai 109, commerce 1, energy 607, robotics 340
 
 ## Recently encountered signals
+
+### heerpatel7074/AgroNova
+- Source: https://github.com/heerpatel7074/AgroNova
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### niranjanniru617-jpg/smart_agriculture_ai
+- Source: https://github.com/niranjanniru617-jpg/smart_agriculture_ai
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### monikamm04155/INTELLIEGENT-CROP-CALENDER-PLANNER-
 - Source: https://github.com/monikamm04155/INTELLIEGENT-CROP-CALENDER-PLANNER-
@@ -448,16 +460,4 @@ Generated: 2026-12-17T06:18:17.509509+00:00
 - Source: https://doi.org/10.47772/ijriss.2026.101100472
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### shubhamsingh09-iq/rootlibrary-soil-health-advisor
-- Source: https://github.com/shubhamsingh09-iq/rootlibrary-soil-health-advisor
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### manaswihota09/Harvest-App
-- Source: https://github.com/manaswihota09/Harvest-App
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
