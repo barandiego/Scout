@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 274
+Candidates: 275
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1155,6 +1155,18 @@ Candidates: 274
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://job-boards.greenhouse.io/agency/jobs/4655007101; https://aitrainer.jobs/jobs/124039-spanish-chile-linguistic-expert-mercor
+
+## Commercially reusable agent-skill packaging for one narrow workflow
+- Status: watch | innovation_adoption
+- Current idea: The technical distribution cost of packaging a repeatable workflow has fallen: a small operator can ship an installable skill plus tests and examples rather than repeatedly performing the workflow manually. However, the evidence does not establish marketplace demand, paid distribution, or defensible differentiation.
+- Potential economic capture: Create one vertical skill with a bounded output—such as a Chile-specific invoice-review checklist or API-evidence generator—and charge for a private implementation bundle, support, or integration license only if a named user validates the workflow. This is not evidence for a generic AI agency or broad skill marketplace.
+- **Research routes to test (NOT validated claims):**
+  - Identify a real technical capability not yet adopted in one buyer's high-value workflow.
+  - Create a repeatable owned product/data/workflow asset rather than one-off AI agency services.
+  - Measure the fully loaded operating cost, human exceptions and distribution against the status quo.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://github.com/alya-os/agentic-skills; https://github.com/velonx/agent-skills
 
 ## Confidence-gated automation for narrow document-review workflows
 - Status: watch | innovation_adoption

@@ -15308,6 +15308,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-17T04:40:33.147590+00:00",
+      "discovery_lens": "ai_open_source",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The repository states that its skills are MIT-licensed and may be used commercially, forked and shipped, subject to trademark and third-party notices.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "ALYA Labs agentic-skills repository",
+          "url": "https://github.com/alya-os/agentic-skills"
+        },
+        {
+          "claim": "The repository describes a reusable skill format, registry generation and validation workflow, and an MIT license for the repository with per-skill license metadata.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Velonx Agent Skills",
+          "url": "https://github.com/velonx/agent-skills"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.76,
+      "falsification_conditions": [],
+      "geography": "Global; possible Chile localization",
+      "id": "opp_962781af4dc16e82949e",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-17T04:40:33.354170+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Fork or independently implement a small MIT-compatible skill, add deterministic fixtures and a validation script, and publish a free version. Recruit users from an identifiable workflow community and measure installation-to-successful-output conversion. Falsify if users cannot run it without extensive customization, if the output is not trusted without manual rebuilding, or if no user requests a paid private version. Review every bundled dependency’s license before redistribution.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The technical distribution cost of packaging a repeatable workflow has fallen: a small operator can ship an installable skill plus tests and examples rather than repeatedly performing the workflow manually. However, the evidence does not establish marketplace demand, paid distribution, or defensible differentiation.",
+      "title": "Commercially reusable agent-skill packaging for one narrow workflow",
+      "type": "fixed_scope_paid_research_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Create one vertical skill with a bounded output—such as a Chile-specific invoice-review checklist or API-evidence generator—and charge for a private implementation bundle, support, or integration license only if a named user validates the workflow. This is not evidence for a generic AI agency or broad skill marketplace.",
+      "verified_sales": null,
+      "vertical": "innovation_adoption",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-14T17:40:00.482887+00:00",
       "discovery_lens": "regulation_infrastructure",
       "estimated_capital": "",
@@ -19087,13 +19141,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-16T20:47:24.598746+00:00",
+  "generated_at": "2026-12-17T04:40:59.010376+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 162,
+  "rejected_excluded": 164,
   "reviewed_cards": 115,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 436,
-  "watch": 274
+  "total_distinct_opportunities": 439,
+  "watch": 275
 }

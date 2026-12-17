@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-16T20:47:24.598746+00:00
+Generated: 2026-12-17T04:40:59.010376+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 274 (0 HQ survivors, 274 watches)
-- Rejected opportunities excluded: 162
+- Active research: 275 (0 HQ survivors, 275 watches)
+- Rejected opportunities excluded: 164
 - Critic-and-judge reviewed: 115
 - Autonomous execution authorization: 0
 
@@ -2052,6 +2052,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://jobs.lever.co/appen/27404a7a-4fca-42e3-bae4-072148d17dce; https://wizwizai.careers-page.com/jobs/1bdd95f3-53c1-4af2-9518-ed6d835244d4
+
+### Commercially reusable agent-skill packaging for one narrow workflow [opp_962781af4dc16e82949e]
+- Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Global; possible Chile localization
+- Thesis: The technical distribution cost of packaging a repeatable workflow has fallen: a small operator can ship an installable skill plus tests and examples rather than repeatedly performing the workflow manually. However, the evidence does not establish marketplace demand, paid distribution, or defensible differentiation.
+- Value capture: Create one vertical skill with a bounded output—such as a Chile-specific invoice-review checklist or API-evidence generator—and charge for a private implementation bundle, support, or integration license only if a named user validates the workflow. This is not evidence for a generic AI agency or broad skill marketplace.
+- Participation hypothesis: Fork or independently implement a small MIT-compatible skill, add deterministic fixtures and a validation script, and publish a free version. Recruit users from an identifiable workflow community and measure installation-to-successful-output conversion. Falsify if users cannot run it without extensive customization, if the output is not trusted without manual rebuilding, or if no user requests a paid private version. Review every bundled dependency’s license before redistribution.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://github.com/alya-os/agentic-skills; https://github.com/velonx/agent-skills
 
 ### Compliance-data implementation wedge for Chile’s developing Open Finance System [opp_55ea1613f3f7f5bebbee]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

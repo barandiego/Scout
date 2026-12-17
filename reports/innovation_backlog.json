@@ -3614,6 +3614,42 @@
       "category": "innovation_adoption",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Fork or independently implement a small MIT-compatible skill, add deterministic fixtures and a validation script, and publish a free version. Recruit users from an identifiable workflow community and measure installation-to-successful-output conversion. Falsify if users cannot run it without extensive customization, if the output is not trusted without manual rebuilding, or if no user requests a paid private version. Review every bundled dependency’s license before redistribution.",
+      "current_thesis": "The technical distribution cost of packaging a repeatable workflow has fallen: a small operator can ship an installable skill plus tests and examples rather than repeatedly performing the workflow manually. However, the evidence does not establish marketplace demand, paid distribution, or defensible differentiation.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Global; possible Chile localization",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Commercially reusable agent-skill packaging for one narrow workflow",
+      "opportunity_id": "opp_962781af4dc16e82949e",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a real technical capability not yet adopted in one buyer's high-value workflow.",
+        "Create a repeatable owned product/data/workflow asset rather than one-off AI agency services.",
+        "Measure the fully loaded operating cost, human exceptions and distribution against the status quo."
+      ],
+      "supporting_source_urls": [
+        "https://github.com/alya-os/agentic-skills",
+        "https://github.com/velonx/agent-skills"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Create one vertical skill with a bounded output—such as a Chile-specific invoice-review checklist or API-evidence generator—and charge for a private implementation bundle, support, or integration license only if a named user validates the workflow. This is not evidence for a generic AI agency or broad skill marketplace.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "innovation_adoption",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Reproduce the method on 100-300 openly licensed documents or a customer-provided de-identified sample, using a fixed answer rubric and a holdout set. Compare three policies: always-human, always-model, and confidence-gated routing. Proceed only if the gated policy achieves a predeclared accuracy target while reducing human-review volume and inference cost on the holdout set. Falsification cost: run the benchmark locally with an open 2B-class model and manually label errors. The paper itself notes modest transferability to unseen datasets, so failure to transfer should eliminate the wedge rather than be rationalized.",
       "current_thesis": "The evidence supports a narrow, testable workflow wedge: confidence-based routing for repetitive document questions where human review already exists. It does not establish general reliability or a ready-made commercial product. The economic mechanism is reducing unnecessary human review while preserving escalation for uncertain cases.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10411,7 +10447,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-16T20:47:24.823299+00:00",
+  "generated_at": "2026-12-17T04:40:59.226970+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

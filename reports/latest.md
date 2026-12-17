@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-16T20:47:24.054596+00:00
+Generated: 2026-12-17T04:40:58.449294+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['wildcard', 'remote_paid_evaluation', 'inventoryless_product_validation']
+- lenses: ['fixed_scope_paid_research_asset', 'geographic_arbitrage', 'ai_open_source']
 - raw_candidates: 3
 - parseable_candidates: 3
 - normalized_candidates: 3
 - normalization_rejected: 0
-- grounded_sources: 6
+- grounded_sources: 5
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 0
+- judge_attempts: 1
 - critic_reviews: 1
-- judge_reviews: 0
+- judge_reviews: 1
 - survivors: 0
-- watches: 2
+- watches: 1
 - rejected: 2
 - errors_by_stage: {}
-- rejection_reasons: {'insufficient_unique_evidence': 1}
-- cost_usd: 0.0403064
+- rejection_reasons: {'discarded_ungrounded_url': 1, 'insufficient_unique_evidence': 1}
+- cost_usd: 0.0435886
 - cost_uncertain: False
-- budget_remaining_usd: 0.0396936
+- budget_remaining_usd: 0.0364114
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Chile Open Finance conformance harness for small fintech participants: deferred_by_review_cap
 - Chile Open Finance conformance-test harness for fintech integrations: Official CMF sources in the provided provenance support that Chile’s Open Finance System has a published technical annex/developer environment and that ATENA exists ahead of production rollout; therefore the regulatory-change premise is not inherently unverified or misread. A narrowly framed implementation-readiness testing workflow appears legally plausible because it evaluates a client’s authorized implementation rather than collecting consumer financial data or representing regulatory approval. However, the core feasibility and value-capture assumptions remain unproven: ATENA may already provide materially equivalent testing, and access/credential rules may prevent an independent vendor from executing useful tests for clients. The likely Chile-only buyer pool is narrow, regulated buyers may procure bundled integration services from incumbents, and staggered deadlines weaken urgency. This is HQ-worthy only as a tightly bounded validation research wedge, not as a conclusion to build a platform.
 - No-app NFC lost-pet identification tags for Chilean pet-service distribution: deferred_by_review_cap
 - Spanish (Chile) AI trainer and linguistic evaluator contract application: critic_invalid_output
@@ -51,13 +50,14 @@ No survivors. Scout does not manufacture a daily winner.
 - NFC opportunity narrowed to a testable Chilean product-discovery and ordering wedge: A concrete, testable product/customer-job wedge exists: customized NFC/QR action signage for Chilean local businesses to route customers to ordering, WhatsApp, booking, quotes, or reviews. The supplied primary vendor pages support that comparable products are actively offered at observable Chilean retail prices, so the concept does not rely on fabricated demand or presumed absence of sellers. However, the required economics are absent: no representative landed cost, IVA/duty treatment, fulfillment/delivery, customization labor, failure/replacement allowance, or CAC is quantified. Differentiation is also weak because QR-only, free, and low-cost menu/link alternatives can reproduce much of the outcome. This is therefore a plausible low-cost validation experiment, not yet a survivor suitable for inventory commitment or an asserted supply gap.
 - Freya Spanish-Chile transcription and voice-labeling work: deferred_by_review_cap
 - Chile marketplace wedge: validate agro work tools before inventory purchase: deferred_by_review_cap
+- Commercially reusable agent-skill packaging for one narrow workflow: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
-    "research_queue_unreviewed=143"
+    "deep_review_lane=fresh",
+    "research_queue_unreviewed=144"
   ],
   "stages": [
     {
@@ -65,56 +65,39 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 41,
+      "grounded_source_count": 22,
       "search_source_urls": [
-        "https://app.outlier.ai/opportunities/4498965005?referring_user=30b49ee655e4a620419b65d529fd99769f3ac17dd6b125fb95b13445ec73e44fd44893504093513d4033dbefa3cb624a",
-        "https://app.outlier.ai/opportunities/4498965005?referring_user=30b49ee655e4a620419b65d529fd99769f3ac17dd6b125fb95b13445ec73e44fd44893504093513d4033dbefa3cb624a",
-        "https://developers.mercadolibre.cl/en_us/about-our-api/best-sellers-in-mercado-libre",
-        "https://developers.mercadolibre.cl/en_us/manage-project-apps/trends",
-        "https://forrate.cl/blog/que-vender-por-internet-chile",
-        "https://news.mercadolibre.com/en/node/178",
-        "https://news.mercadolibre.com/productos-mas-buscados-en-mercado-libre-chile-2025",
-        "https://paymentscmi.com/e-commerce-infographics/2025_PCMI_Chile-E-commerce-Data-Portrait_EN.pdf",
-        "https://paymentscmi.com/insights/chile-e-commerce-market/",
-        "https://teclazo.com/blog/que-vender-en-mercado-libre-chile-2026",
-        "https://teclazo.com/blog/que-vender-en-mercado-libre-chile-2026",
-        "https://teclazo.com/en/blog/what-to-sell-on-mercado-libre-chile-2026",
-        "https://www.aam.cl/wp-content/uploads/2022/05/Reporte-de-industria-Chile-2022_compressed.pdf",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_RE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_RE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
+        "https://apnews.com/article/e78ccd51a7f66099d84fda885d2907a3",
+        "https://github.com/Agentic-Assets/Agent-Skills",
+        "https://github.com/FutureSmart-AI/document-intelligence/blob/main/README.md",
+        "https://github.com/alya-os/agentic-skills",
+        "https://github.com/alya-os/agentic-skills",
+        "https://github.com/arpitpatel25/ReadAnyDoc",
+        "https://github.com/arpitpatel25/ReadAnyDoc",
+        "https://github.com/datalab-to/lift",
+        "https://github.com/hummbl-io/agent-skills",
+        "https://github.com/johnmugabe/open-agentic-coding-tools",
+        "https://github.com/meta/agentic-tools",
+        "https://github.com/sickn33/agentic-awesome-skills/blob/main/TERMS.md",
+        "https://github.com/velonx/agent-skills",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2024041585&seq=1",
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2024041585&seq=1",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
         "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf",
-        "https://www.mercadolibre.cl/mas-vendidos/MLC1423",
-        "https://www.oneforma.com/?t=translation",
-        "https://www.oneforma.com/freya-v2/",
-        "https://www.oneforma.com/join/fred/",
-        "https://www.oneforma.com/join/freya/?loc=es_CL",
-        "https://www.oneforma.com/join/freya/?loc=es_CL",
-        "https://www.oneforma.com/projects/?job_type=annotation",
-        "https://www.oneforma.com/projects/bilingual-translation-quality-rater/",
-        "https://www.oneforma.com/projects/country/chile/",
-        "https://www.oneforma.com/projects/ht-and-mtpe-adaptation-source-target-language/?project_id=c08981ce-4729-4c3d-9b1d-e4a84cb87201&project_name=ht-and-mtpe-adaptation",
-        "https://www.oneforma.com/projects/language/spanish/?category=experts",
-        "https://www.oneforma.com/projects/multilingual-audio-caption-annotator/",
-        "https://www.oneforma.com/projects/page/2/?closed_project=2916",
-        "https://www.oneforma.com/projects/paragraph-level-translation-quality-rater/",
-        "https://www.oneforma.com/wp-content/uploads/2024/02/Registration-Application-Steps-in-OneForma.pdf",
-        "https://www.oneforma.com/wp-content/uploads/2024/06/Pandora-Labelling-QA-SOW_NSFW-ESMX.pdf",
-        "https://www.oneforma.com/wp-content/uploads/2024/10/Lighthouse-Preference-Ranking-QA-SOW_Crowds_esES.pdf",
-        "https://www.oneforma.com/wp-content/uploads/2025/05/SOW_Isaac_Amber_Annotation_es_ES.pdf",
-        "https://www.oneforma.com/wp-content/uploads/2025/05/SOW_Isaac_Amber_Spanish-Spain-locale-es_ES-.pdf",
-        "https://www.oneforma.com/wp-content/uploads/2025/05/SOW_Isaac_Amber_Spanish-Spain-locale-es_ES-.pdf",
-        "https://www.tiendanube.com/blog/productos-mas-vendidos-chile/",
-        "https://www.trade.gov/country-commercial-guides/chile-ecommerce",
-        "https://www.youtube.com/watch?v=EtNIcUTMCSM",
-        "https://www.youtube.com/watch?v=TbkhPoPOBqM"
+        "https://www.sii.cl/destacados/iva_bienes/plataformas_inscritas/"
       ]
     },
     {
       "index": 0,
       "stage": "normalization",
       "outcome": "accepted",
-      "reasons": [],
+      "reasons": [
+        "discarded_ungrounded_url"
+      ],
       "changes": [
         "contrary_evidence:list_sanitized",
         "major_risks:list_sanitized",
@@ -152,34 +135,61 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 3,
+      "grounded_sources": 2,
       "retry_justified": false
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_1e56231188a972422e29",
+      "candidate_id": "opp_888144339cfe445fd653",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 13,
+      "grounded_source_count": 27,
       "search_source_urls": [
-        "https://blog.github.com/wp-content/uploads/2024/04/NTIA-Submission-2024.pdf",
-        "https://github.com/Josephrp/kreuzberg/blob/main/docs/reference/formats.md",
-        "https://github.com/MorpheusEMH/kreuzberg",
-        "https://github.com/dutiona/knowledge-base/issues/247",
-        "https://github.com/kreuzberg-dev/.github",
-        "https://github.com/kreuzberg-dev/kreuzberg-lts/blob/main/CHANGELOG.md",
-        "https://github.com/kreuzberg-dev/kreuzberg-lts/blob/main/skills/kreuzberg/SKILL.md",
-        "https://github.com/mbergo/kreuzberg",
-        "https://github.com/sarcascoder/dacu",
-        "https://github.com/xberg-io/plugins",
-        "https://github.com/xberg-io/test_documents/blob/main/LICENSES.md",
-        "https://github.com/xberg-io/xberg",
-        "https://github.com/xberg-io/xberg/discussions/842"
+        "https://api.sharkpos.cl/en/",
+        "https://aycchile.cl/en/learning-center/best-small-business-accounting-software-chile/",
+        "https://billonapp.cl/",
+        "https://comerint.cl/en/traceability/",
+        "https://emitir.cl/blog/mejores-api-facturacion-electronica-chile",
+        "https://en.wikipedia.org/wiki/Electronic_invoicing",
+        "https://es.wikipedia.org/wiki/Factura_electr%C3%B3nica",
+        "https://es.wikipedia.org/wiki/LibreDTE",
+        "https://folyo.cl/alternativas-facturacion-electronica-api",
+        "https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/af59357f475044b2bced4e98fdbe76cc/d2ea75549c668d4ce10000000a4450e5.html",
+        "https://services.google.com/fh/files/helpcenter/spanish_chile_instrucciones.pdf",
+        "https://sovos.portal.heretto.com/en/e-invoicing/escritorio-acepta/about-escritorio-acepta",
+        "https://www.apec.org/docs/default-source/publications/2025/2/225_cti_interoperability-of-electronic-invoicing-systems-in-the-apec-region.pdf",
+        "https://www.cebric.cl/en/",
+        "https://www.chileatiende.gob.cl/fichas/3052/1/pdf",
+        "https://www.integradte.cl/",
+        "https://www.oecd.org/content/dam/oecd/en/about/programmes/oecd-data-collection-programme/taxation/consumption-tax-trends/guidance-for-completing-the-tables.pdf",
+        "https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/09/tax-administration-3-0-and-electronic-invoicing_59ac73c5/2ffc88ed-en.pdf",
+        "https://www.reddit.com/r/chileIT/comments/1vfp56i/hicimos_notta_el_sii_como_api_rest_cli_y_mcp/",
+        "https://www.reddit.com/r/chileIT/comments/1xtlogp/qué_facturador_electrónico_con_api_me_recomiendan/",
+        "https://www.sii.cl/factura_electronica/prov/emp_prov_fe.htm",
+        "https://www.sii.cl/factura_electronica/prov/guia_prov_felect.pdf",
+        "https://www.sii.cl/servicios_online/3785-proveedores_autorizados_be.html",
+        "https://www.techradar.com/best/accounting-software-small-business",
+        "https://www.techradar.com/best/best-billing-and-invoicing-software",
+        "https://www.youtube.com/channel/UC_Sb3_nZjcS61lCXyYW55Nw",
+        "https://www.youtube.com/watch?v=f2vP-phHWVc"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_1e56231188a972422e29",
+      "candidate_id": "opp_888144339cfe445fd653",
+      "coercions": []
+    },
+    {
+      "stage": "judge",
+      "candidate_id": "opp_888144339cfe445fd653",
+      "response_status": "completed",
+      "incomplete_reason": "",
+      "grounded_source_count": 0,
+      "search_source_urls": []
+    },
+    {
+      "stage": "judge",
+      "candidate_id": "opp_888144339cfe445fd653",
       "coercions": []
     }
   ],
@@ -187,30 +197,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 254,
-      "cache_write_tokens": 5252,
+      "reasoning_tokens": 298,
+      "cache_write_tokens": 5438,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0268358,
+      "cumulative_cost_usd": 0.0152919,
       "model": "gpt-5.6-luna",
-      "input_tokens": 21814,
+      "input_tokens": 13892,
       "cached_tokens": 0,
-      "output_tokens": 1842,
-      "web_search_calls": 2,
-      "estimated_cost_usd": 0.0268358
+      "output_tokens": 1868,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.0152919
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 96,
+      "reasoning_tokens": 144,
       "cache_write_tokens": 5244,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0403064,
+      "cumulative_cost_usd": 0.0298471,
       "model": "gpt-5.6-luna",
-      "input_tokens": 9370,
+      "input_tokens": 13647,
       "cached_tokens": 0,
-      "output_tokens": 1112,
+      "output_tokens": 1303,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0134706
+      "estimated_cost_usd": 0.0145552
+    },
+    {
+      "stage": "judge",
+      "available": true,
+      "reasoning_tokens": 0,
+      "cache_write_tokens": 3003,
+      "accounting_notes": [],
+      "cumulative_cost_usd": 0.0435886,
+      "model": "gpt-5.6-terra",
+      "input_tokens": 3006,
+      "cached_tokens": 0,
+      "output_tokens": 519,
+      "web_search_calls": 0,
+      "estimated_cost_usd": 0.0137415
     }
   ]
 }
