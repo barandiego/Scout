@@ -1,23 +1,14 @@
 {
-  "active_candidates": [
-    {
-      "available_budget_clp": 150000.0,
-      "buyer": "Juzgado de Familia de San Fernando",
-      "closes_at": "2026-12-18T12:00:00",
-      "code": "770695-13-COT26",
-      "estimated_budget": 150000.0,
-      "name": "ADQUISICIÓN DE INSUMOS COMPUTACIONALES (SOPORTE MONITOR)",
-      "products": 1,
-      "region": "Región del Libertador General Bernardo O´Higgins"
-    }
-  ],
-  "active_structurally_reconstructable_count": 1,
+  "active_candidates": [],
+  "active_structurally_reconstructable_count": 0,
   "diagnostics": {
-    "api_failures": {},
+    "api_failures": {
+      "api_rate_limited": 2
+    },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 20,
+    "details_fetched": 18,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -29,22 +20,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-17T06:07:52Z",
-  "inserted_history": 20,
+  "generated_at": "2026-12-17T15:12:01Z",
+  "inserted_history": 18,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
+  "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 20,
-    "rejection_reasons": {},
-    "resolved": 19,
-    "structurally_reconstructable": 20,
-    "with_observable_quote_totals": 19,
-    "with_purchase_order_indicator": 1
+    "records": 18,
+    "rejection_reasons": {
+      "no_observable_competitive_prices": 4
+    },
+    "resolved": 18,
+    "structurally_reconstructable": 14,
+    "with_observable_quote_totals": 14,
+    "with_purchase_order_indicator": 7
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-17T06:07:52Z"
+    "changed_to": "2026-12-17T15:12:01Z"
   }
 }
