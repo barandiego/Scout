@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-17T15:15:27.797437+00:00
+Generated: 2026-12-17T20:40:32.462988+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 183
+- New this cycle: 188
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 743, ai 109, commerce 1, energy 607, robotics 340
+- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
+- Categories: agriculture 737, ai 107, commerce 1, energy 604, robotics 351
 
 ## Recently encountered signals
+
+### takesingh09/Digital-Twin-Smart-Agriculture
+- Source: https://github.com/takesingh09/Digital-Twin-Smart-Agriculture
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### heerpatel7074/AgroNova
 - Source: https://github.com/heerpatel7074/AgroNova
@@ -452,12 +458,6 @@ Generated: 2026-12-17T15:15:27.797437+00:00
 
 ### Optimal sizing of a portable hybrid supercapacitor–battery energy storage system using grey wolf optimizer for off-grid photovoltaic in rural areas
 - Source: https://doi.org/10.3934/energy.2026053
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Energy Management System for Solar-Integrated Microgrid with Battery Energy Storage System (BESS)
-- Source: https://doi.org/10.47772/ijriss.2026.101100472
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
