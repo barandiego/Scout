@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 275
+Candidates: 276
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1396,6 +1396,18 @@ Candidates: 275
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48739.html
 
+## Chile Open Finance conformance and sandbox-testing wedge
+- Status: watch | open_finance_chile
+- Current idea: Institutions preparing for Open Finance may incur avoidable integration, consent-flow, API-conformance and test-environment costs. A narrowly scoped validation asset could be purchased before production deployment, but the evidence does not establish a guaranteed budget or buyer.
+- Potential economic capture: Sell a fixed-scope conformance test pack: automated checks against published API examples, consent-flow fixtures, schema validation, error-handling tests and a reproducible defect report. The economic mechanism is reducing failed integration cycles and external testing time; no price, margin or purchase commitment is evidenced.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=f7cca9af-5246-47a4-b6ac-647bd38df702
+
 ## Chile Open Finance conformance and test-data pack
 - Status: watch | open_finance_chile
 - Current idea: The regulatory timetable creates a bounded preparation window for reusable implementation artifacts: endpoint checklists, schema validators, consent-flow test cases, error-case fixtures, and conformance-report templates. This is an executable tooling wedge, not evidence of a guaranteed consulting market.
@@ -1572,7 +1584,7 @@ Candidates: 275
   - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
   - Check license perimeter, API access, legal compliance and competitor pricing.
   - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Critical gaps: Number of entities that will actually participate in the Chilean Open Finance System rather than merely being technically eligible.; Which participant categories will have the highest implementation burden and discretionary budget.; Whether CMF will provide additional certification, test cases, sample data, automated validation, or versioned conformance tooling.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.cl/portal/principal/613/w3-article-92556.html; https://chirgwin.cl/en/chile-advances-the-implementation-of-its-open-finance-system/
 

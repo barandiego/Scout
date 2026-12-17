@@ -4357,6 +4357,42 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Build a small open-source or low-cost test harness from the CMF technical specifications and publicly documented endpoints. Test it against sample payloads and, if access is available, ATENA or a consenting pilot participant. Publish a compliance-gap report template and contact regulated fintechs, payment providers or implementation firms only after identifying a named organization publicly preparing an integration. Lowest-cost falsification: interview or cold-email 10 identifiable Chilean participants or integrators with a one-page mock report, seeking a paid pilot or permission to test; abandon if none will share a non-confidential API sample or pay for a narrowly defined validation sprint.",
+      "current_thesis": "Institutions preparing for Open Finance may incur avoidable integration, consent-flow, API-conformance and test-environment costs. A narrowly scoped validation asset could be purchased before production deployment, but the evidence does not establish a guaranteed budget or buyer.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance conformance and sandbox-testing wedge",
+      "opportunity_id": "opp_5799ce37469fa3360a4c",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=f7cca9af-5246-47a4-b6ac-647bd38df702"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a fixed-scope conformance test pack: automated checks against published API examples, consent-flow fixtures, schema validation, error-handling tests and a reproducible defect report. The economic mechanism is reducing failed integration cycles and external testing time; no price, margin or purchase commitment is evidenced.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use only the public CMF technical annex and developer materials; build a local validator against publicly documented schemas and synthetic data. Distribute through a public repository, targeted technical demonstrations, and direct outreach to entities that publicly identify themselves as fintech or financial-service participants. Lowest-cost falsification: implement five high-friction schema and consent tests, show them to ten Chilean fintech or banking-technology contacts, and seek one paid pilot or written request for a specific missing artifact. Stop if the annex is too incomplete to test locally or no contact identifies a concrete integration task.",
       "current_thesis": "The regulatory timetable creates a bounded preparation window for reusable implementation artifacts: endpoint checklists, schema validators, consent-flow test cases, error-case fixtures, and conformance-report templates. This is an executable tooling wedge, not evidence of a guaranteed consulting market.",
       "founder_hours_initial_unverified_estimate": "",
@@ -4909,9 +4945,13 @@
       "founder_hours_ongoing_unverified_estimate": "",
       "geography": "Chile",
       "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
+        "Number of entities that will actually participate in the Chilean Open Finance System rather than merely being technically eligible.",
+        "Which participant categories will have the highest implementation burden and discretionary budget.",
+        "Whether CMF will provide additional certification, test cases, sample data, automated validation, or versioned conformance tooling.",
+        "Whether ATENA and the Developer Portal already cover the proposed consent-state and payment-initiation test cases sufficiently.",
+        "Whether customers will pay for a standalone artifact versus bundled implementation, legal, cybersecurity, or systems-integration services.",
+        "Local-language, local-network, procurement, and trust requirements for selling to Chilean financial institutions.",
+        "Expected technical-annex changes, version churn, and maintenance burden before July 2027."
       ],
       "investment_authorized": false,
       "name": "Chile Open Finance implementation-readiness test",
@@ -10447,7 +10487,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-17T04:40:59.226970+00:00",
+  "generated_at": "2026-12-17T14:52:39.618484+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
