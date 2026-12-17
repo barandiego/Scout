@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-17T14:52:38.931953+00:00
+Generated: 2026-12-17T20:17:34.569584+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['public_markets', 'physical_commerce', 'regulation_infrastructure']
-- raw_candidates: 1
-- parseable_candidates: 1
-- normalized_candidates: 1
+- lenses: ['robotics_automation', 'energy_industrial', 'mining_materials']
+- raw_candidates: 2
+- parseable_candidates: 2
+- normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 2
+- grounded_sources: 5
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 1
+- judge_attempts: 0
 - critic_reviews: 1
-- judge_reviews: 1
+- judge_reviews: 0
 - survivors: 0
-- watches: 2
-- rejected: 0
+- watches: 1
+- rejected: 1
 - errors_by_stage: {}
-- rejection_reasons: {'discarded_ungrounded_url': 1}
-- cost_usd: 0.04261765
+- rejection_reasons: {}
+- cost_usd: 0.04115895
 - cost_uncertain: False
-- budget_remaining_usd: 0.03738235
+- budget_remaining_usd: 0.03884105
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- No-app NFC lost-pet identification tags for Chilean pet-service distribution: deferred_by_review_cap
 - Spanish (Chile) AI trainer and linguistic evaluator contract application: critic_invalid_output
 - Chile Open Finance pre-conformance test pack for fintech teams: deferred_by_review_cap
 - Chile Open Finance implementation testing as a narrow compliance-integration asset: deferred_by_review_cap
@@ -51,13 +50,14 @@ No survivors. Scout does not manufacture a daily winner.
 - Chile marketplace wedge: validate agro work tools before inventory purchase: deferred_by_review_cap
 - Commercially reusable agent-skill packaging for one narrow workflow: deferred_by_review_cap
 - Chile Open Finance conformance and sandbox-testing wedge: deferred_by_review_cap
+- Food-manufacturing cobot retrofit and resale screening: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
-    "research_queue_unreviewed=144"
+    "deep_review_lane=fresh",
+    "research_queue_unreviewed=145"
   ],
   "stages": [
     {
@@ -65,38 +65,69 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 21,
+      "grounded_source_count": 39,
       "search_source_urls": [
-        "https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=f7cca9af-5246-47a4-b6ac-647bd38df702",
-        "https://cnc.cl/iva-a-compras-internacionales-reduce-fuertemente-el-monto-estimado-de-compras-digitales-informales-en-chile/",
-        "https://elpais.com/chile/2025-06-24/el-consumo-de-plasticos-crece-en-un-7-en-chile-impulsado-por-la-mineria-y-la-agricultura.html",
-        "https://stablobccsprod.blob.core.windows.net/ccs/2026/03/CCS-Ventas-comercio-electronico-2025-.pdf",
-        "https://www.ccs.cl/2026/03/26/comercio-electronico-bordeo-los-us-10-mil-millones-en-2025/?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.cencosud.com/cencosud/site/docs/20261105/20261105170201/pressreleasecencosud3q26eng.pdf",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115494%3ACMF-ajusta-calendario-de-las-APIs-de-requerimiento-y-envio-de-consentimientos-del-REDEC",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/108561%3ACMF-publishes-its-2026-2027-Regulatory-Plan",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Fintec-tecnologia-financiera/",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf",
-        "https://www.sec.gov/Archives/edgar/data/1468929/000149315226057029/form8-k.htm",
-        "https://www.sec.gov/Archives/edgar/data/1970743/000121390026128950/ea0315203-8k_rmx.htm",
-        "https://www.sec.gov/Archives/edgar/data/19957/000110465926112319/tm2624607d1_ex99-d.htm",
-        "https://www.subrei.gob.cl/docs/default-source/estudios-y-documentos/minuta-mensual/informe-mensual---enero---abril-2026.pdf",
-        "https://www.trade.gov/country-commercial-guides/chile-ecommerce",
-        "https://www.youtube.com/watch?v=GG57Zr55gvU",
-        "https://www.youtube.com/watch?v=Y1anMnkCb60"
+        "https://apnews.com/article/1b294e807f6d707c04d60dd84d83a0ab",
+        "https://bidscopeai.com/opportunities/11cb5d4b-ceef-403d-82cf-6bd413562fe0",
+        "https://dms.psc.sc.gov/Attachments/Matter/cdbec8e5-6c18-4105-bf55-d3144ab6ee40",
+        "https://govtribe.com/file/government-file/rfp-27-017ag-electric-utility-battery-energy-storage-system-feasibility-study-dot-pdf",
+        "https://ifr.org/downloads/press_docs/2025-09-25-IFR_press_release_Americas_in_English.pdf",
+        "https://ifr.org/downloads/press_docs/2026_06_24_IFR_Executive_Roundtable_market_presentation.pdf",
+        "https://ifr.org/downloads/press_docs/PressConference2025_presentation.pdf",
+        "https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years%20%20%20",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/news/us-robot-industry-returns-to-double-digit-growth/1st",
+        "https://ifr.org/post",
+        "https://nma.org/usgs-report-shows-chinas-minerals-dominance-persists-underscoring-the-urgency-for-comprehensive-action/",
+        "https://opc.com/wp-content/uploads/2026/06/BESS-Project-Public-Notice.pdf",
+        "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+        "https://pv-magazine-usa.com/2026/08/20/rfp-alert-appalachian-power-seeks-800-mw-of-battery-storage-in-virginia/",
+        "https://rfp.entergy.com/ENTRFP/SEND/2026ETIBESSRFP/index.htm",
+        "https://sonomacleanpower.org/solicitations-business-opportunities",
+        "https://sonomacleanpower.org/solicitations-business-opportunities/",
+        "https://time.com/article/2026/12/11/canada-new-foreign-policy-strategy-reduce-reliance-united-states/",
+        "https://time.com/article/2026/12/17/trump-xi-jinping-china-america-g20/",
+        "https://www.energy-storage.news/us-utilities-appalachian-power-and-3ce-launch-rfps-seeking-bess-capacity-in-virginia-california/?jet_blog_ajax=1&nocache=1787147871",
+        "https://www.energystorageconsultants.com/newsletter/Fractal-Energy-Storage-News-Oct-2026.pdf",
+        "https://www.gao.gov/assets/gao-27-108094.pdf",
+        "https://www.highergov.com/sl/contract-opportunity/md-hagerstown-light-dept-bess-rfp-2026-74667273/",
+        "https://www.iea.org/commentaries/affordable-electricity-is-essential-for-the-european-union-s-electrification-goals",
+        "https://www.iea.org/files/1027b259-ce5a-4f0d-8d03-3ba0338eaa18/WorldEnergyOutlook2026.pdf",
+        "https://www.iea.org/reports/global-energy-review-2026/technology-battery-storage",
+        "https://www.iea.org/reports/global-ev-outlook-2025/trends-in-heavy-duty-electric-vehicles",
+        "https://www.iea.org/reports/integrating-distributed-energy-resources-in-china/executive-summary",
+        "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary%20",
+        "https://www.iea.org/reports/sustainable-recovery/strategic-opportunities-in-technology-innovation",
+        "https://www.iea.org/reports/thailand-power-system-flexibility-study",
+        "https://www.iea.org/reports/vehicle-to-grid-technology",
+        "https://www.iea.org/reports/world-energy-investment-2025/executive-summary",
+        "https://www.mnpower.com/StorageRFP",
+        "https://www.oversight.gov/sites/default/files/documents/reports/2026-03/USGS%20Can%20Improve%20Oversight%20and%20Substantial%20Involvement%20for%20IIJA%20Earth%20Mapping%20Resources%20Initiative%20Agreements.pdf",
+        "https://www.sevenstatespower.com/rfp-inquiry",
+        "https://www.sevenstatespower.com/seven-states-power-corporation-issues-rfp-for-220mw-energy-express-battery-storage-project"
       ]
     },
     {
       "index": 0,
       "stage": "normalization",
       "outcome": "accepted",
-      "reasons": [
-        "discarded_ungrounded_url"
+      "reasons": [],
+      "changes": [
+        "contrary_evidence:list_sanitized",
+        "major_risks:list_sanitized",
+        "unknowns:list_sanitized",
+        "falsification_conditions:list_sanitized",
+        "material_update:unknown_false"
       ],
+      "grounded_sources": 3,
+      "retry_justified": false
+    },
+    {
+      "index": 1,
+      "stage": "normalization",
+      "outcome": "accepted",
+      "reasons": [],
       "changes": [
         "contrary_evidence:list_sanitized",
         "major_risks:list_sanitized",
@@ -109,104 +140,67 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_68b251b56fcd3101a22e",
+      "candidate_id": "opp_a59195b2d83ffc51cd34",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 28,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://aws.amazon.com/financial-services/security-compliance/compliance-center/cl/",
-        "https://cincodias.elpais.com/companias/2025-02-25/la-fintech-embat-adquiere-la-estadounidense-necto-para-reforzar-sus-servicios-bancarios.html",
-        "https://cincodias.elpais.com/companias/2025-04-23/nalba-advisors-entra-en-la-fiebre-de-compras-de-consultoras-tecnologicas-al-hacerse-con-deep-payments.html",
-        "https://cincodias.elpais.com/companias/2026-11-18/payhawk-levanta-254-millones-en-una-ronda-con-goldman-e-inversores-espanoles-como-inveready-galdana-ventures-y-didac-lee.html",
-        "https://elpais.com/america/termometro-social/2024-10-07/digitalizacion-financiera-en-america-latina-enfrenta-nueva-era-de-transformacion-y-oportunidades.html",
-        "https://en.wikipedia.org/wiki/Open_finance",
-        "https://es.wikipedia.org/wiki/Fapro",
-        "https://www.carey.cl/en/cmf-amends-ncg-no-514-and-incorporates-technical-standards-for-the-implementation-of-the-open-finance-system",
-        "https://www.cgap.org/research/publication/open-finance-oversight-and-supervision-emerging-practices-and-early-lessons",
-        "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/111273%3ANorma-de-Caracter-General-N-569",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/102547%3ACMF-pone-en-consulta-publica-modificaciones-al-Anexo-Tecnico-de-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/102557%3ACMF-publishes-for-consultation-amendments-to-Technical-Annex-of-regulation-on-Open-Finance-System",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-111067_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-103412.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.itpro.com/business/business-strategy/how-smbs-can-diy-their-it-implementation-and-support",
-        "https://www.techradar.com/pro/payments-processing-pitfalls-to-avoid-when-going-cloud-first",
-        "https://www.youtube.com/watch?v=9X_OGTRZcfU",
-        "https://www.youtube.com/watch?v=WZS76-wwuXw"
+        "https://sonomacleanpower.org/solicitations-business-opportunities",
+        "https://sonomacleanpower.org/solicitations-business-opportunities",
+        "https://sonomacleanpower.org/solicitations-business-opportunities/",
+        "https://sonomacleanpower.org/solicitations-business-opportunities/",
+        "https://sonomacleanpower.org/uploads/documents/Notice-Inviting-Bids-Contract-Documents-and-Specifications-FIGR-BESS-For-Grid-Resilience.pdf",
+        "https://sonomacleanpower.org/uploads/documents/Notice-Inviting-Bids-Contract-Documents-and-Specifications-FIGR-BESS-For-Grid-Resilience.pdf",
+        "https://sonomacleanpower.org/uploads/documents/SCPA-RFP-for-Smart-Panel-Modular-BESS.pdf",
+        "https://www.mnpower.com/",
+        "https://www.mnpower.com/StorageRFP",
+        "https://www.mnpower.com/StorageRFP",
+        "https://www.sevenstatespower.com/energy-express-advancing-tennessee-s-electric-future",
+        "https://www.sevenstatespower.com/energy-express-project-update",
+        "https://www.sevenstatespower.com/federal-update-appa-legislative-rally",
+        "https://www.sevenstatespower.com/impact",
+        "https://www.sevenstatespower.com/rfp-inquiry",
+        "https://www.sevenstatespower.com/rfp-inquiry",
+        "https://www.sevenstatespower.com/seven-states-power-corporation-issues-rfp-for-220mw-energy-express-battery-storage-project",
+        "https://www.sevenstatespower.com/seven-states-power-corporation-issues-rfp-for-220mw-energy-express-battery-storage-project"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_68b251b56fcd3101a22e",
+      "candidate_id": "opp_a59195b2d83ffc51cd34",
       "coercions": [
         "contrary_evidence"
       ]
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_68b251b56fcd3101a22e",
-      "response_status": "completed",
-      "incomplete_reason": "",
-      "grounded_source_count": 0,
-      "search_source_urls": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_68b251b56fcd3101a22e",
-      "coercions": []
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 147,
-      "cache_write_tokens": 5014,
+      "reasoning_tokens": 421,
+      "cache_write_tokens": 5522,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0131005,
+      "cumulative_cost_usd": 0.0266957,
       "model": "gpt-5.6-luna",
-      "input_tokens": 9377,
+      "input_tokens": 22336,
       "cached_tokens": 0,
-      "output_tokens": 812,
-      "web_search_calls": 1,
-      "estimated_cost_usd": 0.0131005
+      "output_tokens": 1627,
+      "web_search_calls": 2,
+      "estimated_cost_usd": 0.0266957
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 112,
-      "cache_write_tokens": 5347,
+      "reasoning_tokens": 197,
+      "cache_write_tokens": 5453,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02773165,
+      "cumulative_cost_usd": 0.04115895,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13659,
+      "input_tokens": 13873,
       "cached_tokens": 0,
-      "output_tokens": 1360,
+      "output_tokens": 1180,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01463115
-    },
-    {
-      "stage": "judge",
-      "available": true,
-      "reasoning_tokens": 65,
-      "cache_write_tokens": 3096,
-      "accounting_notes": [],
-      "cumulative_cost_usd": 0.04261765,
-      "model": "gpt-5.6-terra",
-      "input_tokens": 3099,
-      "cached_tokens": 0,
-      "output_tokens": 595,
-      "web_search_calls": 0,
-      "estimated_cost_usd": 0.014886
+      "estimated_cost_usd": 0.01446325
     }
   ]
 }

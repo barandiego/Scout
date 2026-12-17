@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-17T14:52:39.432132+00:00
+Generated: 2026-12-17T20:17:34.924603+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 276 (0 HQ survivors, 276 watches)
-- Rejected opportunities excluded: 164
+- Active research: 277 (0 HQ survivors, 277 watches)
+- Rejected opportunities excluded: 165
 - Critic-and-judge reviewed: 116
 - Autonomous execution authorization: 0
 
@@ -2162,6 +2162,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://energia.gob.cl/iniciativas/rebaja-del-umbral-para-optar-al-regimen-de-clientes-libres; https://www.trade.gov/country-commercial-guides/chile-strategic-technologies
+
+### Food-manufacturing cobot retrofit and resale screening [opp_fba7a2ea7dc684a1929e]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States
+- Thesis: The narrow opportunity is to identify food-production tasks that can be addressed with a used or refurbished cobot cell—such as case packing, palletizing, machine tending, or inspection—and match the task to an existing integrator or equipment seller. The evidence supports adoption and purchase activity, but does not establish customer ROI or a guaranteed resale spread.
+- Value capture: Possible mechanisms are a paid feasibility test, referral fee where explicitly permitted, integration subcontracting, or resale of a sourced used cell. No buyer, price, margin, or permission is assumed.
+- Participation hypothesis: Select one repeatable food task and create a one-page specification covering payload, reach, cycle time, guarding, end-of-arm tooling, sanitation constraints, and required controls. Review current used-equipment listings and request quotes from at least three recognized integrators for a comparable new or refurbished configuration. Approach small food manufacturers only with a diagnostic or demonstration request, not a claim of savings. Lowest-cost falsification: obtain five real equipment quotes and ask three food manufacturers whether they cu
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://ifr.org/news/us-robot-industry-returns-to-double-digit-growth/1st; https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf
 
 ### Freya Spanish-Chile transcription and voice-labeling work [opp_8e64e5be3fd02d2feea0]
 - Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Chile

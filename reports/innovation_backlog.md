@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 276
+Candidates: 277
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -3015,6 +3015,18 @@ Candidates: 276
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://www.haggertyagrobotics.com/farmdroid-fd20; https://www.nedo.go.jp/content/100981086.pdf
+
+## Food-manufacturing cobot retrofit and resale screening
+- Status: watch | robotics_agritech
+- Current idea: The narrow opportunity is to identify food-production tasks that can be addressed with a used or refurbished cobot cell—such as case packing, palletizing, machine tending, or inspection—and match the task to an existing integrator or equipment seller. The evidence supports adoption and purchase activity, but does not establish customer ROI or a guaranteed resale spread.
+- Potential economic capture: Possible mechanisms are a paid feasibility test, referral fee where explicitly permitted, integration subcontracting, or resale of a sourced used cell. No buyer, price, margin, or permission is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://ifr.org/news/us-robot-industry-returns-to-double-digit-growth/1st; https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf
 
 ## Independent deployment and service layer for agricultural field robots
 - Status: watch | robotics_agritech
