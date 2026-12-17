@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-16T21:17:29.105754+00:00
+Generated: 2026-12-17T06:18:17.509509+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 183
+- New this cycle: 172
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 735, ai 109, commerce 1, energy 604, robotics 351
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 739, ai 99, commerce 1, energy 613, robotics 348
 
 ## Recently encountered signals
+
+### monikamm04155/INTELLIEGENT-CROP-CALENDER-PLANNER-
+- Source: https://github.com/monikamm04155/INTELLIEGENT-CROP-CALENDER-PLANNER-
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Ravig-aiml/intelligent-fertilizer-recommendation
 - Source: https://github.com/Ravig-aiml/intelligent-fertilizer-recommendation
@@ -452,12 +458,6 @@ Generated: 2026-12-16T21:17:29.105754+00:00
 
 ### manaswihota09/Harvest-App
 - Source: https://github.com/manaswihota09/Harvest-App
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### mani232455/smart-soil-farming-assistant
-- Source: https://github.com/mani232455/smart-soil-farming-assistant
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
