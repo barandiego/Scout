@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-17T20:40:32.462988+00:00
+Generated: 2026-12-18T05:42:30.122719+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 188
+- New this cycle: 157
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
-- Categories: agriculture 737, ai 107, commerce 1, energy 604, robotics 351
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 735, ai 107, commerce 1, energy 600, robotics 357
 
 ## Recently encountered signals
+
+### Solar, Battery Storage Based Grid Forming System with Energy Management Method for Homes
+- Source: https://doi.org/10.1109/steps71724.2026.11823998
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Relaxed-Mode MPC Energy Management for a Consumer-Neighborhood Microgrid with PV, Battery, and Hydrogen Storage
+- Source: https://doi.org/10.1109/gcce70022.2026.11819681
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
 
 ### takesingh09/Digital-Twin-Smart-Agriculture
 - Source: https://github.com/takesingh09/Digital-Twin-Smart-Agriculture
@@ -446,18 +458,6 @@ Generated: 2026-12-17T20:40:32.462988+00:00
 
 ### Techno‐Economic Assessment for Solar Photovoltaic Plant and Battery Energy Storage System in Capacity Firming Application: A Malaysian Perspective
 - Source: https://doi.org/10.1002/est2.70582
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Agupta01-afk/KisanVani-Agriculture-Advisor
-- Source: https://github.com/Agupta01-afk/KisanVani-Agriculture-Advisor
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Optimal sizing of a portable hybrid supercapacitor–battery energy storage system using grey wolf optimizer for off-grid photovoltaic in rural areas
-- Source: https://doi.org/10.3934/energy.2026053
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
