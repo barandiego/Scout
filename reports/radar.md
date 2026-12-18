@@ -1,16 +1,34 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-18T15:10:59.351176+00:00
+Generated: 2026-12-18T20:40:46.223490+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 202
+- New this cycle: 190
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 732, ai 113, commerce 1, energy 598, robotics 356
+- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
+- Categories: agriculture 732, ai 112, commerce 1, energy 596, robotics 359
 
 ## Recently encountered signals
+
+### riyaaa123-ui/AgriOS-Smart-Farming
+- Source: https://github.com/riyaaa123-ui/AgriOS-Smart-Farming
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### saske6734-max/gridmind-microgrid-simulator
+- Source: https://github.com/saske6734-max/gridmind-microgrid-simulator
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### altamashsayed439-cyber/smart-agri-nexus
+- Source: https://github.com/altamashsayed439-cyber/smart-agri-nexus
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Solar, Battery Storage Based Grid Forming System with Energy Management Method for Homes
 - Source: https://doi.org/10.1109/steps71724.2026.11823998
@@ -442,22 +460,4 @@ Generated: 2026-12-18T15:10:59.351176+00:00
 - Source: https://github.com/marwaalyammahi3-rgb/Agri-Compass
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### SimpleG2019/awesome-chinese-agritech-and-smart-farming
-- Source: https://github.com/SimpleG2019/awesome-chinese-agritech-and-smart-farming
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Omarr127/AgriWin_G2
-- Source: https://github.com/Omarr127/AgriWin_G2
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Techno‐Economic Assessment for Solar Photovoltaic Plant and Battery Energy Storage System in Capacity Firming Application: A Malaysian Perspective
-- Source: https://doi.org/10.1002/est2.70582
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
