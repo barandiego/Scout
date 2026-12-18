@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-18T17:24:00.521433+00:00
+Generated: 2026-12-18T23:21:13.308802+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['seller_supply_gap', 'chile_technology_import', 'early_adoption_investing']
-- raw_candidates: 2
-- parseable_candidates: 2
-- normalized_candidates: 2
+- lenses: ['market_positioning', 'asset_ownership', 'nfc_smart_commerce']
+- raw_candidates: 1
+- parseable_candidates: 1
+- normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 5
+- grounded_sources: 2
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 1
+- judge_attempts: 0
 - critic_reviews: 1
-- judge_reviews: 1
+- judge_reviews: 0
 - survivors: 0
-- watches: 3
-- rejected: 0
+- watches: 0
+- rejected: 1
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.0438809
+- cost_usd: 0.0284487
 - cost_uncertain: False
-- budget_remaining_usd: 0.0361191
+- budget_remaining_usd: 0.0515513
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -56,7 +56,7 @@ No survivors. Scout does not manufacture a daily winner.
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
+    "deep_review_lane=fresh",
     "research_queue_unreviewed=147"
   ],
   "stages": [
@@ -67,24 +67,24 @@ No survivors. Scout does not manufacture a daily winner.
       "incomplete_reason": "",
       "grounded_source_count": 18,
       "search_source_urls": [
-        "https://dintass.cl/collections/robots-industriales",
-        "https://mundos-virtuales.com/en/industrial-automation/",
-        "https://robusto.cl/chile/",
-        "https://www.austral-robotics.com/category/all-products",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/82752%3ACMF-issues-regulation-governing-the-Open-Finance-System-as-part-of-the-Fintech-Act",
-        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
-        "https://www.cmfchile.cl/normativa/ncg_514_2024.pdf",
+        "https://linkd.cl/",
+        "https://linktap.cl/tarjetas-nfc/",
+        "https://movilcard.cl/wp-content/uploads/2023/04/CARACTERISTICAS-VCARD.pdf",
+        "https://nfcnexo.cl/",
+        "https://popl.cl/es/",
+        "https://pymevisible.cl/productos/tarjeta-personalizada",
+        "https://tarjetas-nfc.com/precios",
+        "https://tnfc.cl/",
+        "https://www.all-ecard.com/TERMINOSYCONDICIONESALL-ECARD.pdf",
+        "https://www.citytap.cl/pdf/CITYTAP_TARJETAYDOMO_LEADNET.pdf",
+        "https://www.citytap.cl/pdf/CITYTAP_TARJETAYDOMO_LEADNET.pdf",
         "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
         "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.vicrobotics.com/"
+        "https://www.linkeopro.cl/productos/tarjeta-inteligente-nfc-linkeo-pro/",
+        "https://www.ondda.cl/producto/tarjeta-de-presentacion-nfc/",
+        "https://www.smartnfc.cl/",
+        "https://www.tuk.cl/es-cl",
+        "https://www.tuk.cl/es-cl/pages/para-empresas"
       ]
     },
     {
@@ -97,115 +97,69 @@ No survivors. Scout does not manufacture a daily winner.
         "major_risks:list_sanitized",
         "unknowns:list_sanitized",
         "falsification_conditions:list_sanitized",
-        "material_update:unknown_false",
-        "evidence:duplicate_removed"
+        "material_update:unknown_false"
       ],
       "grounded_sources": 2,
       "retry_justified": false
     },
     {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 3,
-      "retry_justified": false
-    },
-    {
       "stage": "critic",
-      "candidate_id": "opp_d6ffaf44890e8156d04e",
+      "candidate_id": "opp_6c2ba6f79abf7baad30f",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 13,
       "search_source_urls": [
-        "https://banky.cl/",
-        "https://boufin.com/",
-        "https://openfinanceconnect.cl/",
-        "https://openfinanceconnect.cl/en/",
-        "https://ozoneapi.com/blog/what-our-regional-gms-are-expecting-in-open-finance-this-h2/",
-        "https://www.carey.cl/en/cmf-amends-ncg-no-514-and-incorporates-technical-standards-for-the-implementation-of-the-open-finance-system",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-100816_recurso_1.pdf?ts=1763666628",
-        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000108/mncjune2026signed.htm",
-        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000127/MNCsept26.pdf",
-        "https://www.sipa.columbia.edu/sites/default/files/2026-06/IDB_Sotelino_FinalReport_ForPublication.pdf",
-        "https://www.synaptic.cl/proyectos/boufin/"
+        "https://bigotesblancos.cl/product/placa-identificacion-inteligente/",
+        "https://cincodias.elpais.com/smartlife/gadgets/2026-01-02/petkit-sorprende-con-un-comedero-inteligente-que-te-dice-cuanto-ha-comido-tu-mascota.html",
+        "https://holamappi.com/",
+        "https://linkin.cl/catalogo/placa-mascota",
+        "https://safapet.cl/",
+        "https://safapet.cl/producto/placa-qr-nfc-metalica-mascotas/",
+        "https://tecnovalchile.cl/placa-id/",
+        "https://tnfc.cl/",
+        "https://veterinariapetlife.com/producto/chapita-huellita-personalizada-con-nfc/",
+        "https://www.chilopets.cl/product/street-dogs-pet-id-v5",
+        "https://www.lachicadelosguantes.cl/chapitas/",
+        "https://www.paris.cl/placa-de-identificacion-para-mascotas-con-tecnologia-nfc-MKRMI5VF1Z.html",
+        "https://www.smartnfc.cl/"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_d6ffaf44890e8156d04e",
-      "coercions": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_d6ffaf44890e8156d04e",
-      "response_status": "completed",
-      "incomplete_reason": "",
-      "grounded_source_count": 0,
-      "search_source_urls": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_d6ffaf44890e8156d04e",
-      "coercions": []
+      "candidate_id": "opp_6c2ba6f79abf7baad30f",
+      "coercions": [
+        "contrary_evidence"
+      ]
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 165,
-      "cache_write_tokens": 5533,
+      "reasoning_tokens": 185,
+      "cache_write_tokens": 5032,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01472265,
+      "cumulative_cost_usd": 0.0138214,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13668,
+      "input_tokens": 13487,
       "cached_tokens": 0,
-      "output_tokens": 1427,
+      "output_tokens": 727,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01472265
+      "estimated_cost_usd": 0.0138214
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 117,
-      "cache_write_tokens": 5277,
+      "reasoning_tokens": 142,
+      "cache_write_tokens": 5218,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0293199,
+      "cumulative_cost_usd": 0.0284487,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13657,
+      "input_tokens": 13486,
       "cached_tokens": 0,
-      "output_tokens": 1335,
+      "output_tokens": 1391,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01459725
-    },
-    {
-      "stage": "judge",
-      "available": true,
-      "reasoning_tokens": 57,
-      "cache_write_tokens": 3014,
-      "accounting_notes": [],
-      "cumulative_cost_usd": 0.0438809,
-      "model": "gpt-5.6-terra",
-      "input_tokens": 3017,
-      "cached_tokens": 0,
-      "output_tokens": 585,
-      "web_search_calls": 0,
-      "estimated_cost_usd": 0.014561
+      "estimated_cost_usd": 0.0146273
     }
   ]
 }
