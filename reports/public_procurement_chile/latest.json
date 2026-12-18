@@ -1,25 +1,12 @@
 {
-  "active_candidates": [
-    {
-      "available_budget_clp": 3161231.0,
-      "buyer": "SERVICIO SALUD DEL RELONCAVI",
-      "closes_at": "2026-12-21T08:00:00",
-      "code": "1180919-58-COT26",
-      "estimated_budget": 3161231.0,
-      "name": "SET INSTRUMENTAL DENTAL - POSTA CASMA",
-      "products": 1,
-      "region": "Región de los Lagos"
-    }
-  ],
-  "active_structurally_reconstructable_count": 1,
+  "active_candidates": [],
+  "active_structurally_reconstructable_count": 0,
   "diagnostics": {
-    "api_failures": {
-      "api_rate_limited": 3
-    },
+    "api_failures": {},
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 17,
+    "details_fetched": 20,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -31,24 +18,22 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-17T20:38:52Z",
-  "inserted_history": 17,
+  "generated_at": "2026-12-18T05:37:52Z",
+  "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_API_ERRORS",
+  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
   "phase1": {
-    "records": 17,
-    "rejection_reasons": {
-      "no_observable_competitive_prices": 14
-    },
-    "resolved": 16,
-    "structurally_reconstructable": 3,
-    "with_observable_quote_totals": 2,
-    "with_purchase_order_indicator": 0
+    "records": 20,
+    "rejection_reasons": {},
+    "resolved": 20,
+    "structurally_reconstructable": 20,
+    "with_observable_quote_totals": 20,
+    "with_purchase_order_indicator": 4
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-17T20:38:52Z"
+    "changed_to": "2026-12-18T05:37:52Z"
   }
 }
