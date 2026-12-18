@@ -1146,43 +1146,6 @@
       "category": "ecommerce_niches",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Use only publicly visible Natura listings on Mercado Libre and Falabella to build a 20-SKU audit covering title quality, variant completeness, stock status, delivery promises, discounts and search placement. Send the audit to identifiable marketplace sellers or authorized distributors without claiming access or permission. Falsify by testing whether three independent sellers respond to a concrete paid pilot proposal; stop if there is no response or if listing data cannot support repeatable findings.",
-      "current_thesis": "A large, newly distributed catalog creates a narrow operational opportunity around product-data quality, marketplace discoverability, inventory monitoring, price tracking and localized merchandising rather than generic ecommerce consulting.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Natura marketplace catalog and fulfillment wedge in Chile",
-      "opportunity_id": "opp_484a01686085457d3c31",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Target a specific neglected customer subgroup with a measurable unmet product requirement.",
-        "Compare imported/private-label, inventoryless fulfillment and existing domestic suppliers after landed costs.",
-        "Test one narrower search/intention channel before expanding catalog or buying inventory."
-      ],
-      "supporting_source_urls": [
-        "https://news.mercadolibre.com/tienda-oficial-natura-chile",
-        "https://falabellaretail.falabella.com/noticias/natura-llega-a-falabella-com-tienda-oficial-chile/",
-        "https://www.falabella.com/falabella-cl/seller/Natura"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "A small operator could sell a defined catalog-monitoring or marketplace-operations deliverable: weekly SKU/price/stock audits, competitor-price alerts, listing-error detection and conversion-oriented content changes. The economic mechanism is a paid operational service or performance-linked improvement, but willingness to pay and attribution are unverified.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "ecommerce_niches",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Purchase one benchmark product from Linkin, TUK or AITHER, record landed cost and setup time, then offer a functionally comparable prototype to local businesses only with permission. Ask for a paid trial or deposit at or below the publicly observed price. Measure whether the customer uses the destination and renews/reorders within 30 days. Falsify if no paid trial occurs, if the product requires unsupported claims to sell, or if sourcing plus delivery leaves no acceptable price room.",
       "current_thesis": "The only defensible near-term opportunity is distribution and packaging rather than invention: sell a single-purpose NFC/QR object at a location where customers already need to take an action, such as order, request a quote, book or leave a review. The testable economic mechanism is margin between sourced hardware/customization cost and an already observed retail price; actual margin must be measured from a real sample order.",
       "founder_hours_initial_unverified_estimate": "",
@@ -6376,6 +6339,42 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Lowest-cost test: obtain the CMF’s published SFA materials, build a minimal validator for one consent and one account-information flow, and attempt to run it against the available ATENA or participant-directory testing process. Contact the CMF SFA forum or an eligible prospective participant only to verify test-access requirements; do not assume paid access, certification, or permission to represent compliance. Falsify if the technical specifications, test access, or prospective user problem cannot be obtained without bespoke regulatory approval or if five targeted implementation contacts do not confirm a recurring validation task.",
+      "current_thesis": "A narrow, testable wedge exists for reusable software that validates consent flows, API conformance, directory registration, error handling, and evidence packages against the SFA test environment. The economic mechanism is avoided integration rework and faster readiness—not a claim that regulated institutions will purchase the service.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile SFA interoperability test harness before mandatory rollout",
+      "opportunity_id": "opp_5c603a2e6caca8c56d4c",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Charge for a fixed-scope automated conformance test and evidence package, only after confirming that a target institution or implementation partner has a concrete ATENA testing requirement. An initial product can be a self-serve validator using publicly available standards and test fixtures; regulated production access, certification, and legal advice are excluded.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Download the CMF technical annex and developer materials, build a minimal local validator for one narrowly defined flow such as account-information retrieval or payment initiation, and attempt to run the workflow in ATENA. Record pass/fail results, implementation gaps, setup time, and whether an eligible participant or technology provider agrees to review the artifact. Do not market or process financial data until permissions, data-access rights, and applicable regulatory obligations are confirmed. Lowest-cost falsification: spend one to two weeks implementing only the published schemas and authentication/test flow; abandon if the specifications are insufficiently testable, ATENA access is unavailable, or no relevant institution will review the output.",
       "current_thesis": "A narrow software asset that converts the published SFA technical requirements into repeatable conformance tests, request/response fixtures, credential-flow checks, and ATENA test scripts could reduce implementation uncertainty for entities preparing to participate. The evidence supports a concrete testing need, but does not establish a paying customer, price, or procurement budget.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10523,7 +10522,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-17T20:17:35.067935+00:00",
+  "generated_at": "2026-12-18T03:56:45.488162+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

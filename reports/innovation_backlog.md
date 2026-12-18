@@ -376,18 +376,6 @@ Candidates: 277
 - Possible initial budget:
 - Source URLs: https://www.fne.gob.cl/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las-plataformas/; https://group.dhl.com/content/dam/deutschepostdhl/en/media-center/media-relations/documents/2025/e-commerce-trends-report-2025-business-edition.pdf; https://www.trade.gov/country-commercial-guides/chile-ecommerce
 
-## Natura marketplace catalog and fulfillment wedge in Chile
-- Status: watch | ecommerce_niches
-- Current idea: A large, newly distributed catalog creates a narrow operational opportunity around product-data quality, marketplace discoverability, inventory monitoring, price tracking and localized merchandising rather than generic ecommerce consulting.
-- Potential economic capture: A small operator could sell a defined catalog-monitoring or marketplace-operations deliverable: weekly SKU/price/stock audits, competitor-price alerts, listing-error detection and conversion-oriented content changes. The economic mechanism is a paid operational service or performance-linked improvement, but willingness to pay and attribution are unverified.
-- **Research routes to test (NOT validated claims):**
-  - Target a specific neglected customer subgroup with a measurable unmet product requirement.
-  - Compare imported/private-label, inventoryless fulfillment and existing domestic suppliers after landed costs.
-  - Test one narrower search/intention channel before expanding catalog or buying inventory.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://news.mercadolibre.com/tienda-oficial-natura-chile; https://falabellaretail.falabella.com/noticias/natura-llega-a-falabella-com-tienda-oficial-chile/; https://www.falabella.com/falabella-cl/seller/Natura
-
 ## NFC opportunity narrowed to a testable Chilean product-discovery and ordering wedge
 - Status: watch | ecommerce_niches
 - Current idea: The only defensible near-term opportunity is distribution and packaging rather than invention: sell a single-purpose NFC/QR object at a location where customers already need to take an action, such as order, request a quote, book or leave a review. The testable economic mechanism is margin between sourced hardware/customization cost and an already observed retail price; actual margin must be measured from a real sample order.
@@ -2019,6 +2007,18 @@ Candidates: 277
 - Critical gaps: Whether ATENA access is available to every intended customer class, including smaller entities and technology vendors, and whether commercial providers can automate or integrate with it.; The number of entities required to participate, their implementation deadlines, and the share that will need external assistance rather than internal teams or incumbent vendors.; Whether the CMF technical annex, developer portal, test credentials, directory behavior, and payment-initiation flows will change before production.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html
+
+## Chile SFA interoperability test harness before mandatory rollout
+- Status: watch | open_finance_chile
+- Current idea: A narrow, testable wedge exists for reusable software that validates consent flows, API conformance, directory registration, error handling, and evidence packages against the SFA test environment. The economic mechanism is avoided integration rework and faster readiness—not a claim that regulated institutions will purchase the service.
+- Potential economic capture: Charge for a fixed-scope automated conformance test and evidence package, only after confirming that a target institution or implementation partner has a concrete ATENA testing requirement. An initial product can be a self-serve validator using publicly available standards and test fixtures; regulated production access, certification, and legal advice are excluded.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640
 
 ## Chile SFA interoperability test harness for regulated fintech integrations
 - Status: watch | open_finance_chile

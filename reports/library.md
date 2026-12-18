@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-17T20:17:34.924603+00:00
+Generated: 2026-12-18T03:56:45.271298+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 277 (0 HQ survivors, 277 watches)
-- Rejected opportunities excluded: 165
+- Rejected opportunities excluded: 167
 - Critic-and-judge reviewed: 116
 - Autonomous execution authorization: 0
 
@@ -1513,16 +1513,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.fne.gob.cl/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las-pl; https://group.dhl.com/content/dam/deutschepostdhl/en/media-center/media-relations/documents/2025/e-commerce-trends-report-2025-business-edition.pdf; https://www.trade.gov/country-commercial-guides/chile-ecommerce
 
-### Natura marketplace catalog and fulfillment wedge in Chile [opp_484a01686085457d3c31]
-- Status: WATCH_REQUIRES_VALIDATION | ecommerce_niches | Chile
-- Thesis: A large, newly distributed catalog creates a narrow operational opportunity around product-data quality, marketplace discoverability, inventory monitoring, price tracking and localized merchandising rather than generic ecommerce consulting.
-- Value capture: A small operator could sell a defined catalog-monitoring or marketplace-operations deliverable: weekly SKU/price/stock audits, competitor-price alerts, listing-error detection and conversion-oriented content changes. The economic mechanism is a paid operational service or performance-linked improvement, but willingness to pay and attribution are unverified.
-- Participation hypothesis: Use only publicly visible Natura listings on Mercado Libre and Falabella to build a 20-SKU audit covering title quality, variant completeness, stock status, delivery promises, discounts and search placement. Send the audit to identifiable marketplace sellers or authorized distributors without claiming access or permission. Falsify by testing whether three independent sellers respond to a concrete paid pilot proposal; stop if there is no response or if listing data cannot support repeatable findings.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://news.mercadolibre.com/tienda-oficial-natura-chile; https://falabellaretail.falabella.com/noticias/natura-llega-a-falabella-com-tienda-oficial-chile/; https://www.falabella.com/falabella-cl/seller/Natura
-
 ### NFC reputation-and-order touchpoints for Chilean restaurants and local service businesses [opp_6eeaeeb5a6e5ef8c8336]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile, initially Santiago and other urban markets
 - Thesis: A generic NFC card is unlikely to be novel. A narrower wedge is a physical, replaceable NFC/QR point-of-interaction product for restaurants, salons, tourism operators or market vendors where the destination is operationally useful: review request, WhatsApp ordering, menu/catalog or booking. The economic mechanism is a one-time hardware sale plus optional setup/design or replacement revenue; no recurring willingness to pay beyond listed offers is established.
@@ -1952,6 +1942,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html
+
+### Chile SFA interoperability test harness before mandatory rollout [opp_5c603a2e6caca8c56d4c]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A narrow, testable wedge exists for reusable software that validates consent flows, API conformance, directory registration, error handling, and evidence packages against the SFA test environment. The economic mechanism is avoided integration rework and faster readiness—not a claim that regulated institutions will purchase the service.
+- Value capture: Charge for a fixed-scope automated conformance test and evidence package, only after confirming that a target institution or implementation partner has a concrete ATENA testing requirement. An initial product can be a self-serve validator using publicly available standards and test fixtures; regulated production access, certification, and legal advice are excluded.
+- Participation hypothesis: Lowest-cost test: obtain the CMF’s published SFA materials, build a minimal validator for one consent and one account-information flow, and attempt to run it against the available ATENA or participant-directory testing process. Contact the CMF SFA forum or an eligible prospective participant only to verify test-access requirements; do not assume paid access, certification, or permission to represent compliance. Falsify if the technical specifications, test access, or prospective user problem cannot be obtained without bespoke regulatory approva
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640
 
 ### Chile SFA interoperability test harness for regulated fintech integrations [opp_4005381fd3d0bcfc9bae]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

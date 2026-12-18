@@ -12331,67 +12331,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-26T09:42:45.352711+00:00",
-      "discovery_lens": "physical_commerce",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "Mercado Libre reports Natura’s Chile pilot had 285 products, more than 320,000 visits and over 30,000 units shipped; products use Mercado Libre fulfillment and nationwide delivery.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Natura lanza nueva tienda oficial en Mercado Libre en Chile",
-          "url": "https://news.mercadolibre.com/tienda-oficial-natura-chile"
-        },
-        {
-          "claim": "Falabella reports a Natura official store launch with an initial 110-product portfolio and omnichannel delivery, pickup, exchange and return options.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Natura llega a Falabella.com con su nueva Tienda Oficial",
-          "url": "https://falabellaretail.falabella.com/noticias/natura-llega-a-falabella-com-tienda-oficial-chile/"
-        },
-        {
-          "claim": "The live seller page shows publicly purchasable Natura listings, prices, discounts, reviews and delivery or pickup indicators.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Natura | Falabella Chile",
-          "url": "https://www.falabella.com/falabella-cl/seller/Natura"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.88,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_484a01686085457d3c31",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-26T09:42:45.408656+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Use only publicly visible Natura listings on Mercado Libre and Falabella to build a 20-SKU audit covering title quality, variant completeness, stock status, delivery promises, discounts and search placement. Send the audit to identifiable marketplace sellers or authorized distributors without claiming access or permission. Falsify by testing whether three independent sellers respond to a concrete paid pilot proposal; stop if there is no response or if listing data cannot support repeatable findings.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A large, newly distributed catalog creates a narrow operational opportunity around product-data quality, marketplace discoverability, inventory monitoring, price tracking and localized merchandising rather than generic ecommerce consulting.",
-      "title": "Natura marketplace catalog and fulfillment wedge in Chile",
-      "type": "physical_commerce",
-      "unknowns": [],
-      "value_capture_mechanism": "A small operator could sell a defined catalog-monitoring or marketplace-operations deliverable: weekly SKU/price/stock audits, competitor-price alerts, listing-error detection and conversion-oriented content changes. The economic mechanism is a paid operational service or performance-linked improvement, but willingness to pay and attribution are unverified.",
-      "verified_sales": null,
-      "vertical": "ecommerce_niches",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-12-16T09:07:02.303811+00:00",
       "discovery_lens": "nfc_smart_commerce",
       "estimated_capital": "",
@@ -14788,6 +14727,60 @@
       "type": "regulatory_infrastructure",
       "unknowns": [],
       "value_capture_mechanism": "Sell SFA readiness, API conformance testing, consent and authorization tooling, data-quality normalization, observability, security testing and integration services to regulated institutions and fintechs.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-18T03:56:30.776872+00:00",
+      "discovery_lens": "business_model_migration",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that ATENA enables institutions to test integrations, interoperability with the participant directory, and business models before the SFA’s planned July 2027 entry into force.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF lanza Sandbox Tecnológico ATENA para la implementación del Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas"
+        },
+        {
+          "claim": "CMF states that voluntary pre-registration for sandbox and directory testing is expected from October 2026 and that SFA entry into force is July 3, 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Preguntas Frecuentes sobre el Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.9,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_5c603a2e6caca8c56d4c",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-18T03:56:30.954265+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Lowest-cost test: obtain the CMF’s published SFA materials, build a minimal validator for one consent and one account-information flow, and attempt to run it against the available ATENA or participant-directory testing process. Contact the CMF SFA forum or an eligible prospective participant only to verify test-access requirements; do not assume paid access, certification, or permission to represent compliance. Falsify if the technical specifications, test access, or prospective user problem cannot be obtained without bespoke regulatory approval or if five targeted implementation contacts do not confirm a recurring validation task.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrow, testable wedge exists for reusable software that validates consent flows, API conformance, directory registration, error handling, and evidence packages against the SFA test environment. The economic mechanism is avoided integration rework and faster readiness—not a claim that regulated institutions will purchase the service.",
+      "title": "Chile SFA interoperability test harness before mandatory rollout",
+      "type": "infrastructure_service",
+      "unknowns": [],
+      "value_capture_mechanism": "Charge for a fixed-scope automated conformance test and evidence package, only after confirming that a target institution or implementation partner has a concrete ATENA testing requirement. An initial product can be a self-serve validator using publicly available standards and test fixtures; regulated production access, certification, and legal advice are excluded.",
       "verified_sales": null,
       "vertical": "open_finance_chile",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
@@ -19279,13 +19272,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-17T20:17:34.924603+00:00",
+  "generated_at": "2026-12-18T03:56:45.271298+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 165,
+  "rejected_excluded": 167,
   "reviewed_cards": 116,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 442,
+  "total_distinct_opportunities": 444,
   "watch": 277
 }

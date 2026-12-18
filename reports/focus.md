@@ -2,16 +2,16 @@
 
 **Editorial theme grouping only; original opportunity records and gates are unchanged.**
 
-Canonical active cards: 277 | themes: 117 | headline cards: 12
+Canonical active cards: 277 | themes: 116 | headline cards: 12
 
 ## Saturated research themes
 
-- chile_open_finance: 111 cards (40.1%)
+- chile_open_finance: 112 cards (40.4%)
 
 ## One headline per theme
 
 - **NFC review-and-contact displays for Chilean cafés, hotels and service counters** — nfc_products; +15 same-theme research cards; reviewed=true (not a validated buyer)
-- **Chile SFA implementation test harness for fintech and bank API teams** — chile_open_finance; +110 same-theme research cards; reviewed=true (not a validated buyer)
+- **Chile SFA implementation test harness for fintech and bank API teams** — chile_open_finance; +111 same-theme research cards; reviewed=true (not a validated buyer)
 - **BESS and inverter compliance pre-check for Chilean distributed-energy projects** — energy_infrastructure; +29 same-theme research cards; reviewed=true (not a validated buyer)
 - **Independent field-service and deployment support for autonomous agricultural weed-control robots** — robotics_agritech:independent_field_service; +1 same-theme research cards; reviewed=true (not a validated buyer)
 - **Chile RaaS deployment wedge for industrial-floor cleaning** — robotics_agritech:raas_deployment_wedge; +0 same-theme research cards; reviewed=true (not a validated buyer)

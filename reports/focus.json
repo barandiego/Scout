@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-17T20:17:34.924603+00:00",
+  "generated_at": "2026-12-18T03:56:45.271298+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 110,
+      "other_cards_in_theme": 111,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -103,15 +103,15 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 111,
-      "share": 0.401,
+      "cards": 112,
+      "share": 0.404,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 117,
+  "theme_count": 116,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -225,9 +225,10 @@
         "opp_a98d73b42bdcbea76925",
         "opp_229ba3103220a352ab91",
         "opp_e9f5355b086d6a1bb605",
-        "opp_5799ce37469fa3360a4c"
+        "opp_5799ce37469fa3360a4c",
+        "opp_5c603a2e6caca8c56d4c"
       ],
-      "count": 111,
+      "count": 112,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 68,
       "theme": "chile_open_finance"
@@ -560,15 +561,6 @@
       "representative_id": "opp_fa54176321cf12d8b287",
       "reviewed_count": 0,
       "theme": "ecommerce_niches:narrow_e_commerce"
-    },
-    {
-      "all_opportunity_ids": [
-        "opp_484a01686085457d3c31"
-      ],
-      "count": 1,
-      "representative_id": "opp_484a01686085457d3c31",
-      "reviewed_count": 0,
-      "theme": "ecommerce_niches:natura_marketplace_catalog"
     },
     {
       "all_opportunity_ids": [
