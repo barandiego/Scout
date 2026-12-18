@@ -1,25 +1,113 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 120000.0,
-      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE CORONEL",
-      "closes_at": "2026-12-19T12:27:00",
-      "code": "1057429-2014-COT26",
-      "estimated_budget": 120000.0,
-      "name": "SERVICIO DE RECARGA TARJETA DE COLACION",
+      "available_budget_clp": 550000.0,
+      "buyer": "Dirección Regional de Gendarmeria - Concepcion",
+      "closes_at": "2026-12-20T20:00:00",
+      "code": "1969-933-COT26",
+      "estimated_budget": 550000.0,
+      "name": "ADQUISICION DE EQUIPO REFRIGERANTE PARA EL CDP MULCHEN",
       "products": 1,
       "region": "Región del Biobío"
+    },
+    {
+      "available_budget_clp": 41935.0,
+      "buyer": "MINISTERIO PUBLICO",
+      "closes_at": "2026-12-21T09:00:00",
+      "code": "696027-114-COT26",
+      "estimated_budget": 41935.0,
+      "name": "Servicio de evaluaciones psicolaborales para postulante al cargo de Profesional ATVT – ECOH.",
+      "products": 1,
+      "region": "Región de Arica y Parinacota"
+    },
+    {
+      "available_budget_clp": 1300000.0,
+      "buyer": "JUNTA DE ALCALDES PROVIDENCIA LAS CONDES LA REINA",
+      "closes_at": "2026-12-21T09:00:00",
+      "code": "1422051-385-COT26",
+      "estimated_budget": 1300000.0,
+      "name": "Compra y Servicio Instalación Hidropack",
+      "products": 2,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 1078200.0,
+      "buyer": "CORPORACION REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGION DEL MAULE",
+      "closes_at": "2026-12-21T15:30:00",
+      "code": "1422035-87-COT26",
+      "estimated_budget": 1078200.0,
+      "name": "Adquisición accesorios y equipamiento para equipos de audiovisual",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 120000.0,
+      "buyer": "SERVICIO NACIONAL DE PESCA",
+      "closes_at": "2026-12-21T15:00:00",
+      "code": "1425-47-COT26",
+      "estimated_budget": 120000.0,
+      "name": "2 BALANZAS O PESAS PORTATILES PARA CERTIFICACION DE DESEMBARQUE",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 2749000.0,
+      "buyer": "CORP NACIONAL DE DESARROLLO INDIGENA",
+      "closes_at": "2026-12-21T09:00:00",
+      "code": "809-77-COT26",
+      "estimated_budget": 2749000.0,
+      "name": "CURSO INTERNO DE CAPACITACIÓN EN APLICACIÓN DE AUTOCAD CIVIL  3D PARA PROYECTOS TOPOGRÁFICOS Y DE INFRAESTRUCTURA RURAL.",
+      "products": 1,
+      "region": "Región de la Araucanía"
+    },
+    {
+      "available_budget_clp": 2000000.0,
+      "buyer": "Servicio de Salud Metropolitano Oriente",
+      "closes_at": "2026-12-21T14:00:00",
+      "code": "355-401-COT26",
+      "estimated_budget": 2000000.0,
+      "name": "MATERIALES HIDRAULICOS",
+      "products": 5,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 1000000.0,
+      "buyer": "I MUNICIPALIDAD DE GORBEA",
+      "closes_at": "2026-12-20T08:00:00",
+      "code": "4103-247-COT26",
+      "estimated_budget": 1000000.0,
+      "name": "MATERIALES DE FERRETERIA",
+      "products": 1,
+      "region": "Región de la Araucanía"
+    },
+    {
+      "available_budget_clp": 500000.0,
+      "buyer": "CONTRALORIA GENERAL DE LA REPUBLICA",
+      "closes_at": "2026-12-23T09:00:00",
+      "code": "885-1055-COT26",
+      "estimated_budget": 500000.0,
+      "name": "Mantenimiento preventivo correspondiente a los 90.000 kilómetros del vehículo institucional marca Chevrolet, modelo Tacker II, placa patente LYHH-91, perteneciente a la Contraloría Regional del Maule,",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 480000.0,
+      "buyer": "Dirección Regional de Gendarmeria - Talca",
+      "closes_at": "2026-12-19T17:33:00",
+      "code": "1391-831-COT26",
+      "estimated_budget": 480000.0,
+      "name": "CCP CURICÓ // ADQUISICIÓN DE MENAJE DEL C. C. P. DE CURICÓ",
+      "products": 6,
+      "region": "Región del Maule"
     }
   ],
-  "active_structurally_reconstructable_count": 1,
+  "active_structurally_reconstructable_count": 10,
   "diagnostics": {
-    "api_failures": {
-      "api_rate_limited": 5
-    },
+    "api_failures": {},
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 15,
+    "details_fetched": 20,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -31,24 +119,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-18T15:07:19Z",
-  "inserted_history": 15,
+  "generated_at": "2026-12-18T20:38:00Z",
+  "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_API_ERRORS",
+  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
   "phase1": {
-    "records": 15,
+    "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 13
+      "no_observable_competitive_prices": 7
     },
-    "resolved": 14,
-    "structurally_reconstructable": 2,
-    "with_observable_quote_totals": 1,
+    "resolved": 10,
+    "structurally_reconstructable": 13,
+    "with_observable_quote_totals": 3,
     "with_purchase_order_indicator": 1
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-18T15:07:19Z"
+    "changed_to": "2026-12-18T20:38:00Z"
   }
 }
