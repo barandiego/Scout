@@ -9896,6 +9896,42 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Select one crop and one robot with a published purchase route. Request written confirmation from the manufacturer or distributor that independent demonstrations or referrals are permitted and ask for a trial-unit or lead-sharing arrangement. In parallel, interview 10 growers facing mechanical-weeding or labor constraints and seek one paid or refundable-deposit trial using the grower's field. Measure hectares completed, operator hours, downtime, crop damage, and incumbent weed-control cost. Falsify if no manufacturer permits the route, no grower will provide a field or deposit, or measured economics do not beat the incumbent task cost.",
+      "current_thesis": "The gap between demonstrated equipment availability and farm-level adoption may support a low-capital validation wedge: crop-specific field trials, setup, operator training, and utilization measurement for growers that cannot justify buying an expensive system before seeing local performance. This is an adoption test, not evidence of a guaranteed service margin.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States and Europe",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Low-capital field validation and service layer for small autonomous weeding robots",
+      "opportunity_id": "opp_0ae17f880bdf669d0f3d",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://www.torque.works/en_GB/srbc",
+        "https://www.haggertyagrobotics.com/farmdroid-fd20"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential paid field demonstration, deployment support, or utilization-monitoring service around an existing manufacturer-approved product. A small operator should not buy inventory initially; the economic test is whether a manufacturer, distributor, or grower will fund a local trial, deposit, or evaluation fee. No buyer, price, margin, or territory permission is assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use the public BOM and documentation to build one demonstrator only after confirming component availability and license/commercial-use constraints. Publish a fixed-scope quotation or refundable preorder for one assembled-and-tested unit, then contact robotics educators, university labs and independent developers whose public projects use reBot/ROS2/LeRobot. Treat the listed $1,197-$1,499 arm prices as a verifiable purchase-price benchmark, not as evidence of achievable margin. Falsification test: spend only enough to prepare a one-page specification and a sample calibration report; send it to 10 identifiable prospective users and require at least one paid deposit or written request for a quote before purchasing inventory or tooling.",
       "current_thesis": "The price and documentation reduce the hardware barrier for small robotics labs, educators and developers, but leave a concrete implementation gap: sourcing the BOM, assembling the arm, validating calibration, and producing a repeatable camera/teleoperation setup. The opportunity is not generic robotics consulting; it is a standardized, reproducible physical kit and acceptance-test asset.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10522,7 +10558,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-18T03:56:45.488162+00:00",
+  "generated_at": "2026-12-18T10:21:01.116679+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

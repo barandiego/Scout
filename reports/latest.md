@@ -1,15 +1,15 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-18T03:56:44.734540+00:00
+Generated: 2026-12-18T10:21:00.646220+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['tokenization_finance', 'business_model_migration', 'cost_curve']
+- lenses: ['open_finance_chile', 'adoption_lag', 'underserved_buyers']
 - raw_candidates: 2
 - parseable_candidates: 2
 - normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 2
+- grounded_sources: 5
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 0
@@ -17,12 +17,12 @@ Generated: 2026-12-18T03:56:44.734540+00:00
 - judge_reviews: 0
 - survivors: 0
 - watches: 1
-- rejected: 2
+- rejected: 1
 - errors_by_stage: {}
-- rejection_reasons: {'discarded_ungrounded_url': 2, 'insufficient_unique_evidence': 1, 'no_credible_source_class': 1}
-- cost_usd: 0.02922195
+- rejection_reasons: {'discarded_ungrounded_url': 1}
+- cost_usd: 0.02959295
 - cost_uncertain: False
-- budget_remaining_usd: 0.05077805
+- budget_remaining_usd: 0.05040705
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Chile Open Finance pre-conformance test pack for fintech teams: deferred_by_review_cap
 - Chile Open Finance implementation testing as a narrow compliance-integration asset: deferred_by_review_cap
 - Low-cost open-source robot-arm assembly and validation kits around Seeed reBot B601: deferred_by_review_cap
 - Supplier or deployment partner for federally supported critical-materials recycling projects: deferred_by_review_cap
@@ -51,13 +50,14 @@ No survivors. Scout does not manufacture a daily winner.
 - Chile Open Finance conformance and sandbox-testing wedge: deferred_by_review_cap
 - Food-manufacturing cobot retrofit and resale screening: deferred_by_review_cap
 - Chile SFA interoperability test harness before mandatory rollout: deferred_by_review_cap
+- Low-capital field validation and service layer for small autonomous weeding robots: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
-    "research_queue_unreviewed=145"
+    "deep_review_lane=fresh",
+    "research_queue_unreviewed=146"
   ],
   "stages": [
     {
@@ -65,26 +65,28 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 20,
       "search_source_urls": [
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas",
+        "https://protmed.uoradea.ro/nou/images/Publicatii/Ecotox/2024A/Agroturism/14._Donca.pdf",
+        "https://smartsoilai.com/shop/autonomous-weeding-robot",
+        "https://www.agricultural-robotics.com/robot/sanka",
+        "https://www.agricultural-robotics.com/robot/zurama-ai-inrow-weeder",
+        "https://www.agtecher.com/en/robotics/carre-anatis/",
+        "https://www.agtecher.com/en/robotics/farmdroid/",
+        "https://www.agtecher.com/en/robotics/farmwise-vulcan-autonomous-weeding-robot/",
         "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
-        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/",
-        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
-        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
         "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-86336_doc_pdf.pdf?ts=1729632042",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=6478dda17297672085fb49eb6ad0fda4VFdwQmVVNXFRVEZOUkUweFQxUmpkMDlCUFQwPQ%3D%3D&secuencia=-1&t=1781887982",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
         "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.iea.org/files/3ee5ae12-00e3-4975-956b-775d078a9aef/WorldEnergyOutlook2026.pdf",
-        "https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/WorldEnergyOutlook2026.pdf",
-        "https://www.iea.org/reports/electricity-2026/flexibility",
-        "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/",
-        "https://www.sec.gov/Archives/edgar/data/1750777/000168316826008384/hawkeye_ex9901.htm",
-        "https://www.sec.gov/Archives/edgar/data/1861657/000149315226049196/ex99-1.htm",
-        "https://www.sec.gov/Archives/edgar/data/1861657/000149315226050596/ex99-1.htm?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.sec.gov/newsroom/press-releases/2026-90-sec-issues-innovation-exemption-facilitate-trading-tokenized-nms-stock-request-comment?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text"
+        "https://www.dpi.qld.gov.au/__data/assets/pdf_file/0004/2144218/gatton-agtech-showcase-directory.pdf",
+        "https://www.futurefarming.com/ecominos/",
+        "https://www.futurefarming.com/tech-in-focus/field-robots/aigen-launches-solar-powered-element-gen2-robot-for-weeding-crops/?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.haggertyagrobotics.com/farmdroid-fd20",
+        "https://www.isdb.org/sites/default/files/media/documents/2022-02/HIGHRES_IsDB_agrifood_online.pdf",
+        "https://www.opico.co.uk/media/360982/robots-take-on-the-tasks-cpm-may-2022.pdf",
+        "https://www.t3.com/home-living/garden/worxos-a-robot-thats-not-confined-to-the-lawn",
+        "https://www.torque.works/en_GB/srbc",
+        "https://www.youtube.com/watch?v=o9JWDaHR3cE"
       ]
     },
     {
@@ -99,7 +101,7 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
@@ -107,7 +109,6 @@ No survivors. Scout does not manufacture a daily winner.
       "stage": "normalization",
       "outcome": "accepted",
       "reasons": [
-        "discarded_ungrounded_url",
         "discarded_ungrounded_url"
       ],
       "changes": [
@@ -117,72 +118,70 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 0,
+      "grounded_sources": 2,
       "retry_justified": false
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_484a01686085457d3c31",
+      "candidate_id": "opp_97038fb9444bb3290c54",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 18,
       "search_source_urls": [
-        "https://biqu.cl/en/",
-        "https://cdn.mercadolibreexperience.cl/elixir/82db747686f08c0e684e3a6a8901e59e.pdf",
-        "https://fullkom.com/operacion-marketplace/",
-        "https://geti.cl//",
-        "https://i5.walmartimages.com/dfw/1d500f4-6e38/k2-_f3e7805a-a7dc-434e-8d40-1518c932727b.v1.pdf",
-        "https://knownonline.com/en/solutions-for-marketplaces/",
-        "https://news.mercadolibre.com/tienda-oficial-natura-chile",
-        "https://opecom.cl/",
-        "https://production.na01.natura.com/on/demandware.static/-/Sites-NatChile-Library/default/dwf95e8b0e/landing-page/sustentabilidad/PDFs/Informe_Integrado_Natura_Co_2024_vf-22-09-2025.pdf",
-        "https://production.na01.natura.com/on/demandware.static/-/Sites-NatChile-Library/default/dwf95e8b0e/landing-page/sustentabilidad/PDFs/Informe_Integrado_Natura_Co_2024_vf-22-09-2025.pdf",
-        "https://www.coolebra.com/",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_RE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.natura.cl/blog/mas-natura/guia-de-compra-online",
-        "https://www.natura.cl/c/nuestros-productos",
-        "https://www.natura.cl/encuentra-natura",
-        "https://www.natura.cl/prensa-trabajar-en-natura-es-diferente",
-        "https://www.rankingc3.global/wp-content/uploads/2020/11/Rankingc3_2020.pdf",
-        "https://www.wivoanalytics.com/"
+        "https://chocale.cl/2026/10/sandbox-atena-el-gran-ensayo-antes-de-la-puesta-en-marcha-del-sistema-de-finanzas-abiertas/",
+        "https://docs.publicnow.com/viewDoc?filename=180701%5CEXT%5CDF6B3AF878A5D3ED0DD9357887F0E0679C53AD8B_098F91345B74D5B4C09FAE216FD637E2C78A8368.PDF",
+        "https://fycom.cl/en/atena-how-can-financial-institutions-prepare-for-the-open-finance-system/",
+        "https://openfinancechile.atlassian.net/wiki/spaces/OFAC/pages/706413126/Gu%2Ba%2Bde%2Bfuncionalidades%2Bdel%2BDirectorio%2Bde%2BParticipantes",
+        "https://openfinanceconnect.cl/",
+        "https://www.carey.cl/en/cmf-amends-ncg-no-514-and-incorporates-technical-standards-for-the-implementation-of-the-open-finance-system",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Fintec-tecnologia-financiera/",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-110411_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.estudiorodrigo.com/en/publications/banking-and-fintech-alert-october-2026"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_484a01686085457d3c31",
-      "coercions": [
-        "contrary_evidence"
-      ]
+      "candidate_id": "opp_97038fb9444bb3290c54",
+      "coercions": []
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 273,
-      "cache_write_tokens": 5541,
+      "reasoning_tokens": 217,
+      "cache_write_tokens": 5434,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01482285,
+      "cumulative_cost_usd": 0.0149639,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13927,
+      "input_tokens": 13849,
       "cached_tokens": 0,
-      "output_tokens": 1467,
+      "output_tokens": 1602,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01482285
+      "estimated_cost_usd": 0.0149639
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 139,
-      "cache_write_tokens": 5342,
+      "reasoning_tokens": 180,
+      "cache_write_tokens": 5733,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02922195,
+      "cumulative_cost_usd": 0.02959295,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13772,
+      "input_tokens": 14170,
       "cached_tokens": 0,
-      "output_tokens": 1148,
+      "output_tokens": 1257,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0143991
+      "estimated_cost_usd": 0.01462905
     }
   ]
 }

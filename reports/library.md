@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-18T03:56:45.271298+00:00
+Generated: 2026-12-18T10:21:00.984333+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 277 (0 HQ survivors, 277 watches)
-- Rejected opportunities excluded: 167
+- Active research: 278 (0 HQ survivors, 278 watches)
+- Rejected opportunities excluded: 168
 - Critic-and-judge reviewed: 116
 - Autonomous execution authorization: 0
 
@@ -2302,6 +2302,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.vicrobotics.com/about; https://dintass.cl/collections/robots-industriales
+
+### Low-capital field validation and service layer for small autonomous weeding robots [opp_0ae17f880bdf669d0f3d]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States and Europe
+- Thesis: The gap between demonstrated equipment availability and farm-level adoption may support a low-capital validation wedge: crop-specific field trials, setup, operator training, and utilization measurement for growers that cannot justify buying an expensive system before seeing local performance. This is an adoption test, not evidence of a guaranteed service margin.
+- Value capture: Potential paid field demonstration, deployment support, or utilization-monitoring service around an existing manufacturer-approved product. A small operator should not buy inventory initially; the economic test is whether a manufacturer, distributor, or grower will fund a local trial, deposit, or evaluation fee. No buyer, price, margin, or territory permission is assumed.
+- Participation hypothesis: Select one crop and one robot with a published purchase route. Request written confirmation from the manufacturer or distributor that independent demonstrations or referrals are permitted and ask for a trial-unit or lead-sharing arrangement. In parallel, interview 10 growers facing mechanical-weeding or labor constraints and seek one paid or refundable-deposit trial using the grower's field. Measure hectares completed, operator hours, downtime, crop damage, and incumbent weed-control cost. Falsify if no manufacturer permits the route, no grower
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.torque.works/en_GB/srbc; https://www.haggertyagrobotics.com/farmdroid-fd20
 
 ### Low-cost machine-vision retrofit feasibility audit [opp_edcd6651a34780c06646]
 - Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | United States

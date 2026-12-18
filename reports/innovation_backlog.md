@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 277
+Candidates: 278
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -3123,6 +3123,18 @@ Candidates: 277
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.vicrobotics.com/about; https://dintass.cl/collections/robots-industriales
+
+## Low-capital field validation and service layer for small autonomous weeding robots
+- Status: watch | robotics_agritech
+- Current idea: The gap between demonstrated equipment availability and farm-level adoption may support a low-capital validation wedge: crop-specific field trials, setup, operator training, and utilization measurement for growers that cannot justify buying an expensive system before seeing local performance. This is an adoption test, not evidence of a guaranteed service margin.
+- Potential economic capture: Potential paid field demonstration, deployment support, or utilization-monitoring service around an existing manufacturer-approved product. A small operator should not buy inventory initially; the economic test is whether a manufacturer, distributor, or grower will fund a local trial, deposit, or evaluation fee. No buyer, price, margin, or territory permission is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.torque.works/en_GB/srbc; https://www.haggertyagrobotics.com/farmdroid-fd20
 
 ## Low-cost open-source robot-arm assembly and validation kits around Seeed reBot B601
 - Status: watch | robotics_agritech
