@@ -1,12 +1,25 @@
 {
-  "active_candidates": [],
-  "active_structurally_reconstructable_count": 0,
+  "active_candidates": [
+    {
+      "available_budget_clp": 120000.0,
+      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE CORONEL",
+      "closes_at": "2026-12-19T12:27:00",
+      "code": "1057429-2014-COT26",
+      "estimated_budget": 120000.0,
+      "name": "SERVICIO DE RECARGA TARJETA DE COLACION",
+      "products": 1,
+      "region": "Región del Biobío"
+    }
+  ],
+  "active_structurally_reconstructable_count": 1,
   "diagnostics": {
-    "api_failures": {},
+    "api_failures": {
+      "api_rate_limited": 5
+    },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 20,
+    "details_fetched": 15,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -18,22 +31,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-18T05:37:52Z",
-  "inserted_history": 20,
+  "generated_at": "2026-12-18T15:07:19Z",
+  "inserted_history": 15,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
+  "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 20,
-    "rejection_reasons": {},
-    "resolved": 20,
-    "structurally_reconstructable": 20,
-    "with_observable_quote_totals": 20,
-    "with_purchase_order_indicator": 4
+    "records": 15,
+    "rejection_reasons": {
+      "no_observable_competitive_prices": 13
+    },
+    "resolved": 14,
+    "structurally_reconstructable": 2,
+    "with_observable_quote_totals": 1,
+    "with_purchase_order_indicator": 1
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-18T05:37:52Z"
+    "changed_to": "2026-12-18T15:07:19Z"
   }
 }
