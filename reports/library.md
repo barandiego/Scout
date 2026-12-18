@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-18T10:21:00.984333+00:00
+Generated: 2026-12-18T17:24:01.008276+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 278 (0 HQ survivors, 278 watches)
+- Active research: 280 (0 HQ survivors, 280 watches)
 - Rejected opportunities excluded: 168
-- Critic-and-judge reviewed: 116
+- Critic-and-judge reviewed: 117
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -432,6 +432,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether any target entity has a funded budget for external conformance, sandbox-readiness, security, or payment-initiation testing.; Whether the CMF sandbox exposes sufficient functionality and documentation for participants to self-serve without external help.; The exact number, size, and implementation maturity of entities expected to participate in the first operating phases.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812
+
+### Chile Open Finance cash-flow underwriting adapter for MSME lenders [opp_d6ffaf44890e8156d04e]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A small operator has a defined pre-compliance window to build and test a narrow data-normalization or cash-flow underwriting adapter before regulated participants must implement the system. The opportunity is not lending itself; it is reducing integration and interpretation work for a specific lender, accounting platform, or financial-data participant.
+- Value capture: Potentially a paid pilot, implementation fee, or recurring software fee from an identified regulated participant or financial-software provider. No buyer, price, or conversion is assumed until validated.
+- Participation hypothesis: Use the CMF developer portal and technical annex to build a minimal adapter for one narrow use case, such as importing consented transaction data into a standardized monthly cash-flow view for MSME credit review. Lowest-cost falsification: interview 5 Chilean fintechs, cooperatives, factoring firms, or lenders that are publicly identified as likely SFA participants; ask whether they have a funded 2026-2027 implementation problem and request a sample anonymized schema or publicly available test data. Do not handle live financial data or represen
+- Critic/judge: The underlying regulatory change and pre-implementation technical environment are sufficiently grounded by CMF primary sources to support a research hypothesis; the July 2027 effective date should not be treated as unverified solely because it is future-dated. However, this is not yet an investable product thesis. Public technical specifications, a developer portal, and ATENA testing do not establish that an independent vendor can acces
+- Next evidence gaps: Whether Chilean MSME lenders, factoring firms, cooperatives, or accounting platforms have a funded 2026-2027 implementation problem.; Whether target customers need a separate underwriting interpretation layer after connectivity and normalization are supplied by incumbent vendors.; The number and identity of likely SFA participants that lack internal engineering capacity.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/w3-article-82752.html
 
 ### Chile Open Finance conformance and integration test harness [opp_8173c8a9e4dbb2d4ed8c]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -1573,6 +1583,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/1839341/000183934126000013/q22026corescientificinc-ea.htm; https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/core-20260930.htm; https://www.sec.gov/Archives/edgar/data/1839341/000183934126000028/q32026corescientificinc-ea.htm
 
+### Quote-led deployment of autonomous floor-cleaning robots for Chilean facilities [opp_6cff2e9999f8158d1a93]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile
+- Thesis: A small operator could test whether a narrowly defined deployment-and-maintenance offer converts better than reselling hardware: site survey, cleaning-route configuration, operator training, consumables and service coordination. The public prices establish a purchase benchmark, but do not establish customer ROI, margin or seller scarcity.
+- Value capture: Earn a disclosed markup or integration/service fee only if a supplier authorizes resale or referral terms. A lower-capital route is paid site assessment or deployment coordination, subject to confirmed buyer permission and supplier support. No margin or buyer is assumed.
+- Participation hypothesis: Select one use case with measurable floor area, such as warehouses, malls or campuses. Use the listed unit price as a benchmark, obtain a written supplier quotation including delivery, warranty, installation and spare parts, and identify facilities through public procurement portals or direct outbound—not by assuming a buyer. Falsification step: prepare a one-page site survey and request three written expressions of interest or paid pilot discussions from facilities with publicly observable cleaning operations; stop if no operator will share fl
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.vicrobotics.com/; https://dintass.cl/collections/robots-industriales; https://www.austral-robotics.com/category/all-products
+
 ### Regional EV-charging procurement and installation bid-monitoring wedge [opp_a193543251a6c89867cc]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile
 - Thesis: The actionable opportunity is not owning charging assets on speculation; it is identifying, qualifying, and packaging small regional charger-installation opportunities for licensed electrical contractors, property owners, or equipment suppliers. The sources establish public-program and procurement activity, but not contract value, margins, or repeat demand.
@@ -1683,6 +1703,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
 
+### ATENA/SFA interoperability test harness for Chilean fintech participants [opp_174a8ae7c761bebe0936]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Organizations preparing to participate may need narrowly scoped test fixtures, API conformance checks, consent-flow validation and evidence packages before the live system becomes mandatory. This is an implementation-support wedge, not proof of recurring demand or regulatory authorization to provide financial services.
+- Value capture: A fixed-scope technical validation package: map one institution’s implementation against the published API/security specifications, run tests in ATENA where access is available, document failures and produce a remediation checklist. A second possible asset is a reusable open-source or paid test-fixture package for account, transaction and payment-initiation flows. Pricing and willingness to pay remain unverified.
+- Participation hypothesis: Start without handling customer financial data or acting as a regulated participant: download the CMF specifications, build a local mock implementation for one API such as accounts/transactions, and request or verify access to ATENA through the official CMF process. Test the harness against published schemas and approach two identifiable Chilean fintech or banking technology teams only after confirming their procurement and compliance requirements. Falsification step: spend no more than one week reproducing one published API flow and submit a s
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex
+
 ### Batch-inference cost arbitrage using interruptible GPU capacity [opp_5c481ec7547befd84600]
 - Status: WATCH_REQUIRES_VALIDATION | competitive_positioning | United States and global cloud markets
 - Thesis: For checkpointable, non-latency-sensitive workloads such as embedding refreshes, batch transcription, rendering or model evaluation, a small operator can potentially reduce compute spend by routing jobs across interruptible capacity rather than selling generic AI consulting.
@@ -1782,16 +1812,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.sipa.columbia.edu/sites/default/files/2026-06/IDB_Sotelino_FinalReport_ForPublication.pdf
-
-### Chile Open Finance cash-flow underwriting adapter for MSME lenders [opp_d6ffaf44890e8156d04e]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: A small operator has a defined pre-compliance window to build and test a narrow data-normalization or cash-flow underwriting adapter before regulated participants must implement the system. The opportunity is not lending itself; it is reducing integration and interpretation work for a specific lender, accounting platform, or financial-data participant.
-- Value capture: Potentially a paid pilot, implementation fee, or recurring software fee from an identified regulated participant or financial-software provider. No buyer, price, or conversion is assumed until validated.
-- Participation hypothesis: Use the CMF developer portal and technical annex to build a minimal adapter for one narrow use case, such as importing consented transaction data into a standardized monthly cash-flow view for MSME credit review. Lowest-cost falsification: interview 5 Chilean fintechs, cooperatives, factoring firms, or lenders that are publicly identified as likely SFA participants; ask whether they have a funded 2026-2027 implementation problem and request a sample anonymized schema or publicly available test data. Do not handle live financial data or represen
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/w3-article-82752.html
 
 ### Chile Open Finance conformance and sandbox-testing wedge [opp_5799ce37469fa3360a4c]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

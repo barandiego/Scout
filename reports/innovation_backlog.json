@@ -4092,6 +4092,42 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Start without handling customer financial data or acting as a regulated participant: download the CMF specifications, build a local mock implementation for one API such as accounts/transactions, and request or verify access to ATENA through the official CMF process. Test the harness against published schemas and approach two identifiable Chilean fintech or banking technology teams only after confirming their procurement and compliance requirements. Falsification step: spend no more than one week reproducing one published API flow and submit a short technical gap report to five publicly identifiable implementation teams; stop if none confirms a concrete integration problem, pilot request or paid discovery path. Do not claim CMF endorsement, authorization or buyer demand.",
+      "current_thesis": "Organizations preparing to participate may need narrowly scoped test fixtures, API conformance checks, consent-flow validation and evidence packages before the live system becomes mandatory. This is an implementation-support wedge, not proof of recurring demand or regulatory authorization to provide financial services.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "ATENA/SFA interoperability test harness for Chilean fintech participants",
+      "opportunity_id": "opp_174a8ae7c761bebe0936",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A fixed-scope technical validation package: map one institution’s implementation against the published API/security specifications, run tests in ATENA where access is available, document failures and produce a remediation checklist. A second possible asset is a reusable open-source or paid test-fixture package for account, transaction and payment-initiation flows. Pricing and willingness to pay remain unverified.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use the CMF developer portal and technical documentation to build a local mock integration checklist and one demonstrable consent/payment-initiation test harness. Contact identifiable entities only through publicly listed channels and ask whether they will review a non-production prototype or purchase a bounded technical assessment. Falsification test: within 21 days, obtain at least three substantive responses from potential participants or developers and one request for a scoped technical review; if not, return zero rather than treating regulation as demand.",
       "current_thesis": "The evidence supports a timing window for a technical validation asset—not a proven customer or revenue opportunity. A small operator could test whether regulated or prospective participating entities need help validating consent, security, API integration, logging, or payment-initiation flows before implementation.",
       "founder_hours_initial_unverified_estimate": "",
@@ -4210,9 +4246,13 @@
       "founder_hours_ongoing_unverified_estimate": "",
       "geography": "Chile",
       "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
+        "Whether Chilean MSME lenders, factoring firms, cooperatives, or accounting platforms have a funded 2026-2027 implementation problem.",
+        "Whether target customers need a separate underwriting interpretation layer after connectivity and normalization are supplied by incumbent vendors.",
+        "The number and identity of likely SFA participants that lack internal engineering capacity.",
+        "Actual procurement timelines, budgets, willingness to pay, and security or certification requirements.",
+        "Whether the final cost-sharing rules, participant obligations, data fields, service levels, and technical standards will change before implementation.",
+        "Whether the adapter can legally and operationally access production data without becoming a regulated participant or imposing material compliance obligations.",
+        "Whether Chilean MSME transaction data is sufficiently consistent and complete to improve credit decisions."
       ],
       "investment_authorized": false,
       "name": "Chile Open Finance cash-flow underwriting adapter for MSME lenders",
@@ -10192,6 +10232,43 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Select one use case with measurable floor area, such as warehouses, malls or campuses. Use the listed unit price as a benchmark, obtain a written supplier quotation including delivery, warranty, installation and spare parts, and identify facilities through public procurement portals or direct outbound—not by assuming a buyer. Falsification step: prepare a one-page site survey and request three written expressions of interest or paid pilot discussions from facilities with publicly observable cleaning operations; stop if no operator will share floor-area, labor-cost or pilot requirements. Do not import inventory before receiving a written order, refundable deposit or explicit supplier-backed trial terms.",
+      "current_thesis": "A small operator could test whether a narrowly defined deployment-and-maintenance offer converts better than reselling hardware: site survey, cleaning-route configuration, operator training, consumables and service coordination. The public prices establish a purchase benchmark, but do not establish customer ROI, margin or seller scarcity.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Quote-led deployment of autonomous floor-cleaning robots for Chilean facilities",
+      "opportunity_id": "opp_6cff2e9999f8158d1a93",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://www.vicrobotics.com/",
+        "https://dintass.cl/collections/robots-industriales",
+        "https://www.austral-robotics.com/category/all-products"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Earn a disclosed markup or integration/service fee only if a supplier authorizes resale or referral terms. A lower-capital route is paid site assessment or deployment coordination, subject to confirmed buyer permission and supplier support. No margin or buyer is assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use the published CLP 4,790,000 system as a benchmark and obtain two supplier quotes plus electricity, labor, water and crop-price assumptions for one target locality. Pre-sell one paid feasibility visit or installation quotation to existing growers, nurseries or agricultural training centers identified directly by the operator. Test: collect three written expressions of interest and require one refundable deposit before purchasing equipment. Falsify if no operator will pay for the feasibility step, if supplier quotes materially exceed the public benchmark without a committed buyer, or if a conservative crop model cannot cover labor, energy, depreciation and distribution. No buyer, crop contract, margin or permission is assumed.",
       "current_thesis": "The defensible wedge is a low-energy greenhouse/NFT installation or equipment-resale package for existing landowners, nurseries or small farms—not an artificially lit vertical farm. The cash-flow source would be equipment purchase, installation and maintenance paid by an identified farm operator; crop profitability must be proven locally before taking production risk.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10558,7 +10635,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-18T10:21:01.116679+00:00",
+  "generated_at": "2026-12-18T17:24:01.203026+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 278
+Candidates: 280
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1312,6 +1312,18 @@ Candidates: 278
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html
 
+## ATENA/SFA interoperability test harness for Chilean fintech participants
+- Status: watch | open_finance_chile
+- Current idea: Organizations preparing to participate may need narrowly scoped test fixtures, API conformance checks, consent-flow validation and evidence packages before the live system becomes mandatory. This is an implementation-support wedge, not proof of recurring demand or regulatory authorization to provide financial services.
+- Potential economic capture: A fixed-scope technical validation package: map one institution’s implementation against the published API/security specifications, run tests in ATENA where access is available, document failures and produce a remediation checklist. A second possible asset is a reusable open-source or paid test-fixture package for account, transaction and payment-initiation flows. Pricing and willingness to pay remain unverified.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex
+
 ## Build a pre-compliance prototype for Chile’s Open Finance APIs
 - Status: watch | open_finance_chile
 - Current idea: The evidence supports a timing window for a technical validation asset—not a proven customer or revenue opportunity. A small operator could test whether regulated or prospective participating entities need help validating consent, security, API integration, logging, or payment-initiation flows before implementation.
@@ -1356,7 +1368,7 @@ Candidates: 278
   - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
   - Check license perimeter, API access, legal compliance and competitor pricing.
   - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Critical gaps: Whether Chilean MSME lenders, factoring firms, cooperatives, or accounting platforms have a funded 2026-2027 implementation problem.; Whether target customers need a separate underwriting interpretation layer after connectivity and normalization are supplied by incumbent vendors.; The number and identity of likely SFA participants that lack internal engineering capacity.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/w3-article-82752.html
 
@@ -3219,6 +3231,18 @@ Candidates: 278
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.nifa.usda.gov/about-nifa/impacts/automation-specialty-crops; https://ers.usda.gov/topics/farm-economy/farm-labor; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://maiaapples.com/wp-content/uploads/2024/01/NYFQ-BOOK-Summer-2023_FINAL.pdf
+
+## Quote-led deployment of autonomous floor-cleaning robots for Chilean facilities
+- Status: watch | robotics_agritech
+- Current idea: A small operator could test whether a narrowly defined deployment-and-maintenance offer converts better than reselling hardware: site survey, cleaning-route configuration, operator training, consumables and service coordination. The public prices establish a purchase benchmark, but do not establish customer ROI, margin or seller scarcity.
+- Potential economic capture: Earn a disclosed markup or integration/service fee only if a supplier authorizes resale or referral terms. A lower-capital route is paid site assessment or deployment coordination, subject to confirmed buyer permission and supplier support. No margin or buyer is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.vicrobotics.com/; https://dintass.cl/collections/robots-industriales; https://www.austral-robotics.com/category/all-products
 
 ## Sell greenhouse NFT capacity, not indoor vertical-farm lettuce
 - Status: watch | robotics_agritech
