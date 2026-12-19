@@ -1,113 +1,55 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 550000.0,
-      "buyer": "Dirección Regional de Gendarmeria - Concepcion",
-      "closes_at": "2026-12-20T20:00:00",
-      "code": "1969-933-COT26",
-      "estimated_budget": 550000.0,
-      "name": "ADQUISICION DE EQUIPO REFRIGERANTE PARA EL CDP MULCHEN",
+      "available_budget_clp": 7100000.0,
+      "buyer": "UNIVERSIDAD DE LA FRONTERA",
+      "closes_at": "2026-12-20T12:00:00",
+      "code": "5586-3750-COT26",
+      "estimated_budget": 7100000.0,
+      "name": "M/D  Impresión de los libros",
       "products": 1,
-      "region": "Región del Biobío"
-    },
-    {
-      "available_budget_clp": 41935.0,
-      "buyer": "MINISTERIO PUBLICO",
-      "closes_at": "2026-12-21T09:00:00",
-      "code": "696027-114-COT26",
-      "estimated_budget": 41935.0,
-      "name": "Servicio de evaluaciones psicolaborales para postulante al cargo de Profesional ATVT – ECOH.",
-      "products": 1,
-      "region": "Región de Arica y Parinacota"
-    },
-    {
-      "available_budget_clp": 1300000.0,
-      "buyer": "JUNTA DE ALCALDES PROVIDENCIA LAS CONDES LA REINA",
-      "closes_at": "2026-12-21T09:00:00",
-      "code": "1422051-385-COT26",
-      "estimated_budget": 1300000.0,
-      "name": "Compra y Servicio Instalación Hidropack",
-      "products": 2,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 1078200.0,
-      "buyer": "CORPORACION REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGION DEL MAULE",
-      "closes_at": "2026-12-21T15:30:00",
-      "code": "1422035-87-COT26",
-      "estimated_budget": 1078200.0,
-      "name": "Adquisición accesorios y equipamiento para equipos de audiovisual",
-      "products": 1,
-      "region": "Región del Maule"
-    },
-    {
-      "available_budget_clp": 120000.0,
-      "buyer": "SERVICIO NACIONAL DE PESCA",
-      "closes_at": "2026-12-21T15:00:00",
-      "code": "1425-47-COT26",
-      "estimated_budget": 120000.0,
-      "name": "2 BALANZAS O PESAS PORTATILES PARA CERTIFICACION DE DESEMBARQUE",
-      "products": 1,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 2749000.0,
-      "buyer": "CORP NACIONAL DE DESARROLLO INDIGENA",
-      "closes_at": "2026-12-21T09:00:00",
-      "code": "809-77-COT26",
-      "estimated_budget": 2749000.0,
-      "name": "CURSO INTERNO DE CAPACITACIÓN EN APLICACIÓN DE AUTOCAD CIVIL  3D PARA PROYECTOS TOPOGRÁFICOS Y DE INFRAESTRUCTURA RURAL.",
-      "products": 1,
-      "region": "Región de la Araucanía"
-    },
-    {
-      "available_budget_clp": 2000000.0,
-      "buyer": "Servicio de Salud Metropolitano Oriente",
-      "closes_at": "2026-12-21T14:00:00",
-      "code": "355-401-COT26",
-      "estimated_budget": 2000000.0,
-      "name": "MATERIALES HIDRAULICOS",
-      "products": 5,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 1000000.0,
-      "buyer": "I MUNICIPALIDAD DE GORBEA",
-      "closes_at": "2026-12-20T08:00:00",
-      "code": "4103-247-COT26",
-      "estimated_budget": 1000000.0,
-      "name": "MATERIALES DE FERRETERIA",
+      "available_budget_clp": 3000000.0,
+      "buyer": "UNIVERSIDAD DE LA FRONTERA",
+      "closes_at": "2026-12-20T12:00:00",
+      "code": "5586-3749-COT26",
+      "estimated_budget": 3000000.0,
+      "name": "M/D  50 MESAS PLEGABLES",
       "products": 1,
       "region": "Región de la Araucanía"
     },
     {
-      "available_budget_clp": 500000.0,
-      "buyer": "CONTRALORIA GENERAL DE LA REPUBLICA",
-      "closes_at": "2026-12-23T09:00:00",
-      "code": "885-1055-COT26",
-      "estimated_budget": 500000.0,
-      "name": "Mantenimiento preventivo correspondiente a los 90.000 kilómetros del vehículo institucional marca Chevrolet, modelo Tacker II, placa patente LYHH-91, perteneciente a la Contraloría Regional del Maule,",
+      "available_budget_clp": 750000.0,
+      "buyer": "UNIVERSIDAD DE LA FRONTERA",
+      "closes_at": "2026-12-20T21:00:00",
+      "code": "5586-3747-COT26",
+      "estimated_budget": 750000.0,
+      "name": "M/D COMPUTADOR",
       "products": 1,
-      "region": "Región del Maule"
+      "region": "Región de la Araucanía"
     },
     {
-      "available_budget_clp": 480000.0,
-      "buyer": "Dirección Regional de Gendarmeria - Talca",
-      "closes_at": "2026-12-19T17:33:00",
-      "code": "1391-831-COT26",
-      "estimated_budget": 480000.0,
-      "name": "CCP CURICÓ // ADQUISICIÓN DE MENAJE DEL C. C. P. DE CURICÓ",
-      "products": 6,
-      "region": "Región del Maule"
+      "available_budget_clp": 464238.0,
+      "buyer": "I MUNICIPALIDAD DE VILCUN",
+      "closes_at": "2026-12-20T11:00:00",
+      "code": "3494-598-COT26",
+      "estimated_budget": 464238.0,
+      "name": "MANTENCION DE EXTINTORES PARA JARDINES INFANTILES - SOLICITUD DE COMPRA Nº14688",
+      "products": 1,
+      "region": "Región de la Araucanía"
     }
   ],
-  "active_structurally_reconstructable_count": 10,
+  "active_structurally_reconstructable_count": 4,
   "diagnostics": {
-    "api_failures": {},
+    "api_failures": {
+      "api_rate_limited": 7
+    },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 20,
+    "details_fetched": 13,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -119,24 +61,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-18T20:38:00Z",
-  "inserted_history": 20,
+  "generated_at": "2026-12-19T05:28:05Z",
+  "inserted_history": 13,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
+  "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 20,
+    "records": 13,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 7
+      "no_observable_competitive_prices": 2
     },
-    "resolved": 10,
-    "structurally_reconstructable": 13,
-    "with_observable_quote_totals": 3,
+    "resolved": 9,
+    "structurally_reconstructable": 11,
+    "with_observable_quote_totals": 7,
     "with_purchase_order_indicator": 1
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-18T20:38:00Z"
+    "changed_to": "2026-12-19T05:28:05Z"
   }
 }
