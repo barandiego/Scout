@@ -1,37 +1,57 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 7280000.0,
-      "buyer": "UNIVERSIDAD DE CHILE",
-      "closes_at": "2026-12-21T18:00:00",
-      "code": "5441-594-COT26",
-      "estimated_budget": 7280000.0,
-      "name": "TPS / CONTRATACIÓN DE SERVICIO DE MANTENCION Y REPARACION DE AUTOCLAVE  ( Depto. Medicina Preventiva)",
+      "available_budget_clp": 2000000.0,
+      "buyer": "CORPORACION CULTURAL DE PENALOLEN",
+      "closes_at": "2026-12-22T10:00:00",
+      "code": "1227338-234-COT26",
+      "estimated_budget": 2000000.0,
+      "name": "Pasto sintético",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 494802.0,
-      "buyer": "Ilustre Municipalidad de Longaví Depto. de Salud",
-      "closes_at": "2026-12-22T08:00:00",
-      "code": "4089-394-COT26",
-      "estimated_budget": 494802.0,
-      "name": "Banqueta 4 asientos",
+      "available_budget_clp": 7200000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-21T18:00:00",
+      "code": "5441-601-COT26",
+      "estimated_budget": 7200000.0,
+      "name": "TPS / CONTRATACION DE SERVICIO DE RETIRO DE MATERIAL CORTOPUNZANTE, BIOLÓGICOS Y REACTIVOS FAVET",
       "products": 1,
-      "region": "Región del Maule"
+      "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 3500000.0,
-      "buyer": "I MUNICIPALIDAD DE LAUTARO",
-      "closes_at": "2026-12-21T09:00:00",
-      "code": "4179-339-COT26",
-      "estimated_budget": 3500000.0,
-      "name": "Adquisición de bicicletas para Dirección de Desarrollo Comunitario.",
+      "available_budget_clp": 4000000.0,
+      "buyer": "CORPORACION CULTURAL DE PENALOLEN",
+      "closes_at": "2026-12-22T10:00:00",
+      "code": "1227338-233-COT26",
+      "estimated_budget": 4000000.0,
+      "name": "Pendones LED",
       "products": 1,
-      "region": "Región de la Araucanía"
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 120000.0,
+      "buyer": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHACABUCO",
+      "closes_at": "2026-12-22T08:00:00",
+      "code": "354-151-COT26",
+      "estimated_budget": 120000.0,
+      "name": "EQUIPO MENOR DPP CHACABUCO",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 245000.0,
+      "buyer": "UNIVERSIDAD DE AYSEN",
+      "closes_at": "2026-12-21T16:50:00",
+      "code": "1057062-607-COT26",
+      "estimated_budget": 245000.0,
+      "name": "Adquisición de aseo, menaje, hogar y otros para Lab. de Órtesis (URY 24991)_FCA 125 (FISABS 2398)",
+      "products": 7,
+      "region": "Región Aysén del General Carlos Ibáñez del Campo"
     }
   ],
-  "active_structurally_reconstructable_count": 3,
+  "active_structurally_reconstructable_count": 5,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -49,7 +69,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-19T14:21:27Z",
+  "generated_at": "2026-12-19T19:53:26Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -57,16 +77,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 6
+      "no_observable_competitive_prices": 8
     },
-    "resolved": 17,
-    "structurally_reconstructable": 14,
-    "with_observable_quote_totals": 11,
-    "with_purchase_order_indicator": 5
+    "resolved": 15,
+    "structurally_reconstructable": 12,
+    "with_observable_quote_totals": 7,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-19T14:21:27Z"
+    "changed_to": "2026-12-19T19:53:26Z"
   }
 }
