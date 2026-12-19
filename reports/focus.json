@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-18T23:21:13.752195+00:00",
+  "generated_at": "2026-12-19T03:52:56.968367+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -21,7 +21,7 @@
     },
     {
       "opportunity_id": "opp_7ea6a495427da87c8c5c",
-      "other_cards_in_theme": 29,
+      "other_cards_in_theme": 30,
       "reviewed": true,
       "status": "watch",
       "theme": "energy_infrastructure",
@@ -104,14 +104,14 @@
   "high_concentration": [
     {
       "cards": 113,
-      "share": 0.404,
+      "share": 0.401,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 118,
+  "theme_count": 119,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -251,6 +251,7 @@
         "opp_d8375e0bd32f09de7100",
         "opp_768bc288d6304ea468f4",
         "opp_fbf64a46f28f5380e142",
+        "opp_2a63ef90a807c2689fcc",
         "opp_7b3f746b484aac912c2b",
         "opp_1ea90f46c4dff6ae0e7e",
         "opp_99cbde4d890de7c2b82f",
@@ -267,7 +268,7 @@
         "opp_ea7c6177f803c409dc74",
         "opp_33e0b39937391ad67cf7"
       ],
-      "count": 30,
+      "count": 31,
       "representative_id": "opp_7ea6a495427da87c8c5c",
       "reviewed_count": 10,
       "theme": "energy_infrastructure"
@@ -1141,6 +1142,15 @@
     },
     {
       "all_opportunity_ids": [
+        "opp_d3a1c9f3bdcf55182080"
+      ],
+      "count": 1,
+      "representative_id": "opp_d3a1c9f3bdcf55182080",
+      "reviewed_count": 0,
+      "theme": "robotics_agritech:hydroponic_lettuce_economics"
+    },
+    {
+      "all_opportunity_ids": [
         "opp_e913664133820c613e38"
       ],
       "count": 1,
@@ -1334,10 +1344,10 @@
       ],
       "count": 1,
       "representative_id": "opp_1d5fe6f12eac5a48f84c",
-      "reviewed_count": 0,
+      "reviewed_count": 1,
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 280,
+  "total_original_cards": 282,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

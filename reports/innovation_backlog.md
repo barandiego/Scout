@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 280
+Candidates: 282
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -543,6 +543,18 @@ Candidates: 280
 - Critical gaps: Whether the target sites lack usable interval, inverter, submeter, or utility data.; Whether Chilean small commercial customers will pay for measurement before receiving a quantified savings or reliability claim.; Actual all-in cost of a compliant pilot, including certified electrical labor, travel, insurance, communications, configuration, data hosting, reporting, and device failure.
 - Possible initial budget:
 - Source URLs: https://www.sec.cl/almacenamiento-de-energia-a-traves-de-baterias-bess/; https://listado.mercadolibre.cl/medidor-de-energia-wifi
+
+## Chile’s solar curtailment creates a testable flexibility wedge around existing assets, not a case for an independent battery project
+- Status: watch | energy_infrastructure
+- Current idea: There is a concrete economic mechanism—shift energy from low-value midday periods to higher-value evening periods or reduce a facility’s peak demand—but standalone battery ownership is capital intensive and revenue certainty is not established. A small operator should test origination and measurement around an existing load, such as refrigeration, pumping, water treatment or industrial process loads, before financing hardware.
+- Potential economic capture: Potential mechanisms include a paid load/energy-arbitrage assessment, equipment resale and installation referral, or a shared-savings arrangement after independently measured savings. The buyer, savings level and permissions must be established case by case; none should be presumed from the grid-level evidence.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf; https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf; https://www.pv-magazine.com/2026/02/24/solar-curtailment-rises-in-chile-as-grid-constraints-persist/
 
 ## Compressed-air leak detection and control retrofit for small manufacturers
 - Status: watch | energy_infrastructure
@@ -3040,6 +3052,18 @@ Candidates: 280
 - Possible initial budget:
 - Source URLs: https://ifr.org/news/us-robot-industry-returns-to-double-digit-growth/1st; https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf
 
+## Hydroponic lettuce economics support a low-capital retrofit and operating-input wedge—not a new indoor farm
+- Status: watch | robotics_agritech
+- Current idea: The evidence does not justify building a capital-intensive vertical farm. It does support testing a narrower offer that improves existing small hydroponic installations: low-cost monitoring, pump/aeration controls, nutrient dosing, crop-cycle records and operating-cost benchmarking. The economic mechanism is reduced crop loss, labor time, nutrient waste or electricity use rather than speculative premium pricing.
+- Potential economic capture: Sell or install a narrowly scoped retrofit package, paid diagnostic, or recurring crop-cycle monitoring service only where an existing grower confirms a measurable operating problem. Do not assume savings, margins or willingness to pay before measurement.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://opia.fia.cl/601/articles-123991_archivo_01.pdf; https://www.mdpi.com/2311-7524/12/8/972; https://paesa.iica.int/en/initiative-2036-irrigation-and-drainage-investment-subsidy-under-law-no-18450-2026-budget
+
 ## Independent deployment and service layer for agricultural field robots
 - Status: watch | robotics_agritech
 - Current idea: The testable wedge is not inventing a robot. It is validating whether a local operator can sell crop-specific deployment, mapping, monitoring or seasonal access around an existing robot to growers who cannot justify ownership. The capital intensity and agronomic integration risk make a broker/operator model more falsifiable than buying equipment first.
@@ -3360,6 +3384,6 @@ Candidates: 280
   - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
   - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
   - Arrange a bounded field validation with an actual farm operator before scaling.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Critical gaps: No identified paying customer, signed pilot, quoted price, or evidence that a measurement report changes a purchase, subsidy, financing, export, or farm-management decision.; No estimate of target-farm count, reachable installer/consultant count, average project size, customer acquisition cost, or gross margin.; No proof that low-cost flow meters, soil-moisture sensors, and manual records can produce sufficiently accurate and trusted results under Chilean field conditions.
 - Possible initial budget:
 - Source URLs: https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Economic+Outlook+for+Chilean+Agriculture_Santiago_Chile_CI2024-0001.pdf; https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Biotechnology+and+Other+New+Production+Technologies+Annual_Santiago_Chile_CI2025-0031.pdf

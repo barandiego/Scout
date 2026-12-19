@@ -10318,6 +10318,92 @@
     {
       "ai_leverage": "",
       "authorized_for_execution": false,
+      "contrary_evidence": [
+        "There is genuine policy and market pull. Chile's Law 18.450 explicitly supports irrigation studies, technologies, measurement of flows, and irrigation modernization, and small producers may receive high subsidy percentages. ([leychile.cl](https://www.leychile.cl/navegar?idNorma=29855&utm_source=openai)) INDAP offers cofinancing for specialized irrigation and water-management consultancies, reportedly up to 99% for eligible investments, and opened a 2026 Coquimbo call tied to CNR irrigation competitions. ([indap.gob.cl](https://www.indap.gob.cl/plataforma-de-servicios/instrumento-de-preinversion-de-estudios-de-riego?utm_source=openai)) The 2026 irrigation subsidy budget is substantial, and official materials identify demand for water-management, irrigation, and measuring devices. ([paesa.iica.int](https://paesa.iica.int/en/initiative-2036-irrigation-and-drainage-investment-subsidy-under-law-no-18450-2026-budget?utm_source=openai)) These facts support a possible channel-partner or grant-compliance business, particularly if the service is sold to registered consultants, installers, or technology vendors rather than directly to individual farms."
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-10-26T23:34:33.082430+00:00",
+      "discovery_lens": "cost_curve",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "USDA reports prolonged drought conditions, low reservoir levels in northern Chile, and agricultural producers’ investment in efficient irrigation, storage, and technology.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Economic Outlook for Chilean Agriculture",
+          "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Economic+Outlook+for+Chilean+Agriculture_Santiago_Chile_CI2024-0001.pdf"
+        },
+        {
+          "claim": "USDA reports that INIA began test planting a rice variety using 50% less water than traditional rice in 2025.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Biotechnology and Other New Production Technologies Annual: Chile",
+          "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Biotechnology+and+Other+New+Production+Technologies+Annual_Santiago_Chile_CI2025-0031.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.73,
+      "falsification_conditions": [
+        "Within 60 days, no local installer, registered CNR consultant, cooperative, exporter, or farm agrees to a paid or formally sponsored pilot with site access and a named decision deadline.",
+        "At least 10 qualified prospects confirm that existing installer, consultant, subsidy, or internal measurement processes already satisfy their verification needs.",
+        "A pilot cannot demonstrate a decision-relevant result, such as verified water reduction, lower pumping cost, improved yield or quality, subsidy documentation, financing support, or a materially changed retrofit decision.",
+        "The delivered measurement cost exceeds 25% of the customer's expected first-year financial benefit or exceeds the customer's stated willingness to pay.",
+        "Results from paired blocks or before-and-after measurements are too noisy to distinguish treatment effects from weather, crop, soil, scheduling, or equipment differences.",
+        "CNR, INDAP, or major buyers reject the report format or require registration, accreditation, or engineering responsibility that the service cannot obtain economically.",
+        "No repeatable distribution channel emerges through registered consultants, installers, irrigation communities, or technology vendors after three pilot attempts.",
+        "The service is purchased only when subsidized and has no sustainable private buyer once grant support is removed."
+      ],
+      "geography": "Chile, especially Coquimbo and central agricultural regions",
+      "id": "opp_1d5fe6f12eac5a48f84c",
+      "judge_reviewed": true,
+      "judgment": "The water-constraint signal and a bounded measurement wedge are credible enough for research, but this is not yet a demonstrated robotics/agritech business. The proposal identifies a plausible job—verifying whether a specific irrigation retrofit or practice changes water use, pumping cost, yield, quality, or subsidy documentation—but has no identified accountable buyer, paid pilot, decision-linked reporting requirement, or evidence that an independent provider is needed rather than an installer, irrigation engineer, registered CNR consultant, or vendor. It also does not establish instrumentation accuracy, seasonal validity, service delivery cost, local support requirements, or lease/buy economics for any equipment. Buyer access is weak but not wholly unidentifiable because the relevant channel participants and use cases are named. Treat this strictly as HQ research to validate a channel-partner-led, decision-specific measurement service; do not represent it as commercial deployment or a robotics venture yet.",
+      "last_record_updated_at": "2026-12-19T03:52:56.361117+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "No identified paying customer, signed pilot, quoted price, or evidence that a measurement report changes a purchase, subsidy, financing, export, or farm-management decision.",
+        "No estimate of target-farm count, reachable installer/consultant count, average project size, customer acquisition cost, or gross margin.",
+        "No proof that low-cost flow meters, soil-moisture sensors, and manual records can produce sufficiently accurate and trusted results under Chilean field conditions.",
+        "No evidence that 2–4 weeks is long enough to measure water savings, yield effects, crop quality, energy savings, or payback across relevant crops and irrigation systems.",
+        "No evidence of access to Coquimbo farms, irrigation communities, CNR-registered consultants, INDAP staff, exporters, or installers."
+      ],
+      "participation_path": "Partner with one local irrigation installer or farm to instrument a single block using low-cost flow meters, soil-moisture readings, and manual crop/output records; compare against a nearby untreated block where feasible. Lowest-cost falsification: obtain permission for a 2-4 week baseline measurement before proposing equipment or software, and ask the partner to specify the decision the measurement would change. Stop if no operator will provide site access, baseline records, or a decision deadline.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrow, testable offer is field measurement and ROI verification for one irrigation retrofit or water-saving production practice, rather than a broad smart-farming platform. The economic mechanism is helping a producer or installer document water use, crop performance, and payback for an existing investment or grant/procurement decision.",
+      "title": "Water-efficiency field validation service for Chilean irrigated agriculture",
+      "type": "measurement-and-adoption wedge",
+      "unknowns": [
+        "No identified paying customer, signed pilot, quoted price, or evidence that a measurement report changes a purchase, subsidy, financing, export, or farm-management decision.",
+        "No estimate of target-farm count, reachable installer/consultant count, average project size, customer acquisition cost, or gross margin.",
+        "No proof that low-cost flow meters, soil-moisture sensors, and manual records can produce sufficiently accurate and trusted results under Chilean field conditions.",
+        "No evidence that 2–4 weeks is long enough to measure water savings, yield effects, crop quality, energy savings, or payback across relevant crops and irrigation systems.",
+        "No evidence of access to Coquimbo farms, irrigation communities, CNR-registered consultants, INDAP staff, exporters, or installers.",
+        "Unclear whether measurement costs are eligible under the relevant subsidy instruments and whether a non-registered provider can be paid within the procurement pathway.",
+        "Unclear whether the buyer needs independent verification or whether installers and consultants can self-report performance.",
+        "Unclear exposure to seasonal drought variation, water-rights constraints, electricity costs, crop mix, and differences between treated and comparison blocks.",
+        "The supplied USDA evidence was not independently triangulated here with Chilean farm-level willingness-to-pay or project-outcome data.",
+        "The 50% lower-water rice result may be a trial-specific agronomic finding and may not generalize to the target geography, crops, or retrofit-validation use case.",
+        "Which buyer has both budget authority and a decision that the report can materially change: installer, registered consultant, irrigation community, exporter, technology supplier, lender, or farm operator.",
+        "Whether a local installer or registered consultant will sponsor a pilot, provide site access, and commit to a named procurement, retrofit, financing, or compliance decision deadline.",
+        "Which single crop, irrigation system, farm-size segment, and geographic area provides a measurable outcome within an economically viable test window.",
+        "Whether measurement/reporting is eligible for reimbursement or acceptable in the relevant CNR/INDAP pathway, and whether registration or licensed engineering signoff is required.",
+        "Minimum sensor package, calibration process, maintenance responsibility, local replacement-part availability, and data-quality threshold needed for a report customers trust.",
+        "Per-site delivery hours and cost, feasible simultaneous-site utilization, chargeable price, and payback relative to the buyer's first-year economic benefit.",
+        "Whether a private buyer persists without subsidy support and whether bundled competitors can replicate the service at negligible incremental cost."
+      ],
+      "value_capture_mechanism": "Potential payment from a farm, irrigation installer, exporter, agricultural cooperative, or technology supplier for a small baseline-and-follow-up measurement project. No savings, buyer, or subsidy eligibility is assumed.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
       "discovered_at": "2026-10-29T14:56:55.188173+00:00",
@@ -11690,6 +11776,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-19T03:52:30.299844+00:00",
+      "discovery_lens": "energy_localization",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The IEA reports Chilean transmission bottlenecks, midday oversupply and 15.1% wind-and-solar curtailment in 2024, while noting storage and grid expansion as responses.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Renewables 2025",
+          "url": "https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf"
+        },
+        {
+          "claim": "The report describes Chilean geographic supply-demand mismatch, midday solar oversupply, storage arbitrage and unresolved technical, tariff and market-participation conditions.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Reducing curtailment in Chile: key to unlocking the full potential of renewable energy",
+          "url": "https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf"
+        },
+        {
+          "claim": "Industry reporting states that Chilean renewable curtailment reached 6,084 GWh in 2025 and links the problem to transmission congestion and flexibility requirements.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Solar curtailment rises in Chile as grid constraints persist",
+          "url": "https://www.pv-magazine.com/2026/02/24/solar-curtailment-rises-in-chile-as-grid-constraints-persist/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.88,
+      "falsification_conditions": [],
+      "geography": "Chile, particularly solar-congested northern zones and demand centers connected to the National Electric System",
+      "id": "opp_2a63ef90a807c2689fcc",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-19T03:52:30.402498+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use public grid and facility information to shortlist 10–20 sites with daytime operating loads in congested solar regions or evening peaks in central Chile. Obtain interval electricity data and tariff information from one consenting facility, then model a no-hardware load-shifting baseline using existing refrigeration, pumping or process schedules. The lowest-cost falsification step is to secure one paid measurement study or written permission for a two-week operational pilot. Only after measured savings exist should an EPC, battery vendor or financing partner be approached. Separately, track CNE, SEC and Coordinator rules for storage participation and connection requirements before proposing any market-facing project.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "There is a concrete economic mechanism—shift energy from low-value midday periods to higher-value evening periods or reduce a facility’s peak demand—but standalone battery ownership is capital intensive and revenue certainty is not established. A small operator should test origination and measurement around an existing load, such as refrigeration, pumping, water treatment or industrial process loads, before financing hardware.",
+      "title": "Chile’s solar curtailment creates a testable flexibility wedge around existing assets, not a case for an independent battery project",
+      "type": "flexibility_asset_origination",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential mechanisms include a paid load/energy-arbitrage assessment, equipment resale and installation referral, or a shared-savings arrangement after independently measured savings. The buyer, savings level and permissions must be established case by case; none should be presumed from the grid-level evidence.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-05T00:44:14.414222+00:00",
       "discovery_lens": "vertical_farming_economics",
       "estimated_capital": "",
@@ -12046,6 +12193,67 @@
       "type": "equipment_deployment",
       "unknowns": [],
       "value_capture_mechanism": "Potential offer: a paid crop/field suitability audit plus vendor-neutral trial coordination for one robot task, such as intra-row weeding in a defined specialty-crop block. Cash-flow source would be the grower, farm cooperative, dealer or equipment vendor only if one explicitly contracts for the service. Do not assume referral commissions, exclusivity or resale rights.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-19T03:52:30.299095+00:00",
+      "discovery_lens": "vertical_farming_economics",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Chilean project data compares hydroponic and traditional strawberry production, including investment, electricity, labor, input costs, revenues and gross margins for a 270 m² system.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Resultados y lecciones en eficiencia hídrica para la pequeña agricultura",
+          "url": "https://opia.fia.cl/601/articles-123991_archivo_01.pdf"
+        },
+        {
+          "claim": "A Northern Chile study reports seasonal lettuce costs, revenues, gross margins, energy use and water utility, while explicitly noting that economic results depend on operating costs and that some costs were not included in broader analysis.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Water Productivity and Seasonal Performance of Floating-Root Hydroponic Lettuce Under Coastal Desert Conditions in Northern Chile",
+          "url": "https://www.mdpi.com/2311-7524/12/8/972"
+        },
+        {
+          "claim": "Chile's Law 18.450 subsidy mechanism supports eligible irrigation and water-use-efficiency investments, creating a possible public-program distribution route subject to qualification and competition.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Iniciativa de inversión en riego y drenaje, presupuesto 2026",
+          "url": "https://paesa.iica.int/en/initiative-2036-irrigation-and-drainage-investment-subsidy-under-law-no-18450-2026-budget"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.84,
+      "falsification_conditions": [],
+      "geography": "Chile, especially northern and central dry-climate regions",
+      "id": "opp_d3a1c9f3bdcf55182080",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-19T03:52:30.402700+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Start with the lowest-cost falsification test: identify 5–10 existing Chilean hydroponic growers through public directories, agricultural programs or direct outreach; offer a free or low-cost one-cycle audit using plug meters, water-flow measurements and manual labor logs. Ask each participant for historical crop yield, selling price and operating costs, then produce a before/after test on one pump, dosing routine or crop block. Proceed only if at least one operator agrees in writing to pay for the next cycle or purchases the specific hardware/software component. A separate route is to monitor Chilean public agricultural procurement and irrigation-subsidy calls for eligible efficiency equipment, without assuming qualification or award.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The evidence does not justify building a capital-intensive vertical farm. It does support testing a narrower offer that improves existing small hydroponic installations: low-cost monitoring, pump/aeration controls, nutrient dosing, crop-cycle records and operating-cost benchmarking. The economic mechanism is reduced crop loss, labor time, nutrient waste or electricity use rather than speculative premium pricing.",
+      "title": "Hydroponic lettuce economics support a low-capital retrofit and operating-input wedge—not a new indoor farm",
+      "type": "operating_asset_service",
+      "unknowns": [],
+      "value_capture_mechanism": "Sell or install a narrowly scoped retrofit package, paid diagnostic, or recurring crop-cycle monitoring service only where an existing grower confirms a measurable operating problem. Do not assume savings, margins or willingness to pay before measurement.",
       "verified_sales": null,
       "vertical": "robotics_agritech",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
@@ -19419,72 +19627,18 @@
       "vertical": "innovation_adoption",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
-      "discovered_at": "2026-10-26T23:34:33.082430+00:00",
-      "discovery_lens": "cost_curve",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "USDA reports prolonged drought conditions, low reservoir levels in northern Chile, and agricultural producers’ investment in efficient irrigation, storage, and technology.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Economic Outlook for Chilean Agriculture",
-          "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Economic+Outlook+for+Chilean+Agriculture_Santiago_Chile_CI2024-0001.pdf"
-        },
-        {
-          "claim": "USDA reports that INIA began test planting a rice variety using 50% less water than traditional rice in 2025.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Biotechnology and Other New Production Technologies Annual: Chile",
-          "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Biotechnology+and+Other+New+Production+Technologies+Annual_Santiago_Chile_CI2025-0031.pdf"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.78,
-      "falsification_conditions": [],
-      "geography": "Chile, especially Coquimbo and central agricultural regions",
-      "id": "opp_1d5fe6f12eac5a48f84c",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-26T23:34:33.120027+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Partner with one local irrigation installer or farm to instrument a single block using low-cost flow meters, soil-moisture readings, and manual crop/output records; compare against a nearby untreated block where feasible. Lowest-cost falsification: obtain permission for a 2-4 week baseline measurement before proposing equipment or software, and ask the partner to specify the decision the measurement would change. Stop if no operator will provide site access, baseline records, or a decision deadline.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A narrow, testable offer is field measurement and ROI verification for one irrigation retrofit or water-saving production practice, rather than a broad smart-farming platform. The economic mechanism is helping a producer or installer document water use, crop performance, and payback for an existing investment or grant/procurement decision.",
-      "title": "Water-efficiency field validation service for Chilean irrigated agriculture",
-      "type": "measurement-and-adoption wedge",
-      "unknowns": [],
-      "value_capture_mechanism": "Potential payment from a farm, irrigation installer, exporter, agricultural cooperative, or technology supplier for a small baseline-and-follow-up measurement project. No savings, buyer, or subsidy eligibility is assumed.",
-      "verified_sales": null,
-      "vertical": "robotics_agritech",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
     }
   ],
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-18T23:21:13.752195+00:00",
+  "generated_at": "2026-12-19T03:52:56.968367+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 169,
-  "reviewed_cards": 117,
+  "reviewed_cards": 118,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 449,
-  "watch": 280
+  "total_distinct_opportunities": 451,
+  "watch": 282
 }

@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-18T23:21:13.752195+00:00
+Generated: 2026-12-19T03:52:56.968367+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 280 (0 HQ survivors, 280 watches)
+- Active research: 282 (0 HQ survivors, 282 watches)
 - Rejected opportunities excluded: 169
-- Critic-and-judge reviewed: 117
+- Critic-and-judge reviewed: 118
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -1183,6 +1183,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/843781/000003014626000437/cik0000843781_102708.htm; https://www.sec.gov/Archives/edgar/data/831114/000139834426000957/fp0097248-1_40app.htm
 
+### Water-efficiency field validation service for Chilean irrigated agriculture [opp_1d5fe6f12eac5a48f84c]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile, especially Coquimbo and central agricultural regions
+- Thesis: A narrow, testable offer is field measurement and ROI verification for one irrigation retrofit or water-saving production practice, rather than a broad smart-farming platform. The economic mechanism is helping a producer or installer document water use, crop performance, and payback for an existing investment or grant/procurement decision.
+- Value capture: Potential payment from a farm, irrigation installer, exporter, agricultural cooperative, or technology supplier for a small baseline-and-follow-up measurement project. No savings, buyer, or subsidy eligibility is assumed.
+- Participation hypothesis: Partner with one local irrigation installer or farm to instrument a single block using low-cost flow meters, soil-moisture readings, and manual crop/output records; compare against a nearby untreated block where feasible. Lowest-cost falsification: obtain permission for a 2-4 week baseline measurement before proposing equipment or software, and ask the partner to specify the decision the measurement would change. Stop if no operator will provide site access, baseline records, or a decision deadline.
+- Critic/judge: The water-constraint signal and a bounded measurement wedge are credible enough for research, but this is not yet a demonstrated robotics/agritech business. The proposal identifies a plausible job—verifying whether a specific irrigation retrofit or practice changes water use, pumping cost, yield, quality, or subsidy documentation—but has no identified accountable buyer, paid pilot, decision-linked reporting requirement, or evidence that
+- Next evidence gaps: No identified paying customer, signed pilot, quoted price, or evidence that a measurement report changes a purchase, subsidy, financing, export, or farm-management d; No estimate of target-farm count, reachable installer/consultant count, average project size, customer acquisition cost, or gross margin.; No proof that low-cost flow meters, soil-moisture sensors, and manual records can produce sufficiently accurate and trusted results under Chilean field conditions.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Economic+Outlook+for+Chilean+Agriculture_Santiago_Chile_CI2024-0001.pdf; https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Biotechnology+and+Other+New+Production+Technologies+Annual_Santiago_Chile_CI2025-0031.pdf
+
 ### Per-acre robotic weeding/scouting deployment for specialty-crop growers priced out of ownership [opp_70d50801d0b809f81137]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States specialty-crop regions
 - Thesis: The likely bottleneck is not proof that automation can work, but access to equipment and crop-specific operating capability for growers who cannot justify a capital purchase. A narrow wedge is a paid, per-acre deployment using an existing robot, drone or sensing platform for one measurable task such as mechanical weeding, crop scouting or targeted spraying.
@@ -1403,6 +1413,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://publico.transbank.cl/es/web/centro-de-ayuda//como-vender-online-desde-celular; https://publico.transbank.cl/documents/20129/47886099/GUIA%2BDE%2BUSO%2BSMART%2BPOS%2B2025.pdf; https://listado.mercadolibre.cl/nfc-sticker
 
+### Chile’s solar curtailment creates a testable flexibility wedge around existing assets, not a case for an independent battery project [opp_2a63ef90a807c2689fcc]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile, particularly solar-congested northern zones and demand centers connected to the National Electric System
+- Thesis: There is a concrete economic mechanism—shift energy from low-value midday periods to higher-value evening periods or reduce a facility’s peak demand—but standalone battery ownership is capital intensive and revenue certainty is not established. A small operator should test origination and measurement around an existing load, such as refrigeration, pumping, water treatment or industrial process loads, before financing hardware.
+- Value capture: Potential mechanisms include a paid load/energy-arbitrage assessment, equipment resale and installation referral, or a shared-savings arrangement after independently measured savings. The buyer, savings level and permissions must be established case by case; none should be presumed from the grid-level evidence.
+- Participation hypothesis: Use public grid and facility information to shortlist 10–20 sites with daytime operating loads in congested solar regions or evening peaks in central Chile. Obtain interval electricity data and tariff information from one consenting facility, then model a no-hardware load-shifting baseline using existing refrigeration, pumping or process schedules. The lowest-cost falsification step is to secure one paid measurement study or written permission for a two-week operational pilot. Only after measured savings exist should an EPC, battery vendor or f
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf; https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf; https://www.pv-magazine.com/2026/02/24/solar-curtailment-rises-in-chile-as-grid-constraints-persist/
+
 ### CNR-qualified irrigation retrofit package for small farms and water-user organizations [opp_88d1129cd5cb0236b936]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile, with an initial focus on Atacama, Coquimbo, Maule and other regions covered by CNR contests
 - Thesis: The economically testable wedge is not building a new vertical farm; it is supplying standardized drip irrigation, pumping, filtration, controls and water-measurement packages that fit an existing subsidy and application workflow. The subsidy can reduce the farmer’s required cash contribution, but approval, eligibility, land and water-right documentation remain constraints.
@@ -1462,6 +1482,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://www.haggertyagrobotics.com/farmdroid-fd20; https://www.nedo.go.jp/content/100981086.pdf
+
+### Hydroponic lettuce economics support a low-capital retrofit and operating-input wedge—not a new indoor farm [opp_d3a1c9f3bdcf55182080]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile, especially northern and central dry-climate regions
+- Thesis: The evidence does not justify building a capital-intensive vertical farm. It does support testing a narrower offer that improves existing small hydroponic installations: low-cost monitoring, pump/aeration controls, nutrient dosing, crop-cycle records and operating-cost benchmarking. The economic mechanism is reduced crop loss, labor time, nutrient waste or electricity use rather than speculative premium pricing.
+- Value capture: Sell or install a narrowly scoped retrofit package, paid diagnostic, or recurring crop-cycle monitoring service only where an existing grower confirms a measurable operating problem. Do not assume savings, margins or willingness to pay before measurement.
+- Participation hypothesis: Start with the lowest-cost falsification test: identify 5–10 existing Chilean hydroponic growers through public directories, agricultural programs or direct outreach; offer a free or low-cost one-cycle audit using plug meters, water-flow measurements and manual labor logs. Ask each participant for historical crop yield, selling price and operating costs, then produce a before/after test on one pump, dosing routine or crop block. Proceed only if at least one operator agrees in writing to pay for the next cycle or purchases the specific hardware/
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://opia.fia.cl/601/articles-123991_archivo_01.pdf; https://www.mdpi.com/2311-7524/12/8/972; https://paesa.iica.int/en/initiative-2036-irrigation-and-drainage-investment-subsidy-under-law-no-18450-2026-budget
 
 ### Independent field-service and leasing wedge around autonomous agricultural robots [opp_6ec905db3915e1dcfb85]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States
@@ -2802,13 +2832,3 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://arxiv.org/abs/2611.05392; https://arxiv.org/abs/2608.14707
-
-### Water-efficiency field validation service for Chilean irrigated agriculture [opp_1d5fe6f12eac5a48f84c]
-- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile, especially Coquimbo and central agricultural regions
-- Thesis: A narrow, testable offer is field measurement and ROI verification for one irrigation retrofit or water-saving production practice, rather than a broad smart-farming platform. The economic mechanism is helping a producer or installer document water use, crop performance, and payback for an existing investment or grant/procurement decision.
-- Value capture: Potential payment from a farm, irrigation installer, exporter, agricultural cooperative, or technology supplier for a small baseline-and-follow-up measurement project. No savings, buyer, or subsidy eligibility is assumed.
-- Participation hypothesis: Partner with one local irrigation installer or farm to instrument a single block using low-cost flow meters, soil-moisture readings, and manual crop/output records; compare against a nearby untreated block where feasible. Lowest-cost falsification: obtain permission for a 2-4 week baseline measurement before proposing equipment or software, and ask the partner to specify the decision the measurement would change. Stop if no operator will provide site access, baseline records, or a decision deadline.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Economic+Outlook+for+Chilean+Agriculture_Santiago_Chile_CI2024-0001.pdf; https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Biotechnology+and+Other+New+Production+Technologies+Annual_Santiago_Chile_CI2025-0031.pdf

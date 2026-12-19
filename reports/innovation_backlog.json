@@ -1667,6 +1667,43 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use public grid and facility information to shortlist 10–20 sites with daytime operating loads in congested solar regions or evening peaks in central Chile. Obtain interval electricity data and tariff information from one consenting facility, then model a no-hardware load-shifting baseline using existing refrigeration, pumping or process schedules. The lowest-cost falsification step is to secure one paid measurement study or written permission for a two-week operational pilot. Only after measured savings exist should an EPC, battery vendor or financing partner be approached. Separately, track CNE, SEC and Coordinator rules for storage participation and connection requirements before proposing any market-facing project.",
+      "current_thesis": "There is a concrete economic mechanism—shift energy from low-value midday periods to higher-value evening periods or reduce a facility’s peak demand—but standalone battery ownership is capital intensive and revenue certainty is not established. A small operator should test origination and measurement around an existing load, such as refrigeration, pumping, water treatment or industrial process loads, before financing hardware.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile, particularly solar-congested northern zones and demand centers connected to the National Electric System",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile’s solar curtailment creates a testable flexibility wedge around existing assets, not a case for an independent battery project",
+      "opportunity_id": "opp_2a63ef90a807c2689fcc",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf",
+        "https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf",
+        "https://www.pv-magazine.com/2026/02/24/solar-curtailment-rises-in-chile-as-grid-constraints-persist/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential mechanisms include a paid load/energy-arbitrage assessment, equipment resale and installation referral, or a shared-savings arrangement after independently measured savings. The buyer, savings level and permissions must be established case by case; none should be presumed from the grid-level evidence.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Start with one accessible small manufacturer or industrial facility and obtain permission to perform a non-invasive baseline using an ultrasonic leak detector and temporary power/pressure logging. Produce a one-page quantified findings report before proposing any paid work. Independently check the facility's utility and state incentive programs, including whether the manufacturer is eligible for ITAC-style implementation support. Do not assume access, savings, grant eligibility, or a success fee until confirmed in writing.",
       "current_thesis": "A small manufacturer may have a documented, measurable operating-cost reduction available from leak detection, pressure optimization, controls, or VFD installation, but the opportunity requires plant-specific measurement rather than a generic efficiency claim.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9633,6 +9670,43 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Start with the lowest-cost falsification test: identify 5–10 existing Chilean hydroponic growers through public directories, agricultural programs or direct outreach; offer a free or low-cost one-cycle audit using plug meters, water-flow measurements and manual labor logs. Ask each participant for historical crop yield, selling price and operating costs, then produce a before/after test on one pump, dosing routine or crop block. Proceed only if at least one operator agrees in writing to pay for the next cycle or purchases the specific hardware/software component. A separate route is to monitor Chilean public agricultural procurement and irrigation-subsidy calls for eligible efficiency equipment, without assuming qualification or award.",
+      "current_thesis": "The evidence does not justify building a capital-intensive vertical farm. It does support testing a narrower offer that improves existing small hydroponic installations: low-cost monitoring, pump/aeration controls, nutrient dosing, crop-cycle records and operating-cost benchmarking. The economic mechanism is reduced crop loss, labor time, nutrient waste or electricity use rather than speculative premium pricing.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile, especially northern and central dry-climate regions",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Hydroponic lettuce economics support a low-capital retrofit and operating-input wedge—not a new indoor farm",
+      "opportunity_id": "opp_d3a1c9f3bdcf55182080",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://opia.fia.cl/601/articles-123991_archivo_01.pdf",
+        "https://www.mdpi.com/2311-7524/12/8/972",
+        "https://paesa.iica.int/en/initiative-2036-irrigation-and-drainage-investment-subsidy-under-law-no-18450-2026-budget"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell or install a narrowly scoped retrofit package, paid diagnostic, or recurring crop-cycle monitoring service only where an existing grower confirms a measurable operating problem. Do not assume savings, margins or willingness to pay before measurement.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Do not purchase a robot initially. Select one crop cluster, interview growers and crop consultants, and obtain written demand for a paid scouting or mapping trial using an existing commercially available platform or manual baseline. Compare the customer’s current cost and decision output with one defined robot-enabled task. Falsify if at least three growers will not commit to a paid trial, deposit, or access to a field under their existing operating permissions.",
       "current_thesis": "The testable wedge is not inventing a robot. It is validating whether a local operator can sell crop-specific deployment, mapping, monitoring or seasonal access around an existing robot to growers who cannot justify ownership. The capital intensity and agronomic integration risk make a broker/operator model more falsifiable than buying equipment first.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10608,9 +10682,13 @@
       "founder_hours_ongoing_unverified_estimate": "",
       "geography": "Chile, especially Coquimbo and central agricultural regions",
       "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
+        "No identified paying customer, signed pilot, quoted price, or evidence that a measurement report changes a purchase, subsidy, financing, export, or farm-management decision.",
+        "No estimate of target-farm count, reachable installer/consultant count, average project size, customer acquisition cost, or gross margin.",
+        "No proof that low-cost flow meters, soil-moisture sensors, and manual records can produce sufficiently accurate and trusted results under Chilean field conditions.",
+        "No evidence that 2–4 weeks is long enough to measure water savings, yield effects, crop quality, energy savings, or payback across relevant crops and irrigation systems.",
+        "No evidence of access to Coquimbo farms, irrigation communities, CNR-registered consultants, INDAP staff, exporters, or installers.",
+        "Unclear whether measurement costs are eligible under the relevant subsidy instruments and whether a non-registered provider can be paid within the procurement pathway.",
+        "Unclear whether the buyer needs independent verification or whether installers and consultants can self-report performance."
       ],
       "investment_authorized": false,
       "name": "Water-efficiency field validation service for Chilean irrigated agriculture",
@@ -10635,7 +10713,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-18T23:21:13.949091+00:00",
+  "generated_at": "2026-12-19T03:52:57.116618+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
