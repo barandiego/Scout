@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 285
+Candidates: 286
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1659,6 +1659,18 @@ Candidates: 285
 - Critical gaps: Whether ATENA access is open to external vendors, consultants, and service providers, or restricted to regulated/registered participants.; Whether CMF will accept third-party test reports or require participants to use only official certification and sandbox procedures.; The number of entities that will actually need external help, segmented by banks, payment providers, account-information providers, and fintech applicants.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://cmfchile.cl/portal/prensa/625/w4-article-113897.html
+
+## Chile Open Finance interoperability test harness for SFA readiness
+- Status: watch | open_finance_chile
+- Current idea: Financial institutions and prospective SFA participants must reduce technical uncertainty and demonstrate interoperability before the system becomes fully operational. The directly testable gap is not generic fintech consulting, but reusable testing evidence for specific SFA interfaces, consent flows, security controls and directory interoperability.
+- Potential economic capture: A small operator could package an executable conformance-test suite, synthetic-data fixtures and a findings report for one defined SFA integration surface. The economic mechanism would be payment for a bounded pre-production verification artifact, not a claim of regulatory certification.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Whether ATENA is fully accessible to prospective participants, whether it has stable APIs, complete documentation, test credentials, rate limits, logs, and exportable evidence suitable for enterprise procurement.; Whether CMF, auditors, banks, or counterparties recognize an independent conformance report as useful evidence rather than requiring their own tests or ATENA results.; The number of institutions that lack adequate internal SFA testing capability and have discretionary budget for an external provider.
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec; https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html
 
 ## Chile Open Finance interoperability test harness for smaller regulated participants
 - Status: watch | open_finance_chile

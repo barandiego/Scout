@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-19T16:31:30.483098+00:00
+Generated: 2026-12-19T22:46:39.723097+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['geographic_arbitrage', 'ai_open_source', 'public_markets']
-- raw_candidates: 2
-- parseable_candidates: 2
-- normalized_candidates: 2
+- lenses: ['physical_commerce', 'regulation_infrastructure', 'robotics_automation']
+- raw_candidates: 1
+- parseable_candidates: 1
+- normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 6
+- grounded_sources: 3
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 0
+- judge_attempts: 1
 - critic_reviews: 1
-- judge_reviews: 0
+- judge_reviews: 1
 - survivors: 0
-- watches: 2
-- rejected: 1
+- watches: 1
+- rejected: 0
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.0292786
+- cost_usd: 0.05701325
 - cost_uncertain: False
-- budget_remaining_usd: 0.0507214
+- budget_remaining_usd: 0.02298675
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Public-market exposure to contracted AI-colocation conversion, with delivery-risk downside: deferred_by_review_cap
 - Chile SFA API conformance harness for ATENA and NCG 514 testing: deferred_by_review_cap
 - NFC reputation-and-order touchpoints for Chilean restaurants and local service businesses: deferred_by_review_cap
 - Screening and operating flexibility for Chilean solar sites exposed to curtailment: deferred_by_review_cap
@@ -51,12 +50,13 @@ No survivors. Scout does not manufacture a daily winner.
 - Chile inventoryless product route with visible supplier pricing, but demand and net economics still unproven: deferred_by_review_cap
 - Chile Open Finance API conformance-testing harness for early participants: deferred_by_review_cap
 - Chile landed-cost and customs-status layer for low-value cross-border sellers: deferred_by_review_cap
+- Chile Open Finance interoperability test harness for SFA readiness: The regulatory premise is sufficiently grounded: CMF has published the SFA regulation and technical materials and launched ATENA as a pre-production environment, with the cited official material supporting a July 2027 SFA entry-into-force framework and later phased milestones. However, this is not yet an HQ-worthy business thesis. The proposed product risks duplicating functions ATENA already provides—integration, standards-conformance, and interoperability testing—while an independent findings report has no demonstrated regulatory, audit, counterparty, or release-governance standing. Technical and legal access to ATENA or participant endpoints for an external commercial tester remains unverified, as does willingness of regulated buyers to pay rather than use internal teams or incumbent integrators. A narrow consented/synthetic-data wedge could survive only if it produces evidence a specific regulated payer actually uses in its internal approval or vendor-procurement process; it must not be positioned as CMF certification.
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
+    "deep_review_lane=fresh",
     "research_queue_unreviewed=151"
   ],
   "stages": [
@@ -65,31 +65,26 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 23,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/gen-ai-inference-architecture-and-best-practices-on-aws/gen-ai-inference-architecture-and-best-practices-on-aws.pdf",
-        "https://docs.cloud.google.com/docs/compute-area/accelerator-performance-benchmarking",
-        "https://huggingface.co/PrimeIntellect/MiniMax-M2.5-bf16",
-        "https://mlcommons.org/2025/09/small-llm-inference-5-1/",
-        "https://sellercentral.amazon.com/help/hub/reference/external/GNGH4LV7UTXDJ382?locale=en_us",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://github.com/Anthrobotics/wolf-actuator",
+        "https://github.com/Westwood-Robotics/EN02-OP",
+        "https://github.com/Zw-awa/PulseAxis",
+        "https://github.com/aaedmusa/OpenQDD-V1",
+        "https://github.com/lixinswitchpi/dummy2",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf?facet=app&mode=dark",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
         "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/82752%3ACMF-issues-regulation-governing-the-Open-Finance-System-as-part-of-the-Fintech-Act",
-        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
-        "https://www.itpro.com/workplace-technology/open-source/open-weight-ai-models-benefits-and-risks-explained",
-        "https://www.oecd.org/en/publications/consumption-tax-trends-2026_1597a636-en/full-report/value-added-taxes-main-design-features-and-trends_72c996c5.html",
-        "https://www.sii.cl/destacados/iva_bienes/",
-        "https://www.sii.cl/noticias/2025/220925noti01pcr.htm",
-        "https://www.sii.cl/vat/general_instruction_39_2025.pdf",
-        "https://www.techradar.com/pro/msi-edgemesa-n-ai-mini-pc-review",
-        "https://www.thespecialsituationreport.com/p/the-special-situation-report-235",
-        "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
-        "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
-        "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-        "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds"
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
+        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2024041585&seq=1",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html",
+        "https://www.cmfchile.cl/portal/principal/623/articles-109331_doc_pdf.pdf",
+        "https://www.shopify.com/es/blog/productos-mas-vendidos-en-chile"
       ]
     },
     {
@@ -108,86 +103,111 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 3,
-      "retry_justified": false
-    },
-    {
       "stage": "critic",
-      "candidate_id": "opp_6ec905db3915e1dcfb85",
+      "candidate_id": "opp_2c44a4ad2247983326a7",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 21,
+      "grounded_source_count": 36,
       "search_source_urls": [
-        "https://fieldbot.ai/",
-        "https://kyron-robotics.com/",
-        "https://roboworx.io/faq",
-        "https://www.demeterobotics.com/",
-        "https://www.reddit.com/r/JoinOwntric/comments/1ubua3f/chipotlebacked_greenfield_robotics_opened_a_reg_a/",
-        "https://www.roboreliance.com/",
-        "https://www.roboreliance.com/about/faq/who-services-agricultural-robots",
-        "https://www.roboreliance.com/agricultural",
-        "https://www.robotlab.com/capabilities/agriculture/",
-        "https://www.sec.gov/Archives/edgar/data/1760404/000110465926075802/tm2617498d1_ex13.htm",
-        "https://www.sec.gov/Archives/edgar/data/1760404/000110465926104951/tm2617498d6_partiiandiii.htm",
-        "https://www.sec.gov/Archives/edgar/data/1760404/000110465926106664/tm2617498d8_253g2.htm",
-        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
-        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
-        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
-        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
-        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
-        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
-        "https://www.uvm.edu/extension/news/six-robotic-weeders-are-coming-vermont",
-        "https://www.youtube.com/watch?v=wNsiTFMoN88",
-        "https://www.youtube.com/watch?v=xrOoIDLmhz0"
+        "https://biblio.hacienda.cl/estado-de-la-hacienda-publica-2024/iii-inversion-y-mercado-de-capitales",
+        "https://cdn.hacienda.cl/asset/hacienda_prod/attachment/5486dd534089a7860a903b167998eb67623373fc90025bc64dd9661fbfe3fce3/1769809527?_expiration=1776777910&_hash=AwJfUl8qaEBxc5ESe13l3qAGVUMzOZxKrgmuV4o1d9U",
+        "https://chambers.com/practice-guides/guides/banking-regulation-2027/chile/law-and-practice",
+        "https://fronterabanking.com/hot-topics/latam/open-finance-latin-america-compared/",
+        "https://openfinance.institute/regulacion/chile",
+        "https://openfinanceconnect.cl/en/",
+        "https://openfinanceconnect.cl/registro-gratuito/",
+        "https://www.camara.cl/cms/2026/11/13/camara-concluyo-despacho-del-presupuesto-2027/",
+        "https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=325576",
+        "https://www.camara.cl/legislacion/ProyectosDeLey/oficios.aspx?prmBOLETIN=18216-05&prmID=18872",
+        "https://www.camara.cl/legislacion/ProyectosDeLey/oficios.aspx?prmBOLETIN=18643-05&prmID=19325",
+        "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18524-05&prmID=19204",
+        "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18702-05&prmID=19391",
+        "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=18872",
+        "https://www.camara.cl/legislacion/proyectosdeley/tramitacion.aspx?prmBOLETIN=18246-18&prmID=18908",
+        "https://www.camara.cl/legislacion/proyectosdeley/tramitacion.aspx?prmBOLETIN=18286-03&prmID=18962",
+        "https://www.camara.cl/legislacion/proyectosdeley/tramitacion.aspx?prmBOLETIN=18643-05&prmID=19325",
+        "https://www.camara.cl/verDoc.aspx?prmID=18872&prmTIPO=INICIATIVA",
+        "https://www.camara.cl/verDoc.aspx?prmID=281076&prmTipo=DOCUMENTO_COMISIONSESIONACTA",
+        "https://www.camara.cl/verDoc.aspx?prmID=28440&prmTIPO=INFORMEPLEY",
+        "https://www.camara.cl/verDoc.aspx?prmID=37259&prmTipo=DOCUMENTO_COMISIONDOCUMENTO",
+        "https://www.camara.cl/verDoc.aspx?prmID=76627&prmTipo=DOCUMENTO_COMISIONINFORME",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/100482%3ACMF-pone-en-consulta-publica-modificaciones-a-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas-SFA",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-100979_doc_pdf.pdf?ts=1764095949",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
+        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
+        "https://www.globallegalinsights.com/practice-areas/banking-and-finance-laws-and-regulations/chile/",
+        "https://www.hacienda.cl/noticias-y-eventos/noticias/cmf-publica-norma-que-regula-el-sistema-de-finanzas-abiertas-en-el-marco-de-la",
+        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000127/mncsept26.htm"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_6ec905db3915e1dcfb85",
-      "coercions": [
-        "contrary_evidence"
-      ]
+      "candidate_id": "opp_2c44a4ad2247983326a7",
+      "coercions": []
+    },
+    {
+      "stage": "judge",
+      "candidate_id": "opp_2c44a4ad2247983326a7",
+      "response_status": "completed",
+      "incomplete_reason": "",
+      "grounded_source_count": 0,
+      "search_source_urls": []
+    },
+    {
+      "stage": "judge",
+      "candidate_id": "opp_2c44a4ad2247983326a7",
+      "coercions": []
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 212,
-      "cache_write_tokens": 5408,
+      "reasoning_tokens": 289,
+      "cache_write_tokens": 5522,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0148306,
+      "cumulative_cost_usd": 0.0141835,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13777,
+      "input_tokens": 13963,
       "cached_tokens": 0,
-      "output_tokens": 1504,
+      "output_tokens": 929,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0148306
+      "estimated_cost_usd": 0.0141835
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 203,
-      "cache_write_tokens": 5316,
+      "reasoning_tokens": 189,
+      "cache_write_tokens": 5555,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0292786,
+      "cumulative_cost_usd": 0.03973925,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13603,
+      "input_tokens": 18074,
       "cached_tokens": 0,
-      "output_tokens": 1218,
-      "web_search_calls": 1,
-      "estimated_cost_usd": 0.014448
+      "output_tokens": 1386,
+      "web_search_calls": 2,
+      "estimated_cost_usd": 0.02555575
+    },
+    {
+      "stage": "judge",
+      "available": true,
+      "reasoning_tokens": 67,
+      "cache_write_tokens": 3960,
+      "accounting_notes": [],
+      "cumulative_cost_usd": 0.05701325,
+      "model": "gpt-5.6-terra",
+      "input_tokens": 3963,
+      "cached_tokens": 0,
+      "output_tokens": 614,
+      "web_search_calls": 0,
+      "estimated_cost_usd": 0.017274
     }
   ]
 }

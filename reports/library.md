@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-19T16:31:30.954882+00:00
+Generated: 2026-12-19T22:46:40.139550+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 285 (0 HQ survivors, 285 watches)
+- Active research: 286 (0 HQ survivors, 286 watches)
 - Rejected opportunities excluded: 171
-- Critic-and-judge reviewed: 118
+- Critic-and-judge reviewed: 119
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -72,6 +72,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Number of entities that will actually participate in the Chilean Open Finance System rather than merely being technically eligible.; Which participant categories will have the highest implementation burden and discretionary budget.; Whether CMF will provide additional certification, test cases, sample data, automated validation, or versioned conformance tooling.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.cl/portal/principal/613/w3-article-92556.html; https://chirgwin.cl/en/chile-advances-the-implementation-of-its-open-finance-system/
+
+### Chile Open Finance interoperability test harness for SFA readiness [opp_2c44a4ad2247983326a7]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Financial institutions and prospective SFA participants must reduce technical uncertainty and demonstrate interoperability before the system becomes fully operational. The directly testable gap is not generic fintech consulting, but reusable testing evidence for specific SFA interfaces, consent flows, security controls and directory interoperability.
+- Value capture: A small operator could package an executable conformance-test suite, synthetic-data fixtures and a findings report for one defined SFA integration surface. The economic mechanism would be payment for a bounded pre-production verification artifact, not a claim of regulatory certification.
+- Participation hypothesis: Build a minimal test harness against the publicly available SFA technical specifications or ATENA documentation, using only synthetic data. Contact five Chilean fintechs, financial software vendors or regulated institutions that publicly identify SFA preparation as relevant, and offer a no-cost 30-minute test run limited to one integration flow. Falsify the opportunity if no technically responsible contact will provide a test endpoint, documentation or paid discovery commitment after direct outreach. Do not represent the work as CMF approval or
+- Critic/judge: The regulatory premise is sufficiently grounded: CMF has published the SFA regulation and technical materials and launched ATENA as a pre-production environment, with the cited official material supporting a July 2027 SFA entry-into-force framework and later phased milestones. However, this is not yet an HQ-worthy business thesis. The proposed product risks duplicating functions ATENA already provides—integration, standards-conformance,
+- Next evidence gaps: Whether ATENA is fully accessible to prospective participants, whether it has stable APIs, complete documentation, test credentials, rate limits, logs, and exportabl; Whether CMF, auditors, banks, or counterparties recognize an independent conformance report as useful evidence rather than requiring their own tests or ATENA results; The number of institutions that lack adequate internal SFA testing capability and have discretionary budget for an external provider.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec; https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html
 
 ### Chile Open-Finance readiness test for consented account-data products [opp_a2fbd8ab977c54bdcf99]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

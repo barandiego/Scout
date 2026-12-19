@@ -573,6 +573,98 @@
     {
       "ai_leverage": "",
       "authorized_for_execution": false,
+      "contrary_evidence": [
+        "CMF explicitly launched ATENA on September 30, 2026 to let institutions test integrations, verify conformity with technical standards, test interoperability with the Directory of Participants, and validate business models before SFA entry into force. This is direct evidence that the proposed testing problem exists, but also that the regulator is supplying a core part of the solution. Source: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "CMF's June 1, 2026 amendment incorporated Technical Annex No. 3, published developer-facing technical specifications, formalized a trial period, and delayed the effective date to July 2027. This supports a real preparation window but indicates that the technical baseline and operating process have recently changed, creating scope and rework risk. Source: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "CMF's published schedule identifies ATENA in October 2026, SFA entry into force on July 3, 2027, and further registration or participation milestones in September 2027, July 2028, and October 2028. The phased schedule weakens the claim of a single near-term deadline and permits staged purchasing or postponement. Source: https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
+        "A Chilean capital-markets reform bill was still in second constitutional trámite as of December 2026. The available evidence reviewed here does not establish that it changes the SFA date, but ongoing legislative activity means the July 2027 assumption should not be treated as immutable. Source: https://www.camara.cl/legislacion/ProyectosDeLey/oficios.aspx?prmBOLETIN=18643-05&prmID=19325"
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-12-19T22:46:16.508897+00:00",
+      "discovery_lens": "regulation_infrastructure",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that ATENA enables institutions to test integrations, verify adequacy with technical standards, perform interoperability tests and prepare for SFA participation before the stated July 2027 entry into force.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System"
+        },
+        {
+          "claim": "CMF states that NCG No. 514 regulates the SFA and that the regulation has a 24-month vacatio period intended for technological preparation and development by participants.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF publishes regulation governing the Open Finance System under the Fintec Law",
+          "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec"
+        },
+        {
+          "claim": "CMF describes the SFA implementation timeline, technical preparation requirements and a public procurement-related project for the SFA website.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF signs agreement to build the Open Finance System website",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [
+        "No technically responsible contact among at least 15 qualified Chilean institutions or vendors agrees to provide documentation, a sandbox endpoint, or a structured discovery call.",
+        "At least five qualified prospects confirm that ATENA and internal tooling fully cover the proposed test scope at no incremental cost.",
+        "No prospect accepts a paid pilot, paid discovery, or written procurement pathway within 60 days of delivering a working synthetic-data demonstration.",
+        "The harness produces findings that customers cannot use in internal release approval, vendor selection, audit evidence, or regulator-facing preparation.",
+        "CMF or ATENA documentation prohibits external automated testing, commercial redistribution, or the proposed integration method.",
+        "The SFA effective date is delayed materially beyond July 3, 2027, or the relevant technical requirements are changed enough to invalidate the prototype.",
+        "A competitor or incumbent provider offers equivalent testing, reporting, and implementation support at a price or trust level that makes a small operator uneconomic."
+      ],
+      "geography": "Chile",
+      "id": "opp_2c44a4ad2247983326a7",
+      "judge_reviewed": true,
+      "judgment": "The regulatory premise is sufficiently grounded: CMF has published the SFA regulation and technical materials and launched ATENA as a pre-production environment, with the cited official material supporting a July 2027 SFA entry-into-force framework and later phased milestones. However, this is not yet an HQ-worthy business thesis. The proposed product risks duplicating functions ATENA already provides—integration, standards-conformance, and interoperability testing—while an independent findings report has no demonstrated regulatory, audit, counterparty, or release-governance standing. Technical and legal access to ATENA or participant endpoints for an external commercial tester remains unverified, as does willingness of regulated buyers to pay rather than use internal teams or incumbent integrators. A narrow consented/synthetic-data wedge could survive only if it produces evidence a specific regulated payer actually uses in its internal approval or vendor-procurement process; it must not be positioned as CMF certification.",
+      "last_record_updated_at": "2026-12-19T22:46:39.478371+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether ATENA is fully accessible to prospective participants, whether it has stable APIs, complete documentation, test credentials, rate limits, logs, and exportable evidence suitable for enterprise procurement.",
+        "Whether CMF, auditors, banks, or counterparties recognize an independent conformance report as useful evidence rather than requiring their own tests or ATENA results.",
+        "The number of institutions that lack adequate internal SFA testing capability and have discretionary budget for an external provider.",
+        "Actual buyer, budget owner, purchasing cycle, expected price, and willingness to pay for a bounded test run.",
+        "The competitive landscape in Chile, including incumbent systems integrators, local compliance firms, API-security vendors, and vendors already contracted by large institutions."
+      ],
+      "participation_path": "Build a minimal test harness against the publicly available SFA technical specifications or ATENA documentation, using only synthetic data. Contact five Chilean fintechs, financial software vendors or regulated institutions that publicly identify SFA preparation as relevant, and offer a no-cost 30-minute test run limited to one integration flow. Falsify the opportunity if no technically responsible contact will provide a test endpoint, documentation or paid discovery commitment after direct outreach. Do not represent the work as CMF approval or regulatory certification.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Financial institutions and prospective SFA participants must reduce technical uncertainty and demonstrate interoperability before the system becomes fully operational. The directly testable gap is not generic fintech consulting, but reusable testing evidence for specific SFA interfaces, consent flows, security controls and directory interoperability.",
+      "title": "Chile Open Finance interoperability test harness for SFA readiness",
+      "type": "compliance_testing_asset",
+      "unknowns": [
+        "Whether ATENA is fully accessible to prospective participants, whether it has stable APIs, complete documentation, test credentials, rate limits, logs, and exportable evidence suitable for enterprise procurement.",
+        "Whether CMF, auditors, banks, or counterparties recognize an independent conformance report as useful evidence rather than requiring their own tests or ATENA results.",
+        "The number of institutions that lack adequate internal SFA testing capability and have discretionary budget for an external provider.",
+        "Actual buyer, budget owner, purchasing cycle, expected price, and willingness to pay for a bounded test run.",
+        "The competitive landscape in Chile, including incumbent systems integrators, local compliance firms, API-security vendors, and vendors already contracted by large institutions.",
+        "Whether technical specifications, consent flows, directory behavior, security controls, or implementation dates will change before or during the trial period.",
+        "Whether a U.S.-based or non-Chilean operator can obtain local trust, Spanish-language delivery capability, data-protection compliance, insurance, and vendor onboarding.",
+        "Whether test harness maintenance will be a one-time project or require recurring updates as ATENA and SFA specifications evolve.",
+        "Which exact buyer has an urgent, budgeted workflow: for example, a regulated data recipient or provider needing release-approval evidence for one specified SFA interface.",
+        "Whether prospective users can legally and technically grant an external vendor sandbox access, test credentials, logs, and permission to automate tests using synthetic data.",
+        "Whether an independent artifact can be accepted in a customer's internal security/compliance gate, supplier selection, or audit file despite not being regulatory certification.",
+        "ATENA's practical API completeness, stability, documentation, test-data support, evidence export, access controls, and restrictions on third-party tooling.",
+        "Competitive pricing and capabilities of Chilean systems integrators, API-security firms, compliance consultancies, and incumbent vendors.",
+        "Paid-pilot conversion, procurement pathway, and recurring maintenance economics for a Spanish-language, locally trusted provider."
+      ],
+      "value_capture_mechanism": "A small operator could package an executable conformance-test suite, synthetic-data fixtures and a findings report for one defined SFA integration surface. The economic mechanism would be payment for a bounded pre-production verification artifact, not a claim of regulatory certification.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": true,
       "discovered_at": "2026-12-01T14:17:06.825646+00:00",
@@ -19801,13 +19893,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-19T16:31:30.954882+00:00",
+  "generated_at": "2026-12-19T22:46:40.139550+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 171,
-  "reviewed_cards": 118,
+  "reviewed_cards": 119,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 456,
-  "watch": 285
+  "total_distinct_opportunities": 457,
+  "watch": 286
 }
