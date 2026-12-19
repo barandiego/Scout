@@ -268,6 +268,43 @@
       "category": "chile_localization",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Start with a no-permission validation tool using public SII rules: input item price, shipping, insurance, destination, and VAT-collection status; output an auditable classification and customer-facing explanation. Test it on 30 real product listings from foreign sellers shipping to Chile, then ask sellers or freight forwarders to validate the outputs against their current checkout/customs process. Lowest-cost falsification: manually process 20 cases and seek three paid pre-orders or one integration request; abandon if users say existing marketplace tooling already solves the problem or refuse to share a concrete error case.",
+      "current_thesis": "The change creates a concrete calculation and workflow problem for foreign merchants, marketplaces, and Chilean buyers: determine whether the per-item delivered value is under USD 500, identify who must collect VAT, and generate the information needed for faster customs release.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile landed-cost and customs-status layer for low-value cross-border sellers",
+      "opportunity_id": "opp_25996a07d0ea4a913398",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Find the smallest Chilean workflow whose economics differ from the original geography.",
+        "Secure lawful access, partners and after-sales support rather than copy protected technology.",
+        "Run a buyer interview or mock listing to falsify assumptions before capital commitment."
+      ],
+      "supporting_source_urls": [
+        "https://www.sii.cl/destacados/iva_bienes/",
+        "https://www.sii.cl/noticias/2025/220925noti01pcr.htm",
+        "https://sellercentral.amazon.com/help/hub/reference/external/GNGH4LV7UTXDJ382?locale=en_us"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A narrow product could be a Chile-specific landed-cost calculator and order-data validator sold as a Shopify/WooCommerce plugin, spreadsheet/API, or marketplace integration. A payer is not verified; the economic test is whether cross-border sellers or logistics intermediaries will pay for fewer checkout errors, customs delays, or support contacts.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "chile_localization",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Build a narrow version covering 20 commonly imported SKUs and the registered/non-registered platform distinction using the SII and Aduanas rules. Publish a free sample with source links, then contact publicly listed Chilean importers, ecommerce sellers, and procurement communities to test whether five users will pay for a one-time individualized landed-cost comparison. Falsify cheaply by asking 20 target users for one recent order and measuring whether the calculator changes a sourcing or checkout decision; stop if users will not provide an order or report a usable decision benefit. Do not scrape or redistribute platform data without checking terms.",
       "current_thesis": "A reproducible Spanish-language landed-cost and checkout-comparison asset could help small Chilean merchants, procurement teams, and frequent importers decide whether to source through registered platforms, domestic distributors, or alternative suppliers. The economic mechanism is reduced landed-cost uncertainty and fewer clearance surprises, not a claim of guaranteed savings.",
       "founder_hours_initial_unverified_estimate": "",
@@ -4306,6 +4343,43 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "A narrowly scoped automated test harness, mock API environment or certification-preparation package could charge for software access or paid test execution. No public evidence was found here that a specific participant already budgets for or purchases this product.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Build a minimal open-source-compatible harness covering one documented flow: account-list, balance, and transaction retrieval using synthetic customers and consent states. Use ATENA and the CMF developer materials as the integration target; do not claim production access or regulatory approval. Contact a small sample of Chilean fintechs, banks, and integration vendors with a working demo and ask for a paid pilot or a written statement of the exact test artifacts they currently lack. Lowest-cost falsification: spend one week implementing the three endpoints and obtain at least five discovery calls; abandon if no target will review the demo or pay for a narrowly scoped pilot.",
+      "current_thesis": "Financial institutions and prospective information/payment service providers have a defined technical target and a pre-production environment, creating a narrow opportunity for a reusable test-data generator, API contract tester, consent-flow simulator, and regression suite rather than a broad consulting practice.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance API conformance-testing harness for early participants",
+      "opportunity_id": "opp_fa6e97e559b7ba83decd",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A small operator could sell or license a self-hosted test harness, charge for implementation of institution-specific test cases, or provide paid support around conformance evidence. The payer is not yet verified; likely targets are institutions preparing integrations or technology vendors serving them, but willingness to pay must be tested directly.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -9856,43 +9930,6 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Do not buy inventory first. Select one crop and geography served by a robot manufacturer, identify farms already using or publicly trialing autonomous equipment, and offer a paid field-readiness assessment covering access, mapping, charging, safety and staffing. Falsification step: contact the manufacturer and ten target farms; proceed only if the manufacturer confirms a channel/service route and at least one farm agrees to a paid or deposit-backed pilot. Otherwise treat the opportunity as unverified.",
-      "current_thesis": "The executable gap is not inventing another robot; it is reducing adoption friction for farms that cannot justify or operationally support a full purchase. A local deployment, monitoring and maintenance layer could participate where the manufacturer permits third-party service or channel partners.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "United States",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Independent field-service and leasing wedge around autonomous agricultural robots",
-      "opportunity_id": "opp_6ec905db3915e1dcfb85",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
-        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
-        "Arrange a bounded field validation with an actual farm operator before scaling."
-      ],
-      "supporting_source_urls": [
-        "https://www.sec.gov/Archives/edgar/data/1760404/000110465926075802/tm2617498d1_partiiandiii.htm",
-        "https://www.demeterobotics.com/",
-        "https://www.harnix.md/"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Potential cash-flow sources are manufacturer-paid deployment/service contracts, farm-paid short-term leasing, or per-acre/per-field operating fees. The evidence confirms leasing and farm deployment, but does not establish third-party reseller authorization, local service margins, or a farm's willingness to pay an independent operator.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "robotics_agritech",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Select one imported robot family appearing in Chilean trade data but not already covered by a clearly identified official local service partner. Build a one-page service offer limited to inspection, commissioning, or maintenance; contact importers listed in public trade records and relevant factories, logistics operators, agricultural firms, or labs. Lowest-cost falsification: interview five importers or operators and ask whether they currently have local commissioning/service coverage and whether they would pay for one defined intervention; stop if all have incumbent coverage or decline a paid diagnostic. Do not claim authorization, exclusivity, or technical competence without supplier confirmation.",
       "current_thesis": "The evidence supports testing a narrower wedge around commissioning, field maintenance, spare-parts coordination, operator training, or application-specific integration for imported brands that lack a visible local service channel. It does not prove an unmet buyer need or seller scarcity.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10785,7 +10822,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-19T09:52:53.706008+00:00",
+  "generated_at": "2026-12-19T16:31:31.131613+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

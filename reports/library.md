@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-19T09:52:53.520966+00:00
+Generated: 2026-12-19T16:31:30.954882+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 284 (0 HQ survivors, 284 watches)
-- Rejected opportunities excluded: 170
+- Active research: 285 (0 HQ survivors, 285 watches)
+- Rejected opportunities excluded: 171
 - Critic-and-judge reviewed: 118
 - Autonomous execution authorization: 0
 
@@ -1293,6 +1293,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://cochid.cl/es-latam/servicios/; https://recalar.cl/; https://www.mercadolibre.cl/mas-vendidos/MLC1423
 
+### Chile landed-cost and customs-status layer for low-value cross-border sellers [opp_25996a07d0ea4a913398]
+- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
+- Thesis: The change creates a concrete calculation and workflow problem for foreign merchants, marketplaces, and Chilean buyers: determine whether the per-item delivered value is under USD 500, identify who must collect VAT, and generate the information needed for faster customs release.
+- Value capture: A narrow product could be a Chile-specific landed-cost calculator and order-data validator sold as a Shopify/WooCommerce plugin, spreadsheet/API, or marketplace integration. A payer is not verified; the economic test is whether cross-border sellers or logistics intermediaries will pay for fewer checkout errors, customs delays, or support contacts.
+- Participation hypothesis: Start with a no-permission validation tool using public SII rules: input item price, shipping, insurance, destination, and VAT-collection status; output an auditable classification and customer-facing explanation. Test it on 30 real product listings from foreign sellers shipping to Chile, then ask sellers or freight forwarders to validate the outputs against their current checkout/customs process. Lowest-cost falsification: manually process 20 cases and seek three paid pre-orders or one integration request; abandon if users say existing marketp
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.sii.cl/destacados/iva_bienes/; https://www.sii.cl/noticias/2025/220925noti01pcr.htm; https://sellercentral.amazon.com/help/hub/reference/external/GNGH4LV7UTXDJ382?locale=en_us
+
 ### Chile marketplace wedge: validate agro work tools before inventory purchase [opp_7d631ddb63a30b716e94]
 - Status: WATCH_REQUIRES_VALIDATION | ecommerce_niches | Chile
 - Thesis: The reported demand-to-listing ratio is a screening signal for a narrow product test, not proof of sales or margin. The main risk is that the third-party keyword estimates may be inaccurate and that shipping, marketplace fees, tax, returns, and supplier cost could eliminate contribution margin.
@@ -1302,6 +1312,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://teclazo.com/blog/que-vender-en-mercado-libre-chile-2026; https://developers.mercadolibre.cl/en_us/manage-project-apps/trends; https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf
+
+### Chile Open Finance API conformance-testing harness for early participants [opp_fa6e97e559b7ba83decd]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Financial institutions and prospective information/payment service providers have a defined technical target and a pre-production environment, creating a narrow opportunity for a reusable test-data generator, API contract tester, consent-flow simulator, and regression suite rather than a broad consulting practice.
+- Value capture: A small operator could sell or license a self-hosted test harness, charge for implementation of institution-specific test cases, or provide paid support around conformance evidence. The payer is not yet verified; likely targets are institutions preparing integrations or technology vendors serving them, but willingness to pay must be tested directly.
+- Participation hypothesis: Build a minimal open-source-compatible harness covering one documented flow: account-list, balance, and transaction retrieval using synthetic customers and consent states. Use ATENA and the CMF developer materials as the integration target; do not claim production access or regulatory approval. Contact a small sample of Chilean fintechs, banks, and integration vendors with a working demo and ask for a paid pilot or a written statement of the exact test artifacts they currently lack. Lowest-cost falsification: spend one week implementing the thr
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
 
 ### Chile Open Finance conformance-test asset for pre-registration and sandbox integration [opp_606587550e22658b9edd]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -1492,16 +1512,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://opia.fia.cl/601/articles-123991_archivo_01.pdf; https://www.mdpi.com/2311-7524/12/8/972; https://paesa.iica.int/en/initiative-2036-irrigation-and-drainage-investment-subsidy-under-law-no-18450-2026-budget
-
-### Independent field-service and leasing wedge around autonomous agricultural robots [opp_6ec905db3915e1dcfb85]
-- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States
-- Thesis: The executable gap is not inventing another robot; it is reducing adoption friction for farms that cannot justify or operationally support a full purchase. A local deployment, monitoring and maintenance layer could participate where the manufacturer permits third-party service or channel partners.
-- Value capture: Potential cash-flow sources are manufacturer-paid deployment/service contracts, farm-paid short-term leasing, or per-acre/per-field operating fees. The evidence confirms leasing and farm deployment, but does not establish third-party reseller authorization, local service margins, or a farm's willingness to pay an independent operator.
-- Participation hypothesis: Do not buy inventory first. Select one crop and geography served by a robot manufacturer, identify farms already using or publicly trialing autonomous equipment, and offer a paid field-readiness assessment covering access, mapping, charging, safety and staffing. Falsification step: contact the manufacturer and ten target farms; proceed only if the manufacturer confirms a channel/service route and at least one farm agrees to a paid or deposit-backed pilot. Otherwise treat the opportunity as unverified.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/1760404/000110465926075802/tm2617498d1_partiiandiii.htm; https://www.demeterobotics.com/; https://www.harnix.md/
 
 ### Inventoryless Chilean bathroom-accessibility bundle: bidet attachment plus grab bar [opp_2a886a90b40548f7a2a1]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile

@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 284
+Candidates: 285
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -87,6 +87,18 @@ Candidates: 284
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://cochid.cl/es-latam/servicios/; https://recalar.cl/; https://www.mercadolibre.cl/mas-vendidos/MLC1423
+
+## Chile landed-cost and customs-status layer for low-value cross-border sellers
+- Status: watch | chile_localization
+- Current idea: The change creates a concrete calculation and workflow problem for foreign merchants, marketplaces, and Chilean buyers: determine whether the per-item delivered value is under USD 500, identify who must collect VAT, and generate the information needed for faster customs release.
+- Potential economic capture: A narrow product could be a Chile-specific landed-cost calculator and order-data validator sold as a Shopify/WooCommerce plugin, spreadsheet/API, or marketplace integration. A payer is not verified; the economic test is whether cross-border sellers or logistics intermediaries will pay for fewer checkout errors, customs delays, or support contacts.
+- **Research routes to test (NOT validated claims):**
+  - Find the smallest Chilean workflow whose economics differ from the original geography.
+  - Secure lawful access, partners and after-sales support rather than copy protected technology.
+  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.sii.cl/destacados/iva_bienes/; https://www.sii.cl/noticias/2025/220925noti01pcr.htm; https://sellercentral.amazon.com/help/hub/reference/external/GNGH4LV7UTXDJ382?locale=en_us
 
 ## Chile low-value import VAT and landed-cost decision asset
 - Status: watch | chile_localization
@@ -1383,6 +1395,18 @@ Candidates: 284
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.sipa.columbia.edu/sites/default/files/2026-06/IDB_Sotelino_FinalReport_ForPublication.pdf
+
+## Chile Open Finance API conformance-testing harness for early participants
+- Status: watch | open_finance_chile
+- Current idea: Financial institutions and prospective information/payment service providers have a defined technical target and a pre-production environment, creating a narrow opportunity for a reusable test-data generator, API contract tester, consent-flow simulator, and regression suite rather than a broad consulting practice.
+- Potential economic capture: A small operator could sell or license a self-hosted test harness, charge for implementation of institution-specific test cases, or provide paid support around conformance evidence. The payer is not yet verified; likely targets are institutions preparing integrations or technology vendors serving them, but willingness to pay must be tested directly.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
 
 ## Chile Open Finance cash-flow underwriting adapter for MSME lenders
 - Status: watch | open_finance_chile
@@ -3111,18 +3135,6 @@ Candidates: 284
 - Critical gaps: Whether any target manufacturer permits independent deployment, mapping, maintenance, remote monitoring, or customer-facing operation.; Whether manufacturer warranties, software licenses, telemetry systems, and safety policies restrict third-party intervention.; Actual number of deployed robots in the target U.S. region, crop mix, operating season length, and service-call density.
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/1760404/000110465926075802/tm2617498d1_partiiandiii.htm; https://www.haggertyagrobotics.com/farmdroid-fd20; https://www.agricultural-robotics.com/robot/robot-one
-
-## Independent field-service and leasing wedge around autonomous agricultural robots
-- Status: watch | robotics_agritech
-- Current idea: The executable gap is not inventing another robot; it is reducing adoption friction for farms that cannot justify or operationally support a full purchase. A local deployment, monitoring and maintenance layer could participate where the manufacturer permits third-party service or channel partners.
-- Potential economic capture: Potential cash-flow sources are manufacturer-paid deployment/service contracts, farm-paid short-term leasing, or per-acre/per-field operating fees. The evidence confirms leasing and farm deployment, but does not establish third-party reseller authorization, local service margins, or a farm's willingness to pay an independent operator.
-- **Research routes to test (NOT validated claims):**
-  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
-  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
-  - Arrange a bounded field validation with an actual farm operator before scaling.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.sec.gov/Archives/edgar/data/1760404/000110465926075802/tm2617498d1_partiiandiii.htm; https://www.demeterobotics.com/; https://www.harnix.md/
 
 ## Independent integration and after-sales wedge for imported low- and mid-priced robots
 - Status: watch | robotics_agritech

@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-19T09:52:53.089440+00:00
+Generated: 2026-12-19T16:31:30.483098+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['remote_paid_evaluation', 'inventoryless_product_validation', 'fixed_scope_paid_research_asset']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['geographic_arbitrage', 'ai_open_source', 'public_markets']
+- raw_candidates: 2
+- parseable_candidates: 2
+- normalized_candidates: 2
 - normalization_rejected: 0
 - grounded_sources: 6
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 1
+- judge_attempts: 0
 - critic_reviews: 1
-- judge_reviews: 1
+- judge_reviews: 0
 - survivors: 0
 - watches: 2
 - rejected: 1
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.04336925
+- cost_usd: 0.0292786
 - cost_uncertain: False
-- budget_remaining_usd: 0.03663075
+- budget_remaining_usd: 0.0507214
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,8 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Micro-warehouse and local-fulfillment wedge for marketplace sellers exposed to delivery-price competition: deferred_by_review_cap
-- Local implementation and maintenance subcontracting around autonomous cleaning robots: deferred_by_review_cap
 - Public-market exposure to contracted AI-colocation conversion, with delivery-risk downside: deferred_by_review_cap
 - Chile SFA API conformance harness for ATENA and NCG 514 testing: deferred_by_review_cap
 - NFC reputation-and-order touchpoints for Chilean restaurants and local service businesses: deferred_by_review_cap
@@ -51,13 +49,15 @@ No survivors. Scout does not manufacture a daily winner.
 - Hydroponic lettuce economics support a low-capital retrofit and operating-input wedge—not a new indoor farm: deferred_by_review_cap
 - Freya Spanish transcription project open to Chile applicants at published $15/hour: deferred_by_review_cap
 - Chile inventoryless product route with visible supplier pricing, but demand and net economics still unproven: deferred_by_review_cap
+- Chile Open Finance API conformance-testing harness for early participants: deferred_by_review_cap
+- Chile landed-cost and customs-status layer for low-value cross-border sellers: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
-    "research_queue_unreviewed=150"
+    "deep_review_lane=backlog",
+    "research_queue_unreviewed=151"
   ],
   "stages": [
     {
@@ -65,26 +65,31 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 23,
       "search_source_urls": [
-        "https://app.outlier.ai/opportunities/4477038005",
-        "https://assets.kpmg.com/content/dam/kpmg/cl/pdf/2025/09/2025-09-taxlegal-highlights.pdf",
-        "https://ciborg.cl/blog/como-hacer-dropshipping-en-chile/",
-        "https://ciborg.cl/blog/como-iniciar-un-negocio-de-dropshipping-en-chile/",
-        "https://jobs.telusdigital.com/jobs/18154786",
-        "https://jobs.telusdigital.com/search/cfm3/spanish/cfm5/ai-community-artificial-intelligence/jobs?ns_category=artificial-intelligence",
-        "https://jobs.telusdigital.com/search/cfm5/ai-community-artificial-intelligence/jobs/in/country/chile?ns_category=artificial-intelligence",
-        "https://outlier.ai/faq?ajs=9f394286-2cb7-47ca-bd52-72c1e800e7c2%29",
-        "https://www.flashdrop.cl/",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
-        "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf",
-        "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf",
-        "https://www.oneforma.com/join/freya/?loc=es_CL",
-        "https://www.oneforma.com/join/kawaii/",
-        "https://www.oneforma.com/projects/ht-and-mtpe-adaptation-source-target-language/?project_id=c08981ce-4729-4c3d-9b1d-e4a84cb87201&project_name=ht-and-mtpe-adaptation",
-        "https://www.tiendanube.com/blog/dropshipping-chile/",
-        "https://www4.sii.cl/gabineteAdmInternet/descargaArchivo?acc=download&extension=pdf&id=fc7beec8-45e1-4508-837b-5e2a41ec6fbc&mediaType=application%2Fpdf&nombreDocumento=893-06%2F04%2F2021.pdf"
+        "https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/gen-ai-inference-architecture-and-best-practices-on-aws/gen-ai-inference-architecture-and-best-practices-on-aws.pdf",
+        "https://docs.cloud.google.com/docs/compute-area/accelerator-performance-benchmarking",
+        "https://huggingface.co/PrimeIntellect/MiniMax-M2.5-bf16",
+        "https://mlcommons.org/2025/09/small-llm-inference-5-1/",
+        "https://sellercentral.amazon.com/help/hub/reference/external/GNGH4LV7UTXDJ382?locale=en_us",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/82752%3ACMF-issues-regulation-governing-the-Open-Finance-System-as-part-of-the-Fintech-Act",
+        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
+        "https://www.itpro.com/workplace-technology/open-source/open-weight-ai-models-benefits-and-risks-explained",
+        "https://www.oecd.org/en/publications/consumption-tax-trends-2026_1597a636-en/full-report/value-added-taxes-main-design-features-and-trends_72c996c5.html",
+        "https://www.sii.cl/destacados/iva_bienes/",
+        "https://www.sii.cl/noticias/2025/220925noti01pcr.htm",
+        "https://www.sii.cl/vat/general_instruction_39_2025.pdf",
+        "https://www.techradar.com/pro/msi-edgemesa-n-ai-mini-pc-review",
+        "https://www.thespecialsituationreport.com/p/the-special-situation-report-235",
+        "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds"
       ]
     },
     {
@@ -99,7 +104,7 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
@@ -114,122 +119,75 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
-      "index": 2,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_d72ace658441bf8e9aa4",
+      "candidate_id": "opp_6ec905db3915e1dcfb85",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 26,
+      "grounded_source_count": 21,
       "search_source_urls": [
-        "https://aitrainingindex.com/guide/how-to-join-telus-digital-ai",
-        "https://assets.ctfassets.net/3viuren4us1n/1xfP6qPsFNhQZHyoGzC64u/09888b4f1764a93d7df83dcee5a94e43/TIXT_2024_Sustainability___ESG_Report.pdf?INTCMP=ti_investors_link_pdf-sustainability-report_notification-banner",
-        "https://assets.ctfassets.net/3viuren4us1n/2MwPWOYnbnG4ymvj8gudTT/93812ba6445690bde210bc0aa49950a2/TIXT_Investor_Presentation_.pdf",
-        "https://assets.ctfassets.net/3viuren4us1n/7Is3KTyGYuK6wG4BYlfa9C/08840fef56e4eb58b47562b1106dbb62/TELUS_Digital_AI_Data_Solutions_Brochure_2025.pdf",
-        "https://cazvid.com/en/job/online-data-analyst-spanish-speakers-in-chile-c5173fcf",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-chile-at-telus-digital-4458161707",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-cl-at-telus-digital-ai-community-4499233319",
-        "https://cl.trabajo.org/oferta-5490-303bba9417fd1f25a7b46ce446236990",
-        "https://humanswanted.io/jobs/online-data-analyst-chile-at-telus-digital-530a90bc9bc6",
-        "https://jobs.telusdigital.com/jobs/18154786",
-        "https://jobs.telusdigital.com/jobs/18154786-online-data-analyst-chile",
-        "https://jobs.thenomadaz.com/es/job/online-data-analyst-spanish-cl-telus-digital-ai-community",
-        "https://www.businessjobboard.com/jobs/remote-job-online-data-analyst-chile-ea031cbc",
-        "https://www.indeed.com/cmp/Telus-Digital-3/reviews?fcountry=ALL&fjobtitle=Data+analyst&ftext=Online+data+analyst",
-        "https://www.reddit.com/r/MLjobs/comments/1ttu1bl/parttime_opportunity_online_data_analyst/",
-        "https://www.reddit.com/r/TELUSinternational/comments/187ohxz",
-        "https://www.reddit.com/r/TELUSinternational/comments/1avkgvr",
-        "https://www.reddit.com/r/TELUSinternational/comments/1fz3f5d",
-        "https://www.reddit.com/r/TELUSinternational/comments/1lo7b2a/is_this_legit/",
-        "https://www.reddit.com/r/TELUSinternational/comments/1m20paf",
-        "https://www.reddit.com/r/Welocalize/comments/1offv9l",
-        "https://www.reddit.com/r/beermoneyindia/comments/1s3akw9/site_spotlight_5_telus_digital_ai_community_what/",
-        "https://www.telusdigital.com/media/neat-evaluation-cx-services-transformation.pdf",
-        "https://www.thebotfaculty.com/jobs/online-data-analyst-chile-telus-digital-jc8ecfgn54",
-        "https://www.youtube.com/watch?v=DkTAso-FvLk",
-        "https://www.youtube.com/watch?v=vO0h9GPgoT0"
+        "https://fieldbot.ai/",
+        "https://kyron-robotics.com/",
+        "https://roboworx.io/faq",
+        "https://www.demeterobotics.com/",
+        "https://www.reddit.com/r/JoinOwntric/comments/1ubua3f/chipotlebacked_greenfield_robotics_opened_a_reg_a/",
+        "https://www.roboreliance.com/",
+        "https://www.roboreliance.com/about/faq/who-services-agricultural-robots",
+        "https://www.roboreliance.com/agricultural",
+        "https://www.robotlab.com/capabilities/agriculture/",
+        "https://www.sec.gov/Archives/edgar/data/1760404/000110465926075802/tm2617498d1_ex13.htm",
+        "https://www.sec.gov/Archives/edgar/data/1760404/000110465926104951/tm2617498d6_partiiandiii.htm",
+        "https://www.sec.gov/Archives/edgar/data/1760404/000110465926106664/tm2617498d8_253g2.htm",
+        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1760404/000176040426000003/form_car.pdf",
+        "https://www.uvm.edu/extension/news/six-robotic-weeders-are-coming-vermont",
+        "https://www.youtube.com/watch?v=wNsiTFMoN88",
+        "https://www.youtube.com/watch?v=xrOoIDLmhz0"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_d72ace658441bf8e9aa4",
+      "candidate_id": "opp_6ec905db3915e1dcfb85",
       "coercions": [
         "contrary_evidence"
       ]
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_d72ace658441bf8e9aa4",
-      "response_status": "completed",
-      "incomplete_reason": "",
-      "grounded_source_count": 0,
-      "search_source_urls": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_d72ace658441bf8e9aa4",
-      "coercions": []
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 299,
-      "cache_write_tokens": 5123,
+      "reasoning_tokens": 212,
+      "cache_write_tokens": 5408,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01501235,
+      "cumulative_cost_usd": 0.0148306,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13401,
+      "input_tokens": 13777,
       "cached_tokens": 0,
-      "output_tokens": 1730,
+      "output_tokens": 1504,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01501235
+      "estimated_cost_usd": 0.0148306
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 131,
-      "cache_write_tokens": 5190,
+      "reasoning_tokens": 203,
+      "cache_write_tokens": 5316,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02903425,
+      "cumulative_cost_usd": 0.0292786,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13604,
+      "input_tokens": 13603,
       "cached_tokens": 0,
-      "output_tokens": 868,
+      "output_tokens": 1218,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0140219
-    },
-    {
-      "stage": "judge",
-      "available": true,
-      "reasoning_tokens": 176,
-      "cache_write_tokens": 2746,
-      "accounting_notes": [],
-      "cumulative_cost_usd": 0.04336925,
-      "model": "gpt-5.6-terra",
-      "input_tokens": 2749,
-      "cached_tokens": 0,
-      "output_tokens": 622,
-      "web_search_calls": 0,
-      "estimated_cost_usd": 0.014335
+      "estimated_cost_usd": 0.014448
     }
   ]
 }

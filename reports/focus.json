@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-19T09:52:53.520966+00:00",
+  "generated_at": "2026-12-19T16:31:30.954882+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 112,
+      "other_cards_in_theme": 113,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -29,7 +29,7 @@
     },
     {
       "opportunity_id": "opp_99de522ad05d0e01cebc",
-      "other_cards_in_theme": 1,
+      "other_cards_in_theme": 0,
       "reviewed": true,
       "status": "watch",
       "theme": "robotics_agritech:independent_field_service",
@@ -103,15 +103,15 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 113,
-      "share": 0.398,
+      "cards": 114,
+      "share": 0.4,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 121,
+  "theme_count": 122,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -194,6 +194,7 @@
         "opp_fe74ec40585e4bc1a5e9",
         "opp_0e376520007ff15ddff6",
         "opp_cc2a00eedc350241f089",
+        "opp_fa6e97e559b7ba83decd",
         "opp_993ac5d080c7042af44c",
         "opp_82f282d8dc0896390ee7",
         "opp_8c21e3ab01eded9b19de",
@@ -229,7 +230,7 @@
         "opp_5c603a2e6caca8c56d4c",
         "opp_174a8ae7c761bebe0936"
       ],
-      "count": 113,
+      "count": 114,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 69,
       "theme": "chile_open_finance"
@@ -322,16 +323,6 @@
     },
     {
       "all_opportunity_ids": [
-        "opp_99de522ad05d0e01cebc",
-        "opp_6ec905db3915e1dcfb85"
-      ],
-      "count": 2,
-      "representative_id": "opp_99de522ad05d0e01cebc",
-      "reviewed_count": 1,
-      "theme": "robotics_agritech:independent_field_service"
-    },
-    {
-      "all_opportunity_ids": [
         "opp_e7a5a6fff0dd02fe68ae"
       ],
       "count": 1,
@@ -419,6 +410,15 @@
       "representative_id": "opp_82838b5800630d925c53",
       "reviewed_count": 0,
       "theme": "chile_localization:irrigation_kit_retrofit"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_25996a07d0ea4a913398"
+      ],
+      "count": 1,
+      "representative_id": "opp_25996a07d0ea4a913398",
+      "reviewed_count": 0,
+      "theme": "chile_localization:landed_cost_customs"
     },
     {
       "all_opportunity_ids": [
@@ -1178,6 +1178,15 @@
     },
     {
       "all_opportunity_ids": [
+        "opp_99de522ad05d0e01cebc"
+      ],
+      "count": 1,
+      "representative_id": "opp_99de522ad05d0e01cebc",
+      "reviewed_count": 1,
+      "theme": "robotics_agritech:independent_field_service"
+    },
+    {
+      "all_opportunity_ids": [
         "opp_27db6d85dc13eb5a18c0"
       ],
       "count": 1,
@@ -1366,6 +1375,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 284,
+  "total_original_cards": 285,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }
