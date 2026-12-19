@@ -1,55 +1,43 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 7100000.0,
-      "buyer": "UNIVERSIDAD DE LA FRONTERA",
-      "closes_at": "2026-12-20T12:00:00",
-      "code": "5586-3750-COT26",
-      "estimated_budget": 7100000.0,
-      "name": "M/D  Impresión de los libros",
+      "available_budget_clp": 7280000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-21T18:00:00",
+      "code": "5441-594-COT26",
+      "estimated_budget": 7280000.0,
+      "name": "TPS / CONTRATACIÓN DE SERVICIO DE MANTENCION Y REPARACION DE AUTOCLAVE  ( Depto. Medicina Preventiva)",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 3000000.0,
-      "buyer": "UNIVERSIDAD DE LA FRONTERA",
-      "closes_at": "2026-12-20T12:00:00",
-      "code": "5586-3749-COT26",
-      "estimated_budget": 3000000.0,
-      "name": "M/D  50 MESAS PLEGABLES",
+      "available_budget_clp": 494802.0,
+      "buyer": "Ilustre Municipalidad de Longaví Depto. de Salud",
+      "closes_at": "2026-12-22T08:00:00",
+      "code": "4089-394-COT26",
+      "estimated_budget": 494802.0,
+      "name": "Banqueta 4 asientos",
       "products": 1,
-      "region": "Región de la Araucanía"
+      "region": "Región del Maule"
     },
     {
-      "available_budget_clp": 750000.0,
-      "buyer": "UNIVERSIDAD DE LA FRONTERA",
-      "closes_at": "2026-12-20T21:00:00",
-      "code": "5586-3747-COT26",
-      "estimated_budget": 750000.0,
-      "name": "M/D COMPUTADOR",
-      "products": 1,
-      "region": "Región de la Araucanía"
-    },
-    {
-      "available_budget_clp": 464238.0,
-      "buyer": "I MUNICIPALIDAD DE VILCUN",
-      "closes_at": "2026-12-20T11:00:00",
-      "code": "3494-598-COT26",
-      "estimated_budget": 464238.0,
-      "name": "MANTENCION DE EXTINTORES PARA JARDINES INFANTILES - SOLICITUD DE COMPRA Nº14688",
+      "available_budget_clp": 3500000.0,
+      "buyer": "I MUNICIPALIDAD DE LAUTARO",
+      "closes_at": "2026-12-21T09:00:00",
+      "code": "4179-339-COT26",
+      "estimated_budget": 3500000.0,
+      "name": "Adquisición de bicicletas para Dirección de Desarrollo Comunitario.",
       "products": 1,
       "region": "Región de la Araucanía"
     }
   ],
-  "active_structurally_reconstructable_count": 4,
+  "active_structurally_reconstructable_count": 3,
   "diagnostics": {
-    "api_failures": {
-      "api_rate_limited": 7
-    },
+    "api_failures": {},
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 13,
+    "details_fetched": 20,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -61,24 +49,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-19T05:28:05Z",
-  "inserted_history": 13,
+  "generated_at": "2026-12-19T14:21:27Z",
+  "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_API_ERRORS",
+  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
   "phase1": {
-    "records": 13,
+    "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 2
+      "no_observable_competitive_prices": 6
     },
-    "resolved": 9,
-    "structurally_reconstructable": 11,
-    "with_observable_quote_totals": 7,
-    "with_purchase_order_indicator": 1
+    "resolved": 17,
+    "structurally_reconstructable": 14,
+    "with_observable_quote_totals": 11,
+    "with_purchase_order_indicator": 5
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-19T05:28:05Z"
+    "changed_to": "2026-12-19T14:21:27Z"
   }
 }
