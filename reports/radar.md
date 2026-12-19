@@ -1,16 +1,34 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-19T05:31:39.585179+00:00
+Generated: 2026-12-19T14:26:20.092163+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 166
+- New this cycle: 186
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
-- Categories: agriculture 733, ai 111, commerce 1, energy 589, robotics 366
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 735, ai 109, commerce 1, energy 592, robotics 363
 
 ## Recently encountered signals
+
+### ishi774/JALSENSE
+- Source: https://github.com/ishi774/JALSENSE
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Techno-economic evaluation of photovoltaic and concentrated solar power systems with thermal and battery storage in Syria
+- Source: https://doi.org/10.1016/j.egyr.2026.110037
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Comparative Analysis of Off-Grid Photovoltaic Systems with Battery Storage, Hydrogen, and Hybrid Systems in the Legal Amazon
+- Source: https://doi.org/10.1109/sepoc72189.2026.11822853
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
 
 ### AbdulHafeez4096/smart-kisan
 - Source: https://github.com/AbdulHafeez4096/smart-kisan
@@ -440,24 +458,6 @@ Generated: 2026-12-19T05:31:39.585179+00:00
 
 ### yatharthburde-debug/agroverse
 - Source: https://github.com/yatharthburde-debug/agroverse
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Degradation-aware techno-economic assessment of grid-connected photovoltaic–battery energy storage systems under tropical climate conditions
-- Source: https://doi.org/10.1016/j.est.2026.126079
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Research on Energy Optimization Management Technology for Grid-Connected Microgrids Based on Solid-State Battery Energy Storage
-- Source: https://doi.org/10.54254/2755-2721/2027.39734
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### hassanouammou/PotatoIoT
-- Source: https://github.com/hassanouammou/PotatoIoT
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
