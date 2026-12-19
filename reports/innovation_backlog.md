@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 282
+Candidates: 284
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1119,6 +1119,18 @@ Candidates: 282
 - Critical gaps: Chile-specific hourly or per-task rate; Probability of passing screening and receiving a project; Whether the advertised role remains open as of the applicant's submission date
 - Possible initial budget:
 - Source URLs: https://app.outlier.ai/login?job_post_id=4476998005; https://outlier.ai/
+
+## Freya Spanish transcription project open to Chile applicants at published $15/hour
+- Status: watch | geographic_arbitrage
+- Current idea: A Chile-based native or near-native Spanish speaker with a computer, headphones and stable internet can test access to a stated hourly-paid data-production assignment without paying an application fee. The stated rate is not evidence of guaranteed hours or acceptance.
+- Potential economic capture: Complete the language test, practice file and approved transcription work; cash flow would come from OneForma/Centific for accepted work, subject to project availability, quality review and payout-account eligibility.
+- **Research routes to test (NOT validated claims):**
+  - Test a foreign-proven product with verifiable Chilean competitor coverage and local price/feature comparisons.
+  - Localise distribution, after-sales support or financing rather than merely translating a product.
+  - Use an authorised small supplier quote and real buyer signal before import.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.oneforma.com/join/freya/?loc=es_CL; https://www.oneforma.com/join/kawaii/
 
 ## Midstream critical-minerals processing is becoming a strategic bottleneck
 - Status: watch | geographic_arbitrage
@@ -2643,6 +2655,18 @@ Candidates: 282
 - Critical gaps: Whether fund administrators, transfer agents, or tokenization platforms currently pay separately for external workflow-test tooling.; The identity of the economic buyer and whether the budget sits with compliance, operations, engineering, vendor management, or implementation teams.; Required test coverage across chains, smart-contract standards, transfer-agent systems, investor-accounting systems, and exception-management procedures.
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/843781/000003014626000437/cik0000843781_102708.htm; https://www.sec.gov/Archives/edgar/data/831114/000139834426000957/fp0097248-1_40app.htm
+
+## Chile inventoryless product route with visible supplier pricing, but demand and net economics still unproven
+- Status: watch | physical_distribution
+- Current idea: The platform provides a concrete low-inventory participation route and visible gross price spreads, but the evidence does not establish actual buyer demand, marketplace conversion, return rates, taxes, failed-delivery costs or net margin. This is therefore only a controlled product-validation wedge, not a verified business opportunity.
+- Potential economic capture: Potential spread between the operator's selling price and Flashdrop's supplier cost after delivery, platform, payment, tax, return and customer-acquisition costs. No net unit economics should be assumed from the displayed suggested prices.
+- **Research routes to test (NOT validated claims):**
+  - Compare local product availability to supplier catalogs and independent consumer interest.
+  - Check import, tax, return, certification and delivery economics before estimating margin.
+  - Try a legitimate pre-order/waitlist test with transparent fulfillment conditions.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.flashdrop.cl/; https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf
 
 ## Copper-scrap traceability and recovery-data wedge for midstream processors
 - Status: watch | physical_distribution

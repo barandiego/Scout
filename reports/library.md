@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-19T03:52:56.968367+00:00
+Generated: 2026-12-19T09:52:53.520966+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 282 (0 HQ survivors, 282 watches)
-- Rejected opportunities excluded: 169
+- Active research: 284 (0 HQ survivors, 284 watches)
+- Rejected opportunities excluded: 170
 - Critic-and-judge reviewed: 118
 - Autonomous execution authorization: 0
 
@@ -1813,6 +1813,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/documents/formula-grant-program-infographic; https://www.energy.gov/oe/funding-opportunities-and-requests-information
 
+### Chile inventoryless product route with visible supplier pricing, but demand and net economics still unproven [opp_ab1f9534b4e47ad611d2]
+- Status: WATCH_REQUIRES_VALIDATION | physical_distribution | Chile
+- Thesis: The platform provides a concrete low-inventory participation route and visible gross price spreads, but the evidence does not establish actual buyer demand, marketplace conversion, return rates, taxes, failed-delivery costs or net margin. This is therefore only a controlled product-validation wedge, not a verified business opportunity.
+- Value capture: Potential spread between the operator's selling price and Flashdrop's supplier cost after delivery, platform, payment, tax, return and customer-acquisition costs. No net unit economics should be assumed from the displayed suggested prices.
+- Participation hypothesis: Choose one small, non-regulated item from the public catalog, request written confirmation of current stock, delivery coverage, return handling, payment-on-delivery remittance and all fees, then test demand manually through a no-cost local listing or direct pre-order conversation before paying for ads, Shopify or inventory. Falsification threshold: if the supplier will not confirm fulfillment terms, or ten targeted outreach attempts produce no qualified buyer interest, stop. Treat the displayed supplier/suggested-price spread as unverified unti
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.flashdrop.cl/; https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf
+
 ### Chile low-value import VAT and landed-cost decision asset [opp_aee80b389d96a34344be]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
 - Thesis: A reproducible Spanish-language landed-cost and checkout-comparison asset could help small Chilean merchants, procurement teams, and frequent importers decide whether to source through registered platforms, domestic distributors, or alternative suppliers. The economic mechanism is reduced landed-cost uncertainty and fewer clearance surprises, not a claim of guaranteed savings.
@@ -2222,6 +2232,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://ifr.org/news/us-robot-industry-returns-to-double-digit-growth/1st; https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf
+
+### Freya Spanish transcription project open to Chile applicants at published $15/hour [opp_bcd92b62e1501e6aaa61]
+- Status: WATCH_REQUIRES_VALIDATION | geographic_arbitrage | Chile
+- Thesis: A Chile-based native or near-native Spanish speaker with a computer, headphones and stable internet can test access to a stated hourly-paid data-production assignment without paying an application fee. The stated rate is not evidence of guaranteed hours or acceptance.
+- Value capture: Complete the language test, practice file and approved transcription work; cash flow would come from OneForma/Centific for accepted work, subject to project availability, quality review and payout-account eligibility.
+- Participation hypothesis: Apply through the Chile Spanish Freya page, complete the audio qualification and onboarding, and record whether the applicant receives production access and the first approved-work payout. Lowest-cost falsification: spend only the stated application and qualification time; stop if the page is unavailable, the assessment is not offered to a Chile resident, or written payout terms differ from the published terms. Do not buy equipment or pay any fee before acceptance.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.oneforma.com/join/freya/?loc=es_CL; https://www.oneforma.com/join/kawaii/
 
 ### Freya Spanish-Chile transcription and voice-labeling work [opp_8e64e5be3fd02d2feea0]
 - Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Chile

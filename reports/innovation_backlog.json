@@ -3502,6 +3502,42 @@
       "category": "geographic_arbitrage",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Apply through the Chile Spanish Freya page, complete the audio qualification and onboarding, and record whether the applicant receives production access and the first approved-work payout. Lowest-cost falsification: spend only the stated application and qualification time; stop if the page is unavailable, the assessment is not offered to a Chile resident, or written payout terms differ from the published terms. Do not buy equipment or pay any fee before acceptance.",
+      "current_thesis": "A Chile-based native or near-native Spanish speaker with a computer, headphones and stable internet can test access to a stated hourly-paid data-production assignment without paying an application fee. The stated rate is not evidence of guaranteed hours or acceptance.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Freya Spanish transcription project open to Chile applicants at published $15/hour",
+      "opportunity_id": "opp_bcd92b62e1501e6aaa61",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Test a foreign-proven product with verifiable Chilean competitor coverage and local price/feature comparisons.",
+        "Localise distribution, after-sales support or financing rather than merely translating a product.",
+        "Use an authorised small supplier quote and real buyer signal before import."
+      ],
+      "supporting_source_urls": [
+        "https://www.oneforma.com/join/freya/?loc=es_CL",
+        "https://www.oneforma.com/join/kawaii/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Complete the language test, practice file and approved transcription work; cash flow would come from OneForma/Centific for accepted work, subject to project availability, quality review and payout-account eligibility.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "geographic_arbitrage",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Partner with mining companies, recyclers, industrial users or governments on processing projects; provide equipment, logistics, feedstock aggregation, certification or project finance.",
       "current_thesis": "Processing, separation, recycling and precursor production may command strategic premiums even where upstream ore supply is available.",
       "founder_hours_initial_unverified_estimate": "",
@@ -8387,6 +8423,42 @@
       "category": "physical_distribution",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Choose one small, non-regulated item from the public catalog, request written confirmation of current stock, delivery coverage, return handling, payment-on-delivery remittance and all fees, then test demand manually through a no-cost local listing or direct pre-order conversation before paying for ads, Shopify or inventory. Falsification threshold: if the supplier will not confirm fulfillment terms, or ten targeted outreach attempts produce no qualified buyer interest, stop. Treat the displayed supplier/suggested-price spread as unverified until a real order is fulfilled and reconciled after tax and returns.",
+      "current_thesis": "The platform provides a concrete low-inventory participation route and visible gross price spreads, but the evidence does not establish actual buyer demand, marketplace conversion, return rates, taxes, failed-delivery costs or net margin. This is therefore only a controlled product-validation wedge, not a verified business opportunity.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile inventoryless product route with visible supplier pricing, but demand and net economics still unproven",
+      "opportunity_id": "opp_ab1f9534b4e47ad611d2",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Compare local product availability to supplier catalogs and independent consumer interest.",
+        "Check import, tax, return, certification and delivery economics before estimating margin.",
+        "Try a legitimate pre-order/waitlist test with transparent fulfillment conditions."
+      ],
+      "supporting_source_urls": [
+        "https://www.flashdrop.cl/",
+        "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential spread between the operator's selling price and Flashdrop's supplier cost after delivery, platform, payment, tax, return and customer-acquisition costs. No net unit economics should be assumed from the displayed suggested prices.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "physical_distribution",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Map publicly listed scrap yards, recyclers, assay laboratories and copper processors in one region. Obtain posted assay rates and sampling requirements, then create a standardized intake form and test it on a small, lawfully acquired mixed-copper sample. Lowest-cost falsification: pay for one independent assay and request written acceptance specifications or indicative terms from three processors; abandon the wedge if assay variance is too high, testing costs exceed plausible lot economics, or no processor provides a usable specification without a pre-existing commercial relationship.",
       "current_thesis": "The actionable wedge is not speculative copper exposure or a new mine. It is a traceable intake-and-assay data package for scrap aggregators or small processors that need to document grade, origin, contamination and recovery potential before placing material with a downstream processor.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10713,7 +10785,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-19T03:52:57.116618+00:00",
+  "generated_at": "2026-12-19T09:52:53.706008+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

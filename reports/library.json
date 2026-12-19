@@ -14125,6 +14125,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-19T09:52:30.732011+00:00",
+      "discovery_lens": "inventoryless_product_validation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Flashdrop states that it has real Chilean stock, displays supplier and suggested prices, dispatches from the supplier warehouse, supports payment on delivery and shows example products with prices and stock counts.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Flashdrop — dropshipping en Chile con pago contra entrega",
+          "url": "https://www.flashdrop.cl/"
+        },
+        {
+          "claim": "The guide identifies Chilean marketplaces and social channels as routes to online buyers and reports online purchasing, delivery and price as relevant market conditions; it does not validate any specific Flashdrop product's sales or profitability.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Guía de comercio digital en Chile 2026 — resumen ejecutivo",
+          "url": "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.72,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_ab1f9534b4e47ad611d2",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-19T09:52:30.844620+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Choose one small, non-regulated item from the public catalog, request written confirmation of current stock, delivery coverage, return handling, payment-on-delivery remittance and all fees, then test demand manually through a no-cost local listing or direct pre-order conversation before paying for ads, Shopify or inventory. Falsification threshold: if the supplier will not confirm fulfillment terms, or ten targeted outreach attempts produce no qualified buyer interest, stop. Treat the displayed supplier/suggested-price spread as unverified until a real order is fulfilled and reconciled after tax and returns.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The platform provides a concrete low-inventory participation route and visible gross price spreads, but the evidence does not establish actual buyer demand, marketplace conversion, return rates, taxes, failed-delivery costs or net margin. This is therefore only a controlled product-validation wedge, not a verified business opportunity.",
+      "title": "Chile inventoryless product route with visible supplier pricing, but demand and net economics still unproven",
+      "type": "inventoryless_product_test",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential spread between the operator's selling price and Flashdrop's supplier cost after delivery, platform, payment, tax, return and customer-acquisition costs. No net unit economics should be assumed from the displayed suggested prices.",
+      "verified_sales": null,
+      "vertical": "physical_distribution",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-02T17:48:27.012805+00:00",
       "discovery_lens": "fixed_scope_paid_research_asset",
       "estimated_capital": "",
@@ -16331,6 +16385,60 @@
       "value_capture_mechanism": "Possible mechanisms are a paid feasibility test, referral fee where explicitly permitted, integration subcontracting, or resale of a sourced used cell. No buyer, price, margin, or permission is assumed.",
       "verified_sales": null,
       "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-19T09:52:30.730630+00:00",
+      "discovery_lens": "remote_paid_evaluation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Chile-specific application page states remote Spanish transcription, $15 USD per hour for approved work, no experience required, Payoneer or PayPal payout, and no application or payout fees.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Freya · Spanish (Chile)",
+          "url": "https://www.oneforma.com/join/freya/?loc=es_CL"
+        },
+        {
+          "claim": "OneForma describes a separate remote audio-labeling project with qualification before paid work and payment for completed approved work; it supports the existence of the platform's paid annotation route but does not prove the Freya applicant will receive work.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Paid Remote Audio Labeling Project",
+          "url": "https://www.oneforma.com/join/kawaii/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.9,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_bcd92b62e1501e6aaa61",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-19T09:52:30.844450+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Apply through the Chile Spanish Freya page, complete the audio qualification and onboarding, and record whether the applicant receives production access and the first approved-work payout. Lowest-cost falsification: spend only the stated application and qualification time; stop if the page is unavailable, the assessment is not offered to a Chile resident, or written payout terms differ from the published terms. Do not buy equipment or pay any fee before acceptance.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A Chile-based native or near-native Spanish speaker with a computer, headphones and stable internet can test access to a stated hourly-paid data-production assignment without paying an application fee. The stated rate is not evidence of guaranteed hours or acceptance.",
+      "title": "Freya Spanish transcription project open to Chile applicants at published $15/hour",
+      "type": "remote_paid_assignment",
+      "unknowns": [],
+      "value_capture_mechanism": "Complete the language test, practice file and approved transcription work; cash flow would come from OneForma/Centific for accepted work, subject to project availability, quality review and payout-account eligibility.",
+      "verified_sales": null,
+      "vertical": "geographic_arbitrage",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -19632,13 +19740,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-19T03:52:56.968367+00:00",
+  "generated_at": "2026-12-19T09:52:53.520966+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 169,
+  "rejected_excluded": 170,
   "reviewed_cards": 118,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 451,
-  "watch": 282
+  "total_distinct_opportunities": 454,
+  "watch": 284
 }
