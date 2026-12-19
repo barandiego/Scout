@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-18T20:40:46.223490+00:00
+Generated: 2026-12-19T05:31:39.585179+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 190
+- New this cycle: 166
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
-- Categories: agriculture 732, ai 112, commerce 1, energy 596, robotics 359
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid, crossref_energy:unavailable_or_invalid
+- Categories: agriculture 733, ai 111, commerce 1, energy 589, robotics 366
 
 ## Recently encountered signals
+
+### AbdulHafeez4096/smart-kisan
+- Source: https://github.com/AbdulHafeez4096/smart-kisan
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### riyaaa123-ui/AgriOS-Smart-Farming
 - Source: https://github.com/riyaaa123-ui/AgriOS-Smart-Farming
@@ -452,12 +458,6 @@ Generated: 2026-12-18T20:40:46.223490+00:00
 
 ### hassanouammou/PotatoIoT
 - Source: https://github.com/hassanouammou/PotatoIoT
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### marwaalyammahi3-rgb/Agri-Compass
-- Source: https://github.com/marwaalyammahi3-rgb/Agri-Compass
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
