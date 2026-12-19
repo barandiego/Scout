@@ -1,57 +1,47 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 2000000.0,
-      "buyer": "CORPORACION CULTURAL DE PENALOLEN",
-      "closes_at": "2026-12-22T10:00:00",
-      "code": "1227338-234-COT26",
-      "estimated_budget": 2000000.0,
-      "name": "Pasto sintético",
+      "available_budget_clp": 422996.0,
+      "buyer": "I MUNICIPALIDAD DE VILCUN",
+      "closes_at": "2026-12-21T12:20:00",
+      "code": "3494-602-COT26",
+      "estimated_budget": 422996.0,
+      "name": "COMPRA MATERIALES DE REPARACION PARA JARDIN MI PEQUEÑO TESORO - SOLICITUD DE COMPRA Nº14776",
       "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región de la Araucanía"
     },
     {
       "available_budget_clp": 7200000.0,
-      "buyer": "UNIVERSIDAD DE CHILE",
-      "closes_at": "2026-12-21T18:00:00",
-      "code": "5441-601-COT26",
+      "buyer": "I MUNICIPALIDAD DE COYHAIQUE",
+      "closes_at": "2026-12-20T20:07:00",
+      "code": "2494-365-COT26",
       "estimated_budget": 7200000.0,
-      "name": "TPS / CONTRATACION DE SERVICIO DE RETIRO DE MATERIAL CORTOPUNZANTE, BIOLÓGICOS Y REACTIVOS FAVET",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 4000000.0,
-      "buyer": "CORPORACION CULTURAL DE PENALOLEN",
-      "closes_at": "2026-12-22T10:00:00",
-      "code": "1227338-233-COT26",
-      "estimated_budget": 4000000.0,
-      "name": "Pendones LED",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 120000.0,
-      "buyer": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHACABUCO",
-      "closes_at": "2026-12-22T08:00:00",
-      "code": "354-151-COT26",
-      "estimated_budget": 120000.0,
-      "name": "EQUIPO MENOR DPP CHACABUCO",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 245000.0,
-      "buyer": "UNIVERSIDAD DE AYSEN",
-      "closes_at": "2026-12-21T16:50:00",
-      "code": "1057062-607-COT26",
-      "estimated_budget": 245000.0,
-      "name": "Adquisición de aseo, menaje, hogar y otros para Lab. de Órtesis (URY 24991)_FCA 125 (FISABS 2398)",
-      "products": 7,
+      "name": "Fabricación e instalación de 2 muebles archivadores y suministro materiales e instalación de tabiquería",
+      "products": 3,
       "region": "Región Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "available_budget_clp": 1200000.0,
+      "buyer": "FONDO NACIONAL DE SALUD",
+      "closes_at": "2026-12-21T10:00:00",
+      "code": "1613-64-COT26",
+      "estimated_budget": 1200000.0,
+      "name": "E91281/2026 Adquisición cortinas roller blackout Edificio FONASA DZN",
+      "products": 1,
+      "region": "Región de Antofagasta"
+    },
+    {
+      "available_budget_clp": 25000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-20T20:01:00",
+      "code": "1057491-2304-COT26",
+      "estimated_budget": 25000.0,
+      "name": "Arriendo Kit Quirúrgico JDental Care JD PAD",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
     }
   ],
-  "active_structurally_reconstructable_count": 5,
+  "active_structurally_reconstructable_count": 4,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -69,7 +59,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-19T19:53:26Z",
+  "generated_at": "2026-12-19T23:11:39Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -77,16 +67,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 8
+      "no_observable_competitive_prices": 11
     },
-    "resolved": 15,
-    "structurally_reconstructable": 12,
-    "with_observable_quote_totals": 7,
-    "with_purchase_order_indicator": 0
+    "resolved": 16,
+    "structurally_reconstructable": 9,
+    "with_observable_quote_totals": 5,
+    "with_purchase_order_indicator": 2
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-19T19:53:26Z"
+    "changed_to": "2026-12-19T23:11:39Z"
   }
 }
