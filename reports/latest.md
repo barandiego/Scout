@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-20T03:40:33.307998+00:00
+Generated: 2026-12-20T09:55:42.065224+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['energy_industrial', 'mining_materials', 'tokenization_finance']
-- raw_candidates: 2
-- parseable_candidates: 2
-- normalized_candidates: 2
+- lenses: ['business_model_migration', 'cost_curve', 'open_finance_chile']
+- raw_candidates: 1
+- parseable_candidates: 1
+- normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 4
+- grounded_sources: 2
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 0
 - critic_reviews: 1
 - judge_reviews: 0
 - survivors: 0
-- watches: 2
+- watches: 0
 - rejected: 1
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.0289497
+- cost_usd: 0.0289689
 - cost_uncertain: False
-- budget_remaining_usd: 0.0510503
+- budget_remaining_usd: 0.0510311
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -56,7 +56,7 @@ No survivors. Scout does not manufacture a daily winner.
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
+    "deep_review_lane=fresh",
     "research_queue_unreviewed=152"
   ],
   "stages": [
@@ -65,26 +65,23 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 15,
       "search_source_urls": [
-        "https://www.energy.gov/cmei/systems/solar-photovoltaic-system-cost-benchmarks",
-        "https://www.energy.gov/documents/motion-intervene-and-request-rehearing-and-stay-public-interest-organizations-202-26-22",
-        "https://www.energy.gov/sites/default/files/2025-06/EAC%20Biennial%20Energy%20Storage%20Review_20250605_Final_v2.pdf",
-        "https://www.iea.org/commentaries/a-price-worth-paying-a-mineral-security-premium-as-insurance-against-supply-disruptions",
-        "https://www.iea.org/commentaries/with-new-export-controls-on-critical-minerals-supply-concentration-risks-become-reality?__cf_chl_f_tk=tMWcbXCeGxhNWJ3m8eFdBng3oll2q3xB5Z3dNDWghZA-1782844755-1.0.1.1-.brCy8x88Aa9lqQIrpE_IjvpiLNW_7fluf4h9GxTz8I",
-        "https://www.iea.org/files/35c00cf8-4f35-4394-9988-4eba52377c7e/Criticalmineraltraceabilityforenergyandeconomicsecurity.pdf",
-        "https://www.iea.org/files/b3912b14-b276-4729-8f94-3d6f17b84226/StateofEnergyPolicy2026.pdf",
-        "https://www.iea.org/files/fa00522c-91c1-48f0-9a30-aefda4baf7a8/CleanEnergyTechnologySupplyChainData.pdf",
-        "https://www.iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk",
-        "https://www.iea.org/policies/31799",
-        "https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security",
-        "https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security/executive-summary",
-        "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
-        "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
-        "https://www.iea.org/reports/rare-earth-elements/executive-summary",
-        "https://www.iea.org/reports/the-role-of-traceability-in-critical-mineral-supply-chains",
-        "https://www.sec.gov/files/sifma-sec-crypto-rfi-initial-response-050925.pdf",
-        "https://www.sec.gov/newsroom/speeches-statements/crenshaw-remarks-crypto-roundtable-tokenization-051225"
+        "https://cmfchile.cl/portal/principal/613/articles-59919_doc_pdf.pdf",
+        "https://www.bcentral.cl/documents/33528/133214/pgs06042022_comentarios.pdf/ce2ee2aa-6c0f-dfb9-95c1-4e44b57cccbc?t=1649268026557",
+        "https://www.bcentral.cl/documents/33528/8545313/Informe%2Bde%2BSistemas%2Bde%2BPago%2BAgosto%2B2026.pdf/fd0f320e-be20-7680-a0db-511554d82029?t=1787340267678",
+        "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115287%3ACMF-convoca-a-la-industria-a-presentar-estudios-respecto-de-costos-incrementales-directos-del-Sistema-de-Finanzas-Abiertas-SFA",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
+        "https://www.cmfchile.cl/educa/621/w3-article-69966.html",
+        "https://www.cmfchile.cl/educa/621/w3-article-85048.html",
+        "https://www.cmfchile.cl/educa/621/w3-propertyvalue-25504.html",
+        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html",
+        "https://www.cmfchile.cl/portal/principal/623/articles-109331_doc_pdf.pdf"
       ]
     },
     {
@@ -103,52 +100,42 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
       "stage": "critic",
-      "candidate_id": "opp_28d6d6ee064292c6d3a4",
+      "candidate_id": "opp_ce84bef4c21fdc2f8294",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 23,
       "search_source_urls": [
-        "https://fach.mil.cl/ceea/documentos/boletines/2025/B22_Rpas_UAV.pdf",
-        "https://static.todolicitaciones.cl/busqueda/licitaciones/comuna/coquimbo?currentPage=4",
-        "https://static.todolicitaciones.cl/busqueda/licitaciones/comuna/coquimbo?currentPage=6",
-        "https://static.todolicitaciones.cl/busqueda/licitaciones/organismo/1175633",
-        "https://static.todolicitaciones.cl/busqueda/licitaciones/producto/categoria/vehiculos-y-equipamiento-en-general-aeronaves-aeronave-de-ala-fija-con-motor",
-        "https://static.todolicitaciones.cl/busqueda/licitaciones/region/region-de-coquimbo?currentPage=17",
-        "https://www.academiadronchile.cl/precio-dron-fumigador-chile/",
-        "https://www.bcn.cl/leychile/Navegar?idNorma=1173412&idVersion=2022-03-08",
-        "https://www.bcn.cl/leychile/navegar?i=1182444",
-        "https://www.dgac.gob.cl/drones/vuelo-recreacional-trabajos",
-        "https://www.dgac.gob.cl/empresas-aereas/trabajos-aereos",
-        "https://www.dgac.gob.cl/wp-content/uploads/2022/10/DAN-137-Enm-6-19-OCT-2022.pdf",
-        "https://www.dgac.gob.cl/wp-content/uploads/2023/04/Cartilla-DRONE-enero-2023.pdf",
-        "https://www.dgac.gob.cl/wp-content/uploads/2023/07/DAR-01-2021-16-08-2021-REVISION-2.pdf",
-        "https://www.dgac.gob.cl/wp-content/uploads/2025/04/DAN-137-ED2-06FEB2025-1.pdf",
-        "https://www.leychile.cl/leychile/Navegar?idNorma=1172054&idParte=10306526",
-        "https://www.leychile.cl/leychile/Navegar?idNorma=1216755&idParte=10562245",
-        "https://www.litoralpress.cl/SimbiuPDF/2025/02/10/5700106.pdf"
+        "https://chocale.cl/2026/09/cmf-sandbox-atena-implementacion-del-sistema-de-finanzas-abiertas/",
+        "https://cmfchile.atlassian.net/wiki/spaces/OFAC/overview?homepageId=266502600",
+        "https://cmfchile.atlassian.net/wiki/spaces/OFAC/overview?homepageId=266502600",
+        "https://cmfchile.cl/portal/prensa/625/w4-article-113897.html",
+        "https://fycom.cl/en/atena-how-can-financial-institutions-prepare-for-the-open-finance-system/",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/102547%3ACMF-pone-en-consulta-publica-modificaciones-al-Anexo-Tecnico-de-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/102547%3ACMF-pone-en-consulta-publica-modificaciones-al-Anexo-Tecnico-de-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/102557%3ACMF-publishes-for-consultation-amendments-to-Technical-Annex-of-regulation-on-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-111067_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-99083_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
+        "https://www.latercera.com/pulso/noticia/el-costo-para-los-privados-de-implementar-el-sistema-de-finanzas-abiertas-us362-millones-en-primeros-tres-anos/",
+        "https://www.latercera.com/pulso/noticia/el-costo-para-los-privados-de-implementar-el-sistema-de-finanzas-abiertas-us362-millones-en-primeros-tres-anos/",
+        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000098/managementcommentary2q2026.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000108/mncjune2026signed.htm",
+        "https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_28d6d6ee064292c6d3a4",
+      "candidate_id": "opp_ce84bef4c21fdc2f8294",
       "coercions": [
-        "contrary_evidence"
+        "critic_case"
       ]
     }
   ],
@@ -156,30 +143,30 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 131,
-      "cache_write_tokens": 5497,
+      "reasoning_tokens": 246,
+      "cache_write_tokens": 5776,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01436445,
+      "cumulative_cost_usd": 0.014097,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13794,
+      "input_tokens": 14067,
       "cached_tokens": 0,
-      "output_tokens": 1109,
+      "output_tokens": 829,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01436445
+      "estimated_cost_usd": 0.014097
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 219,
-      "cache_write_tokens": 5389,
+      "reasoning_tokens": 174,
+      "cache_write_tokens": 5374,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0289497,
+      "cumulative_cost_usd": 0.0289689,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13689,
+      "input_tokens": 13824,
       "cached_tokens": 0,
-      "output_tokens": 1315,
+      "output_tokens": 1532,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01458525
+      "estimated_cost_usd": 0.0148719
     }
   ]
 }
