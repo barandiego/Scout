@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-20T14:42:37.141825+00:00
+Generated: 2026-12-20T20:12:47.019888+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 174
+- New this cycle: 173
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 726, ai 98, commerce 2, energy 599, robotics 375
+- Categories: agriculture 726, ai 98, commerce 2, energy 600, robotics 374
 
 ## Recently encountered signals
+
+### Mukesh-s372/agrishield-crop-advisor
+- Source: https://github.com/Mukesh-s372/agrishield-crop-advisor
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### HarithaSenthil/AI-Smart-Farming
+- Source: https://github.com/HarithaSenthil/AI-Smart-Farming
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Arunkumaran000/Agriguard-plus
 - Source: https://github.com/Arunkumaran000/Agriguard-plus
@@ -448,16 +460,4 @@ Generated: 2026-12-20T14:42:37.141825+00:00
 - Source: https://doi.org/10.1109/cistem68888.2026.11807912
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Minimizing electricity purchasing costs in renewable-integrated distribution grids via optimal coordination of soft open points, battery energy storage, and capacitors
-- Source: https://doi.org/10.1016/j.est.2026.126065
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### S-PANDIYAN/kathiravan
-- Source: https://github.com/S-PANDIYAN/kathiravan
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
