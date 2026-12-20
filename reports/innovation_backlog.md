@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 287
+Candidates: 290
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1744,6 +1744,18 @@ Candidates: 287
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System
 
+## Chile Open Finance sandbox-readiness package for small fintechs
+- Status: watch | open_finance_chile
+- Current idea: Small financial providers will have a defined technical and compliance preparation window before mandatory API-based data exchange. The executable opportunity is not generic consulting, but a fixed-scope conformance asset: API test harness, consent-flow implementation, evidence checklist and sandbox submission support.
+- Potential economic capture: Sell a paid implementation sprint or reusable software package to a small regulated financial institution, payment-initiation provider or prospective information-based service provider. A buyer and price are not established by the evidence; willingness to pay must be tested before building.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Whether small Chilean entities actually have allocated budgets for external readiness work.; Whether simplified participation materially reduces required engineering, security, legal, and certification effort.; The exact requirements, eligibility, and cost of external certification and whether the proposed provider could perform or support it.
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cgap.org/research/publication/open-finance-oversight-and-supervision-emerging-practices-and-early-lessons
+
 ## Chile Open Finance sandbox-readiness testing wedge
 - Status: watch | open_finance_chile
 - Current idea: Participating financial institutions and fintechs need to validate interoperability, directory integration, technical conformance, and payment/data-exchange workflows before production participation. A narrowly scoped reusable test harness, conformance checklist, or synthetic-data test suite could become a small software asset rather than a general consulting practice.
@@ -3088,6 +3100,18 @@ Candidates: 287
 - Possible initial budget:
 - Source URLs: https://fairino.cl/; https://thunderrobotics.cl/
 
+## Chile agricultural-drone deployment and service partner wedge
+- Status: watch | robotics_agritech
+- Current idea: The import-and-resell thesis is already occupied by established distributors. A narrower executable wedge is independent deployment support for farms or contractors that already have a drone: pilot training coordination, mission-template setup, maintenance-log handling and harvest-season scheduling. The evidence supports equipment availability, not demand, margins or legal permission to operate.
+- Potential economic capture: Potential cash flow could come from a separately priced training, setup or maintenance service paid by an existing drone owner or agricultural contractor. No buyer, fee or margin is verified; the offer must be pre-sold before investment in inventory or certification.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://villner.cl/drones-uas; https://agricolatech.cl/
+
 ## Chile RaaS deployment wedge for industrial-floor cleaning
 - Status: watch | robotics_agritech
 - Current idea: A small operator does not need to import or finance a robot before validating demand. The executable wedge is lead generation, site qualification and paid pilot coordination for one narrow facility type, using an existing local supplier and its published commercial terms. No buyer, savings or margin is assumed until a facility accepts a site assessment and receives a formal quote.
@@ -3135,6 +3159,18 @@ Candidates: 287
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://ifr.org/news/us-robot-industry-returns-to-double-digit-growth/1st; https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf
+
+## Harvest-season autonomous transport demonstration for Chilean berry farms
+- Status: watch | robotics_agritech
+- Current idea: The concrete opportunity is a demonstration-and-qualification service for berry farms or nurseries, not a claim that autonomous robots already have proven local economics. The testable mechanism is whether a farm will provide access, data and a paid evaluation to compare transport labor or crop-loss outcomes against current practice.
+- Potential economic capture: Possible payer: a farm owner, agricultural contractor or equipment distributor seeking a qualified deployment lead. The source does not establish a buyer, rental model, price, savings or conversion rate, so no economic return is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://taglermaq.cl/cobotmaq/; https://chile.ahk.de/es/socios/guia-de-socios/ceres
 
 ## Hydroponic lettuce economics support a low-capital retrofit and operating-input wedge—not a new indoor farm
 - Status: watch | robotics_agritech

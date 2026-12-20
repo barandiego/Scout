@@ -5471,6 +5471,46 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Build a minimal demonstrator against the CMF technical specifications using publicly available documentation; approach three Chilean fintechs or regulated small entities through publicly listed channels with a one-page scope and request a paid discovery or permission to run a sandbox-readiness assessment. Falsification step: spend no more than one day mapping the CMF requirements into a checklist, then seek three interviews and one signed paid pilot or written rejection. Do not represent the operator as accredited, registered or authorized unless separately verified.",
+      "current_thesis": "Small financial providers will have a defined technical and compliance preparation window before mandatory API-based data exchange. The executable opportunity is not generic consulting, but a fixed-scope conformance asset: API test harness, consent-flow implementation, evidence checklist and sandbox submission support.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Whether small Chilean entities actually have allocated budgets for external readiness work.",
+        "Whether simplified participation materially reduces required engineering, security, legal, and certification effort.",
+        "The exact requirements, eligibility, and cost of external certification and whether the proposed provider could perform or support it.",
+        "Whether the buyer is an information provider, data recipient, payment-initiation provider, or another participant type; their needs differ substantially.",
+        "Whether the technical annex and developer portal will change frequently enough to create recurring monitoring or maintenance revenue.",
+        "Whether institutions prefer incumbent vendors, law firms, core-banking providers, or internal teams over a new specialist.",
+        "Expected price, sales cycle, procurement process, and gross margin for a fixed-scope implementation sprint."
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance sandbox-readiness package for small fintechs",
+      "opportunity_id": "opp_04173e3cb9017ce432d1",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cgap.org/research/publication/open-finance-oversight-and-supervision-emerging-practices-and-early-lessons"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a paid implementation sprint or reusable software package to a small regulated financial institution, payment-initiation provider or prospective information-based service provider. A buyer and price are not established by the evidence; willingness to pay must be tested before building.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Build a minimal synthetic-data test harness against the publicly available SFA technical specifications and document which tests can be run in ATENA. Then contact five identifiable Chilean fintechs or implementation vendors through public channels, offering a no-cost compatibility screen and asking whether they would pay for a repeatable test pack or implementation artifact. Stop if the sandbox or developer materials are inaccessible, the tests cannot be automated, or none of five prospects confirms a concrete pre-production problem.",
       "current_thesis": "Participating financial institutions and fintechs need to validate interoperability, directory integration, technical conformance, and payment/data-exchange workflows before production participation. A narrowly scoped reusable test harness, conformance checklist, or synthetic-data test suite could become a small software asset rather than a general consulting practice.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9779,6 +9819,42 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Do not import equipment initially. Contact five farms or agricultural service contractors that publicly advertise drone or precision-agriculture activity, offer a narrowly defined paid diagnostic or setup session, and verify required Chilean aviation, pesticide-application and operator permissions before any field work. Falsification step: obtain three customer interviews and ask for a deposit for a non-operational workflow audit; abandon if no one will pay or if the service requires credentials the operator cannot legally obtain.",
+      "current_thesis": "The import-and-resell thesis is already occupied by established distributors. A narrower executable wedge is independent deployment support for farms or contractors that already have a drone: pilot training coordination, mission-template setup, maintenance-log handling and harvest-season scheduling. The evidence supports equipment availability, not demand, margins or legal permission to operate.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile agricultural-drone deployment and service partner wedge",
+      "opportunity_id": "opp_3f984e65cfffe41a110e",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://villner.cl/drones-uas",
+        "https://agricolatech.cl/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential cash flow could come from a separately priced training, setup or maintenance service paid by an existing drone owner or agricultural contractor. No buyer, fee or margin is verified; the offer must be pre-sold before investment in inventory or certification.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Select one facility class, such as warehouses or supermarkets. Use the supplier's public contact route to request written authorization for referrals and a no-cost or fixed-price pilot structure. Approach 10 locally identifiable facilities without claiming savings; ask only for permission to measure floor area, cleaning labor hours and operating constraints. Lowest-cost falsification: obtain three written facility responses and one supplier quote for the same site. Stop if no facility permits measurement, the supplier declines a channel arrangement, or the quoted deployment cannot be compared with the facility's documented cleaning cost.",
       "current_thesis": "A small operator does not need to import or finance a robot before validating demand. The executable wedge is lead generation, site qualification and paid pilot coordination for one narrow facility type, using an existing local supplier and its published commercial terms. No buyer, savings or margin is assumed until a facility accepts a site assessment and receives a formal quote.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9922,6 +9998,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Possible mechanisms are a paid feasibility test, referral fee where explicitly permitted, integration subcontracting, or resale of a sourced used cell. No buyer, price, margin, or permission is assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Use the distributor's public demonstration contact to request technical specifications, operating constraints, insurance requirements and a supervised demonstration. Separately recruit two berry or nursery operators through direct local outreach; propose a paid feasibility study with predefined measures such as loads moved, labor hours, downtime and damage incidents. Falsification step: request a written quotation and secure one paid or explicitly sponsored demonstration before purchasing, importing or leasing a robot.",
+      "current_thesis": "The concrete opportunity is a demonstration-and-qualification service for berry farms or nurseries, not a claim that autonomous robots already have proven local economics. The testable mechanism is whether a farm will provide access, data and a paid evaluation to compare transport labor or crop-loss outcomes against current practice.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Harvest-season autonomous transport demonstration for Chilean berry farms",
+      "opportunity_id": "opp_a64ba96df6b30794abb3",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://taglermaq.cl/cobotmaq/",
+        "https://chile.ahk.de/es/socios/guia-de-socios/ceres"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Possible payer: a farm owner, agricultural contractor or equipment distributor seeking a qualified deployment lead. The source does not establish a buyer, rental model, price, savings or conversion rate, so no economic return is assumed.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -10899,7 +11011,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-20T16:50:24.636549+00:00",
+  "generated_at": "2026-12-20T23:03:56.594975+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

@@ -5247,6 +5247,97 @@
       "ai_leverage": "",
       "authorized_for_execution": false,
       "contrary_evidence": [
+        "The CMF confirmed publication of the technical annex, developer portal, sandbox, simplified participation, and postponement of system entry into force to July 2027: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "ATENA was launched on September 30, 2026, allowing institutions to test integrations, interoperability, directory connectivity, and technical adequacy before July 2027: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "CMF documentation states that the sandbox uses synthetic data and includes APIs for the participant directory, information delivery, payments, and consent management, reducing the need to build basic testing infrastructure independently: https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "CMF FAQs state that voluntary pre-registration for sandbox and directory testing began in October 2026 and that the formal entry date is July 3, 2027, weakening the claim of a narrow immediate deadline: https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "Sensedia claims to have built the participant directory with the CMF and supported testing for 60 institutions, indicating an incumbent with direct ecosystem credibility: https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia",
+        "Synaptic publicly markets Boufin, an Open Finance API and integration service for Chilean banks and fintechs, including smaller financial-sector companies: https://synaptic.cl/",
+        "Fiskil and Prometeo publicly market regional Open Finance infrastructure and Chile readiness assessments, creating an international competitive alternative: https://www.fiskil.com/open-banking-latam-compliance"
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-12-20T23:03:32.612598+00:00",
+      "discovery_lens": "chile_technology_import",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF published the technical annex and developer portal, described a testing sandbox and simplified participation, and postponed entry into force until July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex"
+        },
+        {
+          "claim": "Chile's framework involves accreditation and technical or operational compliance requirements for third-party providers, supporting the need for conformance evidence rather than an unregulated data product.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Open Finance Oversight and Supervision: Emerging Practices and Early Lessons",
+          "url": "https://www.cgap.org/research/publication/open-finance-oversight-and-supervision-emerging-practices-and-early-lessons"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.88,
+      "falsification_conditions": [
+        "Three or more qualified Chilean target institutions decline interviews or state that they will handle readiness internally or through an incumbent.",
+        "No target institution agrees to a paid discovery, readiness assessment, or implementation pilot within 30 days of targeted outreach.",
+        "Prospects indicate that the CMF sandbox, simplified participation path, or existing vendors fully covers their needs.",
+        "A credible buyer will not pay at least a commercially meaningful amount for the proposed fixed-scope package after seeing its deliverables.",
+        "The work requires institution-specific legal, security, or certification services that cannot be standardized into a repeatable product with acceptable margins.",
+        "CMF rules or technical specifications change frequently enough that maintaining a reusable package becomes uneconomic.",
+        "The addressable small-entity segment is too small, inactive, or concentrated in institutions already served by Sensedia, Synaptic, Fiskil, Prometeo, banks, or consulting firms.",
+        "The provider cannot obtain the technical access, credentials, partnerships, or regulatory expertise needed to support real sandbox testing without representing itself as accredited or authorized."
+      ],
+      "geography": "Chile",
+      "id": "opp_04173e3cb9017ce432d1",
+      "judge_reviewed": true,
+      "judgment": "The regulatory premise is sufficiently grounded by CMF primary material: a technical annex, developer resources, sandbox/ATENA path, and a July 2027 formal entry date support a legitimate preparation window. The proposed product is research- and readiness-oriented rather than an attempt to operate a regulated data-access service, so no fatal API/data-access or license-perimeter failure is established. However, its commercial wedge is unproven and likely weak as stated: CMF-provided sandbox capabilities, synthetic data, technical documentation, and simplified participation reduce the standalone value of a generic harness, checklist, or submission-support package. Existing ecosystem vendors with direct CMF, integration, and distribution credibility further compress differentiation. Survival depends on identifying a tightly defined regulated buyer and a paid, unmet workflow—e.g., evidence-pack preparation plus institution-specific conformance-gap remediation—without claiming accreditation or handling production customer data absent the required authorization and contractual access.",
+      "last_record_updated_at": "2026-12-20T23:03:55.596171+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether small Chilean entities actually have allocated budgets for external readiness work.",
+        "Whether simplified participation materially reduces required engineering, security, legal, and certification effort.",
+        "The exact requirements, eligibility, and cost of external certification and whether the proposed provider could perform or support it.",
+        "Whether the buyer is an information provider, data recipient, payment-initiation provider, or another participant type; their needs differ substantially.",
+        "Whether the technical annex and developer portal will change frequently enough to create recurring monitoring or maintenance revenue."
+      ],
+      "participation_path": "Build a minimal demonstrator against the CMF technical specifications using publicly available documentation; approach three Chilean fintechs or regulated small entities through publicly listed channels with a one-page scope and request a paid discovery or permission to run a sandbox-readiness assessment. Falsification step: spend no more than one day mapping the CMF requirements into a checklist, then seek three interviews and one signed paid pilot or written rejection. Do not represent the operator as accredited, registered or authorized unless separately verified.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Small financial providers will have a defined technical and compliance preparation window before mandatory API-based data exchange. The executable opportunity is not generic consulting, but a fixed-scope conformance asset: API test harness, consent-flow implementation, evidence checklist and sandbox submission support.",
+      "title": "Chile Open Finance sandbox-readiness package for small fintechs",
+      "type": "regulatory_implementation_wedge",
+      "unknowns": [
+        "Whether small Chilean entities actually have allocated budgets for external readiness work.",
+        "Whether simplified participation materially reduces required engineering, security, legal, and certification effort.",
+        "The exact requirements, eligibility, and cost of external certification and whether the proposed provider could perform or support it.",
+        "Whether the buyer is an information provider, data recipient, payment-initiation provider, or another participant type; their needs differ substantially.",
+        "Whether the technical annex and developer portal will change frequently enough to create recurring monitoring or maintenance revenue.",
+        "Whether institutions prefer incumbent vendors, law firms, core-banking providers, or internal teams over a new specialist.",
+        "Expected price, sales cycle, procurement process, and gross margin for a fixed-scope implementation sprint.",
+        "Whether a reusable test harness can provide meaningful functionality beyond CMF's own sandbox and publicly available tooling.",
+        "The number of small entities that must participate and the proportion likely to outsource implementation.",
+        "Whether access to the CMF sandbox requires institutional credentials or approvals that limit an external consultant's ability to demonstrate value independently.",
+        "Which exact participant class is the buyer and whether it has a mandatory, time-bound obligation versus an optional future participation path.",
+        "Current CMF eligibility, credentialing, and access conditions for an external adviser supporting sandbox testing or submission preparation.",
+        "Whether certification, security, consent-management, and production-readiness obligations can be separated into a standardized paid scope.",
+        "Number of addressable small institutions, their implementation status, and the share not already contracted with incumbent vendors.",
+        "Validated commercial terms: buyer owner, procurement path, sales cycle, acceptable price, delivery cost, and renewal/maintenance potential.",
+        "A defensible technical or workflow advantage beyond the CMF sandbox and incumbent vendor offerings."
+      ],
+      "value_capture_mechanism": "Sell a paid implementation sprint or reusable software package to a small regulated financial institution, payment-initiation provider or prospective information-based service provider. A buyer and price are not established by the evidence; willingness to pay must be tested before building.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [
         "The regulatory trigger is genuine: CMF published NCG No. 569 and Technical Annex No. 3 on June 1, 2026, covering interoperability, information exchange, and payment initiation, with system effectiveness postponed to July 2027. The CMF explicitly states that entities can begin development and has formalized a pilot period and testing environment. This creates a credible preparation window and a potentially recurring need for version, schema, and integration testing. The market is not purely hypothetical: the existence of SFA-Sandbox indicates at least one commercial or quasi-commercial provider believes there is demand for Chile-specific conformance tooling. However, this is evidence of competition and category existence, not proof of attractive margins or customer willingness to pay. Sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html ; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html ; https://sfasandbox.cl/"
       ],
       "critic_reviewed": true,
@@ -14278,6 +14369,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-20T23:03:32.613343+00:00",
+      "discovery_lens": "chile_technology_import",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Villner identifies itself as an official Feima Robotics representative in Chile, lists local technical support and spare parts, and publishes concrete prices for several platforms.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "UAS y Drones de Precisión para Minería, Topografía y Agro",
+          "url": "https://villner.cl/drones-uas"
+        },
+        {
+          "claim": "AgrícolaTech lists DJI Agras models and states they are available in Chile with commissioning, training and authorized technical service.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "AgrícolaTech: Drones agrícolas DJI Agras en Chile",
+          "url": "https://agricolatech.cl/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_3f984e65cfffe41a110e",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-20T23:03:32.750024+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Do not import equipment initially. Contact five farms or agricultural service contractors that publicly advertise drone or precision-agriculture activity, offer a narrowly defined paid diagnostic or setup session, and verify required Chilean aviation, pesticide-application and operator permissions before any field work. Falsification step: obtain three customer interviews and ask for a deposit for a non-operational workflow audit; abandon if no one will pay or if the service requires credentials the operator cannot legally obtain.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The import-and-resell thesis is already occupied by established distributors. A narrower executable wedge is independent deployment support for farms or contractors that already have a drone: pilot training coordination, mission-template setup, maintenance-log handling and harvest-season scheduling. The evidence supports equipment availability, not demand, margins or legal permission to operate.",
+      "title": "Chile agricultural-drone deployment and service partner wedge",
+      "type": "commercial_equipment_distribution",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential cash flow could come from a separately priced training, setup or maintenance service paid by an existing drone owner or agricultural contractor. No buyer, fee or margin is verified; the offer must be pre-sold before investment in inventory or certification.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-19T09:52:30.732011+00:00",
       "discovery_lens": "inventoryless_product_validation",
       "estimated_capital": "",
@@ -16862,6 +17007,60 @@
       "value_capture_mechanism": "Paid project-preparation or sourcing work for an existing eligible applicant; alternatively, a referral or subcontracting role with a utility, engineering firm, equipment refurbisher, or manufacturer. No buyer, fee, margin, or award is assumed.",
       "verified_sales": null,
       "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-20T23:03:32.614042+00:00",
+      "discovery_lens": "market_positioning",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Cobotmaq in Santiago presents the Burro robot, describes agricultural tasks and publishes payload, battery and local contact information for demonstrations.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Home - Cobotmaq / Burro autonomous agricultural robot",
+          "url": "https://taglermaq.cl/cobotmaq/"
+        },
+        {
+          "claim": "An AHK Chile profile documents an established national agricultural-technology distribution and service network, including international precision-agriculture and robotic brands, indicating that local support and channel access are material deployment constraints.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "CERES – Tecnología agrícola y mecanización de precisión en Chile",
+          "url": "https://chile.ahk.de/es/socios/guia-de-socios/ceres"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.78,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_a64ba96df6b30794abb3",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-20T23:03:32.750187+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use the distributor's public demonstration contact to request technical specifications, operating constraints, insurance requirements and a supervised demonstration. Separately recruit two berry or nursery operators through direct local outreach; propose a paid feasibility study with predefined measures such as loads moved, labor hours, downtime and damage incidents. Falsification step: request a written quotation and secure one paid or explicitly sponsored demonstration before purchasing, importing or leasing a robot.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The concrete opportunity is a demonstration-and-qualification service for berry farms or nurseries, not a claim that autonomous robots already have proven local economics. The testable mechanism is whether a farm will provide access, data and a paid evaluation to compare transport labor or crop-loss outcomes against current practice.",
+      "title": "Harvest-season autonomous transport demonstration for Chilean berry farms",
+      "type": "technology_localization_test",
+      "unknowns": [],
+      "value_capture_mechanism": "Possible payer: a farm owner, agricultural contractor or equipment distributor seeking a qualified deployment lead. The source does not establish a buyer, rental model, price, savings or conversion rate, so no economic return is assumed.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -19947,13 +20146,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-20T16:50:24.493853+00:00",
+  "generated_at": "2026-12-20T23:03:56.389289+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 174,
-  "reviewed_cards": 119,
+  "reviewed_cards": 120,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 461,
-  "watch": 287
+  "total_distinct_opportunities": 464,
+  "watch": 290
 }

@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-20T16:50:24.493853+00:00
+Generated: 2026-12-20T23:03:56.389289+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 287 (0 HQ survivors, 287 watches)
+- Active research: 290 (0 HQ survivors, 290 watches)
 - Rejected opportunities excluded: 174
-- Critic-and-judge reviewed: 119
+- Critic-and-judge reviewed: 120
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -592,6 +592,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether ATENA is free, sufficiently complete and available to every relevant participant, and whether it exposes enough functionality for external vendors to build d; Whether CMF or industry bodies will define an official certification, conformance-test format or evidence package that buyers must obtain.; The number of smaller institutions and fintechs that will actually be required to participate, their implementation budgets and their decision-making timelines.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html
+
+### Chile Open Finance sandbox-readiness package for small fintechs [opp_04173e3cb9017ce432d1]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Small financial providers will have a defined technical and compliance preparation window before mandatory API-based data exchange. The executable opportunity is not generic consulting, but a fixed-scope conformance asset: API test harness, consent-flow implementation, evidence checklist and sandbox submission support.
+- Value capture: Sell a paid implementation sprint or reusable software package to a small regulated financial institution, payment-initiation provider or prospective information-based service provider. A buyer and price are not established by the evidence; willingness to pay must be tested before building.
+- Participation hypothesis: Build a minimal demonstrator against the CMF technical specifications using publicly available documentation; approach three Chilean fintechs or regulated small entities through publicly listed channels with a one-page scope and request a paid discovery or permission to run a sandbox-readiness assessment. Falsification step: spend no more than one day mapping the CMF requirements into a checklist, then seek three interviews and one signed paid pilot or written rejection. Do not represent the operator as accredited, registered or authorized unle
+- Critic/judge: The regulatory premise is sufficiently grounded by CMF primary material: a technical annex, developer resources, sandbox/ATENA path, and a July 2027 formal entry date support a legitimate preparation window. The proposed product is research- and readiness-oriented rather than an attempt to operate a regulated data-access service, so no fatal API/data-access or license-perimeter failure is established. However, its commercial wedge is un
+- Next evidence gaps: Whether small Chilean entities actually have allocated budgets for external readiness work.; Whether simplified participation materially reduces required engineering, security, legal, and certification effort.; The exact requirements, eligibility, and cost of external certification and whether the proposed provider could perform or support it.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cgap.org/research/publication/open-finance-oversight-and-supervision-emerging-practices-and-early-lessons
 
 ### Chile Open-Finance conformance harness before July 2027 implementation [opp_911d89dad493afe4910f]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -1833,6 +1843,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/documents/formula-grant-program-infographic; https://www.energy.gov/oe/funding-opportunities-and-requests-information
 
+### Chile agricultural-drone deployment and service partner wedge [opp_3f984e65cfffe41a110e]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile
+- Thesis: The import-and-resell thesis is already occupied by established distributors. A narrower executable wedge is independent deployment support for farms or contractors that already have a drone: pilot training coordination, mission-template setup, maintenance-log handling and harvest-season scheduling. The evidence supports equipment availability, not demand, margins or legal permission to operate.
+- Value capture: Potential cash flow could come from a separately priced training, setup or maintenance service paid by an existing drone owner or agricultural contractor. No buyer, fee or margin is verified; the offer must be pre-sold before investment in inventory or certification.
+- Participation hypothesis: Do not import equipment initially. Contact five farms or agricultural service contractors that publicly advertise drone or precision-agriculture activity, offer a narrowly defined paid diagnostic or setup session, and verify required Chilean aviation, pesticide-application and operator permissions before any field work. Falsification step: obtain three customer interviews and ask for a deposit for a non-operational workflow audit; abandon if no one will pay or if the service requires credentials the operator cannot legally obtain.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://villner.cl/drones-uas; https://agricolatech.cl/
+
 ### Chile inventoryless product route with visible supplier pricing, but demand and net economics still unproven [opp_ab1f9534b4e47ad611d2]
 - Status: WATCH_REQUIRES_VALIDATION | physical_distribution | Chile
 - Thesis: The platform provides a concrete low-inventory participation route and visible gross price spreads, but the evidence does not establish actual buyer demand, marketplace conversion, return rates, taxes, failed-delivery costs or net margin. This is therefore only a controlled product-validation wedge, not a verified business opportunity.
@@ -2312,6 +2332,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid; https://www.energy.gov/documents/formula-grant-program-infographic
+
+### Harvest-season autonomous transport demonstration for Chilean berry farms [opp_a64ba96df6b30794abb3]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile
+- Thesis: The concrete opportunity is a demonstration-and-qualification service for berry farms or nurseries, not a claim that autonomous robots already have proven local economics. The testable mechanism is whether a farm will provide access, data and a paid evaluation to compare transport labor or crop-loss outcomes against current practice.
+- Value capture: Possible payer: a farm owner, agricultural contractor or equipment distributor seeking a qualified deployment lead. The source does not establish a buyer, rental model, price, savings or conversion rate, so no economic return is assumed.
+- Participation hypothesis: Use the distributor's public demonstration contact to request technical specifications, operating constraints, insurance requirements and a supervised demonstration. Separately recruit two berry or nursery operators through direct local outreach; propose a paid feasibility study with predefined measures such as loads moved, labor hours, downtime and damage incidents. Falsification step: request a written quotation and secure one paid or explicitly sponsored demonstration before purchasing, importing or leasing a robot.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://taglermaq.cl/cobotmaq/; https://chile.ahk.de/es/socios/guia-de-socios/ceres
 
 ### High-density data-center infrastructure exposure with contracted customer capacity [opp_ff7664e6668a555ae59f]
 - Status: WATCH_REQUIRES_VALIDATION | public_markets | United States
