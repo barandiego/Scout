@@ -1,16 +1,34 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-20T05:26:40.660493+00:00
+Generated: 2026-12-20T14:42:37.141825+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 115
+- New this cycle: 174
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): github_robotics:unavailable_or_invalid, github_agriculture:unavailable_or_invalid, github_ai:unavailable_or_invalid, github_energy:unavailable_or_invalid, arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 728, ai 102, commerce 2, energy 599, robotics 369
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 726, ai 98, commerce 2, energy 599, robotics 375
 
 ## Recently encountered signals
+
+### Arunkumaran000/Agriguard-plus
+- Source: https://github.com/Arunkumaran000/Agriguard-plus
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### shreyabilagi75/Smart-Agriculture
+- Source: https://github.com/shreyabilagi75/Smart-Agriculture
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### harshitKumar-3/krishi-mitra-ai-crop-recommendation-system
+- Source: https://github.com/harshitKumar-3/krishi-mitra-ai-crop-recommendation-system
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### ishi774/JALSENSE
 - Source: https://github.com/ishi774/JALSENSE
@@ -440,24 +458,6 @@ Generated: 2026-12-20T05:26:40.660493+00:00
 
 ### S-PANDIYAN/kathiravan
 - Source: https://github.com/S-PANDIYAN/kathiravan
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### vk0843162-tech/KISHAN-SAHAYAK
-- Source: https://github.com/vk0843162-tech/KISHAN-SAHAYAK
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Dhivagar9952/PrecisionAgriculturePy
-- Source: https://github.com/Dhivagar9952/PrecisionAgriculturePy
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### yatharthburde-debug/agroverse
-- Source: https://github.com/yatharthburde-debug/agroverse
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
