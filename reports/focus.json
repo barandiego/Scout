@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-19T22:46:40.139550+00:00",
+  "generated_at": "2026-12-20T03:40:33.701971+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -53,7 +53,7 @@
     },
     {
       "opportunity_id": "opp_3fc8fe5d5af829de71b9",
-      "other_cards_in_theme": 0,
+      "other_cards_in_theme": 1,
       "reviewed": true,
       "status": "watch",
       "theme": "energy_infrastructure:small_scale_storage",
@@ -104,7 +104,7 @@
   "high_concentration": [
     {
       "cards": 115,
-      "share": 0.402,
+      "share": 0.401,
       "theme": "chile_open_finance"
     }
   ],
@@ -321,6 +321,16 @@
       "representative_id": "opp_9806dd7c2bc14a3373b4",
       "reviewed_count": 2,
       "theme": "data_center_infrastructure"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_3fc8fe5d5af829de71b9",
+        "opp_1d2ddde3a075f0ff6793"
+      ],
+      "count": 2,
+      "representative_id": "opp_3fc8fe5d5af829de71b9",
+      "reviewed_count": 1,
+      "theme": "energy_infrastructure:small_scale_storage"
     },
     {
       "all_opportunity_ids": [
@@ -666,15 +676,6 @@
     },
     {
       "all_opportunity_ids": [
-        "opp_3fc8fe5d5af829de71b9"
-      ],
-      "count": 1,
-      "representative_id": "opp_3fc8fe5d5af829de71b9",
-      "reviewed_count": 1,
-      "theme": "energy_infrastructure:small_scale_storage"
-    },
-    {
-      "all_opportunity_ids": [
         "opp_338c87fdcdd791f8737d"
       ],
       "count": 1,
@@ -996,6 +997,15 @@
       "representative_id": "opp_b3bab653bc94d6a65255",
       "reviewed_count": 0,
       "theme": "physical_distribution:copper_supply_risk"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_3c66d1edbb8baf3f1e8e"
+      ],
+      "count": 1,
+      "representative_id": "opp_3c66d1edbb8baf3f1e8e",
+      "reviewed_count": 0,
+      "theme": "physical_distribution:critical_mineral_chain"
     },
     {
       "all_opportunity_ids": [
@@ -1350,15 +1360,6 @@
     },
     {
       "all_opportunity_ids": [
-        "opp_28d6d6ee064292c6d3a4"
-      ],
-      "count": 1,
-      "representative_id": "opp_28d6d6ee064292c6d3a4",
-      "reviewed_count": 0,
-      "theme": "robotics_agritech:supply_support_agricultural"
-    },
-    {
-      "all_opportunity_ids": [
         "opp_466390b18f98e532423c"
       ],
       "count": 1,
@@ -1376,6 +1377,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 286,
+  "total_original_cards": 287,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 286
+Candidates: 287
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -795,6 +795,18 @@ Candidates: 286
 - Critical gaps: Whether identifiable Chilean PMGD, commercial, or industrial sites will provide interval generation, consumption, tariff, and connection data to an external provider.; The number of sites with curtailment or connection constraints that can actually be improved by behind-the-meter or co-located storage rather than by network reinforcement or operating restrictions.; Customer willingness to pay for a fixed-scope screening package and the achievable price.
 - Possible initial budget:
 - Source URLs: https://energia.gob.cl/consultas-publicas/modificaciones-al-reglamento-ds-ndeg88-para-medios-de-generacion-de-pequena-escala; https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf; https://energia.gob.cl/iniciativas/rebaja-del-umbral-para-optar-al-regimen-de-clientes-libres
+
+## Small-scale storage project screening tied to published PV and storage benchmarks
+- Status: watch | energy_infrastructure
+- Current idea: There is a verifiable basis for screening existing commercial sites for battery-plus-solar economics, but only where a site has a measurable demand charge, outage cost, constrained interconnection or other cash-flow mechanism.
+- Potential economic capture: Produce a paid feasibility screen for owners of a specific commercial site: interval-load review, tariff comparison, battery dispatch model, interconnection red flags and a go/no-go recommendation. Revenue comes from the screening fee or a documented referral arrangement only if separately agreed; no assumed savings, commission or project sale is claimed.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.energy.gov/cmei/systems/solar-photovoltaic-system-cost-benchmarks; https://www.energy.gov/sites/default/files/2025-06/EAC%20Biennial%20Energy%20Storage%20Review_20250605_Final_v2.pdf
 
 ## Supplier or deployment partner for federally supported critical-materials recycling projects
 - Status: watch | energy_infrastructure
@@ -2728,6 +2740,18 @@ Candidates: 286
 - Possible initial budget:
 - Source URLs: https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary; https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security/executive-summary
 
+## Critical-mineral chain-of-custody data pack for small exporters and processors
+- Status: watch | physical_distribution
+- Current idea: A small supplier may lose access to higher-value buyers or resilient-sourcing programs because it cannot produce structured, auditable provenance data, even when the material itself is available.
+- Potential economic capture: Sell a narrowly scoped traceability package: supplier-document normalization, lot-level chain-of-custody records, evidence-gap report and buyer-ready export in an existing spreadsheet or procurement format. The economic mechanism is reduced qualification friction, not a claim of guaranteed price premium.
+- **Research routes to test (NOT validated claims):**
+  - Compare local product availability to supplier catalogs and independent consumer interest.
+  - Check import, tax, return, certification and delivery economics before estimating margin.
+  - Try a legitimate pre-order/waitlist test with transparent fulfillment conditions.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security; https://www.iea.org/reports/rare-earth-elements/executive-summary
+
 ## Critical-mineral disruption screening for recovery and processing projects
 - Status: watch | physical_distribution
 - Current idea: The actionable wedge is a narrowly scoped feedstock and buyer-screening service for a specific recovery stream, such as tungsten-bearing scrap, vanadium-bearing residues, or other documented secondary materials. The public evidence supports supply vulnerability and the existence of secondary production, but does not establish that a particular waste stream is profitable or that a buyer is available.
@@ -3399,18 +3423,6 @@ Candidates: 286
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.invernadero.cl/; https://www.mdpi.com/2311-7524/12/8/972; https://www.inside-grower.com/utility/PDF.aspx?id=26248&pagename=viewarticle.aspx&pub=IG; https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf
-
-## Supply and support an agricultural spraying drone for INIA/Atacama public procurement
-- Status: watch | robotics_agritech
-- Current idea: This is a concrete purchase event rather than general interest in agricultural robotics. The value is concentrated in supplying an already specified system, importing or sourcing the aircraft, and providing local setup, training, maintenance and operational support.
-- Potential economic capture: Bid directly if eligible, or participate through a Chilean company that can contract with Mercado Público as the prime supplier. A small operator could instead locate a compliant manufacturer, obtain a written reseller or service authorization, and offer the package to an established Chilean agricultural-equipment vendor as a subcontracted technology and support component. Do not assume eligibility, certification, import clearance or authorization until confirmed in the tender documents and with the purchasing entity.
-- **Research routes to test (NOT validated claims):**
-  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
-  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
-  - Arrange a bounded field validation with an actual farm operator before scaling.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://static.todolicitaciones.cl/licitacion/1107276-27-LE26/adquisicion-de-un-dron-fumigador; https://www.chilecompra.cl/encuentra-oportunidades-de-negocio/
 
 ## Transparent used-robot sourcing and pre-purchase inspection for small manufacturers
 - Status: watch | robotics_agritech

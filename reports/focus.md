@@ -2,11 +2,11 @@
 
 **Editorial theme grouping only; original opportunity records and gates are unchanged.**
 
-Canonical active cards: 286 | themes: 122 | headline cards: 12
+Canonical active cards: 287 | themes: 122 | headline cards: 12
 
 ## Saturated research themes
 
-- chile_open_finance: 115 cards (40.2%)
+- chile_open_finance: 115 cards (40.1%)
 
 ## One headline per theme
 
@@ -16,7 +16,7 @@ Canonical active cards: 286 | themes: 122 | headline cards: 12
 - **Independent field-service and deployment support for autonomous agricultural weed-control robots** — robotics_agritech:independent_field_service; +0 same-theme research cards; reviewed=true (not a validated buyer)
 - **Chile RaaS deployment wedge for industrial-floor cleaning** — robotics_agritech:raas_deployment_wedge; +0 same-theme research cards; reviewed=true (not a validated buyer)
 - **SEC-verified solar-plus-storage prequalification for Chilean small businesses** — energy_infrastructure:sec_verified_solar; +0 same-theme research cards; reviewed=true (not a validated buyer)
-- **Small-scale storage and control feasibility wedge for Chilean distributed generators** — energy_infrastructure:small_scale_storage; +0 same-theme research cards; reviewed=true (not a validated buyer)
+- **Small-scale storage and control feasibility wedge for Chilean distributed generators** — energy_infrastructure:small_scale_storage; +1 same-theme research cards; reviewed=true (not a validated buyer)
 - **Local-first Chilean DTE invoice reconciliation and exception review** — chile_localization:local_first_dte; +0 same-theme research cards; reviewed=true (not a validated buyer)
 - **Transparent used-robot sourcing and pre-purchase inspection for small manufacturers** — robotics_agritech:transparent_used_robot; +0 same-theme research cards; reviewed=true (not a validated buyer)
 - **Apply for Chilean-Spanish AI training and evaluation contracts** — general:apply_spanish_ai; +0 same-theme research cards; reviewed=true (not a validated buyer)

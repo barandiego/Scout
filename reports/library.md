@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-19T22:46:40.139550+00:00
+Generated: 2026-12-20T03:40:33.701971+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 286 (0 HQ survivors, 286 watches)
-- Rejected opportunities excluded: 171
+- Active research: 287 (0 HQ survivors, 287 watches)
+- Rejected opportunities excluded: 172
 - Critic-and-judge reviewed: 119
 - Autonomous execution authorization: 0
 
@@ -2203,6 +2203,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary; https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security/executive-summary
 
+### Critical-mineral chain-of-custody data pack for small exporters and processors [opp_3c66d1edbb8baf3f1e8e]
+- Status: WATCH_REQUIRES_VALIDATION | physical_distribution | United States and other OECD import markets
+- Thesis: A small supplier may lose access to higher-value buyers or resilient-sourcing programs because it cannot produce structured, auditable provenance data, even when the material itself is available.
+- Value capture: Sell a narrowly scoped traceability package: supplier-document normalization, lot-level chain-of-custody records, evidence-gap report and buyer-ready export in an existing spreadsheet or procurement format. The economic mechanism is reduced qualification friction, not a claim of guaranteed price premium.
+- Participation hypothesis: Start with one mineral and one corridor, such as rare-earth-containing components entering the United States. Use public customs/supplier data and outreach to 10 small processors, recyclers or traders to request anonymized sample documents. Build a spreadsheet prototype mapping invoice, assay, transport, custody and transformation fields; test whether at least two operators will pay for a fixed-fee evidence-gap review or introduce it to an existing buyer. Stop if operators cannot provide documents, do not face buyer traceability requests, or wi
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security; https://www.iea.org/reports/rare-earth-elements/executive-summary
+
 ### Critical-mineral disruption screening for recovery and processing projects [opp_ed9cf83d2dd23881e939]
 - Status: WATCH_REQUIRES_VALIDATION | physical_distribution | United States
 - Thesis: The actionable wedge is a narrowly scoped feedstock and buyer-screening service for a specific recovery stream, such as tungsten-bearing scrap, vanadium-bearing residues, or other documented secondary materials. The public evidence supports supply vulnerability and the existence of secondary production, but does not establish that a particular waste stream is profitable or that a buyer is available.
@@ -2773,6 +2783,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://agritechobservatory.review.fao.org/fr/farmdroid-fd20
 
+### Small-scale storage project screening tied to published PV and storage benchmarks [opp_1d2ddde3a075f0ff6793]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
+- Thesis: There is a verifiable basis for screening existing commercial sites for battery-plus-solar economics, but only where a site has a measurable demand charge, outage cost, constrained interconnection or other cash-flow mechanism.
+- Value capture: Produce a paid feasibility screen for owners of a specific commercial site: interval-load review, tariff comparison, battery dispatch model, interconnection red flags and a go/no-go recommendation. Revenue comes from the screening fee or a documented referral arrangement only if separately agreed; no assumed savings, commission or project sale is claimed.
+- Participation hypothesis: Obtain one real commercial site’s 12 months of interval bills, tariff, outage history and interconnection information with owner permission. Reproduce a simple dispatch model using DOE benchmark inputs and compare it with the site’s actual tariff. Test whether the owner will pay for a fixed-price screen or authorize one non-binding installer bid request. Falsify if the site lacks interval data, has no identifiable demand/outage/interconnection value, or modeled payback remains unattractive under conservative assumptions.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.energy.gov/cmei/systems/solar-photovoltaic-system-cost-benchmarks; https://www.energy.gov/sites/default/files/2025-06/EAC%20Biennial%20Energy%20Storage%20Review_20250605_Final_v2.pdf
+
 ### Spanish (Chile) AI trainer and linguistic evaluator contract application [opp_c6342b530180e8dad9a4]
 - Status: WATCH_REQUIRES_VALIDATION | geographic_arbitrage | Chile; remote
 - Thesis: This is an executable application route rather than proof of income: the operator may convert Chilean Spanish and English/linguistic-review skills into paid contractor work, but selection, task allocation, final rate and volume remain unverified.
@@ -2822,16 +2842,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing; https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants
-
-### Supply and support an agricultural spraying drone for INIA/Atacama public procurement [opp_28d6d6ee064292c6d3a4]
-- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile, Atacama
-- Thesis: This is a concrete purchase event rather than general interest in agricultural robotics. The value is concentrated in supplying an already specified system, importing or sourcing the aircraft, and providing local setup, training, maintenance and operational support.
-- Value capture: Bid directly if eligible, or participate through a Chilean company that can contract with Mercado Público as the prime supplier. A small operator could instead locate a compliant manufacturer, obtain a written reseller or service authorization, and offer the package to an established Chilean agricultural-equipment vendor as a subcontracted technology and support component. Do not assume eligibility, certification, import clearance or au
-- Participation hypothesis: Lowest-cost falsification: download the complete tender bases and technical annexes from Mercado Público, then request written quotes and delivery terms from at least three manufacturers or authorized distributors for a 50-liter agricultural spraying drone. Separately ask the tender contact whether foreign-manufacturer authorization, aviation permissions, pesticide-application credentials, local service capacity, bid guarantees and Chilean tax/procurement registration are required. Proceed only if the delivered configuration can meet the tender
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://static.todolicitaciones.cl/licitacion/1107276-27-LE26/adquisicion-de-un-dron-fumigador; https://www.chilecompra.cl/encuentra-oportunidades-de-negocio/
 
 ### Task-specific automation retrofit discovery for small manufacturers [opp_06b910f70f74161042ec]
 - Status: WATCH_REQUIRES_VALIDATION | competitive_positioning | United States

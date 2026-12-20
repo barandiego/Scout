@@ -16276,6 +16276,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-20T03:40:15.566113+00:00",
+      "discovery_lens": "mining_materials",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The IEA surveyed more than 80 companies and identifies uneven traceability uptake, high implementation costs, limited interoperability and difficulty transmitting information through complex supply chains.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Critical Mineral Traceability for Energy and Economic Security",
+          "url": "https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security"
+        },
+        {
+          "claim": "Rare-earth refining and magnet production are highly concentrated, while export controls have created sourcing disruptions and a premium for magnets produced outside China.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Executive summary - Rare Earth Elements",
+          "url": "https://www.iea.org/reports/rare-earth-elements/executive-summary"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.88,
+      "falsification_conditions": [],
+      "geography": "United States and other OECD import markets",
+      "id": "opp_3c66d1edbb8baf3f1e8e",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-20T03:40:15.655015+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Start with one mineral and one corridor, such as rare-earth-containing components entering the United States. Use public customs/supplier data and outreach to 10 small processors, recyclers or traders to request anonymized sample documents. Build a spreadsheet prototype mapping invoice, assay, transport, custody and transformation fields; test whether at least two operators will pay for a fixed-fee evidence-gap review or introduce it to an existing buyer. Stop if operators cannot provide documents, do not face buyer traceability requests, or will not pay for the review.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A small supplier may lose access to higher-value buyers or resilient-sourcing programs because it cannot produce structured, auditable provenance data, even when the material itself is available.",
+      "title": "Critical-mineral chain-of-custody data pack for small exporters and processors",
+      "type": "offer",
+      "unknowns": [],
+      "value_capture_mechanism": "Sell a narrowly scoped traceability package: supplier-document normalization, lot-level chain-of-custody records, evidence-gap report and buyer-ready export in an existing spreadsheet or procurement format. The economic mechanism is reduced qualification friction, not a claim of guaranteed price premium.",
+      "verified_sales": null,
+      "vertical": "physical_distribution",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-07T21:24:56.183838+00:00",
       "discovery_lens": "mining_materials",
       "estimated_capital": "",
@@ -19354,6 +19408,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-20T03:40:15.566769+00:00",
+      "discovery_lens": "energy_industrial",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "DOE publishes 2026 PV system benchmarks and describes a representative commercial carport system with six 200-kWh battery cabinets, totaling 1,200 kWh of storage.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Solar Photovoltaic System Cost Benchmarks",
+          "url": "https://www.energy.gov/cmei/systems/solar-photovoltaic-system-cost-benchmarks"
+        },
+        {
+          "claim": "DOE's review lists storage use cases and target economics, including levelized storage-cost and capital-expenditure targets for grid, remote-community and electrified-mobility applications.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "2024 Biennial Energy Storage Review",
+          "url": "https://www.energy.gov/sites/default/files/2025-06/EAC%20Biennial%20Energy%20Storage%20Review_20250605_Final_v2.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [],
+      "geography": "United States",
+      "id": "opp_1d2ddde3a075f0ff6793",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-20T03:40:15.655169+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Obtain one real commercial site’s 12 months of interval bills, tariff, outage history and interconnection information with owner permission. Reproduce a simple dispatch model using DOE benchmark inputs and compare it with the site’s actual tariff. Test whether the owner will pay for a fixed-price screen or authorize one non-binding installer bid request. Falsify if the site lacks interval data, has no identifiable demand/outage/interconnection value, or modeled payback remains unattractive under conservative assumptions.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "There is a verifiable basis for screening existing commercial sites for battery-plus-solar economics, but only where a site has a measurable demand charge, outage cost, constrained interconnection or other cash-flow mechanism.",
+      "title": "Small-scale storage project screening tied to published PV and storage benchmarks",
+      "type": "asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Produce a paid feasibility screen for owners of a specific commercial site: interval-load review, tariff comparison, battery dispatch model, interconnection red flags and a go/no-go recommendation. Revenue comes from the screening fee or a documented referral arrangement only if separately agreed; no assumed savings, commission or project sale is claimed.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-10T19:13:59.492309+00:00",
       "discovery_lens": "remote_paid_evaluation",
       "estimated_capital": "",
@@ -19624,60 +19732,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-27T09:36:23.911695+00:00",
-      "discovery_lens": "chile_technology_import",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "Lists tender 1107276-27-LE26, a 50-liter agricultural unmanned aircraft with automated planning, real-time flow control, safety and technical support; publication October 19, 2026; closing October 29, 2026; estimated amount between 100 and 1,000 UTM.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Adquisición de un Dron Fumigador - INIA / Mercado Público listing mirror",
-          "url": "https://static.todolicitaciones.cl/licitacion/1107276-27-LE26/adquisicion-de-un-dron-fumigador"
-        },
-        {
-          "claim": "Confirms that public-sector purchasing opportunities are conducted through Mercado Público, where public entities publish procurement processes and suppliers offer products and services.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "ChileCompra: Find business opportunities",
-          "url": "https://www.chilecompra.cl/encuentra-oportunidades-de-negocio/"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.86,
-      "falsification_conditions": [],
-      "geography": "Chile, Atacama",
-      "id": "opp_28d6d6ee064292c6d3a4",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-27T09:36:23.936908+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Lowest-cost falsification: download the complete tender bases and technical annexes from Mercado Público, then request written quotes and delivery terms from at least three manufacturers or authorized distributors for a 50-liter agricultural spraying drone. Separately ask the tender contact whether foreign-manufacturer authorization, aviation permissions, pesticide-application credentials, local service capacity, bid guarantees and Chilean tax/procurement registration are required. Proceed only if the delivered configuration can meet the tender specification and a qualified prime bidder confirms a permitted subcontracting or reseller route. The public listing is time-sensitive: the cited page showed an October 29, 2026 closing date.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "This is a concrete purchase event rather than general interest in agricultural robotics. The value is concentrated in supplying an already specified system, importing or sourcing the aircraft, and providing local setup, training, maintenance and operational support.",
-      "title": "Supply and support an agricultural spraying drone for INIA/Atacama public procurement",
-      "type": "public_procurement_opportunity",
-      "unknowns": [],
-      "value_capture_mechanism": "Bid directly if eligible, or participate through a Chilean company that can contract with Mercado Público as the prime supplier. A small operator could instead locate a compliant manufacturer, obtain a written reseller or service authorization, and offer the package to an established Chilean agricultural-equipment vendor as a subcontracted technology and support component. Do not assume eligibility, certification, import clearance or authorization until confirmed in the tender documents and with the purchasing entity.",
-      "verified_sales": null,
-      "vertical": "robotics_agritech",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-04T00:23:32.751539+00:00",
       "discovery_lens": "underserved_buyers",
       "estimated_capital": "",
@@ -19893,13 +19947,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-19T22:46:40.139550+00:00",
+  "generated_at": "2026-12-20T03:40:33.701971+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 171,
+  "rejected_excluded": 172,
   "reviewed_cards": 119,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 457,
-  "watch": 286
+  "total_distinct_opportunities": 459,
+  "watch": 287
 }

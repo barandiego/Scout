@@ -2446,6 +2446,42 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Obtain one real commercial site’s 12 months of interval bills, tariff, outage history and interconnection information with owner permission. Reproduce a simple dispatch model using DOE benchmark inputs and compare it with the site’s actual tariff. Test whether the owner will pay for a fixed-price screen or authorize one non-binding installer bid request. Falsify if the site lacks interval data, has no identifiable demand/outage/interconnection value, or modeled payback remains unattractive under conservative assumptions.",
+      "current_thesis": "There is a verifiable basis for screening existing commercial sites for battery-plus-solar economics, but only where a site has a measurable demand charge, outage cost, constrained interconnection or other cash-flow mechanism.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Small-scale storage project screening tied to published PV and storage benchmarks",
+      "opportunity_id": "opp_1d2ddde3a075f0ff6793",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://www.energy.gov/cmei/systems/solar-photovoltaic-system-cost-benchmarks",
+        "https://www.energy.gov/sites/default/files/2025-06/EAC%20Biennial%20Energy%20Storage%20Review_20250605_Final_v2.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Produce a paid feasibility screen for owners of a specific commercial site: interval-load review, tariff comparison, battery dispatch model, interconnection red flags and a go/no-go recommendation. Revenue comes from the screening fee or a documented referral arrangement only if separately agreed; no assumed savings, commission or project sale is claimed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Choose one service that can be delivered with existing equipment and publish a narrowly defined qualification package: sample format, turnaround time, chain-of-custody method and deliverable. Identify DOE-selected projects and their prime contractors, then request vendor qualification or a paid sample test without representing that permission or procurement is assured. Lowest-cost falsification: send the qualification package to 10 named project or contractor procurement contacts and require either a technical data request, sample request or vendor-registration invitation; abandon if none responds with a concrete qualification step.",
       "current_thesis": "The evidence supports a project-supply-chain opportunity rather than a commodity bet: small operators may test whether funded facilities need a specialized service or component such as feedstock characterization, sampling, traceability, maintenance tooling or waste-stream logistics.",
       "founder_hours_initial_unverified_estimate": "",
@@ -8646,6 +8682,42 @@
       "category": "physical_distribution",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Start with one mineral and one corridor, such as rare-earth-containing components entering the United States. Use public customs/supplier data and outreach to 10 small processors, recyclers or traders to request anonymized sample documents. Build a spreadsheet prototype mapping invoice, assay, transport, custody and transformation fields; test whether at least two operators will pay for a fixed-fee evidence-gap review or introduce it to an existing buyer. Stop if operators cannot provide documents, do not face buyer traceability requests, or will not pay for the review.",
+      "current_thesis": "A small supplier may lose access to higher-value buyers or resilient-sourcing programs because it cannot produce structured, auditable provenance data, even when the material itself is available.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States and other OECD import markets",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Critical-mineral chain-of-custody data pack for small exporters and processors",
+      "opportunity_id": "opp_3c66d1edbb8baf3f1e8e",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Compare local product availability to supplier catalogs and independent consumer interest.",
+        "Check import, tax, return, certification and delivery economics before estimating margin.",
+        "Try a legitimate pre-order/waitlist test with transparent fulfillment conditions."
+      ],
+      "supporting_source_urls": [
+        "https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security",
+        "https://www.iea.org/reports/rare-earth-elements/executive-summary"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a narrowly scoped traceability package: supplier-document normalization, lot-level chain-of-custody records, evidence-gap report and buyer-ready export in an existing spreadsheet or procurement format. The economic mechanism is reduced qualification friction, not a claim of guaranteed price premium.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "physical_distribution",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Choose one mineral and one local feedstock class, beginning with tungsten-bearing cutting tools or vanadium-bearing industrial residues because USGS explicitly identifies secondary production as the only domestic source for some minerals. Build a list of ten potential feedstock owners from public business directories and waste or procurement records, then ask for assay availability, minimum lot size, current disposal route, and whether material is already contracted. Lowest-cost falsification: obtain one independent assay or processor quote and one written indication that a feedstock owner can release material; stop if no material owner can verify composition, volume, or availability.",
       "current_thesis": "The actionable wedge is a narrowly scoped feedstock and buyer-screening service for a specific recovery stream, such as tungsten-bearing scrap, vanadium-bearing residues, or other documented secondary materials. The public evidence supports supply vulnerability and the existence of secondary production, but does not establish that a particular waste stream is profitable or that a buyer is available.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10749,42 +10821,6 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Lowest-cost falsification: download the complete tender bases and technical annexes from Mercado Público, then request written quotes and delivery terms from at least three manufacturers or authorized distributors for a 50-liter agricultural spraying drone. Separately ask the tender contact whether foreign-manufacturer authorization, aviation permissions, pesticide-application credentials, local service capacity, bid guarantees and Chilean tax/procurement registration are required. Proceed only if the delivered configuration can meet the tender specification and a qualified prime bidder confirms a permitted subcontracting or reseller route. The public listing is time-sensitive: the cited page showed an October 29, 2026 closing date.",
-      "current_thesis": "This is a concrete purchase event rather than general interest in agricultural robotics. The value is concentrated in supplying an already specified system, importing or sourcing the aircraft, and providing local setup, training, maintenance and operational support.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile, Atacama",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Supply and support an agricultural spraying drone for INIA/Atacama public procurement",
-      "opportunity_id": "opp_28d6d6ee064292c6d3a4",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
-        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
-        "Arrange a bounded field validation with an actual farm operator before scaling."
-      ],
-      "supporting_source_urls": [
-        "https://static.todolicitaciones.cl/licitacion/1107276-27-LE26/adquisicion-de-un-dron-fumigador",
-        "https://www.chilecompra.cl/encuentra-oportunidades-de-negocio/"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Bid directly if eligible, or participate through a Chilean company that can contract with Mercado Público as the prime supplier. A small operator could instead locate a compliant manufacturer, obtain a written reseller or service authorization, and offer the package to an established Chilean agricultural-equipment vendor as a subcontracted technology and support component. Do not assume eligibility, certification, import clearance or authorization until confirmed in the tender documents and with the purchasing entity.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "robotics_agritech",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Select one local manufacturing workflow and publish a one-page checklist covering payload, reach, controller, software-license transfer, safety equipment and required peripherals. Use publicly listed inventory from iGAM or comparable dealers to create three candidate configurations. Falsification step: contact 10 small manufacturers or fabrication shops with a specific used-robot configuration and ask whether they would pay for an independent pre-purchase inspection or written compatibility review; do not buy inventory or represent yourself as an authorized integrator. A positive test requires at least one paid inspection or written purchase commitment, not merely interest.",
       "current_thesis": "The executable wedge is not generic automation consulting; it is a narrowly scoped sourcing-and-verification service for one repeatable application, such as machine tending or palletizing. The economic mechanism is reducing search, mis-purchase and commissioning risk before a capital purchase.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10863,7 +10899,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-19T22:46:40.301293+00:00",
+  "generated_at": "2026-12-20T03:40:33.881157+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
