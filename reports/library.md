@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-20T09:55:42.400210+00:00
+Generated: 2026-12-20T16:50:24.493853+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 287 (0 HQ survivors, 287 watches)
-- Rejected opportunities excluded: 173
+- Rejected opportunities excluded: 174
 - Critic-and-judge reviewed: 119
 - Autonomous execution authorization: 0
 
@@ -2643,16 +2643,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.santarita.com/noticias/tar-system-y-vina-santa-rita-implementan-sistema-para-evitar-la-falsificacion/; https://iotm2mcouncil.org/iot-library/news/smart-logistics-news/identiv-nfc-and-blockchain-authenticate-wine/
 
-### Pre-compliance integration and testing package for Chile’s Open Finance System [opp_8c21e3ab01eded9b19de]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: Entities preparing to participate may need test cases, integration checklists, consent-flow documentation, API observability, and evidence packages before production participation. The opportunity is narrower than building a full fintech product: create reusable testing and readiness artifacts against the official specifications.
-- Value capture: Sell a fixed-price readiness assessment, test harness, documentation package, or integration QA engagement to an entity that is already eligible or preparing to participate. Payment is contingent on validating that a prospective participant has an internal implementation budget and will permit testing against its own environment.
-- Participation hypothesis: Download and study the CMF technical materials and ATENA information, then build a small demonstrator that validates schema handling, consent records, error logging, and test-case reporting without connecting to real customer data. Use the demonstrator to request informational interviews or a limited paid assessment from fintechs, payment firms, or regulated entities publicly preparing for participation. Falsification test: obtain confirmation from at least one identifiable potential participant that the artifact addresses an existing implement
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
-
 ### Pre-compliance integration testing for Chile’s Open Finance System [opp_dacac3f2afd4b7afe5ef]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Financial institutions and smaller prospective participants can begin testing interoperability, directory integration, payment initiation, and technical compliance before the mandatory regime starts. The opportunity is narrower than general fintech consulting: a reusable test harness, conformance checklist, synthetic-data fixtures, and automated evidence pack for one defined participant type.
@@ -2782,6 +2772,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://agritechobservatory.review.fao.org/fr/farmdroid-fd20
+
+### Small-lot sourcing and resale of discontinued industrial-control spares [opp_f1c31afd14010023b407]
+- Status: WATCH_REQUIRES_VALIDATION | ecommerce_niches | United States
+- Thesis: Maintenance buyers may pay economically meaningful prices for exact replacement parts when downtime makes ordinary procurement slow or obsolete OEM channels expensive. The executable wedge is not generic automation consulting: it is acquiring or brokering narrowly specified surplus/used parts with verified part numbers, condition, photographs, and tested compatibility.
+- Value capture: Buy surplus, liquidation, or consignment inventory only for part numbers with recent sold evidence; capture the spread between acquisition cost and documented marketplace clearing prices, less testing, fees, shipping, and returns. A lower-capital version is consignment listing for plant-closure or integrator surplus without pre-purchasing inventory.
+- Participation hypothesis: Use eBay completed/sold-item research to select 10 exact part numbers, then contact local industrial electricians, machine shops, plant-closure liquidators, and surplus dealers offering consignment or purchase of only those SKUs. Publish one listing per verified part number with serial/ revision data and a transparent tested/untested condition. Falsification step: before buying inventory, create 10 draft listings or inquiry posts using borrowed/sample units or consignment candidates and measure qualified inquiries, accepted offers, and actual s
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.ebay.com/sch/i.html?_nkw=Industrial+Automation&_sop=12; https://www.ebay.com/str/replaceindustrial
 
 ### Small-scale storage project screening tied to published PV and storage benchmarks [opp_1d2ddde3a075f0ff6793]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States

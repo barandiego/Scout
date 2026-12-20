@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-20T09:55:42.400210+00:00",
+  "generated_at": "2026-12-20T16:50:24.493853+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 114,
+      "other_cards_in_theme": 113,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -103,15 +103,15 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 115,
-      "share": 0.401,
+      "cards": 114,
+      "share": 0.397,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 122,
+  "theme_count": 123,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -198,7 +198,6 @@
         "opp_fa6e97e559b7ba83decd",
         "opp_993ac5d080c7042af44c",
         "opp_82f282d8dc0896390ee7",
-        "opp_8c21e3ab01eded9b19de",
         "opp_92eda67d89877601fa5b",
         "opp_e7a9536d3f60729fe159",
         "opp_b5b7cce5448f80487092",
@@ -231,7 +230,7 @@
         "opp_5c603a2e6caca8c56d4c",
         "opp_174a8ae7c761bebe0936"
       ],
-      "count": 115,
+      "count": 114,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 70,
       "theme": "chile_open_finance"
@@ -574,6 +573,15 @@
       "representative_id": "opp_fa54176321cf12d8b287",
       "reviewed_count": 0,
       "theme": "ecommerce_niches:narrow_e_commerce"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_f1c31afd14010023b407"
+      ],
+      "count": 1,
+      "representative_id": "opp_f1c31afd14010023b407",
+      "reviewed_count": 0,
+      "theme": "ecommerce_niches:small_lot_sourcing"
     },
     {
       "all_opportunity_ids": [

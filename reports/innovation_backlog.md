@@ -400,6 +400,18 @@ Candidates: 287
 - Possible initial budget:
 - Source URLs: https://linkin.cl/catalogo; https://www.aither.cl/tap/; https://www.tuk.cl/es-cl
 
+## Small-lot sourcing and resale of discontinued industrial-control spares
+- Status: watch | ecommerce_niches
+- Current idea: Maintenance buyers may pay economically meaningful prices for exact replacement parts when downtime makes ordinary procurement slow or obsolete OEM channels expensive. The executable wedge is not generic automation consulting: it is acquiring or brokering narrowly specified surplus/used parts with verified part numbers, condition, photographs, and tested compatibility.
+- Potential economic capture: Buy surplus, liquidation, or consignment inventory only for part numbers with recent sold evidence; capture the spread between acquisition cost and documented marketplace clearing prices, less testing, fees, shipping, and returns. A lower-capital version is consignment listing for plant-closure or integrator surplus without pre-purchasing inventory.
+- **Research routes to test (NOT validated claims):**
+  - Target a specific neglected customer subgroup with a measurable unmet product requirement.
+  - Compare imported/private-label, inventoryless fulfillment and existing domestic suppliers after landed costs.
+  - Test one narrower search/intention channel before expanding catalog or buying inventory.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.ebay.com/sch/i.html?_nkw=Industrial+Automation&_sop=12; https://www.ebay.com/str/replaceindustrial
+
 ## 100 kW+ commercial battery enrollment pipeline for wholesale-market aggregators
 - Status: watch | energy_infrastructure
 - Current idea: Existing commercial or industrial batteries may have additional wholesale-market value, but the operator may not know whether the asset is technically eligible, telemetry-ready, or large enough for an aggregator’s program.
@@ -2571,18 +2583,6 @@ Candidates: 287
 - Critical gaps: Whether regulated participants have allocated budgets for external pre-compliance implementation support.; Which entities are eligible, actively preparing, and willing to buy from a new foreign or small provider.; Whether ATENA and CMF documentation are complete, stable, accessible, and reproducible without privileged onboarding.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/articles-82752_recurso_1.pdf; https://www.cmfchile.cl/portal/prensa/615/articles-99083_doc_pdf.pdf
-
-## Pre-compliance integration and testing package for Chile’s Open Finance System
-- Status: watch | open_finance_chile
-- Current idea: Entities preparing to participate may need test cases, integration checklists, consent-flow documentation, API observability, and evidence packages before production participation. The opportunity is narrower than building a full fintech product: create reusable testing and readiness artifacts against the official specifications.
-- Potential economic capture: Sell a fixed-price readiness assessment, test harness, documentation package, or integration QA engagement to an entity that is already eligible or preparing to participate. Payment is contingent on validating that a prospective participant has an internal implementation budget and will permit testing against its own environment.
-- **Research routes to test (NOT validated claims):**
-  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
-  - Check license perimeter, API access, legal compliance and competitor pricing.
-  - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
 
 ## Pre-compliance integration testing for Chile’s Open Finance System
 - Status: watch | open_finance_chile

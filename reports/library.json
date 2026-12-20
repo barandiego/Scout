@@ -18652,60 +18652,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-27T23:29:44.670693+00:00",
-      "discovery_lens": "wildcard",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "The CMF states that technical specifications and a Developers’ Portal were published and that entry into force was postponed until July 2027.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
-          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
-        },
-        {
-          "claim": "ATENA is described as a controlled environment for testing integrations, interoperability, participant-directory functions, and business-model validation before the planned July 2027 implementation.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
-          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.94,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_8c21e3ab01eded9b19de",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-27T23:29:44.703966+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Download and study the CMF technical materials and ATENA information, then build a small demonstrator that validates schema handling, consent records, error logging, and test-case reporting without connecting to real customer data. Use the demonstrator to request informational interviews or a limited paid assessment from fintechs, payment firms, or regulated entities publicly preparing for participation. Falsification test: obtain confirmation from at least one identifiable potential participant that the artifact addresses an existing implementation task; stop if contacts only express general interest without sharing a concrete requirement or test environment.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "Entities preparing to participate may need test cases, integration checklists, consent-flow documentation, API observability, and evidence packages before production participation. The opportunity is narrower than building a full fintech product: create reusable testing and readiness artifacts against the official specifications.",
-      "title": "Pre-compliance integration and testing package for Chile’s Open Finance System",
-      "type": "regulatory_technology_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "Sell a fixed-price readiness assessment, test harness, documentation package, or integration QA engagement to an entity that is already eligible or preparing to participate. Payment is contingent on validating that a prospective participant has an internal implementation budget and will permit testing against its own environment.",
-      "verified_sales": null,
-      "vertical": "open_finance_chile",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-14T11:13:44.573610+00:00",
       "discovery_lens": "ai_open_source",
       "estimated_capital": "",
@@ -19408,6 +19354,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-20T16:50:10.091697+00:00",
+      "discovery_lens": "underserved_buyers",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The current marketplace page displays industrial automation replacement parts with explicit sold counts, including 76 sold for an industrial computer, 50 sold for a Pilz safety relay, 39 sold for a Mitsubishi industrial motherboard, and 333 sold for a limit switch, alongside prices and condition information.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Industrial Automation for sale",
+          "url": "https://www.ebay.com/sch/i.html?_nkw=Industrial+Automation&_sop=12"
+        },
+        {
+          "claim": "A specialist industrial-parts seller reports 235 items sold and lists 932 items across Allen-Bradley, Siemens, Mitsubishi, Schneider Electric, Turck, Emerson, and other automation categories, with individual replacement-part prices visible.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Replace Industrial eBay store",
+          "url": "https://www.ebay.com/str/replaceindustrial"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.84,
+      "falsification_conditions": [],
+      "geography": "United States",
+      "id": "opp_f1c31afd14010023b407",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-20T16:50:10.159688+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use eBay completed/sold-item research to select 10 exact part numbers, then contact local industrial electricians, machine shops, plant-closure liquidators, and surplus dealers offering consignment or purchase of only those SKUs. Publish one listing per verified part number with serial/ revision data and a transparent tested/untested condition. Falsification step: before buying inventory, create 10 draft listings or inquiry posts using borrowed/sample units or consignment candidates and measure qualified inquiries, accepted offers, and actual sold comps over 14 days; abandon the wedge if fewer than 2 items produce credible buyer interest or if the observed net price after fees and shipping does not exceed the documented acquisition quote.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Maintenance buyers may pay economically meaningful prices for exact replacement parts when downtime makes ordinary procurement slow or obsolete OEM channels expensive. The executable wedge is not generic automation consulting: it is acquiring or brokering narrowly specified surplus/used parts with verified part numbers, condition, photographs, and tested compatibility.",
+      "title": "Small-lot sourcing and resale of discontinued industrial-control spares",
+      "type": "physical_distribution",
+      "unknowns": [],
+      "value_capture_mechanism": "Buy surplus, liquidation, or consignment inventory only for part numbers with recent sold evidence; capture the spread between acquisition cost and documented marketplace clearing prices, less testing, fees, shipping, and returns. A lower-capital version is consignment listing for plant-closure or integrator surplus without pre-purchasing inventory.",
+      "verified_sales": null,
+      "vertical": "ecommerce_niches",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-20T03:40:15.566769+00:00",
       "discovery_lens": "energy_industrial",
       "estimated_capital": "",
@@ -19947,13 +19947,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-20T09:55:42.400210+00:00",
+  "generated_at": "2026-12-20T16:50:24.493853+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 173,
+  "rejected_excluded": 174,
   "reviewed_cards": 119,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 460,
+  "total_distinct_opportunities": 461,
   "watch": 287
 }
