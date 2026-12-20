@@ -1,47 +1,27 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 80000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-21T17:20:00",
-      "code": "1058087-786-COT26",
-      "estimated_budget": 80000.0,
-      "name": "ADQUISICIÓN DE CITRATO DE POTASIO + ÁCIDO CÍTRICO 3,3 G",
+      "available_budget_clp": 70000.0,
+      "buyer": "ILUSTRE MUNICIPALIDAD DE ALTO BIOBIO",
+      "closes_at": "2026-12-22T14:30:00",
+      "code": "4829-572-COT26",
+      "estimated_budget": 70000.0,
+      "name": "ADQUISICIÓN DE HERVIDOR ELÉCTRICO",
       "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región del Biobío"
     },
     {
-      "available_budget_clp": 630000.0,
-      "buyer": "UNIVERSIDAD DE AYSEN",
-      "closes_at": "2026-12-21T17:00:00",
-      "code": "1057062-621-COT26",
-      "estimated_budget": 630000.0,
-      "name": "Adquisición de consumibles para equipos médicos CS",
-      "products": 4,
-      "region": "Región Aysén del General Carlos Ibáñez del Campo"
-    },
-    {
-      "available_budget_clp": 1100000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-21T17:00:00",
-      "code": "1058087-785-COT26",
-      "estimated_budget": 1100000.0,
-      "name": "ADQUISICIÓN DE SOLUCIONES PARENTERALES DE AGUA BIDESTILADA Y CLORURO DE SODIO",
+      "available_budget_clp": 150000.0,
+      "buyer": "I MUNICIPALIDAD DE CANELA",
+      "closes_at": "2026-12-21T20:00:00",
+      "code": "2288-897-COT26",
+      "estimated_budget": 150000.0,
+      "name": "ADQ. DE LIBROS DE ACTAS PARA J.P.L CANELA",
       "products": 3,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 500000.0,
-      "buyer": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
-      "closes_at": "2026-12-21T17:00:00",
-      "code": "688535-35-COT26",
-      "estimated_budget": 500000.0,
-      "name": "SERVICIO DE DESARME, TRASLADO, ARMADO DE ESTACIONES DE TRABAJO Y TRASLADO DE MOBILIARIO Y BIENES INSTITUCIONALES - CÓDIGO E1O2RT9",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región de Coquimbo"
     }
   ],
-  "active_structurally_reconstructable_count": 4,
+  "active_structurally_reconstructable_count": 2,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -59,7 +39,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-20T20:10:56Z",
+  "generated_at": "2026-12-20T23:41:41Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -67,16 +47,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 10
+      "no_observable_competitive_prices": 11
     },
-    "resolved": 16,
-    "structurally_reconstructable": 10,
-    "with_observable_quote_totals": 6,
-    "with_purchase_order_indicator": 2
+    "resolved": 18,
+    "structurally_reconstructable": 9,
+    "with_observable_quote_totals": 7,
+    "with_purchase_order_indicator": 3
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-20T20:10:56Z"
+    "changed_to": "2026-12-20T23:41:41Z"
   }
 }
