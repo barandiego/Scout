@@ -1,37 +1,47 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 260000.0,
-      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE CORONEL",
-      "closes_at": "2026-12-21T12:00:00",
-      "code": "1057429-2030-COT26",
-      "estimated_budget": 260000.0,
-      "name": "BOLSA COLOSTOMIA",
+      "available_budget_clp": 80000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-21T17:20:00",
+      "code": "1058087-786-COT26",
+      "estimated_budget": 80000.0,
+      "name": "ADQUISICIÓN DE CITRATO DE POTASIO + ÁCIDO CÍTRICO 3,3 G",
       "products": 1,
-      "region": "Región del Biobío"
+      "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 2940000.0,
-      "buyer": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
-      "closes_at": "2026-12-21T15:00:00",
-      "code": "1126922-1278-COT26",
-      "estimated_budget": 2940000.0,
-      "name": "BATERÍAS WISC PARA LA ESCUELA RURAL LOS PELLINES",
-      "products": 2,
-      "region": "Región de los Lagos"
+      "available_budget_clp": 630000.0,
+      "buyer": "UNIVERSIDAD DE AYSEN",
+      "closes_at": "2026-12-21T17:00:00",
+      "code": "1057062-621-COT26",
+      "estimated_budget": 630000.0,
+      "name": "Adquisición de consumibles para equipos médicos CS",
+      "products": 4,
+      "region": "Región Aysén del General Carlos Ibáñez del Campo"
     },
     {
-      "available_budget_clp": 1000000.0,
-      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE CORONEL",
-      "closes_at": "2026-12-21T12:00:00",
-      "code": "1057429-2029-COT26",
-      "estimated_budget": 1000000.0,
-      "name": "TURBINA DESECHABLE PARA ESPIROMETRO",
+      "available_budget_clp": 1100000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-21T17:00:00",
+      "code": "1058087-785-COT26",
+      "estimated_budget": 1100000.0,
+      "name": "ADQUISICIÓN DE SOLUCIONES PARENTERALES DE AGUA BIDESTILADA Y CLORURO DE SODIO",
+      "products": 3,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 500000.0,
+      "buyer": "SUBSECRETARIA DEL MINISTERIO DE AGRICULT",
+      "closes_at": "2026-12-21T17:00:00",
+      "code": "688535-35-COT26",
+      "estimated_budget": 500000.0,
+      "name": "SERVICIO DE DESARME, TRASLADO, ARMADO DE ESTACIONES DE TRABAJO Y TRASLADO DE MOBILIARIO Y BIENES INSTITUCIONALES - CÓDIGO E1O2RT9",
       "products": 1,
-      "region": "Región del Biobío"
+      "region": "Región Metropolitana de Santiago"
     }
   ],
-  "active_structurally_reconstructable_count": 3,
+  "active_structurally_reconstructable_count": 4,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -49,7 +59,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-20T14:40:29Z",
+  "generated_at": "2026-12-20T20:10:56Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -57,17 +67,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "missing_products": 1,
-      "no_observable_competitive_prices": 5
+      "no_observable_competitive_prices": 10
     },
     "resolved": 16,
-    "structurally_reconstructable": 14,
-    "with_observable_quote_totals": 11,
-    "with_purchase_order_indicator": 3
+    "structurally_reconstructable": 10,
+    "with_observable_quote_totals": 6,
+    "with_purchase_order_indicator": 2
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-20T14:40:29Z"
+    "changed_to": "2026-12-20T20:10:56Z"
   }
 }
