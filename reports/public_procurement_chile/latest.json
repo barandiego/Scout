@@ -1,47 +1,67 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 422996.0,
-      "buyer": "I MUNICIPALIDAD DE VILCUN",
-      "closes_at": "2026-12-21T12:20:00",
-      "code": "3494-602-COT26",
-      "estimated_budget": 422996.0,
-      "name": "COMPRA MATERIALES DE REPARACION PARA JARDIN MI PEQUEÑO TESORO - SOLICITUD DE COMPRA Nº14776",
+      "available_budget_clp": 2400000.0,
+      "buyer": "JUZGADO DE FAMILIA DE VALDIVIA",
+      "closes_at": "2026-12-21T12:15:00",
+      "code": "682262-29-COT26",
+      "estimated_budget": 2400000.0,
+      "name": "Compra de 1600 litros de petróleo para el Juzgado de Familia de Valdivia.",
+      "products": 1,
+      "region": "Región de Los Ríos"
+    },
+    {
+      "available_budget_clp": 420000.0,
+      "buyer": "JUZGADO DE FAMILIA DE VALDIVIA",
+      "closes_at": "2026-12-21T12:15:00",
+      "code": "682262-28-COT26",
+      "estimated_budget": 420000.0,
+      "name": "COMPRA DE MATERIALES Y ÚTILES DE ASEO PARA EL JUZGADO DE FAMILIA DE VALDIVIA.",
+      "products": 5,
+      "region": "Región de Los Ríos"
+    },
+    {
+      "available_budget_clp": 50000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-21T18:00:00",
+      "code": "5178-6145-COT26",
+      "estimated_budget": 50000.0,
+      "name": "850101/B5/SP 1081718/IZ  (MATERIAL DE ESCRITORIO Y TONER)",
+      "products": 5,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 1400000.0,
+      "buyer": "Subsecretaria de las Culturas y las Artes Region de la Araucania",
+      "closes_at": "2026-12-23T09:01:00",
+      "code": "4887-63-COT26",
+      "estimated_budget": 1400000.0,
+      "name": "SERVICIOS   DE MANTENIMIENTO, RESTAURACION, LIMPIEZA Y REPARACION DE PARQUET, Y ALFOMBRA CUBREPISO  CORRESPONDIENTE A  DEPENDENCIAS, DE LA SECRETARÍA REGIONAL MINISTERIAL DE LAS CULTURAS Y LAS ARTES,",
       "products": 1,
       "region": "Región de la Araucanía"
     },
     {
-      "available_budget_clp": 7200000.0,
-      "buyer": "I MUNICIPALIDAD DE COYHAIQUE",
-      "closes_at": "2026-12-20T20:07:00",
-      "code": "2494-365-COT26",
-      "estimated_budget": 7200000.0,
-      "name": "Fabricación e instalación de 2 muebles archivadores y suministro materiales e instalación de tabiquería",
-      "products": 3,
-      "region": "Región Aysén del General Carlos Ibáñez del Campo"
-    },
-    {
-      "available_budget_clp": 1200000.0,
-      "buyer": "FONDO NACIONAL DE SALUD",
-      "closes_at": "2026-12-21T10:00:00",
-      "code": "1613-64-COT26",
-      "estimated_budget": 1200000.0,
-      "name": "E91281/2026 Adquisición cortinas roller blackout Edificio FONASA DZN",
-      "products": 1,
-      "region": "Región de Antofagasta"
-    },
-    {
-      "available_budget_clp": 25000.0,
+      "available_budget_clp": 6174120.0,
       "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-20T20:01:00",
-      "code": "1057491-2304-COT26",
-      "estimated_budget": 25000.0,
-      "name": "Arriendo Kit Quirúrgico JDental Care JD PAD",
-      "products": 1,
+      "closes_at": "2026-12-21T00:30:00",
+      "code": "1057491-2309-COT26",
+      "estimated_budget": 6174120.0,
+      "name": "SUMINISTRO DE SOLUCIONES E INSUMOS PARA DIÁLISIS PERITONEAL DE PACIENTES DOMICILIARIOS DE LA REGIÓN METROPOLITANA – ENERO 2027 – HLCM",
+      "products": 4,
       "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 1400000.0,
+      "buyer": "I MUNICIPALIDAD DE GORBEA",
+      "closes_at": "2026-12-22T09:00:00",
+      "code": "3869-1084-COT26",
+      "estimated_budget": 1400000.0,
+      "name": "SERVICIO MANTENCION RETROEXCAVADORA",
+      "products": 1,
+      "region": "Región de la Araucanía"
     }
   ],
-  "active_structurally_reconstructable_count": 4,
+  "active_structurally_reconstructable_count": 6,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -59,7 +79,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-19T23:11:39Z",
+  "generated_at": "2026-12-20T05:18:25Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -67,16 +87,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 11
+      "no_observable_competitive_prices": 7
     },
-    "resolved": 16,
-    "structurally_reconstructable": 9,
-    "with_observable_quote_totals": 5,
-    "with_purchase_order_indicator": 2
+    "resolved": 14,
+    "structurally_reconstructable": 13,
+    "with_observable_quote_totals": 7,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-19T23:11:39Z"
+    "changed_to": "2026-12-20T05:18:25Z"
   }
 }
