@@ -1,27 +1,37 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 70000.0,
+      "available_budget_clp": 200000.0,
+      "buyer": "CORP CULTURAL BALMACEDA DOCE QUINCE",
+      "closes_at": "2026-12-22T15:30:00",
+      "code": "1447929-44-COT26",
+      "estimated_budget": 200000.0,
+      "name": "Aspiradora industrial",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 800000.0,
       "buyer": "ILUSTRE MUNICIPALIDAD DE ALTO BIOBIO",
       "closes_at": "2026-12-22T14:30:00",
-      "code": "4829-572-COT26",
-      "estimated_budget": 70000.0,
-      "name": "ADQUISICIÓN DE HERVIDOR ELÉCTRICO",
+      "code": "4829-575-COT26",
+      "estimated_budget": 800000.0,
+      "name": "SERVICIO DE MANTENCIÓN Y REPARACIÓN VEHÍCULO MUNICIPAL",
       "products": 1,
       "region": "Región del Biobío"
     },
     {
-      "available_budget_clp": 150000.0,
-      "buyer": "I MUNICIPALIDAD DE CANELA",
+      "available_budget_clp": 1000000.0,
+      "buyer": "Dirección Regional de Valparaíso",
       "closes_at": "2026-12-21T20:00:00",
-      "code": "2288-897-COT26",
-      "estimated_budget": 150000.0,
-      "name": "ADQ. DE LIBROS DE ACTAS PARA J.P.L CANELA",
-      "products": 3,
-      "region": "Región de Coquimbo"
+      "code": "1561966-18-COT26",
+      "estimated_budget": 1000000.0,
+      "name": "ADQUISICIÓN DE INSUMOS CRÍTICOS DE CONTINGENCIA PARA CONTINUIDAD OPERATIVA Y MANTENCIÓN INMEDIATA DEL MAPSE (DICIEMBRE 2026)",
+      "products": 12,
+      "region": "Región de Valparaíso"
     }
   ],
-  "active_structurally_reconstructable_count": 2,
+  "active_structurally_reconstructable_count": 3,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -39,7 +49,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-20T23:41:41Z",
+  "generated_at": "2026-12-21T05:54:37Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -47,16 +57,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 11
+      "no_observable_competitive_prices": 2
     },
-    "resolved": 18,
-    "structurally_reconstructable": 9,
-    "with_observable_quote_totals": 7,
-    "with_purchase_order_indicator": 3
+    "resolved": 17,
+    "structurally_reconstructable": 18,
+    "with_observable_quote_totals": 15,
+    "with_purchase_order_indicator": 4
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-20T23:41:41Z"
+    "changed_to": "2026-12-21T05:54:37Z"
   }
 }
