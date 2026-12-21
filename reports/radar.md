@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-20T23:44:40.408585+00:00
+Generated: 2026-12-21T05:59:13.808780+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 164
+- New this cycle: 169
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 721, ai 99, commerce 2, energy 599, robotics 379
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 714, ai 96, commerce 2, energy 606, robotics 382
 
 ## Recently encountered signals
+
+### Jyothipri/Optic-Crop-Smart-Farming
+- Source: https://github.com/Jyothipri/Optic-Crop-Smart-Farming
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Mukesh-s372/agrishield-crop-advisor
 - Source: https://github.com/Mukesh-s372/agrishield-crop-advisor
@@ -454,10 +460,4 @@ Generated: 2026-12-20T23:44:40.408585+00:00
 - Source: https://github.com/Rahulsk47/Agriverse-AI
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Enhancing the Economic Feasibility of Community Solar Microgrids Using Battery Energy Storage: A Case Study
-- Source: https://doi.org/10.1109/cistem68888.2026.11807912
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
