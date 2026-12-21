@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-20T23:03:55.897819+00:00
+Generated: 2026-12-21T03:58:00.182711+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['chile_technology_import', 'early_adoption_investing', 'market_positioning']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['asset_ownership', 'nfc_smart_commerce', 'vertical_farming_economics']
+- raw_candidates: 2
+- parseable_candidates: 2
+- normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 6
+- grounded_sources: 3
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
 - critic_reviews: 1
 - judge_reviews: 1
 - survivors: 0
-- watches: 3
-- rejected: 0
+- watches: 1
+- rejected: 2
 - errors_by_stage: {}
-- rejection_reasons: {}
-- cost_usd: 0.04422355
+- rejection_reasons: {'discarded_ungrounded_url': 1, 'insufficient_unique_evidence': 1}
+- cost_usd: 0.0453593
 - cost_uncertain: False
-- budget_remaining_usd: 0.03577645
+- budget_remaining_usd: 0.0346407
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Commercially reusable agent-skill packaging for one narrow workflow: deferred_by_review_cap
 - Chile Open Finance conformance and sandbox-testing wedge: deferred_by_review_cap
 - Food-manufacturing cobot retrofit and resale screening: deferred_by_review_cap
 - Chile SFA interoperability test harness before mandatory rollout: deferred_by_review_cap
@@ -51,12 +50,13 @@ No survivors. Scout does not manufacture a daily winner.
 - Chile agricultural-drone deployment and service partner wedge: deferred_by_review_cap
 - Harvest-season autonomous transport demonstration for Chilean berry farms: deferred_by_review_cap
 - Chile Open Finance sandbox-readiness package for small fintechs: The regulatory premise is sufficiently grounded by CMF primary material: a technical annex, developer resources, sandbox/ATENA path, and a July 2027 formal entry date support a legitimate preparation window. The proposed product is research- and readiness-oriented rather than an attempt to operate a regulated data-access service, so no fatal API/data-access or license-perimeter failure is established. However, its commercial wedge is unproven and likely weak as stated: CMF-provided sandbox capabilities, synthetic data, technical documentation, and simplified participation reduce the standalone value of a generic harness, checklist, or submission-support package. Existing ecosystem vendors with direct CMF, integration, and distribution credibility further compress differentiation. Survival depends on identifying a tightly defined regulated buyer and a paid, unmet workflow—e.g., evidence-pack preparation plus institution-specific conformance-gap remediation—without claiming accreditation or handling production customer data absent the required authorization and contractual access.
+- Small floating-root hydroponic lettuce unit in northern Chile as a paid pilot, not a vertical-farm buildout: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
+    "deep_review_lane=backlog",
     "research_queue_unreviewed=154"
   ],
   "stages": [
@@ -67,32 +67,34 @@ No survivors. Scout does not manufacture a daily winner.
       "incomplete_reason": "",
       "grounded_source_count": 19,
       "search_source_urls": [
-        "https://agricolatech.cl/",
-        "https://chile.ahk.de/es/socios/guia-de-socios/ceres",
-        "https://ihk-exportakademie.de/wp-content/uploads/2026/04/CHL-MEX-Delegationsbroschuere_IHKEA26.pdf",
-        "https://moneyweek.com/investments/tech-stocks/invest-it-services-stocks-survive-saaspocalypse",
-        "https://ozoneapi.com/blog/what-our-regional-gms-are-expecting-in-open-finance-this-h2/",
-        "https://regalert.today/document/general-rule-no-514-regulating-the-open-finance-system-15176334-bdfa-4ce7-8b76-bda8666bbc49",
-        "https://taglermaq.cl/cobotmaq/",
-        "https://tecmundo.com/robot-para-la-agricultura",
-        "https://villner.cl/drones-uas",
-        "https://www.cgap.org/research/publication/open-finance-oversight-and-supervision-emerging-practices-and-early-lessons",
-        "https://www.cgap.org/sites/default/files/publications/slidedeck/Implementing%20the%20key%20considerations%20for%20open%20finance%20-%20CGAP%20design%20final.pdf",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92556_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-115601_doc_pdf.pdf?ts=1797017913",
-        "https://www.klever-robotics.com/",
-        "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/financial-consumer-protection/Compendium-of-Effective-Approaches.pdf",
-        "https://www.robotslatam.com/la-en/Agricultural-Robots.htm",
-        "https://www.sipa.columbia.edu/sites/default/files/2026-06/IDB_Sotelino_FinalReport_ForPublication.pdf",
-        "https://www.vicrobotics.com/?from=%2Fblog%2Fcosto-aseo-por-m2-chile"
+        "https://apnews.com/article/a44710fdffa616aa4d0bbb944a04e7e9",
+        "https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf",
+        "https://credencialeschile.cl/categoria-producto/nfc/",
+        "https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF",
+        "https://infoserv.cl/producto/tarjetas-nfc/",
+        "https://linktap.cl/tarjeta-nfc/",
+        "https://movilcard.cl/empresas/",
+        "https://nfcid.cl/",
+        "https://nfcnexo.cl/",
+        "https://pymevisible.cl/productos/tarjeta-personalizada",
+        "https://repositorio.usm.cl/server/api/core/bitstreams/30eb688a-508e-4c4e-bc24-167392ee18ba/content",
+        "https://tnfc.cl/producto/tarjeta-nfc-de-presentacion-digital/",
+        "https://vluetechservices.cl/catalogo/tarjetas-nfc-resenas/",
+        "https://www.citytap.cl/pdf/CITYTAP_TARJETAYDOMO_LEADNET.pdf",
+        "https://www.grodan.com/siteassets/downloads/downloads-en/flyers-en/in-greenhouses-magazine-january-2025-page-9-13.pdf",
+        "https://www.mdpi.com/2311-7524/12/8/972",
+        "https://www.mdpi.com/2311-7524/12/8/972/pdf?version=1785896872",
+        "https://www.smartnfc.cl/",
+        "https://www.tuk.cl/es-cl"
       ]
     },
     {
       "index": 0,
       "stage": "normalization",
       "outcome": "accepted",
-      "reasons": [],
+      "reasons": [
+        "discarded_ungrounded_url"
+      ],
       "changes": [
         "contrary_evidence:list_sanitized",
         "major_risks:list_sanitized",
@@ -100,7 +102,7 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 1,
       "retry_justified": false
     },
     {
@@ -119,55 +121,46 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
-      "index": 2,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
       "stage": "critic",
-      "candidate_id": "opp_04173e3cb9017ce432d1",
+      "candidate_id": "opp_7b3f746b484aac912c2b",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 24,
       "search_source_urls": [
-        "https://assets.openbankingexpo.com/awards/2024/winners/OBE%20AWARDS%20WINNERS%20BROCHURE%202024_INTERACTIVE.pdf",
-        "https://blog.fiskil.com/fiskil-prometeo-open-finance-partnership-latin-america",
-        "https://ozoneapi.com/the-open-finance-tracker/library/",
-        "https://synaptic.cl/",
-        "https://www.az.cl/en/how-open-finance-and-data-protection-are-redefining-the-rules-of-the-fintech-sector-in-chile/",
-        "https://www.carey.cl/en/cmf-amends-ncg-no-514-and-incorporates-technical-standards-for-the-implementation-of-the-open-finance-system",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
-        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-111067_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.fiskil.com/open-banking-latam-compliance",
-        "https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia"
+        "https://apnews.com/article/e6ee80b5ae3daa0015afeb1257081fa1",
+        "https://brineconsulting.com/desalination-mining-chile/",
+        "https://economia.uc.cl/wp-content/uploads/2022/10/dt_421.pdf",
+        "https://elpais.com/chile/2026-12-20/el-gobierno-de-kast-dice-que-anglo-american-es-el-unico-responsable-del-derrame-en-el-rio-mapocho.html",
+        "https://exponor.cl/wp-content/uploads/2026/01/Folleto_exponor_2026_INGLES_BAJA.pdf",
+        "https://ir.mmc.co.jp/en/sustainability/environment/water.html",
+        "https://rcgi.cochilco.cl/Research/Proyeccion%20del%20consumo%20de%20electricidad%20en%20la%20mineria%20del%20cobre%202015%20-%202026.pdf",
+        "https://www.alj.com/en/news/antofagasta-minerals-and-almar-water-solutions-transelec-consortium-sign-contract-for-water-supply-to-chile/",
+        "https://www.andritz.com/pumps-en/success-stories/quebrada-blanca-ii",
+        "https://www.angloamerican.com/our-stories/healthy-environment/first-desalinated-water-reaches-los-bronces-as-anglo-american-advances-towards-2030-goal",
+        "https://www.angloamerican.com/~/media/Files/A/Anglo-American-Group-v9/PLC/sustainability/health-environment/climate-change/climate-transition-plan-2026-2028.pdf",
+        "https://www.cochilco.cl/web/download/827/2013/7883/proyeccion-del-consumo-de-energia-electrica-de-la-mineria-del-cobre-en-chile-al-2025.pdf",
+        "https://www.energiafutura.cl/en/news/chile-to-study-how-desalination-brine-affects-the-sea-a-key-water-source-for-mining",
+        "https://www.energiafutura.cl/en/news/seawater-in-chilean-mining-2026-consumption-desalination-plants-and-projections-in-figures",
+        "https://www.itpro.com/hardware/climate-change-could-disrupt-copper-production-and-that-spells-bad-news-for-global-chip-supplies",
+        "https://www.lemonde.fr/planete/article/2026/02/06/au-chili-le-dessalement-de-l-eau-du-pacifique-reponse-controversee-a-la-penurie-d-eau_6665636_3244.html",
+        "https://www.marubeni.com/en/news/2023/release/00036.html",
+        "https://www.mdpi.com/2227-9717/10/3/556",
+        "https://www.mdpi.com/2227-9717/11/6/1668",
+        "https://www.mitsui.com/jp/en/sustainability/pdf/tnfd_en_202512.pdf",
+        "https://www.researchgate.net/publication/388767895_The_relevance_of_water_recirculation_in_large_scale_mineral_processing_plants_with_a_remote_water_supply",
+        "https://www.tedagua.com/en/project/desalination-plant-for-the-spence-mine",
+        "https://www.youtube.com/watch?v=mRXAmXe4pOw",
+        "https://www.youtube.com/watch?v=wBN75ZaSh08"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_04173e3cb9017ce432d1",
+      "candidate_id": "opp_7b3f746b484aac912c2b",
       "coercions": []
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_04173e3cb9017ce432d1",
+      "candidate_id": "opp_7b3f746b484aac912c2b",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -175,7 +168,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_04173e3cb9017ce432d1",
+      "candidate_id": "opp_7b3f746b484aac912c2b",
       "coercions": []
     }
   ],
@@ -183,44 +176,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 123,
-      "cache_write_tokens": 5428,
+      "reasoning_tokens": 273,
+      "cache_write_tokens": 5766,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0149184,
+      "cumulative_cost_usd": 0.0149525,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13707,
+      "input_tokens": 14267,
       "cached_tokens": 0,
-      "output_tokens": 1588,
+      "output_tokens": 1509,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0149184
+      "estimated_cost_usd": 0.0149525
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 141,
-      "cache_write_tokens": 5333,
+      "reasoning_tokens": 128,
+      "cache_write_tokens": 5454,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02956405,
+      "cumulative_cost_usd": 0.0295608,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13633,
+      "input_tokens": 13950,
       "cached_tokens": 0,
-      "output_tokens": 1377,
+      "output_tokens": 1288,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01464565
+      "estimated_cost_usd": 0.0146083
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 60,
-      "cache_write_tokens": 3015,
+      "reasoning_tokens": 124,
+      "cache_write_tokens": 3389,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.04422355,
+      "cumulative_cost_usd": 0.0453593,
       "model": "gpt-5.6-terra",
-      "input_tokens": 3018,
+      "input_tokens": 3392,
       "cached_tokens": 0,
-      "output_tokens": 593,
+      "output_tokens": 610,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.0146595
+      "estimated_cost_usd": 0.0157985
     }
   ]
 }

@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-20T23:03:56.389289+00:00
+Generated: 2026-12-21T03:58:00.621265+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 290 (0 HQ survivors, 290 watches)
-- Rejected opportunities excluded: 174
+- Rejected opportunities excluded: 176
 - Critic-and-judge reviewed: 120
 - Autonomous execution authorization: 0
 
@@ -2253,16 +2253,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://sam.gov/workspace/contract/opp/cb336d90ddc149a2b42ecd76a58d8fdd/view; https://www.businessdefense.gov/investments.html
 
-### Energy-performance verification for desalination and seawater-pumping systems in Chilean mining [opp_7b3f746b484aac912c2b]
-- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Northern Chile
-- Thesis: Existing and expanding desalination and pumping assets have a measurable electricity-cost exposure. A narrowly scoped measurement and verification asset could identify avoidable energy consumption, abnormal pump performance, tariff exposure, or maintenance-related losses without requiring the operator to build generation or storage.
-- Value capture: Sell a fixed-scope diagnostic consisting of a data request, power/water-intensity baseline, anomaly analysis, and quantified intervention shortlist. A second step could be performance monitoring or verification for an equipment supplier, engineering contractor, or operating site, but recurring payment and buyer authority must be validated rather than assumed.
-- Participation hypothesis: Use publicly available Cochilco data to build a spreadsheet-based benchmark for kWh per m³ and pumping intensity. Contact publicly listed desalination, pumping, mining-engineering, or equipment firms and offer one no-permission-required sample analysis using published project information or synthetic data clearly labeled as such. Falsification test: spend no more than one week determining whether a technically qualified contact will share a small anonymized time series or accept a paid pilot; stop if neither occurs. Do not install equipment, re
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cochilco.cl/web/mineria-del-cobre-aumenta-uso-de-agua-de-mar-en-2025-y-reduce-en-7-la-extraccion-de-agua-continental/; https://www.cochilco.cl/web/download/1014/2026/15565/informe-proyeccion-del-consumo-de-agua-en-la-mineria-del-cobre-periodo-2025-2034.pdf
-
 ### Energy-procurement comparison wedge for Chilean customers above 300 kW [opp_71c647684dc9a170f988]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile
 - Thesis: A small operator can test whether mid-sized commercial or industrial sites need an independent eligibility screen and supplier-offer comparison before switching. The public rule creates a concrete trigger, but the existence of unmet demand, supplier spreads, and achievable commission or fee income remains unverified.
@@ -2782,6 +2772,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.iea.org/reports/global-energy-review-2026/technology-battery-storage; https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries
+
+### Small floating-root hydroponic lettuce unit in northern Chile as a paid pilot, not a vertical-farm buildout [opp_7df6f1ed93340b75504d]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Northern Chile
+- Thesis: The evidence supports testing a low-capital, non-LED hydroponic production unit where water scarcity or local freshness matters, but does not support assuming that a high-density indoor vertical farm will pay back. Labor is the largest reported cost component, so the main falsification issue is labor and sell-through rather than water or pump electricity.
+- Value capture: Produce a limited batch of lettuce for pre-committed local purchasers or direct weekly pickup, capturing the difference between realized sale price and measured seedling, nutrient, energy, labor, packaging, spoilage and delivery costs. The cited study's CLP 700 unit value is an observed study assumption/result, not a guaranteed local selling price.
+- Participation hypothesis: Replicate a small floating-root batch rather than buying a lighting-heavy vertical system. Before construction, obtain written or paid weekly commitments for a fixed number of units from independently sourced local purchasers; then run one crop cycle while recording every hour, input, kWh, liter and unsold unit. Falsify if paid demand is absent, realized price is materially below the study's CLP 700 reference, or measured labor-inclusive contribution is negative. The study does not establish a buyer, contract, required capital cost or repeatabi
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.mdpi.com/2311-7524/12/8/972; https://www.grodan.com/siteassets/downloads/downloads-en/flyers-en/in-greenhouses-magazine-january-2025-page-9-13.pdf
 
 ### Small-business route into on-demand robotic manufacturing and parts production [opp_1d7719596ea3f8c399d7]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States

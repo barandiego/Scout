@@ -640,18 +640,6 @@ Candidates: 290
 - Possible initial budget:
 - Source URLs: https://www.coordinador.cl/presentaciones/informe-monitoreo-de-la-competencia-en-el-mercado-electrico-2025/; https://www.coordinador.cl/novedades/coordinador-electrico-nacional-limita-operacion-de-17-pequenas-centrales-de-generacion-solares/; https://energia.gob.cl/Reglamento%20D.S.%20N%C2%B0%2088%20D.S.%20N%C2%B057
 
-## Energy-performance verification for desalination and seawater-pumping systems in Chilean mining
-- Status: watch | energy_infrastructure
-- Current idea: Existing and expanding desalination and pumping assets have a measurable electricity-cost exposure. A narrowly scoped measurement and verification asset could identify avoidable energy consumption, abnormal pump performance, tariff exposure, or maintenance-related losses without requiring the operator to build generation or storage.
-- Potential economic capture: Sell a fixed-scope diagnostic consisting of a data request, power/water-intensity baseline, anomaly analysis, and quantified intervention shortlist. A second step could be performance monitoring or verification for an equipment supplier, engineering contractor, or operating site, but recurring payment and buyer authority must be validated rather than assumed.
-- **Research routes to test (NOT validated claims):**
-  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
-  - Compare owned asset, installer/distributor and project-finance participation.
-  - Verify permits and installed net payback under conservative power price scenarios.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.cochilco.cl/web/mineria-del-cobre-aumenta-uso-de-agua-de-mar-en-2025-y-reduce-en-7-la-extraccion-de-agua-continental/; https://www.cochilco.cl/web/download/1014/2026/15565/informe-proyeccion-del-consumo-de-agua-en-la-mineria-del-cobre-periodo-2025-2034.pdf
-
 ## Energy-procurement comparison wedge for Chilean customers above 300 kW
 - Status: watch | energy_infrastructure
 - Current idea: A small operator can test whether mid-sized commercial or industrial sites need an independent eligibility screen and supplier-offer comparison before switching. The public rule creates a concrete trigger, but the existence of unmet demand, supplier spreads, and achievable commission or fee income remains unverified.
@@ -3399,6 +3387,18 @@ Candidates: 290
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://roxver.com/?order=pilot; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
+
+## Small floating-root hydroponic lettuce unit in northern Chile as a paid pilot, not a vertical-farm buildout
+- Status: watch | robotics_agritech
+- Current idea: The evidence supports testing a low-capital, non-LED hydroponic production unit where water scarcity or local freshness matters, but does not support assuming that a high-density indoor vertical farm will pay back. Labor is the largest reported cost component, so the main falsification issue is labor and sell-through rather than water or pump electricity.
+- Potential economic capture: Produce a limited batch of lettuce for pre-committed local purchasers or direct weekly pickup, capturing the difference between realized sale price and measured seedling, nutrient, energy, labor, packaging, spoilage and delivery costs. The cited study's CLP 700 unit value is an observed study assumption/result, not a guaranteed local selling price.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.mdpi.com/2311-7524/12/8/972; https://www.grodan.com/siteassets/downloads/downloads-en/flyers-en/in-greenhouses-magazine-january-2025-page-9-13.pdf
 
 ## Small-business route into on-demand robotic manufacturing and parts production
 - Status: watch | robotics_agritech

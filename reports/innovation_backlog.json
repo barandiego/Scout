@@ -1964,42 +1964,6 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Use publicly available Cochilco data to build a spreadsheet-based benchmark for kWh per m³ and pumping intensity. Contact publicly listed desalination, pumping, mining-engineering, or equipment firms and offer one no-permission-required sample analysis using published project information or synthetic data clearly labeled as such. Falsification test: spend no more than one week determining whether a technically qualified contact will share a small anonymized time series or accept a paid pilot; stop if neither occurs. Do not install equipment, represent a mine, or claim savings before receiving site data.",
-      "current_thesis": "Existing and expanding desalination and pumping assets have a measurable electricity-cost exposure. A narrowly scoped measurement and verification asset could identify avoidable energy consumption, abnormal pump performance, tariff exposure, or maintenance-related losses without requiring the operator to build generation or storage.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Northern Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Energy-performance verification for desalination and seawater-pumping systems in Chilean mining",
-      "opportunity_id": "opp_7b3f746b484aac912c2b",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
-        "Compare owned asset, installer/distributor and project-finance participation.",
-        "Verify permits and installed net payback under conservative power price scenarios."
-      ],
-      "supporting_source_urls": [
-        "https://www.cochilco.cl/web/mineria-del-cobre-aumenta-uso-de-agua-de-mar-en-2025-y-reduce-en-7-la-extraccion-de-agua-continental/",
-        "https://www.cochilco.cl/web/download/1014/2026/15565/informe-proyeccion-del-consumo-de-agua-en-la-mineria-del-cobre-periodo-2025-2034.pdf"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Sell a fixed-scope diagnostic consisting of a data request, power/water-intensity baseline, anomaly analysis, and quantified intervention shortlist. A second step could be performance monitoring or verification for an equipment supplier, engineering contractor, or operating site, but recurring payment and buyer authority must be validated rather than assumed.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "energy_infrastructure",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Create a one-page eligibility calculator using connected-power data, then approach identifiable businesses near or above the 300 kW threshold through public facility directories and industrial associations. Ask for a recent electricity bill and permission to prepare a comparison; do not claim savings before receiving competing offers. Lowest-cost falsification: conduct ten interviews and request three real bills, then seek written indicative offers from multiple suppliers. Stop if businesses will not share bills, suppliers will not provide indicative terms, or no comparison can be produced without unauthorized activity.",
       "current_thesis": "A small operator can test whether mid-sized commercial or industrial sites need an independent eligibility screen and supplier-offer comparison before switching. The public rule creates a concrete trigger, but the existence of unmet demand, supplier spreads, and achievable commission or fee income remains unverified.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10749,6 +10713,42 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Replicate a small floating-root batch rather than buying a lighting-heavy vertical system. Before construction, obtain written or paid weekly commitments for a fixed number of units from independently sourced local purchasers; then run one crop cycle while recording every hour, input, kWh, liter and unsold unit. Falsify if paid demand is absent, realized price is materially below the study's CLP 700 reference, or measured labor-inclusive contribution is negative. The study does not establish a buyer, contract, required capital cost or repeatability outside its test conditions.",
+      "current_thesis": "The evidence supports testing a low-capital, non-LED hydroponic production unit where water scarcity or local freshness matters, but does not support assuming that a high-density indoor vertical farm will pay back. Labor is the largest reported cost component, so the main falsification issue is labor and sell-through rather than water or pump electricity.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Northern Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Small floating-root hydroponic lettuce unit in northern Chile as a paid pilot, not a vertical-farm buildout",
+      "opportunity_id": "opp_7df6f1ed93340b75504d",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://www.mdpi.com/2311-7524/12/8/972",
+        "https://www.grodan.com/siteassets/downloads/downloads-en/flyers-en/in-greenhouses-magazine-january-2025-page-9-13.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Produce a limited batch of lettuce for pre-committed local purchasers or direct weekly pickup, capturing the difference between realized sale price and measured seedling, nutrient, energy, labor, packaging, spoilage and delivery costs. The cited study's CLP 700 unit value is an observed study assumption/result, not a guaranteed local selling price.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Choose one measurable task—such as inspection, grinding, welding, or low-volume replacement-part production—and document the current manual process, required tolerances, cycle time, and prospective test site. Use NSF’s suitability assessment and eligibility rules before spending on a proposal. Falsification step: obtain a written process specification or sample part from one potential test user and determine whether the task can be evaluated with off-the-shelf sensors/robotics; abandon the wedge if no test artifact or measurable acceptance criterion is available.",
       "current_thesis": "A small US company with a specific manufacturing bottleneck could pursue non-dilutive validation funding for a narrowly defined robotic cell, inspection workflow, or on-demand replacement-part process. This is a funding and pilot route, not evidence of an already validated commercial product.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11011,7 +11011,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-20T23:03:56.594975+00:00",
+  "generated_at": "2026-12-21T03:58:00.781540+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

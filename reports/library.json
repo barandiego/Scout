@@ -16583,60 +16583,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-27T23:29:44.670134+00:00",
-      "discovery_lens": "energy_localization",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "Cochilco reports 2025 seawater use of 8.11 m³/s, 70.4% desalinated, and increasing electricity relevance for desalination and pumping.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Minería del cobre aumenta uso de agua de mar en 2025 y reduce en 7% la extracción de agua continental",
-          "url": "https://www.cochilco.cl/web/mineria-del-cobre-aumenta-uso-de-agua-de-mar-en-2025-y-reduce-en-7-la-extraccion-de-agua-continental/"
-        },
-        {
-          "claim": "Cochilco projects increased seawater demand and explains that electricity materially affects desalination and pumping costs.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Proyección de la demanda de agua en la minería del cobre, período 2025–2034",
-          "url": "https://www.cochilco.cl/web/download/1014/2026/15565/informe-proyeccion-del-consumo-de-agua-en-la-mineria-del-cobre-periodo-2025-2034.pdf"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.9,
-      "falsification_conditions": [],
-      "geography": "Northern Chile",
-      "id": "opp_7b3f746b484aac912c2b",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-27T23:29:44.704077+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Use publicly available Cochilco data to build a spreadsheet-based benchmark for kWh per m³ and pumping intensity. Contact publicly listed desalination, pumping, mining-engineering, or equipment firms and offer one no-permission-required sample analysis using published project information or synthetic data clearly labeled as such. Falsification test: spend no more than one week determining whether a technically qualified contact will share a small anonymized time series or accept a paid pilot; stop if neither occurs. Do not install equipment, represent a mine, or claim savings before receiving site data.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "Existing and expanding desalination and pumping assets have a measurable electricity-cost exposure. A narrowly scoped measurement and verification asset could identify avoidable energy consumption, abnormal pump performance, tariff exposure, or maintenance-related losses without requiring the operator to build generation or storage.",
-      "title": "Energy-performance verification for desalination and seawater-pumping systems in Chilean mining",
-      "type": "service_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "Sell a fixed-scope diagnostic consisting of a data request, power/water-intensity baseline, anomaly analysis, and quantified intervention shortlist. A second step could be performance monitoring or verification for an equipment supplier, engineering contractor, or operating site, but recurring payment and buyer authority must be validated rather than assumed.",
-      "verified_sales": null,
-      "vertical": "energy_infrastructure",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-01T04:24:55.211532+00:00",
       "discovery_lens": "underserved_buyers",
       "estimated_capital": "",
@@ -19445,6 +19391,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-21T03:57:33.943299+00:00",
+      "discovery_lens": "vertical_farming_economics",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Reports Chile-specific hydroponic lettuce production, recorded labor, seedling, energy and nutrient costs, CLP 700 lettuce sales value, seasonal revenues of CLP 226,800–243,000, total listed costs of CLP 59,072–73,743 and positive gross margins; warns that the metric is not a comprehensive infrastructure-inclusive economic assessment.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Water Productivity and Seasonal Performance of Floating-Root Hydroponic Lettuce Under Coastal Desert Conditions in Northern Chile",
+          "url": "https://www.mdpi.com/2311-7524/12/8/972"
+        },
+        {
+          "claim": "Describes Pura Hoja as a large Chilean hydroponic lettuce producer reportedly producing 15 million lettuces annually, supporting that hydroponic lettuce is an established commercial production category in Chile rather than only a laboratory concept.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Pura Hoja hydroponic lettuce production in Chile",
+          "url": "https://www.grodan.com/siteassets/downloads/downloads-en/flyers-en/in-greenhouses-magazine-january-2025-page-9-13.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [],
+      "geography": "Northern Chile",
+      "id": "opp_7df6f1ed93340b75504d",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-21T03:57:34.040238+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Replicate a small floating-root batch rather than buying a lighting-heavy vertical system. Before construction, obtain written or paid weekly commitments for a fixed number of units from independently sourced local purchasers; then run one crop cycle while recording every hour, input, kWh, liter and unsold unit. Falsify if paid demand is absent, realized price is materially below the study's CLP 700 reference, or measured labor-inclusive contribution is negative. The study does not establish a buyer, contract, required capital cost or repeatability outside its test conditions.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The evidence supports testing a low-capital, non-LED hydroponic production unit where water scarcity or local freshness matters, but does not support assuming that a high-density indoor vertical farm will pay back. Labor is the largest reported cost component, so the main falsification issue is labor and sell-through rather than water or pump electricity.",
+      "title": "Small floating-root hydroponic lettuce unit in northern Chile as a paid pilot, not a vertical-farm buildout",
+      "type": "production_unit",
+      "unknowns": [],
+      "value_capture_mechanism": "Produce a limited batch of lettuce for pre-committed local purchasers or direct weekly pickup, capturing the difference between realized sale price and measured seedling, nutrient, energy, labor, packaging, spoilage and delivery costs. The cited study's CLP 700 unit value is an observed study assumption/result, not a guaranteed local selling price.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-14T17:40:00.483434+00:00",
       "discovery_lens": "robotics_automation",
       "estimated_capital": "",
@@ -20146,13 +20146,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-20T23:03:56.389289+00:00",
+  "generated_at": "2026-12-21T03:58:00.621265+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 174,
+  "rejected_excluded": 176,
   "reviewed_cards": 120,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 464,
+  "total_distinct_opportunities": 466,
   "watch": 290
 }
