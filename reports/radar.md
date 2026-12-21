@@ -1,16 +1,34 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-21T05:59:13.808780+00:00
+Generated: 2026-12-21T18:02:55.203417+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 169
+- New this cycle: 202
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 714, ai 96, commerce 2, energy 606, robotics 382
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 710, ai 94, commerce 2, energy 620, robotics 374
 
 ## Recently encountered signals
+
+### tejaswini-01234/AI-AGRI-SAKHI
+- Source: https://github.com/tejaswini-01234/AI-AGRI-SAKHI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### DevAbhay2003/IoT-Enabled-Smart-Agriculture-Monitoring-System
+- Source: https://github.com/DevAbhay2003/IoT-Enabled-Smart-Agriculture-Monitoring-System
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### zehuanyu/GridFlex
+- Source: https://github.com/zehuanyu/GridFlex
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
 
 ### Jyothipri/Optic-Crop-Smart-Farming
 - Source: https://github.com/Jyothipri/Optic-Crop-Smart-Farming
@@ -442,22 +460,4 @@ Generated: 2026-12-21T05:59:13.808780+00:00
 - Source: https://doi.org/10.1109/cistem68888.2026.11807834
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Demand-Side Energy Management of a Hybrid Solar Photovoltaic System with Battery Storage and Grid Support Using a Fuzzy Logic Controller
-- Source: https://doi.org/10.3791/74835
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### sohancreation/Krishi-OS
-- Source: https://github.com/sohancreation/Krishi-OS
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Rahulsk47/Agriverse-AI
-- Source: https://github.com/Rahulsk47/Agriverse-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
