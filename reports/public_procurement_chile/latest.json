@@ -1,43 +1,205 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 200000.0,
-      "buyer": "CORP CULTURAL BALMACEDA DOCE QUINCE",
-      "closes_at": "2026-12-22T15:30:00",
-      "code": "1447929-44-COT26",
-      "estimated_budget": 200000.0,
-      "name": "Aspiradora industrial",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 800000.0,
-      "buyer": "ILUSTRE MUNICIPALIDAD DE ALTO BIOBIO",
-      "closes_at": "2026-12-22T14:30:00",
-      "code": "4829-575-COT26",
-      "estimated_budget": 800000.0,
-      "name": "SERVICIO DE MANTENCIÓN Y REPARACIÓN VEHÍCULO MUNICIPAL",
+      "available_budget_clp": 5500000.0,
+      "buyer": "INSTITUTO DE FOMENTO PESQUERO",
+      "closes_at": "2026-12-29T08:00:00",
+      "code": "1049-2087-COT26",
+      "estimated_budget": 5500000.0,
+      "name": "IMPERMEABILIZACIÓN EXTERNA TERRAZA Y OBRAS DE MEJORAMIENTO INSTITUTO DE FOMENTO PESQUERO CALLE COLÓN 3656 OFICINA REGIONAL TALCAHUANO",
       "products": 1,
       "region": "Región del Biobío"
     },
     {
+      "available_budget_clp": 925000.0,
+      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE T",
+      "closes_at": "2026-12-22T14:55:00",
+      "code": "1643-1101-COT26",
+      "estimated_budget": 925000.0,
+      "name": "Mantención Preventiva para Red Húmeda y Red Seca de Hostal.",
+      "products": 2,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 7240000.0,
+      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+      "closes_at": "2026-12-22T15:00:00",
+      "code": "1691-2292-COT26",
+      "estimated_budget": 7240000.0,
+      "name": "AMM SOL N°12857 MEDIOS DE CULTIVO",
+      "products": 10,
+      "region": "Región Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "available_budget_clp": 1800000.0,
+      "buyer": "HOSPITAL DE LITUECHE",
+      "closes_at": "2026-12-22T15:00:00",
+      "code": "522-235-COT26",
+      "estimated_budget": 1800000.0,
+      "name": "Compra de Insumos para curaciones avanzadas/ Fofar",
+      "products": 1,
+      "region": "Región del Libertador General Bernardo O´Higgins"
+    },
+    {
+      "available_budget_clp": 2400000.0,
+      "buyer": "I MUNICIPALIDAD DE FRUTILLAR",
+      "closes_at": "2026-12-22T16:00:00",
+      "code": "2289-566-COT26",
+      "estimated_budget": 2400000.0,
+      "name": "MATERIALES ELECTRICOS",
+      "products": 11,
+      "region": "Región de los Lagos"
+    },
+    {
       "available_budget_clp": 1000000.0,
-      "buyer": "Dirección Regional de Valparaíso",
-      "closes_at": "2026-12-21T20:00:00",
-      "code": "1561966-18-COT26",
+      "buyer": "HOSPITAL INTERCULTURAL KALLVU LLANKA.-",
+      "closes_at": "2026-12-22T15:30:00",
+      "code": "2101-392-COT26",
       "estimated_budget": 1000000.0,
-      "name": "ADQUISICIÓN DE INSUMOS CRÍTICOS DE CONTINGENCIA PARA CONTINUIDAD OPERATIVA Y MANTENCIÓN INMEDIATA DEL MAPSE (DICIEMBRE 2026)",
-      "products": 12,
+      "name": "FRASCOS DE ORINA",
+      "products": 1,
+      "region": "Región del Biobío"
+    },
+    {
+      "available_budget_clp": 100000.0,
+      "buyer": "HOSPITAL DR GUSTAVO FRICKE DE VINA DEL MAR",
+      "closes_at": "2026-12-22T15:00:00",
+      "code": "608-7728-COT26",
+      "estimated_budget": 100000.0,
+      "name": "(LSA) ADQUISICION DE MIDAZOLAM 5 MG/5 ML AM (SIN ALCOHOL)",
+      "products": 1,
       "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 7280000.0,
+      "buyer": "HOSPITAL DE URGENCIA ASISTENCIA PUBLICA DR ALEJANDRO DEL RIO",
+      "closes_at": "2026-12-22T15:00:00",
+      "code": "2111-1545-COT26",
+      "estimated_budget": 7280000.0,
+      "name": "Refrigerador clínico",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 2000000.0,
+      "buyer": "CORP MUNICIPAL DE DESARROLLO SOCIAL DE NUNOA",
+      "closes_at": "2026-12-22T15:00:00",
+      "code": "1224957-829-COT26",
+      "estimated_budget": 2000000.0,
+      "name": "120260290 - Adquisición de pantalla comercial de 86 pulgadas con soporte móvil para el HUB de Educación.",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 1000000.0,
+      "buyer": "HOSPITAL COMPLEJO ASISTENCIAL PADRE LAS CASAS",
+      "closes_at": "2026-12-22T15:00:00",
+      "code": "1171142-3009-COT26",
+      "estimated_budget": 1000000.0,
+      "name": "AGUJA CHIBA Y MALLA POLIPROPILENO",
+      "products": 2,
+      "region": "Región de la Araucanía"
+    },
+    {
+      "available_budget_clp": 7280200.0,
+      "buyer": "SERVICIO DE SALUD METROPOLITANO SUR HOSP",
+      "closes_at": "2026-12-22T15:00:00",
+      "code": "2069-3213-COT26",
+      "estimated_budget": 7280200.0,
+      "name": "MPG-2240052\tSUTURA MONOFILAMENTO DE NYLON CALIBRE 5/0 CON AGUJA 16 MM (REF: ETHILON P1661T) SOBRE",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 1900000.0,
+      "buyer": "HOSPITAL DOCTOR HERNAN HENRIQUEZ ARAVENA",
+      "closes_at": "2026-12-22T15:15:00",
+      "code": "1380-5904-COT26",
+      "estimated_budget": 1900000.0,
+      "name": "SONDAS ASPIRACION CIRCUITO CERRADO",
+      "products": 2,
+      "region": "Región de la Araucanía"
+    },
+    {
+      "available_budget_clp": 4200000.0,
+      "buyer": "HOSPITAL DR GUSTAVO FRICKE DE VINA DEL MAR",
+      "closes_at": "2026-12-22T14:55:00",
+      "code": "608-7729-COT26",
+      "estimated_budget": 4200000.0,
+      "name": "(FGC) PABELLÓN: INSUMO EQUIVALENTE A BARRAS FIJADOR SUTURA VALVULAR (ST JUDE)",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 6000000.0,
+      "buyer": "I MUNICIPALIDAD DE VILLARRICA",
+      "closes_at": "2026-12-22T15:30:00",
+      "code": "1155324-19-COT26",
+      "estimated_budget": 6000000.0,
+      "name": "6000 FORMULARIOS LICENCIAS DE CONDUCIR",
+      "products": 1,
+      "region": "Región de la Araucanía"
+    },
+    {
+      "available_budget_clp": 3500000.0,
+      "buyer": "HOSPITAL DE URGENCIA ASISTENCIA PUBLICA DR ALEJANDRO DEL RIO",
+      "closes_at": "2026-12-22T15:00:00",
+      "code": "2111-1546-COT26",
+      "estimated_budget": 3500000.0,
+      "name": "Electrocardiógrafo de 12 canales",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 28000.0,
+      "buyer": "CENTRO DE REFERENCIA DE SALUD DE PENALOLEN CORDILLERA ORIENTE",
+      "closes_at": "2026-12-24T08:00:00",
+      "code": "1973-1174-COT26",
+      "estimated_budget": 28000.0,
+      "name": "DISCOS SOFLEX GRUESOS",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 825000.0,
+      "buyer": "Mineduc Administración III Región",
+      "closes_at": "2026-12-22T15:00:00",
+      "code": "949-290-COT26",
+      "estimated_budget": 825000.0,
+      "name": "resmas de hojas sol 03-197",
+      "products": 1,
+      "region": "Región de Atacama"
+    },
+    {
+      "available_budget_clp": 475510.0,
+      "buyer": "I MUNICIPALIDAD DE ARAUCO",
+      "closes_at": "2026-12-22T16:30:00",
+      "code": "4414-979-COT26",
+      "estimated_budget": 475510.0,
+      "name": "ADQUISICIÓN DE ARTICULOS ASEO PARA USO PROGRAMA 4 A 7 COMUNA DE ARAUCO /DIDECO",
+      "products": 1,
+      "region": "Región del Biobío"
+    },
+    {
+      "available_budget_clp": 7280200.0,
+      "buyer": "SERVICIO DE SALUD DEL LIBERTADOR B O'HIGGINS HOSPITAL REG RANCAGUA",
+      "closes_at": "2026-12-22T14:55:00",
+      "code": "2080-1133-COT26",
+      "estimated_budget": 7280200.0,
+      "name": "CATETER VENOSO CENTRAL",
+      "products": 1,
+      "region": "Región del Libertador General Bernardo O´Higgins"
     }
   ],
-  "active_structurally_reconstructable_count": 3,
+  "active_structurally_reconstructable_count": 19,
   "diagnostics": {
-    "api_failures": {},
+    "api_failures": {
+      "api_rate_limited": 1
+    },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 20,
+    "details_fetched": 19,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -49,24 +211,22 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-21T05:54:37Z",
-  "inserted_history": 20,
+  "generated_at": "2026-12-21T17:59:03Z",
+  "inserted_history": 19,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
+  "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 20,
-    "rejection_reasons": {
-      "no_observable_competitive_prices": 2
-    },
-    "resolved": 17,
-    "structurally_reconstructable": 18,
-    "with_observable_quote_totals": 15,
-    "with_purchase_order_indicator": 4
+    "records": 19,
+    "rejection_reasons": {},
+    "resolved": 0,
+    "structurally_reconstructable": 19,
+    "with_observable_quote_totals": 0,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-21T05:54:37Z"
+    "changed_to": "2026-12-21T17:59:03Z"
   }
 }
