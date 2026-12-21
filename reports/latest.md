@@ -1,15 +1,15 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-21T11:36:42.600264+00:00
+Generated: 2026-12-21T20:48:53.513198+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['energy_localization', 'wildcard', 'remote_paid_evaluation']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['inventoryless_product_validation', 'fixed_scope_paid_research_asset', 'geographic_arbitrage']
+- raw_candidates: 2
+- parseable_candidates: 2
+- normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 6
+- grounded_sources: 4
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
@@ -20,9 +20,9 @@ Generated: 2026-12-21T11:36:42.600264+00:00
 - rejected: 0
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.0385903
+- cost_usd: 0.04623055
 - cost_uncertain: False
-- budget_remaining_usd: 0.0414097
+- budget_remaining_usd: 0.03376945
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,8 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Low-capital field validation and service layer for small autonomous weeding robots: deferred_by_review_cap
-- ATENA/SFA interoperability test harness for Chilean fintech participants: deferred_by_review_cap
 - Quote-led deployment of autonomous floor-cleaning robots for Chilean facilities: deferred_by_review_cap
 - Chile’s solar curtailment creates a testable flexibility wedge around existing assets, not a case for an independent battery project: deferred_by_review_cap
 - Hydroponic lettuce economics support a low-capital retrofit and operating-input wedge—not a new indoor farm: deferred_by_review_cap
@@ -51,13 +49,15 @@ No survivors. Scout does not manufacture a daily winner.
 - Spanish-LATAM math evaluation projects on Outlier: deferred_by_review_cap
 - Remote Chilean-Spanish audio/video review applications: deferred_by_review_cap
 - Chile Online Data Analyst — map, business and search evaluation: The role has credible primary-source evidence and a realistic, low-capital participation path for an eligible Chile-based bilingual applicant. There is a direct payer (TELUS Digital) and defined task-based compensation. However, it is not HQ-worthy as a dependable income or differentiated business opportunity: assignment, task availability, acceptance rates, realized net hourly earnings, and duration are all unverified, while the stated USD 7.80/hour is explicitly only an estimate. Treat it solely as a tightly bounded access-and-earnings experiment, not a recurring-income thesis.
+- Argentine tourist purchase-and-pickup coordination for Chilean retail: deferred_by_review_cap
+- Pre-launch reusable Open Finance Chile API conformance test asset: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
-    "research_queue_unreviewed=156"
+    "deep_review_lane=backlog",
+    "research_queue_unreviewed=157"
   ],
   "stages": [
     {
@@ -65,23 +65,26 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 15,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://app.outlier.ai/opportunities/4477038005",
-        "https://br.linkedin.com/in/leonardo-basso-250342318",
-        "https://cl.linkedin.com/jobs/view/ai-agent-evaluator-at-anyone-ai-4478592345",
-        "https://cl.linkedin.com/jobs/view/ai-coding-evaluator-at-anyone-ai-4478586672",
-        "https://cl.linkedin.com/jobs/view/bilingual-spanish-evaluator-language-expert-at-mercor-4411341077",
-        "https://cl.linkedin.com/jobs/view/chilean-spanish-audio-video-reviewer-at-t-maxx-international-4501887676",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-speakers-in-chile-at-telus-digital-ai-community-4503952647",
-        "https://cl.linkedin.com/jobs/view/online-rater-for-ai-models-spanish-chile-and-english-remote-part-time-work-from-home-at-rws-3908896832",
-        "https://cl.linkedin.com/jobs/view/spanish-language-expert-at-alignerr-4467426174",
-        "https://energia.gob.cl/sites/default/files/documentos/reporte_de_proyectos_-_abril_2026.pdf",
-        "https://energia.gob.cl/sites/default/files/documentos/reporte_de_proyectos_-_mayo_2026.pdf",
-        "https://energia.gob.cl/sites/default/files/documentos/reporte_de_proyectos_-_octubre_2025.pdf",
-        "https://jobs.telusdigital.com/search/cfm3/spanish/jobs/in/country/chile-spain?ns_category=artificial-intelligence",
-        "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site",
-        "https://outlier.ai/legal/flexible-working-guidelines"
+        "https://bitsaveapp.com/es/business",
+        "https://datacil.com/precios",
+        "https://media.app.cyber.cl/media/events/faqs/codigo_BBPP_CCS_2025.pdf",
+        "https://skipo.com/en/international-payments/",
+        "https://toreador.io/cl/en/pricing",
+        "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-82778_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-99076_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=036658812da9b73bffcf0fcaf0bb35f3VFdwQmVVNVVSWGhOUkdNMVRYcEJNMDFCUFQwPQ%3D%3D&secuencia=-1&t=1776271673",
+        "https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html",
+        "https://www.losandes.com.ar/economia/comprar-chile-manera-online-como-funcionan-los-envios-la-argentina-n5955924",
+        "https://www.sii.cl/destacados/iva_bienes/index.html",
+        "https://www.sii.cl/destacados/iva_bienes/plataformas_inscritas.pdf"
       ]
     },
     {
@@ -115,49 +118,42 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
-      "index": 2,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
       "stage": "critic",
-      "candidate_id": "opp_6ccbfca90ad66e9bd578",
+      "candidate_id": "opp_1e211b9f8b40a404bf8c",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 12,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-at-telus-digital-3789879907",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-at-telus-international-3361549571",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-chile-at-telus-international-3944556261",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-cl-at-telus-digital-ai-community-4499233319",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-speakers-in-chile-at-telus-digital-4470981829",
-        "https://cl.linkedin.com/jobs/view/wfh-online-data-analyst-spanish-speaker-at-telus-international-ai-data-solutions-3966272786",
-        "https://jobs.telusdigital.com/jobs/18154786",
-        "https://jobs.telusdigital.com/jobs/18154786-online-data-analyst-chile",
-        "https://jobs.telusdigital.com/search/cfm5/ai-community-artificial-intelligence/jobs/in/chile?ns_category=artificial-intelligence",
-        "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site",
-        "https://jobs.telusdigital.com/search/jobs/in/country/chile",
-        "https://jobs.telusdigital.com/search/jobs/in/country/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site"
+        "https://abes.org.br/en/sensedia-se-une-a-comissao-para-o-mercado-financeiro-do-chile-para-o-desenvolvimento-do-diretorio-de-participantes-do-open-finance-do-pais/",
+        "https://cmfchile.cl/portal/prensa/625/w4-article-100482.html",
+        "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514",
+        "https://www.cmfchile.cl/cmf/prensa/Agenda-2026/",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
+        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
+        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-114679_doc_pdf.pdf?ts=1793717176",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html",
+        "https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia",
+        "https://www.synaptic.cl/proyectos/boufin/"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_6ccbfca90ad66e9bd578",
-      "coercions": []
+      "candidate_id": "opp_1e211b9f8b40a404bf8c",
+      "coercions": [
+        "critic_case"
+      ]
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_6ccbfca90ad66e9bd578",
+      "candidate_id": "opp_1e211b9f8b40a404bf8c",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -165,7 +161,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_6ccbfca90ad66e9bd578",
+      "candidate_id": "opp_1e211b9f8b40a404bf8c",
       "coercions": []
     }
   ],
@@ -173,44 +169,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 224,
-      "cache_write_tokens": 5545,
+      "reasoning_tokens": 318,
+      "cache_write_tokens": 5485,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01499445,
+      "cumulative_cost_usd": 0.01501545,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13986,
+      "input_tokens": 13836,
       "cached_tokens": 0,
-      "output_tokens": 1600,
+      "output_tokens": 1645,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01499445
+      "estimated_cost_usd": 0.01501545
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 144,
-      "cache_write_tokens": 5293,
+      "reasoning_tokens": 115,
+      "cache_write_tokens": 5478,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0282623,
+      "cumulative_cost_usd": 0.02965755,
       "model": "gpt-5.6-luna",
-      "input_tokens": 9304,
+      "input_tokens": 13681,
       "cached_tokens": 0,
-      "output_tokens": 952,
+      "output_tokens": 1360,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01326785
+      "estimated_cost_usd": 0.0146421
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 0,
-      "cache_write_tokens": 2348,
+      "reasoning_tokens": 46,
+      "cache_write_tokens": 3310,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0385903,
+      "cumulative_cost_usd": 0.04623055,
       "model": "gpt-5.6-terra",
-      "input_tokens": 2351,
+      "input_tokens": 3313,
       "cached_tokens": 0,
-      "output_tokens": 371,
+      "output_tokens": 691,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.010328
+      "estimated_cost_usd": 0.016573
     }
   ]
 }

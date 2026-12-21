@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-21T11:36:42.954055+00:00",
+  "generated_at": "2026-12-21T20:48:53.871127+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 114,
+      "other_cards_in_theme": 115,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -103,15 +103,15 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 115,
-      "share": 0.392,
+      "cards": 116,
+      "share": 0.393,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 128,
+  "theme_count": 129,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -123,6 +123,7 @@
         "opp_feeb29504969ee6e91ea",
         "opp_68b251b56fcd3101a22e",
         "opp_0780c88e2a2577968655",
+        "opp_1e211b9f8b40a404bf8c",
         "opp_1d8f6f3afd8ddd0f71ad",
         "opp_3d005ec125b4af90afb1",
         "opp_80c27af4c7b538954998",
@@ -186,7 +187,6 @@
         "opp_622921c1d4d434f9828e",
         "opp_7d0460a8723f281057ca",
         "opp_04173e3cb9017ce432d1",
-        "opp_1e211b9f8b40a404bf8c",
         "opp_fb3cadb8fae90ba9ffb4",
         "opp_270032cf1d021a18d1b3",
         "opp_1cb73388b22b0e44428c",
@@ -229,11 +229,12 @@
         "opp_e9f5355b086d6a1bb605",
         "opp_5799ce37469fa3360a4c",
         "opp_5c603a2e6caca8c56d4c",
-        "opp_174a8ae7c761bebe0936"
+        "opp_174a8ae7c761bebe0936",
+        "opp_67d280b7a8b5705f678c"
       ],
-      "count": 115,
+      "count": 116,
       "representative_id": "opp_e65bfa2752c716623239",
-      "reviewed_count": 71,
+      "reviewed_count": 72,
       "theme": "chile_open_finance"
     },
     {
@@ -883,6 +884,15 @@
     },
     {
       "all_opportunity_ids": [
+        "opp_74d23bca03a092c7dab5"
+      ],
+      "count": 1,
+      "representative_id": "opp_74d23bca03a092c7dab5",
+      "reviewed_count": 0,
+      "theme": "geographic_arbitrage:argentine_tourist_purchase"
+    },
+    {
+      "all_opportunity_ids": [
         "opp_bcd92b62e1501e6aaa61"
       ],
       "count": 1,
@@ -1431,6 +1441,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 293,
+  "total_original_cards": 295,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-21T11:36:42.954055+00:00
+Generated: 2026-12-21T20:48:53.871127+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 293 (0 HQ survivors, 293 watches)
+- Active research: 295 (0 HQ survivors, 295 watches)
 - Rejected opportunities excluded: 176
-- Critic-and-judge reviewed: 121
+- Critic-and-judge reviewed: 122
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -172,6 +172,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Number and categories of entities expected to participate during the first implementation waves.; Whether target participants already have incumbent systems integrators or internal teams assigned to SFA.; Actual pricing, procurement thresholds, and willingness to pay for independent readiness work.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html; https://www.bcentral.cl/documents/d/banco-central/ief-1-semestre-2024-pdf?download=true
+
+### Chile SFA/ATENA interoperability test harness for small participating entities [opp_1e211b9f8b40a404bf8c]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Entities that intend to participate have a defined technical target and a public test environment before production. A narrowly scoped, reusable test harness could reduce integration and conformance-testing work without requiring the operator to become a regulated financial participant.
+- Value capture: Sell or license a Chile-specific package containing API request/response fixtures, schema validation, participant-directory test cases, credential-flow checks, automated regression reports, and ATENA test-run assistance. Revenue should be validated before assuming a recurring software model; the initial offer can be a paid diagnostic or fixed-scope implementation asset.
+- Participation hypothesis: Build the smallest open-source-compatible validator from the CMF technical annex and developer materials; test it against ATENA using only permitted sandbox access and public documentation. Contact potential participants through public industry events, fintech associations, or published CMF ecosystem channels, offering a no-cost gap report rather than claiming certification or regulatory approval. Falsification step: within 10 business days, implement five high-value validation cases and ask at least five identifiable Chilean fintechs, payment
+- Critic/judge: The regulatory premise is sufficiently grounded: CMF primary materials in the provided provenance support an operative SFA technical framework, ATENA sandbox, and a July 2027 implementation horizon. A non-regulated tooling/assistance provider can plausibly remain outside the participant-license perimeter if it does not access customer data, operate payment flows, represent certification, or act as a regulated participant. However, the p
+- Next evidence gaps: Whether ATENA exposes stable, documented APIs or test endpoints that permit automated external regression testing.; Whether commercial use, redistribution of CMF materials, fixture packaging, or automated access is permitted under ATENA terms.; Whether ATENA provides machine-readable test results, conformance reports, failure diagnostics, or only a manual testing environment.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html
 
 ### Consent-and-API compliance test harness for Chilean Open Finance participants [opp_80c27af4c7b538954998]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -1423,16 +1433,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html
 
-### Chile SFA/ATENA interoperability test harness for small participating entities [opp_1e211b9f8b40a404bf8c]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: Entities that intend to participate have a defined technical target and a public test environment before production. A narrowly scoped, reusable test harness could reduce integration and conformance-testing work without requiring the operator to become a regulated financial participant.
-- Value capture: Sell or license a Chile-specific package containing API request/response fixtures, schema validation, participant-directory test cases, credential-flow checks, automated regression reports, and ATENA test-run assistance. Revenue should be validated before assuming a recurring software model; the initial offer can be a paid diagnostic or fixed-scope implementation asset.
-- Participation hypothesis: Build the smallest open-source-compatible validator from the CMF technical annex and developer materials; test it against ATENA using only permitted sandbox access and public documentation. Contact potential participants through public industry events, fintech associations, or published CMF ecosystem channels, offering a no-cost gap report rather than claiming certification or regulatory approval. Falsification step: within 10 business days, implement five high-value validation cases and ask at least five identifiable Chilean fintechs, payment
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html
-
 ### Chile-eligible remote online data analyst applications [opp_5016d861b9a03f752353]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
 - Thesis: A qualified Chile-based applicant can test access to paid evaluation work without inventory, advertising spend or an application fee. This is an application and possible income channel, not verified income.
@@ -1762,6 +1762,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://jobs.telusdigital.com/jobs/18154786; https://jobs.telusdigital.com/search/jobs/in/country/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site
+
+### Argentine tourist purchase-and-pickup coordination for Chilean retail [opp_74d23bca03a092c7dab5]
+- Status: WATCH_REQUIRES_VALIDATION | geographic_arbitrage | Argentina–Chile border, especially Mendoza–Santiago/Valparaíso
+- Thesis: A small operator could test a no-inventory coordination offer around products already sold by Chilean retailers: identify a requested SKU, verify availability and price, provide checkout/pickup instructions, and charge only for a disclosed coordination fee if the customer independently completes the purchase. No inventory, supplier integration, or cross-border shipping is required.
+- Value capture: Potential fixed coordination fee or referral/lead fee, but willingness to pay, retailer referral permissions, taxes, consumer-protection obligations, and feasible pickup handoff economics are unverified.
+- Participation hypothesis: Create a simple Spanish-language intake form for Argentine travelers requesting up to 10 specific SKUs from participating Chilean retailers. Manually quote only publicly listed prices and pickup locations, without buying stock or representing retailer authorization. Ask 10–20 respondents to indicate whether they would pay a clearly stated coordination fee; proceed only if at least one person makes a refundable reservation or otherwise demonstrates payment intent. Separately confirm retailer terms, identity requirements, returns, and whether thi
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html; https://www.losandes.com.ar/economia/comprar-chile-manera-online-como-funcionan-los-envios-la-argentina-n5955924
 
 ### ATENA-ready interoperability test harness for Chilean Open Finance participants [opp_39c7ecad0f54d46c3dea]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -2682,6 +2692,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
+
+### Pre-launch reusable Open Finance Chile API conformance test asset [opp_67d280b7a8b5705f678c]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A small operator could build a reusable, version-controlled test harness or checklist that runs against publicly documented sandbox interfaces and produces a standardized readiness/export artifact. The asset would be sold only if target institutions validate that it reduces internal integration or compliance-testing work; a generic advisory service is not established by the evidence.
+- Value capture: Potential one-time download, license, or paid test-run fee from fintechs, software vendors, or prospective SFA participants. No buyer commitment or market price was found, so revenue is unproven.
+- Participation hypothesis: First download and review only the CMF-published specifications and sandbox materials, then build a minimal local validator for one documented resource such as accounts or transactions. Test it in the official ATENA/sandbox environment if access is available; do not use production financial data. Show the resulting report to 5–10 Chilean fintech or financial-software teams and ask for a paid pilot or written purchase commitment. Stop if no team agrees to pay for a defined artifact or if the official materials do not permit the intended use.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block; https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514
 
 ### Pre-spin-off event-driven position in Flex’s Cloud and Power Infrastructure separation [opp_ec860c3b7cc73965afb4]
 - Status: WATCH_REQUIRES_VALIDATION | public_markets | United States

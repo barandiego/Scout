@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 293
+Candidates: 295
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1179,6 +1179,18 @@ Candidates: 293
 - Critical gaps: Chile-specific hourly or per-task rate; Probability of passing screening and receiving a project; Whether the advertised role remains open as of the applicant's submission date
 - Possible initial budget:
 - Source URLs: https://app.outlier.ai/login?job_post_id=4476998005; https://outlier.ai/
+
+## Argentine tourist purchase-and-pickup coordination for Chilean retail
+- Status: watch | geographic_arbitrage
+- Current idea: A small operator could test a no-inventory coordination offer around products already sold by Chilean retailers: identify a requested SKU, verify availability and price, provide checkout/pickup instructions, and charge only for a disclosed coordination fee if the customer independently completes the purchase. No inventory, supplier integration, or cross-border shipping is required.
+- Potential economic capture: Potential fixed coordination fee or referral/lead fee, but willingness to pay, retailer referral permissions, taxes, consumer-protection obligations, and feasible pickup handoff economics are unverified.
+- **Research routes to test (NOT validated claims):**
+  - Test a foreign-proven product with verifiable Chilean competitor coverage and local price/feature comparisons.
+  - Localise distribution, after-sales support or financing rather than merely translating a product.
+  - Use an authorised small supplier quote and real buyer signal before import.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html; https://www.losandes.com.ar/economia/comprar-chile-manera-online-como-funcionan-los-envios-la-argentina-n5955924
 
 ## Freya Spanish transcription project open to Chile applicants at published $15/hour
 - Status: watch | geographic_arbitrage
@@ -2400,7 +2412,7 @@ Candidates: 293
   - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
   - Check license perimeter, API access, legal compliance and competitor pricing.
   - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Critical gaps: Whether ATENA exposes stable, documented APIs or test endpoints that permit automated external regression testing.; Whether commercial use, redistribution of CMF materials, fixture packaging, or automated access is permitted under ATENA terms.; Whether ATENA provides machine-readable test results, conformance reports, failure diagnostics, or only a manual testing environment.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html
 
@@ -2667,6 +2679,18 @@ Candidates: 293
 - Critical gaps: Number of entities that must participate or are actively preparing for ATENA testing.; Whether ATENA access, official test suites, mock services, or CMF guidance already cover the highest-value negative and security cases.; Whether customers will pay for a standalone harness rather than implementation services from incumbent vendors.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html
+
+## Pre-launch reusable Open Finance Chile API conformance test asset
+- Status: watch | open_finance_chile
+- Current idea: A small operator could build a reusable, version-controlled test harness or checklist that runs against publicly documented sandbox interfaces and produces a standardized readiness/export artifact. The asset would be sold only if target institutions validate that it reduces internal integration or compliance-testing work; a generic advisory service is not established by the evidence.
+- Potential economic capture: Potential one-time download, license, or paid test-run fee from fintechs, software vendors, or prospective SFA participants. No buyer commitment or market price was found, so revenue is unproven.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block; https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514
 
 ## Pre-registration and interoperability testing kit for Chilean Open Finance participants
 - Status: watch | open_finance_chile

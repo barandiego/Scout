@@ -3687,6 +3687,42 @@
       "category": "geographic_arbitrage",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Create a simple Spanish-language intake form for Argentine travelers requesting up to 10 specific SKUs from participating Chilean retailers. Manually quote only publicly listed prices and pickup locations, without buying stock or representing retailer authorization. Ask 10–20 respondents to indicate whether they would pay a clearly stated coordination fee; proceed only if at least one person makes a refundable reservation or otherwise demonstrates payment intent. Separately confirm retailer terms, identity requirements, returns, and whether third-party coordination is permitted before accepting payment.",
+      "current_thesis": "A small operator could test a no-inventory coordination offer around products already sold by Chilean retailers: identify a requested SKU, verify availability and price, provide checkout/pickup instructions, and charge only for a disclosed coordination fee if the customer independently completes the purchase. No inventory, supplier integration, or cross-border shipping is required.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Argentina–Chile border, especially Mendoza–Santiago/Valparaíso",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Argentine tourist purchase-and-pickup coordination for Chilean retail",
+      "opportunity_id": "opp_74d23bca03a092c7dab5",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Test a foreign-proven product with verifiable Chilean competitor coverage and local price/feature comparisons.",
+        "Localise distribution, after-sales support or financing rather than merely translating a product.",
+        "Use an authorised small supplier quote and real buyer signal before import."
+      ],
+      "supporting_source_urls": [
+        "https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html",
+        "https://www.losandes.com.ar/economia/comprar-chile-manera-online-como-funcionan-los-envios-la-argentina-n5955924"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential fixed coordination fee or referral/lead fee, but willingness to pay, retailer referral permissions, taxes, consumer-protection obligations, and feasible pickup handoff economics are unverified.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "geographic_arbitrage",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Apply through the Chile Spanish Freya page, complete the audio qualification and onboarding, and record whether the applicant receives production access and the first approved-work payout. Lowest-cost falsification: spend only the stated application and qualification time; stop if the page is unavailable, the assessment is not offered to a Chile resident, or written payout terms differ from the published terms. Do not buy equipment or pay any fee before acceptance.",
       "current_thesis": "A Chile-based native or near-native Spanish speaker with a computer, headphones and stable internet can test access to a stated hourly-paid data-production assignment without paying an application fee. The stated rate is not evidence of guaranteed hours or acceptance.",
       "founder_hours_initial_unverified_estimate": "",
@@ -7561,9 +7597,13 @@
       "founder_hours_ongoing_unverified_estimate": "",
       "geography": "Chile",
       "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
+        "Whether ATENA exposes stable, documented APIs or test endpoints that permit automated external regression testing.",
+        "Whether commercial use, redistribution of CMF materials, fixture packaging, or automated access is permitted under ATENA terms.",
+        "Whether ATENA provides machine-readable test results, conformance reports, failure diagnostics, or only a manual testing environment.",
+        "The number of entities actually required or intending to participate, especially small entities under simplified participation provisions.",
+        "The internal testing budgets, procurement timelines, and willingness to pay of Chilean fintechs, payment providers, PSBIs, PSIPs, and financial institutions.",
+        "Whether technical specifications, certificate requirements, payment-initiation phases, or participant-directory behavior will change before July 2027.",
+        "Whether customers need a standalone validator versus implementation consulting, test automation, security review, or integration support."
       ],
       "investment_authorized": false,
       "name": "Chile SFA/ATENA interoperability test harness for small participating entities",
@@ -8454,6 +8494,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Possible revenue mechanisms are paid access to a maintained test suite, private compatibility reviews, or integration support for entities preparing ATENA tests. The sources verify the technical catalyst and test environment, but do not establish a market price, procurement commitment, or specific paying customer.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "First download and review only the CMF-published specifications and sandbox materials, then build a minimal local validator for one documented resource such as accounts or transactions. Test it in the official ATENA/sandbox environment if access is available; do not use production financial data. Show the resulting report to 5–10 Chilean fintech or financial-software teams and ask for a paid pilot or written purchase commitment. Stop if no team agrees to pay for a defined artifact or if the official materials do not permit the intended use.",
+      "current_thesis": "A small operator could build a reusable, version-controlled test harness or checklist that runs against publicly documented sandbox interfaces and produces a standardized readiness/export artifact. The asset would be sold only if target institutions validate that it reduces internal integration or compliance-testing work; a generic advisory service is not established by the evidence.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Pre-launch reusable Open Finance Chile API conformance test asset",
+      "opportunity_id": "opp_67d280b7a8b5705f678c",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential one-time download, license, or paid test-run fee from fintechs, software vendors, or prospective SFA participants. No buyer commitment or market price was found, so revenue is unproven.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -11123,7 +11199,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-21T11:36:43.099757+00:00",
+  "generated_at": "2026-12-21T20:48:54.020998+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

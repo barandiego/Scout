@@ -1498,6 +1498,104 @@
       "ai_leverage": "",
       "authorized_for_execution": false,
       "contrary_evidence": [
+        "ATENA is explicitly designed to let institutions verify technical adequacy, test participant-directory interoperability, test digital credentials, run functional API tests, and validate business models in a controlled environment. This directly overlaps with much of the proposed product scope. Source: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "The CMF provides an access guide intended to help participants prepare, configure components, and execute tests in ATENA, reducing the need for an external harness for basic onboarding and test execution. Source: https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html",
+        "The participant-directory and testing infrastructure was developed with Sensedia support, and Sensedia describes documentation, end-to-end testing, digital-certificate validation, and Postman collections already available to participants. This is credible incumbent competition and possible channel conflict. Source: https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia",
+        "The SFA was postponed to July 2027 because of implementation complexity, indicating both a need for implementation support and a risk of schedule/specification slippage. Source: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "Chile already has open-finance infrastructure providers such as Synaptic/Boufin serving banks and fintechs, which may possess stronger customer access and integration credibility than a new standalone testing product. Source: https://www.synaptic.cl/proyectos/boufin/"
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-10-28T10:29:10.101850+00:00",
+      "discovery_lens": "geographic_arbitrage",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The CMF says NCG 514 was amended with technical specifications for information exchange and payment initiation, a developer portal, simplified participation, a testing period, and a July 2027 effective date.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF modifica la normativa que regula el Sistema de Finanzas Abiertas e incorpora anexo técnico",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html"
+        },
+        {
+          "claim": "The CMF says ATENA enables institutions to test integrations, participant-directory interactions, digital credentials, interoperability, and business models before SFA production.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF lanza Sandbox Tecnológico ATENA para la implementación del Sistema de Finanzas Abiertas",
+          "url": "https://cmfchile.cl/portal/prensa/625/w4-article-113897.html"
+        },
+        {
+          "claim": "The CMF identifies NCG 569 as the formal modification of NCG 514 incorporating Annex 3 and records it as vigente from June 1, 2026.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Norma de Carácter General N°569",
+          "url": "https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [
+        "ATENA terms or CMF guidance prohibit automated external testing, commercial assistance, redistribution of technical materials, or use of sandbox outputs in customer deliverables.",
+        "At least five qualified prospective buyers confirm that ATENA, existing Postman collections, internal tooling, or their incumbent integrator already covers the proposed use case at acceptable cost.",
+        "No qualified buyer agrees to a paid diagnostic or pilot with a clearly defined price and success criterion within 30 days of a working demo.",
+        "A five-case prototype cannot produce repeatable, machine-readable findings that are materially more useful than raw ATENA failures or official documentation.",
+        "The CMF changes the technical annex, participant-directory protocol, credential flows, or staged obligations enough that the prototype requires substantial rework before any pilot.",
+        "Prospective customers require certification, legal opinions, production-grade security assurance, or regulator endorsement that the operator cannot credibly provide.",
+        "The reachable market is fewer than approximately 10 realistic paying organizations, or expected annual contract value is insufficient to cover Chile-specific support and maintenance.",
+        "Sensedia, another incumbent, or the CMF offers equivalent validation and reporting functionality bundled at no incremental customer cost.",
+        "Testing demand is one-off and pre-production only, with no credible recurring need for regression testing after initial implementation."
+      ],
+      "geography": "Chile",
+      "id": "opp_1e211b9f8b40a404bf8c",
+      "judge_reviewed": true,
+      "judgment": "The regulatory premise is sufficiently grounded: CMF primary materials in the provided provenance support an operative SFA technical framework, ATENA sandbox, and a July 2027 implementation horizon. A non-regulated tooling/assistance provider can plausibly remain outside the participant-license perimeter if it does not access customer data, operate payment flows, represent certification, or act as a regulated participant. However, the proposed wedge substantially overlaps with regulator-provided ATENA capabilities, access guidance, documentation, and incumbent Sensedia-supported test materials. There is no evidence that automated external access, commercial use of sandbox outputs/materials, or resale/redistribution of fixtures is permitted, nor evidence of a paying buyer, budget owner, procurement path, or recurring use after initial conformance. This is therefore HQ-worthy research, but not yet a surviving business case. The narrowest viable hypothesis is not a generic test harness; it is paid implementation-readiness diagnostics and customer-owned CI regression automation for a specific class of smaller participant, contingent on permitted access and demonstrable time savings versus ATENA and incumbent integrators.",
+      "last_record_updated_at": "2026-12-21T20:48:53.324787+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether ATENA exposes stable, documented APIs or test endpoints that permit automated external regression testing.",
+        "Whether commercial use, redistribution of CMF materials, fixture packaging, or automated access is permitted under ATENA terms.",
+        "Whether ATENA provides machine-readable test results, conformance reports, failure diagnostics, or only a manual testing environment.",
+        "The number of entities actually required or intending to participate, especially small entities under simplified participation provisions.",
+        "The internal testing budgets, procurement timelines, and willingness to pay of Chilean fintechs, payment providers, PSBIs, PSIPs, and financial institutions."
+      ],
+      "participation_path": "Build the smallest open-source-compatible validator from the CMF technical annex and developer materials; test it against ATENA using only permitted sandbox access and public documentation. Contact potential participants through public industry events, fintech associations, or published CMF ecosystem channels, offering a no-cost gap report rather than claiming certification or regulatory approval. Falsification step: within 10 business days, implement five high-value validation cases and ask at least five identifiable Chilean fintechs, payment providers, or financial institutions whether the report would change their current implementation plan or save internal testing time. Stop if ATENA access is unavailable, the technical materials are insufficient to create repeatable tests, or no respondent accepts a paid pilot or equivalent commercial discussion.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Entities that intend to participate have a defined technical target and a public test environment before production. A narrowly scoped, reusable test harness could reduce integration and conformance-testing work without requiring the operator to become a regulated financial participant.",
+      "title": "Chile SFA/ATENA interoperability test harness for small participating entities",
+      "type": "compliance_software_asset",
+      "unknowns": [
+        "Whether ATENA exposes stable, documented APIs or test endpoints that permit automated external regression testing.",
+        "Whether commercial use, redistribution of CMF materials, fixture packaging, or automated access is permitted under ATENA terms.",
+        "Whether ATENA provides machine-readable test results, conformance reports, failure diagnostics, or only a manual testing environment.",
+        "The number of entities actually required or intending to participate, especially small entities under simplified participation provisions.",
+        "The internal testing budgets, procurement timelines, and willingness to pay of Chilean fintechs, payment providers, PSBIs, PSIPs, and financial institutions.",
+        "Whether technical specifications, certificate requirements, payment-initiation phases, or participant-directory behavior will change before July 2027.",
+        "Whether customers need a standalone validator versus implementation consulting, test automation, security review, or integration support.",
+        "Whether a product can make materially more accurate or faster findings than ATENA documentation, Postman collections, existing CI tools, or incumbent integrators.",
+        "Potential Spanish-language support, local legal/compliance review, hosting, data-residency, and cybersecurity requirements.",
+        "No evidence currently demonstrates a paid pilot, budget owner, purchase order, repeat usage, or measurable reduction in engineering hours.",
+        "Whether ATENA offers stable, documented, machine-accessible endpoints and permits automated regression testing by third-party tooling.",
+        "Whether sandbox rules permit commercial assistance, customer deliverables based on test output, and packaging or redistribution of derived fixtures and schemas.",
+        "Which exact small entities must participate or have a near-term commercial reason to do so, and how many are realistic prospective buyers.",
+        "Whether a buyer will pay for materially faster or more actionable findings than ATENA guidance, official collections, internal CI tools, or an existing systems integrator.",
+        "Who owns the budget and procurement decision, expected contract value, security/vendor onboarding burden, and acceptable pricing model.",
+        "Whether the vendor can avoid handling personal/financial data entirely through synthetic data and customer-operated environments.",
+        "Whether regression testing has an enduring post-launch need sufficient to support recurring revenue rather than a fixed-fee diagnostic or implementation engagement."
+      ],
+      "value_capture_mechanism": "Sell or license a Chile-specific package containing API request/response fixtures, schema validation, participant-directory test cases, credential-flow checks, automated regression reports, and ATENA test-run assistance. Revenue should be validated before assuming a recurring software model; the initial offer can be a paid diagnostic or fixed-scope implementation asset.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [
         "The opportunity is not fabricated. CMF has published technical specifications, a developer portal, a testing environment, and a staged implementation schedule. CMF expressly states that the AP includes directory, information-delivery, payment, and consent APIs, and that it can support certification-related testing and product development: https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2026010555&seq=1. CMF also states that ATENA will allow institutions to verify adequacy to technical standards and test interoperability before the July 2027 launch: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html. Some required tests are outside the CMF environment, including endpoint and operational checks, which could leave room for an external evidence-generation and regression-testing layer: https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2025071034&seq=1. The regulatory framework has substantial technical complexity, including consent, security, directory, API performance, payment initiation, certificates, and functional testing requirements, so a specialized product could reduce implementation risk for smaller participants: https://www.cmfchile.cl/portal/prensa/615/articles-100979_doc_pdf.pdf."
       ],
       "critic_reviewed": true,
@@ -11925,67 +12023,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-28T10:29:10.101850+00:00",
-      "discovery_lens": "geographic_arbitrage",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "The CMF says NCG 514 was amended with technical specifications for information exchange and payment initiation, a developer portal, simplified participation, a testing period, and a July 2027 effective date.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF modifica la normativa que regula el Sistema de Finanzas Abiertas e incorpora anexo técnico",
-          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html"
-        },
-        {
-          "claim": "The CMF says ATENA enables institutions to test integrations, participant-directory interactions, digital credentials, interoperability, and business models before SFA production.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF lanza Sandbox Tecnológico ATENA para la implementación del Sistema de Finanzas Abiertas",
-          "url": "https://cmfchile.cl/portal/prensa/625/w4-article-113897.html"
-        },
-        {
-          "claim": "The CMF identifies NCG 569 as the formal modification of NCG 514 incorporating Annex 3 and records it as vigente from June 1, 2026.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Norma de Carácter General N°569",
-          "url": "https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.91,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_1e211b9f8b40a404bf8c",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-28T10:29:10.145408+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Build the smallest open-source-compatible validator from the CMF technical annex and developer materials; test it against ATENA using only permitted sandbox access and public documentation. Contact potential participants through public industry events, fintech associations, or published CMF ecosystem channels, offering a no-cost gap report rather than claiming certification or regulatory approval. Falsification step: within 10 business days, implement five high-value validation cases and ask at least five identifiable Chilean fintechs, payment providers, or financial institutions whether the report would change their current implementation plan or save internal testing time. Stop if ATENA access is unavailable, the technical materials are insufficient to create repeatable tests, or no respondent accepts a paid pilot or equivalent commercial discussion.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "Entities that intend to participate have a defined technical target and a public test environment before production. A narrowly scoped, reusable test harness could reduce integration and conformance-testing work without requiring the operator to become a regulated financial participant.",
-      "title": "Chile SFA/ATENA interoperability test harness for small participating entities",
-      "type": "compliance_software_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "Sell or license a Chile-specific package containing API request/response fixtures, schema validation, participant-directory test cases, credential-flow checks, automated regression reports, and ATENA test-run assistance. Revenue should be validated before assuming a recurring software model; the initial offer can be a paid diagnostic or fixed-scope implementation asset.",
-      "verified_sales": null,
-      "vertical": "open_finance_chile",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-14T00:40:16.962407+00:00",
       "discovery_lens": "remote_paid_evaluation",
       "estimated_capital": "",
@@ -13963,6 +14000,60 @@
       "value_capture_mechanism": "Hourly or task-based contractor payments if accepted, onboarded, and assigned available work. Rate, payment processor, payment timing, tax treatment, and minimum payout are unknown until the employer provides project terms.",
       "verified_sales": null,
       "vertical": "chile_localization",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-21T20:48:25.294360+00:00",
+      "discovery_lens": "inventoryless_product_validation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Reports that Falabella, Sodimac, Paris and Adidas enabled Argentine DNI-based online transactions with Chilean store pickup, and that the model did not include shipping to Argentina; also reports more than 2,500 daily border crossings during the period cited.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "“Golazo”: El cambio en la modalidad de compra online en Chile que preocupa al comercio argentino",
+          "url": "https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html"
+        },
+        {
+          "claim": "Reports that since June 2025 Argentine users could make online purchases on Chilean platforms without a RUT and select store pickup, including locations outside Santiago.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Comprar en Chile de manera online: cómo funcionan los envíos a la Argentina",
+          "url": "https://www.losandes.com.ar/economia/comprar-chile-manera-online-como-funcionan-los-envios-la-argentina-n5955924"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.78,
+      "falsification_conditions": [],
+      "geography": "Argentina–Chile border, especially Mendoza–Santiago/Valparaíso",
+      "id": "opp_74d23bca03a092c7dab5",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-21T20:48:25.385561+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Create a simple Spanish-language intake form for Argentine travelers requesting up to 10 specific SKUs from participating Chilean retailers. Manually quote only publicly listed prices and pickup locations, without buying stock or representing retailer authorization. Ask 10–20 respondents to indicate whether they would pay a clearly stated coordination fee; proceed only if at least one person makes a refundable reservation or otherwise demonstrates payment intent. Separately confirm retailer terms, identity requirements, returns, and whether third-party coordination is permitted before accepting payment.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A small operator could test a no-inventory coordination offer around products already sold by Chilean retailers: identify a requested SKU, verify availability and price, provide checkout/pickup instructions, and charge only for a disclosed coordination fee if the customer independently completes the purchase. No inventory, supplier integration, or cross-border shipping is required.",
+      "title": "Argentine tourist purchase-and-pickup coordination for Chilean retail",
+      "type": "cross_border_purchase_coordination",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential fixed coordination fee or referral/lead fee, but willingness to pay, retailer referral permissions, taxes, consumer-protection obligations, and feasible pickup handoff economics are unverified.",
+      "verified_sales": null,
+      "vertical": "geographic_arbitrage",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -18939,6 +19030,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-21T20:48:25.294972+00:00",
+      "discovery_lens": "fixed_scope_paid_research_asset",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF describes ATENA as a controlled environment for testing integrations, interoperability and business models before the Open Finance System’s scheduled July 2027 entry into force.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF lanza Sandbox Tecnológico ATENA para la implementación del Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "claim": "CMF identifies NCG 514 as the regulation governing Chile’s Open Finance System and marks it as vigente.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Norma de Carácter General N°514",
+          "url": "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.72,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_67d280b7a8b5705f678c",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-21T20:48:25.385702+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "First download and review only the CMF-published specifications and sandbox materials, then build a minimal local validator for one documented resource such as accounts or transactions. Test it in the official ATENA/sandbox environment if access is available; do not use production financial data. Show the resulting report to 5–10 Chilean fintech or financial-software teams and ask for a paid pilot or written purchase commitment. Stop if no team agrees to pay for a defined artifact or if the official materials do not permit the intended use.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A small operator could build a reusable, version-controlled test harness or checklist that runs against publicly documented sandbox interfaces and produces a standardized readiness/export artifact. The asset would be sold only if target institutions validate that it reduces internal integration or compliance-testing work; a generic advisory service is not established by the evidence.",
+      "title": "Pre-launch reusable Open Finance Chile API conformance test asset",
+      "type": "licensed_reusable_software_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential one-time download, license, or paid test-run fee from fintechs, software vendors, or prospective SFA participants. No buyer commitment or market price was found, so revenue is unproven.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-11T15:52:01.647928+00:00",
       "discovery_lens": "public_markets",
       "estimated_capital": "",
@@ -20342,13 +20487,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-21T11:36:42.954055+00:00",
+  "generated_at": "2026-12-21T20:48:53.871127+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 176,
-  "reviewed_cards": 121,
+  "reviewed_cards": 122,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 469,
-  "watch": 293
+  "total_distinct_opportunities": 471,
+  "watch": 295
 }
