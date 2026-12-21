@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 290
+Candidates: 293
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -904,6 +904,18 @@ Candidates: 290
 - Possible initial budget:
 - Source URLs: https://www.sii.cl/servicios_online/3532-formato_xml-3811.html; https://www.sii.cl/factura_electronica/factura_mercado/instructivo.htm; https://github.com/SEIS-SOLUTIONS/dte-engine
 
+## Chile Online Data Analyst — map, business and search evaluation
+- Status: watch | general
+- Current idea: A Chile-based bilingual operator can test access to paid evaluation work using existing equipment, but application, qualification and project assignment are separate from realized income.
+- Potential economic capture: Payment for completed, accepted evaluation tasks; no guaranteed hours or income are evidenced.
+- **Research routes to test (NOT validated claims):**
+  - Name a specific payer, customer job and credible reason existing alternatives fail.
+  - Choose a low-cost differentiation wedge (availability, price, experience, distribution or technology).
+  - Test channel, willingness to pay, ownership and contribution margin before building.
+- Critical gaps: Whether the applicant will pass qualification and identity verification.; Whether TELUS will assign the applicant to a live project after qualification.; Actual weekly task volume and the percentage of available tasks the operator can access.
+- Possible initial budget:
+- Source URLs: https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site; https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-speakers-in-chile-at-telus-digital-ai-community-4503952647
+
 ## Chile-eligible Spanish AI evaluation and coding-review applications
 - Status: watch | general
 - Current idea: A Chile-based bilingual writer, translator, editor, humanities student, or technically qualified coder can test access to paid project work without buying equipment or paying an application fee. Application acceptance, available hours, and the quoted rate are not guaranteed.
@@ -1108,6 +1120,18 @@ Candidates: 290
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/2079013/000182912626010707/hallchadwickacq_ex99-1.htm; https://www.energy.gov/mesc/funding
 
+## Remote Chilean-Spanish audio/video review applications
+- Status: watch | general
+- Current idea: The concrete wedge is a low-cost application test for Chilean-Spanish localization and media-quality review, especially for applicants with strong listening, captioning or AI media-tool experience. The available evidence does not establish guaranteed task volume, final contract terms or payment reliability.
+- Potential economic capture: Potential payment for accepted review tasks; the advertised maximum rate is not verified as a guaranteed rate or active contract offer.
+- **Research routes to test (NOT validated claims):**
+  - Name a specific payer, customer job and credible reason existing alternatives fail.
+  - Choose a low-cost differentiation wedge (availability, price, experience, distribution or technology).
+  - Test channel, willingness to pay, ownership and contribution margin before building.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://cl.linkedin.com/jobs/view/chilean-spanish-audio-video-reviewer-at-t-maxx-international-4501887676; https://br.linkedin.com/in/leonardo-basso-250342318
+
 ## Remote Spanish-language AI evaluation and writing applications open to Chile residents
 - Status: watch | general
 - Current idea: This is a currently accessible application route for possible freelance income, but it is not guaranteed work: acceptance, project qualification, available tasks, actual rate and payment eligibility remain conditional.
@@ -1131,6 +1155,18 @@ Candidates: 290
 - Critical gaps: The actual rate offered to a Chile-based applicant.; Whether the advertised role is still accepting applications and has funded work available.; Expected hours, task volume, project duration, and probability of receiving assignments after acceptance.
 - Possible initial budget:
 - Source URLs: https://job-boards.greenhouse.io/agency/jobs/4655768101; https://jobs.lever.co/weloglobal/?location=Santiago%2C+Chile
+
+## Spanish-LATAM math evaluation projects on Outlier
+- Status: watch | general
+- Current idea: A Chile-based person with demonstrable math expertise can test a direct application route to model-evaluation tasks without paying an application fee, but the evidence supports only a contingent project opportunity, not dependable employment.
+- Potential economic capture: Payment for accepted AI-training tasks involving math questions, factuality assessment and ranking model responses; onboarding and non-core work may pay less, and project availability is uncertain.
+- **Research routes to test (NOT validated claims):**
+  - Name a specific payer, customer job and credible reason existing alternatives fail.
+  - Choose a low-cost differentiation wedge (availability, price, experience, distribution or technology).
+  - Test channel, willingness to pay, ownership and contribution margin before building.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://app.outlier.ai/opportunities/4477038005; https://outlier.ai/legal/flexible-working-guidelines
 
 ## Apply to Outlier Spanish-Chile AI training evaluation assignment
 - Status: watch | geographic_arbitrage

@@ -3952,6 +3952,94 @@
       "ai_leverage": "",
       "authorized_for_execution": false,
       "contrary_evidence": [
+        "The official TELUS Digital careers page currently lists an Online Data Analyst - Chile role as remote and part-time: https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site",
+        "The official job description explicitly describes the work, qualification path, estimated task-rate equivalent, and independent-contractor structure: https://jobs.telusdigital.com/jobs/18154786",
+        "The role requires the operator's own computer and stable internet, so incremental capital requirements may be low: https://jobs.telusdigital.com/jobs/18154786-online-data-analyst-chile",
+        "Independent job listings also describe the role as task-based and conditional on task availability rather than guaranteed employment: https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-speakers-in-chile-at-telus-digital-ai-community-4503952647"
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-12-21T11:36:24.418326+00:00",
+      "discovery_lens": "remote_paid_evaluation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Official TELUS listing shows one remote, part-time Chile AI Community role and describes the application, qualification and onboarding process.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Online Data Analyst - Chile",
+          "url": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site"
+        },
+        {
+          "claim": "The role is described as task-based independent contracting, requires five consecutive years lived in Chile, and gives an estimated USD 7.80/hour equivalent while warning that actual earnings vary with task availability, pace and quality.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Online Data Analyst - Spanish speakers in Chile",
+          "url": "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-speakers-in-chile-at-telus-digital-ai-community-4503952647"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.91,
+      "falsification_conditions": [
+        "The official TELUS listing is withdrawn, closed, or no longer accepts Chile-based applicants.",
+        "The operator fails the residency, language, identity, or qualification requirements.",
+        "Qualification succeeds but no project assignment or payable task access is provided within 30 days.",
+        "During a defined test period, realized accepted earnings are below the operator's minimum viable net rate after all unpaid time and costs.",
+        "Available tasks are too intermittent to produce a predictable minimum monthly income.",
+        "Material task rejection, account suspension, or payment problems prevent reliable cash realization.",
+        "The effective rate is materially below the advertised USD 7.80 equivalent for the operator's actual task mix.",
+        "The opportunity requires unanticipated fees, equipment purchases, or paid training."
+      ],
+      "geography": "Chile",
+      "id": "opp_6ccbfca90ad66e9bd578",
+      "judge_reviewed": true,
+      "judgment": "The role has credible primary-source evidence and a realistic, low-capital participation path for an eligible Chile-based bilingual applicant. There is a direct payer (TELUS Digital) and defined task-based compensation. However, it is not HQ-worthy as a dependable income or differentiated business opportunity: assignment, task availability, acceptance rates, realized net hourly earnings, and duration are all unverified, while the stated USD 7.80/hour is explicitly only an estimate. Treat it solely as a tightly bounded access-and-earnings experiment, not a recurring-income thesis.",
+      "last_record_updated_at": "2026-12-21T11:36:42.404784+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether the applicant will pass qualification and identity verification.",
+        "Whether TELUS will assign the applicant to a live project after qualification.",
+        "Actual weekly task volume and the percentage of available tasks the operator can access.",
+        "Effective realized hourly earnings after unpaid study, qualification, downtime, rejected work, and administrative time.",
+        "Payment method, payment schedule, currency conversion costs, tax treatment, and withholding obligations in Chile."
+      ],
+      "participation_path": "Apply through TELUS's official Chile AI Community listing, complete the profile, identity checks and qualification assessment, then verify whether a project assignment and payable tasks are actually offered. Lowest-cost falsification: spend only the application and assessment time; stop if Chile eligibility, qualification or project access fails. Do not treat the stated USD 7.80/hour equivalent as guaranteed income.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A Chile-based bilingual operator can test access to paid evaluation work using existing equipment, but application, qualification and project assignment are separate from realized income.",
+      "title": "Chile Online Data Analyst — map, business and search evaluation",
+      "type": "remote_paid_evaluation",
+      "unknowns": [
+        "Whether the applicant will pass qualification and identity verification.",
+        "Whether TELUS will assign the applicant to a live project after qualification.",
+        "Actual weekly task volume and the percentage of available tasks the operator can access.",
+        "Effective realized hourly earnings after unpaid study, qualification, downtime, rejected work, and administrative time.",
+        "Payment method, payment schedule, currency conversion costs, tax treatment, and withholding obligations in Chile.",
+        "Whether the stated USD 7.80 equivalent applies to the applicant's eventual task mix.",
+        "Current competition, waitlists, geographic allocation, and project duration.",
+        "Whether tasks remain available consistently enough to justify recurring participation.",
+        "Whether the LinkedIn listing supplied in the candidate record remains accessible and independent rather than syndicated from TELUS.",
+        "Data-protection, contractor-classification, and dispute-resolution terms applicable to the contributor.",
+        "Whether a specific applicant satisfies all eligibility and verification requirements.",
+        "Probability and timing of live-project assignment after qualification.",
+        "Actual accessible task volume, acceptance/rejection rate, and realized net effective hourly rate.",
+        "Payment method, payment cadence, currency-conversion costs, withholding, and Chilean tax treatment.",
+        "Whether work can generate predictable monthly income or is only intermittent supplemental earnings.",
+        "Current applicant competition, queue/waitlist conditions, and project longevity."
+      ],
+      "value_capture_mechanism": "Payment for completed, accepted evaluation tasks; no guaranteed hours or income are evidenced.",
+      "verified_sales": null,
+      "vertical": "general",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [
         "The CMF has published technical specifications, a developer portal, and a sandbox, confirming that the regulatory and technical groundwork is advancing rather than hypothetical: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
         "The SFA's entry into force is specifically scheduled for July 3, 2027, and pre-registration/testing was planned before that date, supporting the existence of a preparation period: https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640#page=2",
         "ATENA allows institutions to test technical adequacy and interoperability before July 2027, which could create demand for implementation assistance or specialized tooling: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
@@ -19121,6 +19209,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-21T11:36:24.419331+00:00",
+      "discovery_lens": "wildcard",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Current listing describes remote part-time Chilean-Spanish audio/video review, caption correction, AI-content evaluation, computer and English-instruction requirements, and a possible qualification task.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Chilean Spanish Audio & Video Reviewer",
+          "url": "https://cl.linkedin.com/jobs/view/chilean-spanish-audio-video-reviewer-at-t-maxx-international-4501887676"
+        },
+        {
+          "claim": "Recruiter post names Chile among eligible Latin American countries and advertises a three-month remote freelance AI video-caption evaluation project with a rate up to USD 10.93/hour; this is a recruitment claim requiring verification before relying on it.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "AI Video Caption Evaluators — Latin America",
+          "url": "https://br.linkedin.com/in/leonardo-basso-250342318"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.72,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_517f7b7b83f7a72c7cf8",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-21T11:36:24.519348+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Apply only through the employer or recruiter’s stated application route and request written confirmation of project duration, rate basis, payout method and Chile eligibility before completing unpaid qualification work beyond a reasonable screening task. Lowest-cost falsification: submit a CV/profile emphasizing Chilean Spanish and caption/audio review, then stop if no verifiable contract, rate and payment terms are provided.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The concrete wedge is a low-cost application test for Chilean-Spanish localization and media-quality review, especially for applicants with strong listening, captioning or AI media-tool experience. The available evidence does not establish guaranteed task volume, final contract terms or payment reliability.",
+      "title": "Remote Chilean-Spanish audio/video review applications",
+      "type": "remote_paid_evaluation",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential payment for accepted review tasks; the advertised maximum rate is not verified as a guaranteed rate or active contract offer.",
+      "verified_sales": null,
+      "vertical": "general",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-01T14:17:06.828489+00:00",
       "discovery_lens": "geographic_arbitrage",
       "estimated_capital": "",
@@ -19877,6 +20019,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-21T11:36:24.418914+00:00",
+      "discovery_lens": "remote_paid_evaluation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Official Outlier opportunity lists Chile as an eligible location, describes qualification steps, payout methods and an average core-project rate of USD 7.50/hour subject to variation.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Math Expert Sought for AI Training (Spanish - Latam)",
+          "url": "https://app.outlier.ai/opportunities/4477038005"
+        },
+        {
+          "claim": "Outlier's current working-location policy includes Chile and requires location and identity verification; project-specific country restrictions may still apply.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Flexible Working Guidelines",
+          "url": "https://outlier.ai/legal/flexible-working-guidelines"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.9,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_5f404b5c3610ba7bdf64",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-21T11:36:24.519225+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Apply through the official Outlier opportunity, complete identity and skills validation, and confirm the project-specific payment terms before doing substantive work. Lowest-cost falsification: submit the profile and qualification steps, then verify whether the applicant is accepted into a Chile-eligible project with explicit payable rates. Treat the USD 7.50/hour figure as an advertised current average, not a promise.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A Chile-based person with demonstrable math expertise can test a direct application route to model-evaluation tasks without paying an application fee, but the evidence supports only a contingent project opportunity, not dependable employment.",
+      "title": "Spanish-LATAM math evaluation projects on Outlier",
+      "type": "remote_paid_evaluation",
+      "unknowns": [],
+      "value_capture_mechanism": "Payment for accepted AI-training tasks involving math questions, factuality assessment and ranking model responses; onboarding and non-core work may pay less, and project availability is uncertain.",
+      "verified_sales": null,
+      "vertical": "general",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-13T11:41:50.482583+00:00",
       "discovery_lens": "mining_materials",
       "estimated_capital": "",
@@ -20146,13 +20342,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-21T03:58:00.621265+00:00",
+  "generated_at": "2026-12-21T11:36:42.954055+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 176,
-  "reviewed_cards": 120,
+  "reviewed_cards": 121,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 466,
-  "watch": 290
+  "total_distinct_opportunities": 469,
+  "watch": 293
 }

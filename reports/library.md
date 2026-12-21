@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-21T03:58:00.621265+00:00
+Generated: 2026-12-21T11:36:42.954055+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 290 (0 HQ survivors, 290 watches)
+- Active research: 293 (0 HQ survivors, 293 watches)
 - Rejected opportunities excluded: 176
-- Critic-and-judge reviewed: 120
+- Critic-and-judge reviewed: 121
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -442,6 +442,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether any target entity has a funded budget for external conformance, sandbox-readiness, security, or payment-initiation testing.; Whether the CMF sandbox exposes sufficient functionality and documentation for participants to self-serve without external help.; The exact number, size, and implementation maturity of entities expected to participate in the first operating phases.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812
+
+### Chile Online Data Analyst — map, business and search evaluation [opp_6ccbfca90ad66e9bd578]
+- Status: WATCH_REQUIRES_VALIDATION | general | Chile
+- Thesis: A Chile-based bilingual operator can test access to paid evaluation work using existing equipment, but application, qualification and project assignment are separate from realized income.
+- Value capture: Payment for completed, accepted evaluation tasks; no guaranteed hours or income are evidenced.
+- Participation hypothesis: Apply through TELUS's official Chile AI Community listing, complete the profile, identity checks and qualification assessment, then verify whether a project assignment and payable tasks are actually offered. Lowest-cost falsification: spend only the application and assessment time; stop if Chile eligibility, qualification or project access fails. Do not treat the stated USD 7.80/hour equivalent as guaranteed income.
+- Critic/judge: The role has credible primary-source evidence and a realistic, low-capital participation path for an eligible Chile-based bilingual applicant. There is a direct payer (TELUS Digital) and defined task-based compensation. However, it is not HQ-worthy as a dependable income or differentiated business opportunity: assignment, task availability, acceptance rates, realized net hourly earnings, and duration are all unverified, while the stated
+- Next evidence gaps: Whether the applicant will pass qualification and identity verification.; Whether TELUS will assign the applicant to a live project after qualification.; Actual weekly task volume and the percentage of available tasks the operator can access.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site; https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-speakers-in-chile-at-telus-digital-ai-community-4503952647
 
 ### Chile Open Finance cash-flow underwriting adapter for MSME lenders [opp_d6ffaf44890e8156d04e]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -2723,6 +2733,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/2079013/000182912626010707/hallchadwickacq_ex99-1.htm; https://www.energy.gov/mesc/funding
 
+### Remote Chilean-Spanish audio/video review applications [opp_517f7b7b83f7a72c7cf8]
+- Status: WATCH_REQUIRES_VALIDATION | general | Chile
+- Thesis: The concrete wedge is a low-cost application test for Chilean-Spanish localization and media-quality review, especially for applicants with strong listening, captioning or AI media-tool experience. The available evidence does not establish guaranteed task volume, final contract terms or payment reliability.
+- Value capture: Potential payment for accepted review tasks; the advertised maximum rate is not verified as a guaranteed rate or active contract offer.
+- Participation hypothesis: Apply only through the employer or recruiter’s stated application route and request written confirmation of project duration, rate basis, payout method and Chile eligibility before completing unpaid qualification work beyond a reasonable screening task. Lowest-cost falsification: submit a CV/profile emphasizing Chilean Spanish and caption/audio review, then stop if no verifiable contract, rate and payment terms are provided.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://cl.linkedin.com/jobs/view/chilean-spanish-audio-video-reviewer-at-t-maxx-international-4501887676; https://br.linkedin.com/in/leonardo-basso-250342318
+
 ### Residential netbilling verification calculator for Chilean solar customers [opp_38f4d096b8129a4f7748]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile
 - Thesis: A narrow calculator or audit asset could compare a customer’s generation, consumption, tariff, export compensation, and payback assumptions using distributor and regulatory inputs. This is only an executable wedge if the underlying tariff and customer-bill data can be legally obtained and the output is clearly an estimate rather than an engineering or financial guarantee.
@@ -2862,6 +2882,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://job-boards.greenhouse.io/agency/jobs/4655007101; https://aitrainer.jobs/jobs/124039-spanish-chile-linguistic-expert-mercor
+
+### Spanish-LATAM math evaluation projects on Outlier [opp_5f404b5c3610ba7bdf64]
+- Status: WATCH_REQUIRES_VALIDATION | general | Chile
+- Thesis: A Chile-based person with demonstrable math expertise can test a direct application route to model-evaluation tasks without paying an application fee, but the evidence supports only a contingent project opportunity, not dependable employment.
+- Value capture: Payment for accepted AI-training tasks involving math questions, factuality assessment and ranking model responses; onboarding and non-core work may pay less, and project availability is uncertain.
+- Participation hypothesis: Apply through the official Outlier opportunity, complete identity and skills validation, and confirm the project-specific payment terms before doing substantive work. Lowest-cost falsification: submit the profile and qualification steps, then verify whether the applicant is accepted into a Chile-eligible project with explicit payable rates. Treat the USD 7.50/hour figure as an advertised current average, not a promise.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://app.outlier.ai/opportunities/4477038005; https://outlier.ai/legal/flexible-working-guidelines
 
 ### Supplier or deployment partner for federally supported critical-materials recycling projects [opp_338c87fdcdd791f8737d]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States

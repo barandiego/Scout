@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-21T03:58:00.621265+00:00",
+  "generated_at": "2026-12-21T11:36:42.954055+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -104,14 +104,14 @@
   "high_concentration": [
     {
       "cards": 115,
-      "share": 0.397,
+      "share": 0.392,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 126,
+  "theme_count": 128,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -330,6 +330,16 @@
       "representative_id": "opp_3fc8fe5d5af829de71b9",
       "reviewed_count": 1,
       "theme": "energy_infrastructure:small_scale_storage"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_6ccbfca90ad66e9bd578",
+        "opp_06ad2764bb9e96c3ccf8"
+      ],
+      "count": 2,
+      "representative_id": "opp_6ccbfca90ad66e9bd578",
+      "reviewed_count": 1,
+      "theme": "general:online_data_analyst"
     },
     {
       "all_opportunity_ids": [
@@ -792,15 +802,6 @@
     },
     {
       "all_opportunity_ids": [
-        "opp_06ad2764bb9e96c3ccf8"
-      ],
-      "count": 1,
-      "representative_id": "opp_06ad2764bb9e96c3ccf8",
-      "reviewed_count": 0,
-      "theme": "general:online_data_analyst"
-    },
-    {
-      "all_opportunity_ids": [
         "opp_042d45b316edf1e31943"
       ],
       "count": 1,
@@ -828,6 +829,15 @@
     },
     {
       "all_opportunity_ids": [
+        "opp_517f7b7b83f7a72c7cf8"
+      ],
+      "count": 1,
+      "representative_id": "opp_517f7b7b83f7a72c7cf8",
+      "reviewed_count": 0,
+      "theme": "general:remote_spanish_audio"
+    },
+    {
+      "all_opportunity_ids": [
         "opp_b835724445c10f768057"
       ],
       "count": 1,
@@ -843,6 +853,15 @@
       "representative_id": "opp_35d7117f3239a6863a58",
       "reviewed_count": 1,
       "theme": "general:spanish_ai_language"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_5f404b5c3610ba7bdf64"
+      ],
+      "count": 1,
+      "representative_id": "opp_5f404b5c3610ba7bdf64",
+      "reviewed_count": 0,
+      "theme": "general:spanish_latam_math"
     },
     {
       "all_opportunity_ids": [
@@ -1412,6 +1431,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 290,
+  "total_original_cards": 293,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

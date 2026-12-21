@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-21T03:58:00.182711+00:00
+Generated: 2026-12-21T11:36:42.600264+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['asset_ownership', 'nfc_smart_commerce', 'vertical_farming_economics']
-- raw_candidates: 2
-- parseable_candidates: 2
-- normalized_candidates: 2
+- lenses: ['energy_localization', 'wildcard', 'remote_paid_evaluation']
+- raw_candidates: 3
+- parseable_candidates: 3
+- normalized_candidates: 3
 - normalization_rejected: 0
-- grounded_sources: 3
+- grounded_sources: 6
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
 - critic_reviews: 1
 - judge_reviews: 1
 - survivors: 0
-- watches: 1
-- rejected: 2
+- watches: 3
+- rejected: 0
 - errors_by_stage: {}
-- rejection_reasons: {'discarded_ungrounded_url': 1, 'insufficient_unique_evidence': 1}
-- cost_usd: 0.0453593
+- rejection_reasons: {}
+- cost_usd: 0.0385903
 - cost_uncertain: False
-- budget_remaining_usd: 0.0346407
+- budget_remaining_usd: 0.0414097
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,9 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Chile Open Finance conformance and sandbox-testing wedge: deferred_by_review_cap
-- Food-manufacturing cobot retrofit and resale screening: deferred_by_review_cap
-- Chile SFA interoperability test harness before mandatory rollout: deferred_by_review_cap
 - Low-capital field validation and service layer for small autonomous weeding robots: deferred_by_review_cap
 - ATENA/SFA interoperability test harness for Chilean fintech participants: deferred_by_review_cap
 - Quote-led deployment of autonomous floor-cleaning robots for Chilean facilities: deferred_by_review_cap
@@ -51,13 +48,16 @@ No survivors. Scout does not manufacture a daily winner.
 - Harvest-season autonomous transport demonstration for Chilean berry farms: deferred_by_review_cap
 - Chile Open Finance sandbox-readiness package for small fintechs: The regulatory premise is sufficiently grounded by CMF primary material: a technical annex, developer resources, sandbox/ATENA path, and a July 2027 formal entry date support a legitimate preparation window. The proposed product is research- and readiness-oriented rather than an attempt to operate a regulated data-access service, so no fatal API/data-access or license-perimeter failure is established. However, its commercial wedge is unproven and likely weak as stated: CMF-provided sandbox capabilities, synthetic data, technical documentation, and simplified participation reduce the standalone value of a generic harness, checklist, or submission-support package. Existing ecosystem vendors with direct CMF, integration, and distribution credibility further compress differentiation. Survival depends on identifying a tightly defined regulated buyer and a paid, unmet workflow—e.g., evidence-pack preparation plus institution-specific conformance-gap remediation—without claiming accreditation or handling production customer data absent the required authorization and contractual access.
 - Small floating-root hydroponic lettuce unit in northern Chile as a paid pilot, not a vertical-farm buildout: deferred_by_review_cap
+- Spanish-LATAM math evaluation projects on Outlier: deferred_by_review_cap
+- Remote Chilean-Spanish audio/video review applications: deferred_by_review_cap
+- Chile Online Data Analyst — map, business and search evaluation: The role has credible primary-source evidence and a realistic, low-capital participation path for an eligible Chile-based bilingual applicant. There is a direct payer (TELUS Digital) and defined task-based compensation. However, it is not HQ-worthy as a dependable income or differentiated business opportunity: assignment, task availability, acceptance rates, realized net hourly earnings, and duration are all unverified, while the stated USD 7.80/hour is explicitly only an estimate. Treat it solely as a tightly bounded access-and-earnings experiment, not a recurring-income thesis.
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
-    "research_queue_unreviewed=154"
+    "deep_review_lane=fresh",
+    "research_queue_unreviewed=156"
   ],
   "stages": [
     {
@@ -65,36 +65,30 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 19,
+      "grounded_source_count": 15,
       "search_source_urls": [
-        "https://apnews.com/article/a44710fdffa616aa4d0bbb944a04e7e9",
-        "https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf",
-        "https://credencialeschile.cl/categoria-producto/nfc/",
-        "https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF",
-        "https://infoserv.cl/producto/tarjetas-nfc/",
-        "https://linktap.cl/tarjeta-nfc/",
-        "https://movilcard.cl/empresas/",
-        "https://nfcid.cl/",
-        "https://nfcnexo.cl/",
-        "https://pymevisible.cl/productos/tarjeta-personalizada",
-        "https://repositorio.usm.cl/server/api/core/bitstreams/30eb688a-508e-4c4e-bc24-167392ee18ba/content",
-        "https://tnfc.cl/producto/tarjeta-nfc-de-presentacion-digital/",
-        "https://vluetechservices.cl/catalogo/tarjetas-nfc-resenas/",
-        "https://www.citytap.cl/pdf/CITYTAP_TARJETAYDOMO_LEADNET.pdf",
-        "https://www.grodan.com/siteassets/downloads/downloads-en/flyers-en/in-greenhouses-magazine-january-2025-page-9-13.pdf",
-        "https://www.mdpi.com/2311-7524/12/8/972",
-        "https://www.mdpi.com/2311-7524/12/8/972/pdf?version=1785896872",
-        "https://www.smartnfc.cl/",
-        "https://www.tuk.cl/es-cl"
+        "https://app.outlier.ai/opportunities/4477038005",
+        "https://br.linkedin.com/in/leonardo-basso-250342318",
+        "https://cl.linkedin.com/jobs/view/ai-agent-evaluator-at-anyone-ai-4478592345",
+        "https://cl.linkedin.com/jobs/view/ai-coding-evaluator-at-anyone-ai-4478586672",
+        "https://cl.linkedin.com/jobs/view/bilingual-spanish-evaluator-language-expert-at-mercor-4411341077",
+        "https://cl.linkedin.com/jobs/view/chilean-spanish-audio-video-reviewer-at-t-maxx-international-4501887676",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-speakers-in-chile-at-telus-digital-ai-community-4503952647",
+        "https://cl.linkedin.com/jobs/view/online-rater-for-ai-models-spanish-chile-and-english-remote-part-time-work-from-home-at-rws-3908896832",
+        "https://cl.linkedin.com/jobs/view/spanish-language-expert-at-alignerr-4467426174",
+        "https://energia.gob.cl/sites/default/files/documentos/reporte_de_proyectos_-_abril_2026.pdf",
+        "https://energia.gob.cl/sites/default/files/documentos/reporte_de_proyectos_-_mayo_2026.pdf",
+        "https://energia.gob.cl/sites/default/files/documentos/reporte_de_proyectos_-_octubre_2025.pdf",
+        "https://jobs.telusdigital.com/search/cfm3/spanish/jobs/in/country/chile-spain?ns_category=artificial-intelligence",
+        "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site",
+        "https://outlier.ai/legal/flexible-working-guidelines"
       ]
     },
     {
       "index": 0,
       "stage": "normalization",
       "outcome": "accepted",
-      "reasons": [
-        "discarded_ungrounded_url"
-      ],
+      "reasons": [],
       "changes": [
         "contrary_evidence:list_sanitized",
         "major_risks:list_sanitized",
@@ -102,7 +96,7 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 1,
+      "grounded_sources": 2,
       "retry_justified": false
     },
     {
@@ -121,46 +115,49 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
+      "index": 2,
+      "stage": "normalization",
+      "outcome": "accepted",
+      "reasons": [],
+      "changes": [
+        "contrary_evidence:list_sanitized",
+        "major_risks:list_sanitized",
+        "unknowns:list_sanitized",
+        "falsification_conditions:list_sanitized",
+        "material_update:unknown_false"
+      ],
+      "grounded_sources": 2,
+      "retry_justified": false
+    },
+    {
       "stage": "critic",
-      "candidate_id": "opp_7b3f746b484aac912c2b",
+      "candidate_id": "opp_6ccbfca90ad66e9bd578",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 24,
+      "grounded_source_count": 12,
       "search_source_urls": [
-        "https://apnews.com/article/e6ee80b5ae3daa0015afeb1257081fa1",
-        "https://brineconsulting.com/desalination-mining-chile/",
-        "https://economia.uc.cl/wp-content/uploads/2022/10/dt_421.pdf",
-        "https://elpais.com/chile/2026-12-20/el-gobierno-de-kast-dice-que-anglo-american-es-el-unico-responsable-del-derrame-en-el-rio-mapocho.html",
-        "https://exponor.cl/wp-content/uploads/2026/01/Folleto_exponor_2026_INGLES_BAJA.pdf",
-        "https://ir.mmc.co.jp/en/sustainability/environment/water.html",
-        "https://rcgi.cochilco.cl/Research/Proyeccion%20del%20consumo%20de%20electricidad%20en%20la%20mineria%20del%20cobre%202015%20-%202026.pdf",
-        "https://www.alj.com/en/news/antofagasta-minerals-and-almar-water-solutions-transelec-consortium-sign-contract-for-water-supply-to-chile/",
-        "https://www.andritz.com/pumps-en/success-stories/quebrada-blanca-ii",
-        "https://www.angloamerican.com/our-stories/healthy-environment/first-desalinated-water-reaches-los-bronces-as-anglo-american-advances-towards-2030-goal",
-        "https://www.angloamerican.com/~/media/Files/A/Anglo-American-Group-v9/PLC/sustainability/health-environment/climate-change/climate-transition-plan-2026-2028.pdf",
-        "https://www.cochilco.cl/web/download/827/2013/7883/proyeccion-del-consumo-de-energia-electrica-de-la-mineria-del-cobre-en-chile-al-2025.pdf",
-        "https://www.energiafutura.cl/en/news/chile-to-study-how-desalination-brine-affects-the-sea-a-key-water-source-for-mining",
-        "https://www.energiafutura.cl/en/news/seawater-in-chilean-mining-2026-consumption-desalination-plants-and-projections-in-figures",
-        "https://www.itpro.com/hardware/climate-change-could-disrupt-copper-production-and-that-spells-bad-news-for-global-chip-supplies",
-        "https://www.lemonde.fr/planete/article/2026/02/06/au-chili-le-dessalement-de-l-eau-du-pacifique-reponse-controversee-a-la-penurie-d-eau_6665636_3244.html",
-        "https://www.marubeni.com/en/news/2023/release/00036.html",
-        "https://www.mdpi.com/2227-9717/10/3/556",
-        "https://www.mdpi.com/2227-9717/11/6/1668",
-        "https://www.mitsui.com/jp/en/sustainability/pdf/tnfd_en_202512.pdf",
-        "https://www.researchgate.net/publication/388767895_The_relevance_of_water_recirculation_in_large_scale_mineral_processing_plants_with_a_remote_water_supply",
-        "https://www.tedagua.com/en/project/desalination-plant-for-the-spence-mine",
-        "https://www.youtube.com/watch?v=mRXAmXe4pOw",
-        "https://www.youtube.com/watch?v=wBN75ZaSh08"
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-at-telus-digital-3789879907",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-at-telus-international-3361549571",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-chile-at-telus-international-3944556261",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-cl-at-telus-digital-ai-community-4499233319",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-speakers-in-chile-at-telus-digital-4470981829",
+        "https://cl.linkedin.com/jobs/view/wfh-online-data-analyst-spanish-speaker-at-telus-international-ai-data-solutions-3966272786",
+        "https://jobs.telusdigital.com/jobs/18154786",
+        "https://jobs.telusdigital.com/jobs/18154786-online-data-analyst-chile",
+        "https://jobs.telusdigital.com/search/cfm5/ai-community-artificial-intelligence/jobs/in/chile?ns_category=artificial-intelligence",
+        "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site",
+        "https://jobs.telusdigital.com/search/jobs/in/country/chile",
+        "https://jobs.telusdigital.com/search/jobs/in/country/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_7b3f746b484aac912c2b",
+      "candidate_id": "opp_6ccbfca90ad66e9bd578",
       "coercions": []
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_7b3f746b484aac912c2b",
+      "candidate_id": "opp_6ccbfca90ad66e9bd578",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -168,7 +165,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_7b3f746b484aac912c2b",
+      "candidate_id": "opp_6ccbfca90ad66e9bd578",
       "coercions": []
     }
   ],
@@ -176,44 +173,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 273,
-      "cache_write_tokens": 5766,
+      "reasoning_tokens": 224,
+      "cache_write_tokens": 5545,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0149525,
+      "cumulative_cost_usd": 0.01499445,
       "model": "gpt-5.6-luna",
-      "input_tokens": 14267,
+      "input_tokens": 13986,
       "cached_tokens": 0,
-      "output_tokens": 1509,
+      "output_tokens": 1600,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0149525
+      "estimated_cost_usd": 0.01499445
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 128,
-      "cache_write_tokens": 5454,
+      "reasoning_tokens": 144,
+      "cache_write_tokens": 5293,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0295608,
+      "cumulative_cost_usd": 0.0282623,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13950,
+      "input_tokens": 9304,
       "cached_tokens": 0,
-      "output_tokens": 1288,
+      "output_tokens": 952,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0146083
+      "estimated_cost_usd": 0.01326785
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 124,
-      "cache_write_tokens": 3389,
+      "reasoning_tokens": 0,
+      "cache_write_tokens": 2348,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0453593,
+      "cumulative_cost_usd": 0.0385903,
       "model": "gpt-5.6-terra",
-      "input_tokens": 3392,
+      "input_tokens": 2351,
       "cached_tokens": 0,
-      "output_tokens": 610,
+      "output_tokens": 371,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.0157985
+      "estimated_cost_usd": 0.010328
     }
   ]
 }
