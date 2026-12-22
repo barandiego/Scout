@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-21T20:48:53.513198+00:00
+Generated: 2026-12-22T05:34:20.250311+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['inventoryless_product_validation', 'fixed_scope_paid_research_asset', 'geographic_arbitrage']
+- lenses: ['ai_open_source', 'public_markets', 'physical_commerce']
 - raw_candidates: 2
 - parseable_candidates: 2
 - normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 4
+- grounded_sources: 6
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 1
+- judge_attempts: 0
 - critic_reviews: 1
-- judge_reviews: 1
+- judge_reviews: 0
 - survivors: 0
-- watches: 3
-- rejected: 0
+- watches: 1
+- rejected: 1
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.04623055
+- cost_usd: 0.0294606
 - cost_uncertain: False
-- budget_remaining_usd: 0.03376945
+- budget_remaining_usd: 0.0505394
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Quote-led deployment of autonomous floor-cleaning robots for Chilean facilities: deferred_by_review_cap
 - Chile’s solar curtailment creates a testable flexibility wedge around existing assets, not a case for an independent battery project: deferred_by_review_cap
 - Hydroponic lettuce economics support a low-capital retrofit and operating-input wedge—not a new indoor farm: deferred_by_review_cap
 - Freya Spanish transcription project open to Chile applicants at published $15/hour: deferred_by_review_cap
@@ -51,13 +50,14 @@ No survivors. Scout does not manufacture a daily winner.
 - Chile Online Data Analyst — map, business and search evaluation: The role has credible primary-source evidence and a realistic, low-capital participation path for an eligible Chile-based bilingual applicant. There is a direct payer (TELUS Digital) and defined task-based compensation. However, it is not HQ-worthy as a dependable income or differentiated business opportunity: assignment, task availability, acceptance rates, realized net hourly earnings, and duration are all unverified, while the stated USD 7.80/hour is explicitly only an estimate. Treat it solely as a tightly bounded access-and-earnings experiment, not a recurring-income thesis.
 - Argentine tourist purchase-and-pickup coordination for Chilean retail: deferred_by_review_cap
 - Pre-launch reusable Open Finance Chile API conformance test asset: deferred_by_review_cap
+- Chile Open Finance conformance harness for API participants: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
-    "research_queue_unreviewed=157"
+    "deep_review_lane=fresh",
+    "research_queue_unreviewed=158"
   ],
   "stages": [
     {
@@ -65,26 +65,27 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 19,
       "search_source_urls": [
-        "https://bitsaveapp.com/es/business",
-        "https://datacil.com/precios",
-        "https://media.app.cyber.cl/media/events/faqs/codigo_BBPP_CCS_2025.pdf",
-        "https://skipo.com/en/international-payments/",
-        "https://toreador.io/cl/en/pricing",
-        "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514",
+        "https://ayuda.alaslatinas.com/support/solutions/articles/80001027602-envios-courier-ecommerce-a-chile",
+        "https://sellercentral.amazon.com/help/hub/reference/external/GNGH4LV7UTXDJ382?locale=en_us",
+        "https://www.bcn.cl/leychile/Navegar?idNorma=6369&idParte=8675263&idVersion=2025-10-25",
+        "https://www.chileatiende.gob.cl/fichas/4201/1/pdf",
         "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
         "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2024041585&seq=1",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
         "https://www.cmfchile.cl/portal/prensa/625/articles-82778_doc_pdf.pdf",
         "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-99076_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=036658812da9b73bffcf0fcaf0bb35f3VFdwQmVVNVVSWGhOUkdNMVRYcEJNMDFCUFQwPQ%3D%3D&secuencia=-1&t=1776271673",
-        "https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html",
-        "https://www.losandes.com.ar/economia/comprar-chile-manera-online-como-funcionan-los-envios-la-argentina-n5955924",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
+        "https://www.correos.cl/proceso-de-internacion-e-impuestos",
         "https://www.sii.cl/destacados/iva_bienes/index.html",
-        "https://www.sii.cl/destacados/iva_bienes/plataformas_inscritas.pdf"
+        "https://www.sii.cl/noticias/2025/220925noti01pcr.htm?share=print",
+        "https://www.sii.cl/noticias/2026/270126noti01pcr.htm?nb=1&share=print",
+        "https://www.sii.cl/preguntas_frecuentes/impuestos_mensuales/001_130_1543.htm",
+        "https://www.sii.cl/vat/general_instruction_39_2025.pdf",
+        "https://www.tid.gov.hk/en/tradecircular/2026/ci1502026.html?categoryId=18",
+        "https://www.youtube.com/watch?v=QZul17RrbHQ"
       ]
     },
     {
@@ -99,7 +100,7 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
@@ -114,99 +115,79 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_1e211b9f8b40a404bf8c",
+      "candidate_id": "opp_15dab20de65aefeac167",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 24,
       "search_source_urls": [
-        "https://abes.org.br/en/sensedia-se-une-a-comissao-para-o-mercado-financeiro-do-chile-para-o-desenvolvimento-do-diretorio-de-participantes-do-open-finance-do-pais/",
-        "https://cmfchile.cl/portal/prensa/625/w4-article-100482.html",
-        "https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514",
-        "https://www.cmfchile.cl/cmf/prensa/Agenda-2026/",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
-        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
-        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-114679_doc_pdf.pdf?ts=1793717176",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113806.html",
-        "https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia",
-        "https://www.synaptic.cl/proyectos/boufin/"
+        "https://cdn-assets.inwink.com/35ee5af6-f3bb-4624-9780-88412c13275f/8b9e3fbd-aac8-4291-9a3d-66c9c89d6110",
+        "https://cdn-assets.inwink.com/35ee5af6-f3bb-4624-9780-88412c13275f/8b9e3fbd-aac8-4291-9a3d-66c9c89d6110",
+        "https://sellercentral.amazon.com/help/hub/reference/external/GNGH4LV7UTXDJ382?locale=en_us",
+        "https://taxsummaries.pwc.com/chile/corporate/other-taxes",
+        "https://www.ibanet.org/Chile-VAT-new-regulations-B2C-sales-transactions-on-digital-marketplaces",
+        "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/tax-administration-2026_b057317b/14d5750f-en.pdf",
+        "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/consumption-tax-trends-2026_a90a62ae/1597a636-en.pdf",
+        "https://www.oecd.org/en/publications/consumption-tax-trends-2026_1597a636-en/full-report/value-added-taxes-main-design-features-and-trends_72c996c5.html",
+        "https://www.oecd.org/en/publications/tax-administration-2026_14d5750f-en/full-report/services_acc88ca0.html",
+        "https://www.oecd.org/en/publications/tax-administration-2026_14d5750f-en/full-report/services_acc88ca0.html",
+        "https://www.rsmus.com/insights/services/business-tax/value-added-tax-compliance-latin-america-digital-businesses",
+        "https://www.sii.cl/aprenda_sobre_impuestos/impuestos/impuestos_indirectos.htm",
+        "https://www.sii.cl/destacados/iva_bienes/",
+        "https://www.sii.cl/destacados/iva_bienes/",
+        "https://www.sii.cl/destacados/iva_bienes/plataformas_inscritas/",
+        "https://www.sii.cl/destacados/iva_bienes/plataformas_inscritas/",
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso103.pdf",
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso142.pdf",
+        "https://www.sii.cl/noticias/2025/241025noti01pcr.htm?nb=1&share=pocket",
+        "https://www.sii.cl/noticias/2025/241025noti01pcr.htm?nb=1&share=pocket",
+        "https://www.sii.cl/preguntas_frecuentes/impuestos_mensuales/001_130_1543.htm",
+        "https://www.sii.cl/vat/faq1_esp.html",
+        "https://www.sii.cl/vat/general_instruction_39_2025.pdf",
+        "https://www.sii.cl/vat/general_instruction_39_2025.pdf"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_1e211b9f8b40a404bf8c",
+      "candidate_id": "opp_15dab20de65aefeac167",
       "coercions": [
-        "critic_case"
+        "critic_case",
+        "contrary_evidence"
       ]
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_1e211b9f8b40a404bf8c",
-      "response_status": "completed",
-      "incomplete_reason": "",
-      "grounded_source_count": 0,
-      "search_source_urls": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_1e211b9f8b40a404bf8c",
-      "coercions": []
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 318,
-      "cache_write_tokens": 5485,
+      "reasoning_tokens": 235,
+      "cache_write_tokens": 5741,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01501545,
+      "cumulative_cost_usd": 0.01488905,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13836,
+      "input_tokens": 14208,
       "cached_tokens": 0,
-      "output_tokens": 1645,
+      "output_tokens": 1467,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01501545
+      "estimated_cost_usd": 0.01488905
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 115,
-      "cache_write_tokens": 5478,
+      "reasoning_tokens": 150,
+      "cache_write_tokens": 5427,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02965755,
+      "cumulative_cost_usd": 0.0294606,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13681,
+      "input_tokens": 13893,
       "cached_tokens": 0,
-      "output_tokens": 1360,
+      "output_tokens": 1268,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0146421
-    },
-    {
-      "stage": "judge",
-      "available": true,
-      "reasoning_tokens": 46,
-      "cache_write_tokens": 3310,
-      "accounting_notes": [],
-      "cumulative_cost_usd": 0.04623055,
-      "model": "gpt-5.6-terra",
-      "input_tokens": 3313,
-      "cached_tokens": 0,
-      "output_tokens": 691,
-      "web_search_calls": 0,
-      "estimated_cost_usd": 0.016573
+      "estimated_cost_usd": 0.01457155
     }
   ]
 }

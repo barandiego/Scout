@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-21T20:48:53.871127+00:00
+Generated: 2026-12-22T05:34:20.724893+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 295 (0 HQ survivors, 295 watches)
-- Rejected opportunities excluded: 176
+- Active research: 296 (0 HQ survivors, 296 watches)
+- Rejected opportunities excluded: 177
 - Critic-and-judge reviewed: 122
 - Autonomous execution authorization: 0
 
@@ -1362,6 +1362,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
+
+### Chile Open Finance conformance harness for API participants [opp_38939e057b7ede352444]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Entities preparing to participate will need repeatable testing of API schemas, consent flows, payment initiation, security controls, event logging, and interoperability before production participation.
+- Value capture: A narrowly scoped, self-serve conformance harness or open-source test suite that validates participant implementations against published CMF specifications; potential revenue mechanism is paid implementation support, hosted test runs, or integration tooling rather than selling generic AI consulting.
+- Participation hypothesis: Download the CMF technical specifications and build a minimal local validator for one published API, such as accounts and transactions. Use ATENA or the CMF developer materials to compare expected versus observed responses. Test distribution by publishing the validator to Chilean fintech/developer communities and requesting five implementation reviews from entities that publicly identify as fintech, payment, banking, or data-provider participants. Falsify if the specifications are too incomplete to produce deterministic tests, if no target part
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
 
 ### Chile Open Finance conformance-test asset for pre-registration and sandbox integration [opp_606587550e22658b9edd]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

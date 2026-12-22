@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 295
+Candidates: 296
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1527,6 +1527,18 @@ Candidates: 295
 - Critical gaps: Whether CMF schemas, sandbox behavior, certification tests, error semantics, and consent requirements are complete and stable enough to reproduce locally.; Whether regulated entities are authorized and willing to use third-party validators or must rely on approved/internal controls.; Number of entities required to participate, their implementation budgets, and the proportion outsourcing conformance work.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html
+
+## Chile Open Finance conformance harness for API participants
+- Status: watch | open_finance_chile
+- Current idea: Entities preparing to participate will need repeatable testing of API schemas, consent flows, payment initiation, security controls, event logging, and interoperability before production participation.
+- Potential economic capture: A narrowly scoped, self-serve conformance harness or open-source test suite that validates participant implementations against published CMF specifications; potential revenue mechanism is paid implementation support, hosted test runs, or integration tooling rather than selling generic AI consulting.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
 
 ## Chile Open Finance conformance harness for small fintech participants
 - Status: watch | open_finance_chile

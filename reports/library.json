@@ -11596,6 +11596,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-22T05:34:02.496670+00:00",
+      "discovery_lens": "ai_open_source",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF says the amendment includes the technical annex and developer portal, and postpones entry into force until July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex"
+        },
+        {
+          "claim": "ATENA is intended for secure integration, interoperability, directory, and technical-compliance testing before the Open Finance System enters into force.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System"
+        },
+        {
+          "claim": "The published API specification describes standardized account, balance, overdraft, and transaction endpoints for consented customer data access.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "API Cuentas – Open Finance Chile v1.0.0",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.91,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_38939e057b7ede352444",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-22T05:34:02.610026+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Download the CMF technical specifications and build a minimal local validator for one published API, such as accounts and transactions. Use ATENA or the CMF developer materials to compare expected versus observed responses. Test distribution by publishing the validator to Chilean fintech/developer communities and requesting five implementation reviews from entities that publicly identify as fintech, payment, banking, or data-provider participants. Falsify if the specifications are too incomplete to produce deterministic tests, if no target participant will run the validator, or if CMF-provided tooling already covers the same narrow function at no cost.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Entities preparing to participate will need repeatable testing of API schemas, consent flows, payment initiation, security controls, event logging, and interoperability before production participation.",
+      "title": "Chile Open Finance conformance harness for API participants",
+      "type": "compliance_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "A narrowly scoped, self-serve conformance harness or open-source test suite that validates participant implementations against published CMF specifications; potential revenue mechanism is paid implementation support, hosted test runs, or integration tooling rather than selling generic AI consulting.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-25T23:59:20.930613+00:00",
       "discovery_lens": "adoption_lag",
       "estimated_capital": "",
@@ -20487,13 +20548,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-21T20:48:53.871127+00:00",
+  "generated_at": "2026-12-22T05:34:20.724893+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 176,
+  "rejected_excluded": 177,
   "reviewed_cards": 122,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 471,
-  "watch": 295
+  "total_distinct_opportunities": 473,
+  "watch": 296
 }

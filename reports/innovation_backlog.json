@@ -4767,6 +4767,43 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Download the CMF technical specifications and build a minimal local validator for one published API, such as accounts and transactions. Use ATENA or the CMF developer materials to compare expected versus observed responses. Test distribution by publishing the validator to Chilean fintech/developer communities and requesting five implementation reviews from entities that publicly identify as fintech, payment, banking, or data-provider participants. Falsify if the specifications are too incomplete to produce deterministic tests, if no target participant will run the validator, or if CMF-provided tooling already covers the same narrow function at no cost.",
+      "current_thesis": "Entities preparing to participate will need repeatable testing of API schemas, consent flows, payment initiation, security controls, event logging, and interoperability before production participation.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance conformance harness for API participants",
+      "opportunity_id": "opp_38939e057b7ede352444",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A narrowly scoped, self-serve conformance harness or open-source test suite that validates participant implementations against published CMF specifications; potential revenue mechanism is paid implementation support, hosted test runs, or integration tooling rather than selling generic AI consulting.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Build a minimal Chile-specific test harness from the CMF technical annex and developer-portal materials, without accessing production financial data. Contact 10 entities listed or identifiable as prospective OFS participants and ask whether they would pay for a pre-certification test or pilot. The lowest-cost falsification step is a landing page plus a five-case executable demo covering consent, account-data retrieval, API failure handling, authentication and audit logging; require at least two written requests for a paid pilot before adding broader functionality. Confirm regulatory scope and any required registration with CMF or qualified counsel before commercial deployment.",
       "current_thesis": "A narrowly scoped implementation asset could reduce the engineering and compliance work required for smaller fintechs or other prospective participants to test API consent flows, data schemas, authentication, error handling and payment-initiation readiness. This is a development/compliance tooling opportunity, not evidence of guaranteed customer demand.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11199,7 +11236,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-21T20:48:54.020998+00:00",
+  "generated_at": "2026-12-22T05:34:20.947233+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
