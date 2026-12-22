@@ -4462,6 +4462,47 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Build a minimal open-source or local test harness against the CMF-published API specifications. Select one narrow flow, such as account data retrieval or payment initiation. Run it against a consenting fintech or institution's sandbox integration, or use publicly available mock endpoints if access is unavailable. Produce a sample conformance report mapped to the published requirements. Falsification test: contact 10 listed or identifiable Chilean fintech/financial-infrastructure participants with the report and ask whether they already have equivalent automated coverage and whether they would pay for a fixed-scope gap assessment; treat no qualified response, no access to a test environment, or no stated compliance pain as failure. Do not represent the operator as an approved SFA participant or provide regulated financial services.",
+      "current_thesis": "Financial institutions and prospective SFA participants have a finite pre-launch period in which API interoperability, security, consent, uptime, and payment-initiation behavior must be tested before production participation. The immediately testable economic wedge is not generic consulting, but a reusable automated conformance and evidence package for specific SFA API flows.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Whether ATENA already provides automated conformance reports, negative testing, consent-state coverage, payment-initiation testing, uptime testing, and exportable evidence sufficient for procurement or audit purposes.",
+        "Whether ATENA, APIBox, or CMF materials permit commercial reuse, redistribution, or derivative test suites.",
+        "The number of obligated or prospective Chilean participants, segmented by banks, fintechs, PSBIs, PSIPs, and other participant categories.",
+        "Which institutions have already purchased equivalent API-management, security-testing, systems-integration, or compliance services from Sensedia or other vendors.",
+        "Actual budget size, buying authority, procurement cycle, and acceptable price for a fixed-scope conformance assessment.",
+        "Whether the July 2027 implementation date and technical specifications will remain stable enough to support a maintained product.",
+        "Whether a small operator can obtain the credentials, certificates, sandbox access, and institutional cooperation required to test realistic flows."
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance API conformance and consent-flow test harness",
+      "opportunity_id": "opp_3b0d61fe4061c1674828",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A small operator could sell a narrowly scoped test artifact or fixed-fee validation engagement covering selected CMF API schemas, consent states, error handling, audit-log output, and ATENA test evidence. No public price or confirmed purchaser was identified, so willingness to pay remains unverified.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Descargar las especificaciones oficiales, implementar localmente un mock de los endpoints de cuentas y transacciones descritos por CMF, y construir un flujo de consentimiento no productivo. Contactar públicamente a entidades listadas como participantes o asociaciones del ecosistema para solicitar una entrevista técnica, sin representar cumplimiento regulatorio. La prueba de falsificación de menor costo es obtener 3 respuestas de potenciales integradores sobre si pagarían por ejecutar sus casos de prueba contra el harness; si ninguna acepta probarlo o comparte un caso concreto, abandonar la oportunidad.",
       "current_thesis": "Existe una ventana verificable para crear un activo de prueba reutilizable —mock APIs, validadores de consentimiento, pruebas de seguridad y documentación de integración— antes de que participantes regulados tengan que completar sus desarrollos. La evidencia no demuestra todavía un comprador ni disposición de pago.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11197,7 +11238,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-22T15:34:25.619396+00:00",
+  "generated_at": "2026-12-22T21:15:13.281476+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

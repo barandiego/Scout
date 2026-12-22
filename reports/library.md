@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-22T15:34:25.453595+00:00
+Generated: 2026-12-22T21:15:13.152374+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 295 (0 HQ survivors, 295 watches)
+- Active research: 296 (0 HQ survivors, 296 watches)
 - Rejected opportunities excluded: 179
-- Critic-and-judge reviewed: 122
+- Critic-and-judge reviewed: 123
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -52,6 +52,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether the cited January 1, 2026 AFCI requirement applies to the exact project classes, inverter configurations, and connection pathways targeted by the product, ra; Whether SEC or distributors accept the proposed equipment/documentation combinations in practice and what causes actual TE4 or related filing rejections.; Number of Chilean distributed BESS projects currently being designed, installed, or submitted through the relevant process.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.cl/almacenamiento-de-energia-a-traves-de-baterias-bess/; https://www.sec.cl/gda/; https://www.sec.cl/normas-tecnicas-electricas/
+
+### Chile Open Finance API conformance and consent-flow test harness [opp_3b0d61fe4061c1674828]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Financial institutions and prospective SFA participants have a finite pre-launch period in which API interoperability, security, consent, uptime, and payment-initiation behavior must be tested before production participation. The immediately testable economic wedge is not generic consulting, but a reusable automated conformance and evidence package for specific SFA API flows.
+- Value capture: A small operator could sell a narrowly scoped test artifact or fixed-fee validation engagement covering selected CMF API schemas, consent states, error handling, audit-log output, and ATENA test evidence. No public price or confirmed purchaser was identified, so willingness to pay remains unverified.
+- Participation hypothesis: Build a minimal open-source or local test harness against the CMF-published API specifications. Select one narrow flow, such as account data retrieval or payment initiation. Run it against a consenting fintech or institution's sandbox integration, or use publicly available mock endpoints if access is unavailable. Produce a sample conformance report mapped to the published requirements. Falsification test: contact 10 listed or identifiable Chilean fintech/financial-infrastructure participants with the report and ask whether they already have equ
+- Critic/judge: The regulatory premise is sufficiently grounded: CMF primary materials support an SFA technical framework, ATENA sandbox, continuing technical adjustments, and a planned July 2027 implementation timeline. A non-custodial software-testing/evidence vendor is not inherently outside the regulatory perimeter, and public specifications/sandbox infrastructure indicate that at least some technical access is available. However, this is not yet a
+- Next evidence gaps: Whether ATENA already provides automated conformance reports, negative testing, consent-state coverage, payment-initiation testing, uptime testing, and exportable ev; Whether ATENA, APIBox, or CMF materials permit commercial reuse, redistribution, or derivative test suites.; The number of obligated or prospective Chilean participants, segmented by banks, fintechs, PSBIs, PSIPs, and other participant categories.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex
 
 ### Chile Open Finance conformance-testing harness for participant integrations [opp_6a4b728dc1deec492d30]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

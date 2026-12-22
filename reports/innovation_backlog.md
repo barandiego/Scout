@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 295
+Candidates: 296
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1431,6 +1431,18 @@ Candidates: 295
 - Critical gaps: Whether any target entity has a funded budget for external conformance, sandbox-readiness, security, or payment-initiation testing.; Whether the CMF sandbox exposes sufficient functionality and documentation for participants to self-serve without external help.; The exact number, size, and implementation maturity of entities expected to participate in the first operating phases.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812
+
+## Chile Open Finance API conformance and consent-flow test harness
+- Status: watch | open_finance_chile
+- Current idea: Financial institutions and prospective SFA participants have a finite pre-launch period in which API interoperability, security, consent, uptime, and payment-initiation behavior must be tested before production participation. The immediately testable economic wedge is not generic consulting, but a reusable automated conformance and evidence package for specific SFA API flows.
+- Potential economic capture: A small operator could sell a narrowly scoped test artifact or fixed-fee validation engagement covering selected CMF API schemas, consent states, error handling, audit-log output, and ATENA test evidence. No public price or confirmed purchaser was identified, so willingness to pay remains unverified.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Whether ATENA already provides automated conformance reports, negative testing, consent-state coverage, payment-initiation testing, uptime testing, and exportable evidence sufficient for procurement or audit purposes.; Whether ATENA, APIBox, or CMF materials permit commercial reuse, redistribution, or derivative test suites.; The number of obligated or prospective Chilean participants, segmented by banks, fintechs, PSBIs, PSIPs, and other participant categories.
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex
 
 ## Chile Open Finance API conformance and consent-flow test harness
 - Status: watch | open_finance_chile
