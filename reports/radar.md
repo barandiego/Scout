@@ -1,16 +1,34 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-22T02:16:49.295342+00:00
+Generated: 2026-12-22T11:54:02.171797+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 186
+- New this cycle: 181
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
-- Categories: agriculture 708, ai 92, commerce 2, energy 619, robotics 379
+- Feed failures (fail-open for public intake only): arxiv_robotics:unavailable_or_invalid, arxiv_ai:unavailable_or_invalid, arxiv_energy:unavailable_or_invalid
+- Categories: agriculture 717, ai 92, commerce 2, energy 617, robotics 372
 
 ## Recently encountered signals
+
+### karthikeyanm062007-sys/Farmer-Intellect
+- Source: https://github.com/karthikeyanm062007-sys/Farmer-Intellect
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Meghananandeshwar/KrushiEdge-AI
+- Source: https://github.com/Meghananandeshwar/KrushiEdge-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### karthikeyanm062007-sys/Farmer-Intelligence
+- Source: https://github.com/karthikeyanm062007-sys/Farmer-Intelligence
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### tejaswini-01234/AI-AGRI-SAKHI
 - Source: https://github.com/tejaswini-01234/AI-AGRI-SAKHI
@@ -442,22 +460,4 @@ Generated: 2026-12-22T02:16:49.295342+00:00
 - Source: https://github.com/zeyad-mohamedd/smart-agriculture-ai
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Solar Photovoltaic-Battery Storage vs. Ground-Source Heat Pumps for Residential Cooling in Saudi Arabia: A Verified Techno-Economic Comparison
-- Source: https://doi.org/10.32604/ee.2026.093282
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### SOH-Aware Energy Management of Li-Ion Battery Storage in Off-Grid Microgrids Using a Hybrid Physics-Data Framework
-- Source: https://doi.org/10.3390/en19235845
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Battery Energy Storage System for Smoothing Variable Electrolyzer Power Input Driven by Solar Plant
-- Source: https://doi.org/10.1109/cistem68888.2026.11807834
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
