@@ -10775,81 +10775,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-29T14:56:55.188173+00:00",
-      "discovery_lens": "adoption_lag",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "USDA NIFA documents field-tested specialty-crop automation, including robotic weeding, automated spraying, crop sensing, harvesting systems and reported labor or input benefits.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Automation for Specialty Crops",
-          "url": "https://www.nifa.usda.gov/about-nifa/impacts/automation-specialty-crops"
-        },
-        {
-          "claim": "USDA ERS reports that wages and salaries plus contract labor represented 42% of production expenses for greenhouse and nursery operations and 40% for fruit and tree-nut operations in 2022.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Farm Labor",
-          "url": "https://ers.usda.gov/topics/farm-economy/farm-labor"
-        },
-        {
-          "claim": "University of Georgia Extension reports a baseline agricultural-robot price around $20,000, with specialized systems potentially exceeding $400,000, and identifies high purchase cost as a barrier for small and medium growers.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Agribots: Autonomous Ground Robots for Specialty Crops",
-          "url": "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/"
-        },
-        {
-          "claim": "An orchard-technology industry publication lists a precision orchard service example priced at $100 per acre with a 100-acre minimum and a one-time setup fee, providing a public price anchor for per-acre crop intelligence.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Orchard Robotics and Precision Orchard Services",
-          "url": "https://maiaapples.com/wp-content/uploads/2024/01/NYFQ-BOOK-Summer-2023_FINAL.pdf"
-        },
-        {
-          "claim": "A marketplace listing gives an indicative purchase price of $12,000–$35,000 per autonomous row-crop weeding unit and permits a quote request; this is a vendor/marketplace claim, not independently verified transaction evidence.",
-          "grounded_in_provider_search": true,
-          "source_type": "other",
-          "title": "Autonomous Row-Crop Weeding Robot",
-          "url": "https://smartsoilai.com/shop/autonomous-weeding-robot"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.84,
-      "falsification_conditions": [],
-      "geography": "United States specialty-crop regions",
-      "id": "opp_70d50801d0b809f81137",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-29T14:56:55.219655+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Start with one crop and one task in a defined local growing region. Identify publicly listed growers, custom operators, extension contacts and equipment vendors; ask whether they will authorize a small paid or no-cost comparison trial. Use an existing commercial platform or rent/borrow one rather than building hardware. Benchmark treated acreage against the grower's current labor or chemical-control method using pre-agreed measures: labor hours, weed-control score, crop damage, acres completed and total operating cost. The lowest-cost falsification is to obtain three written refusals or no-response outcomes from relevant operators, or to run a 1–5 acre trial and find that the measured cost or performance is not better than the incumbent method. Publicly visible price anchors include approximately $100 per acre for an orchard-management software/service example and $12,000–$35,000 for an indicative autonomous row-crop weeding unit; these are not evidence that a buyer will pay for the proposed service.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "The likely bottleneck is not proof that automation can work, but access to equipment and crop-specific operating capability for growers who cannot justify a capital purchase. A narrow wedge is a paid, per-acre deployment using an existing robot, drone or sensing platform for one measurable task such as mechanical weeding, crop scouting or targeted spraying.",
-      "title": "Per-acre robotic weeding/scouting deployment for specialty-crop growers priced out of ownership",
-      "type": "adoption_lag",
-      "unknowns": [],
-      "value_capture_mechanism": "Charge per-acre or per-field for deployment, reporting and operational labor; alternatively earn a referral or implementation fee only if an equipment owner, dealer or grower explicitly agrees. Do not assume recurring revenue, savings, or resale economics before a paid trial.",
-      "verified_sales": null,
-      "vertical": "robotics_agritech",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-07T19:52:22.197241+00:00",
       "discovery_lens": "energy_localization",
       "estimated_capital": "",
@@ -20548,13 +20473,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-22T05:34:20.724893+00:00",
+  "generated_at": "2026-12-22T15:34:25.453595+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 177,
+  "rejected_excluded": 179,
   "reviewed_cards": 122,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 473,
-  "watch": 296
+  "total_distinct_opportunities": 474,
+  "watch": 295
 }

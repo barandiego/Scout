@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-22T05:34:20.724893+00:00
+Generated: 2026-12-22T15:34:25.453595+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 296 (0 HQ survivors, 296 watches)
-- Rejected opportunities excluded: 177
+- Active research: 295 (0 HQ survivors, 295 watches)
+- Rejected opportunities excluded: 179
 - Critic-and-judge reviewed: 122
 - Autonomous execution authorization: 0
 
@@ -1232,16 +1232,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: No identified paying customer, signed pilot, quoted price, or evidence that a measurement report changes a purchase, subsidy, financing, export, or farm-management d; No estimate of target-farm count, reachable installer/consultant count, average project size, customer acquisition cost, or gross margin.; No proof that low-cost flow meters, soil-moisture sensors, and manual records can produce sufficiently accurate and trusted results under Chilean field conditions.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Economic+Outlook+for+Chilean+Agriculture_Santiago_Chile_CI2024-0001.pdf; https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Biotechnology+and+Other+New+Production+Technologies+Annual_Santiago_Chile_CI2025-0031.pdf
-
-### Per-acre robotic weeding/scouting deployment for specialty-crop growers priced out of ownership [opp_70d50801d0b809f81137]
-- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States specialty-crop regions
-- Thesis: The likely bottleneck is not proof that automation can work, but access to equipment and crop-specific operating capability for growers who cannot justify a capital purchase. A narrow wedge is a paid, per-acre deployment using an existing robot, drone or sensing platform for one measurable task such as mechanical weeding, crop scouting or targeted spraying.
-- Value capture: Charge per-acre or per-field for deployment, reporting and operational labor; alternatively earn a referral or implementation fee only if an equipment owner, dealer or grower explicitly agrees. Do not assume recurring revenue, savings, or resale economics before a paid trial.
-- Participation hypothesis: Start with one crop and one task in a defined local growing region. Identify publicly listed growers, custom operators, extension contacts and equipment vendors; ask whether they will authorize a small paid or no-cost comparison trial. Use an existing commercial platform or rent/borrow one rather than building hardware. Benchmark treated acreage against the grower's current labor or chemical-control method using pre-agreed measures: labor hours, weed-control score, crop damage, acres completed and total operating cost. The lowest-cost falsifica
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.nifa.usda.gov/about-nifa/impacts/automation-specialty-crops; https://ers.usda.gov/topics/farm-economy/farm-labor; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://maiaapples.com/wp-content/uploads/2024/01/NYFQ-BOOK-Summer-2023_FINAL.pdf
 
 ### Small-scale solar-plus-storage connection and compliance support for Chilean regulated customers [opp_25727f58628c412caf1b]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile, with initial targeting of distributor territories where connection capacity and documentation are bottlenecks

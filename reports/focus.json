@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-22T05:34:20.724893+00:00",
+  "generated_at": "2026-12-22T15:34:25.453595+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -104,7 +104,7 @@
   "high_concentration": [
     {
       "cards": 117,
-      "share": 0.395,
+      "share": 0.397,
       "theme": "chile_open_finance"
     }
   ],
@@ -302,13 +302,12 @@
     },
     {
       "all_opportunity_ids": [
-        "opp_70d50801d0b809f81137",
         "opp_b8237dc109cf362e77c0",
         "opp_4c867bb6e2a52712c785",
         "opp_79ddbeaedb03b47de0f0"
       ],
-      "count": 4,
-      "representative_id": "opp_70d50801d0b809f81137",
+      "count": 3,
+      "representative_id": "opp_b8237dc109cf362e77c0",
       "reviewed_count": 0,
       "theme": "agricultural_weeding_robots"
     },
@@ -1442,6 +1441,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 296,
+  "total_original_cards": 295,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }
