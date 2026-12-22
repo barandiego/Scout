@@ -1,65 +1,56 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 1900000.0,
-      "buyer": "SECRETARIA GENERAL DE LA ARMADA",
-      "closes_at": "2026-12-22T22:15:00",
-      "code": "3226-19-COT26",
-      "estimated_budget": 1900000.0,
-      "name": "ADQUISICIÓN DE TROFEOS Y MEDALLAS PARA REGATA FRUTILLAR 2027",
-      "products": 1,
+      "available_budget_clp": 3075000.0,
+      "buyer": "IVª Brigada Aérea",
+      "closes_at": "2026-12-23T08:55:00",
+      "code": "3268-939-COT26",
+      "estimated_budget": 3075000.0,
+      "name": "133 000 G33 ADQ. TICKET DE TRANSBORDADOR MARÍTIMO",
+      "products": 2,
+      "region": "Región de Magallanes y de la Antártica"
+    },
+    {
+      "available_budget_clp": 1000000.0,
+      "buyer": "INSTITUTO DE FOMENTO PESQUERO",
+      "closes_at": "2026-12-25T08:48:00",
+      "code": "1049-2083-COT26",
+      "estimated_budget": 1000000.0,
+      "name": "DISCOS DUROS POR FALLAS",
+      "products": 3,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 330000.0,
+      "buyer": "CORP MUNICIPAL DE SAN MIGUEL",
+      "closes_at": "2026-12-23T08:53:00",
+      "code": "629373-431-COT26",
+      "estimated_budget": 330000.0,
+      "name": "ADQUISICION DE INSUMOS DE HIGIENE",
+      "products": 3,
       "region": "Región Metropolitana de Santiago"
     },
     {
       "available_budget_clp": 1500000.0,
-      "buyer": "INSTITUTO FORESTAL",
-      "closes_at": "2026-12-23T10:00:00",
-      "code": "1733-230-COT26",
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-23T08:58:00",
+      "code": "1057491-2310-COT26",
       "estimated_budget": 1500000.0,
-      "name": "Servicio de Planes para Telefonía Móvil y Banda Ancha Móvil (BAM), desde Enero 2027 hasta Diciembre 2027, de acuerdo a TDR adjunto",
-      "products": 1,
+      "name": "ADQUISICIÓN DE INSUMOS Y SOLUCIONES PARA DIÁLISIS PERITONEAL PEDIÁTRICA",
+      "products": 3,
       "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 1000000.0,
-      "buyer": "MINISTERIO PUBLICO",
-      "closes_at": "2026-12-23T06:00:00",
-      "code": "697202-139-COT26",
-      "estimated_budget": 1000000.0,
-      "name": "ADQUISICIÓN DE ESTANQUE TRANSPORTABLE PARA DIESEL DE 200 LITROS CERTIFICACIÓN SEC",
-      "products": 1,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 1200000.0,
-      "buyer": "IIIª Brigada Aérea",
-      "closes_at": "2026-12-23T08:00:00",
-      "code": "3046-468-COT26",
-      "estimated_budget": 1200000.0,
-      "name": "DL 22 - JS - MATERIALES PARA PORTON",
-      "products": 7,
-      "region": "Región de los Lagos"
-    },
-    {
-      "available_budget_clp": null,
-      "buyer": "INSTITUTO FORESTAL",
-      "closes_at": "2026-12-23T09:30:00",
-      "code": "1733-229-COT26",
-      "estimated_budget": 44.4,
-      "name": "servicio de acceso a Internet empresarial en la Oficina ubicada en: Pasaje Los Queltehues s/n, sector Putemún, Comuna de Castro. Desde Enero 2027 hasta Diciembre 2027, de acuerdo a TDR adjunto.",
-      "products": 1,
-      "region": "Región de los Lagos"
     }
   ],
-  "active_structurally_reconstructable_count": 5,
+  "active_structurally_reconstructable_count": 4,
   "diagnostics": {
     "api_failures": {
-      "api_rate_limited": 4
+      "api_http_504": 1,
+      "api_rate_limited": 1
     },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 16,
+    "details_fetched": 18,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -68,25 +59,27 @@
     "pages_fetched": 1,
     "pagination_incomplete": false,
     "pagination_invalid": false,
-    "requests_used": 21,
-    "transient_retries": 0
+    "requests_used": 24,
+    "transient_retries": 3
   },
-  "generated_at": "2026-12-22T02:12:51Z",
-  "inserted_history": 16,
+  "generated_at": "2026-12-22T11:47:59Z",
+  "inserted_history": 18,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
   "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 16,
-    "rejection_reasons": {},
-    "resolved": 11,
+    "records": 18,
+    "rejection_reasons": {
+      "no_observable_competitive_prices": 2
+    },
+    "resolved": 14,
     "structurally_reconstructable": 16,
-    "with_observable_quote_totals": 11,
-    "with_purchase_order_indicator": 6
+    "with_observable_quote_totals": 12,
+    "with_purchase_order_indicator": 5
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-22T02:12:51Z"
+    "changed_to": "2026-12-22T11:47:59Z"
   }
 }
