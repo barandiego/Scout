@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-23T00:36:34.995322+00:00
+Generated: 2026-12-23T11:42:14.970673+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 203
+- New this cycle: 175
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): arxiv_ai:unavailable_or_invalid
-- Categories: agriculture 714, ai 94, commerce 2, energy 626, robotics 364
+- Feed failures (fail-open for public intake only): none
+- Categories: agriculture 718, ai 93, commerce 1, energy 620, robotics 368
 
 ## Recently encountered signals
+
+### lonewolf310305/FarmMate-360
+- Source: https://github.com/lonewolf310305/FarmMate-360
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### karthikeyanm062007-sys/Farmer-Intellect
 - Source: https://github.com/karthikeyanm062007-sys/Farmer-Intellect
@@ -452,12 +458,6 @@ Generated: 2026-12-23T00:36:34.995322+00:00
 
 ### shanomal787-ux/AgriVision-AI
 - Source: https://github.com/shanomal787-ux/AgriVision-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### zeyad-mohamedd/smart-agriculture-ai
-- Source: https://github.com/zeyad-mohamedd/smart-agriculture-ai
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
