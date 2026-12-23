@@ -1,47 +1,27 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 1965280.0,
-      "buyer": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
-      "closes_at": "2026-12-24T08:00:00",
-      "code": "1126922-1290-COT26",
-      "estimated_budget": 1965280.0,
-      "name": "Adquisición de 4.000 kg de pellet de madera a granel para la caldera y de 120 sacos de pellet de 15 a 18 kg para la oficina del Servicio en Los Muermos.",
-      "products": 2,
-      "region": "Región de los Lagos"
-    },
-    {
-      "available_budget_clp": 715000.0,
-      "buyer": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
-      "closes_at": "2026-12-24T08:00:00",
-      "code": "1126922-1289-COT26",
-      "estimated_budget": 715000.0,
-      "name": "Adquisición de 01 horno microondas y 01 horno eléctrico, por reposición, para el comedor de funcionarios de Casa Richter, y de 02 dispensadores de toalla de papel, 06 de papel higiénico y 02 de jabón",
-      "products": 5,
-      "region": "Región de los Lagos"
-    },
-    {
-      "available_budget_clp": 4000000.0,
-      "buyer": "I. Municipalidad de General Lagos",
-      "closes_at": "2026-12-23T21:00:00",
-      "code": "835727-309-COT26",
-      "estimated_budget": 4000000.0,
-      "name": "CONTRATACIÓN SERVICIO DE RENOVACIÓN DE CASILLAS DE CORREOS ELECTRÓNICOS MUNICIPALES Y OTROS SERVICIOS",
+      "available_budget_clp": 3600000.0,
+      "buyer": "SERVICIO DE SALUD ACONCAGUA",
+      "closes_at": "2026-12-26T08:30:00",
+      "code": "2200-299-COT26",
+      "estimated_budget": 3600000.0,
+      "name": "ELECTRODOS CPR-D PADZ AED PLUS COMPATIBLES  CON DEA PLUS- SAMU",
       "products": 1,
-      "region": "Región de Arica y Parinacota"
+      "region": "Región de Valparaíso"
     },
     {
-      "available_budget_clp": 7279839.0,
-      "buyer": "I MUNICIPALIDAD DE ANTOFAGASTA",
-      "closes_at": "2026-12-23T20:50:00",
-      "code": "2429-1606-COT26",
-      "estimated_budget": 7279839.0,
-      "name": "ADQUISICIÓN DE VESTUARIO,CASA DEL ADULTO MAYOR URGENTE",
-      "products": 14,
-      "region": "Región de Antofagasta"
+      "available_budget_clp": 75000.0,
+      "buyer": "SERVICIO DE SALUD DEL MAULE HOSPITAL DE CURICO",
+      "closes_at": "2026-12-25T04:21:00",
+      "code": "4452-667-COT26",
+      "estimated_budget": 75000.0,
+      "name": "PECHUGA DE POLLO DESHUESADA / PROG. SENDA",
+      "products": 1,
+      "region": "Región del Maule"
     }
   ],
-  "active_structurally_reconstructable_count": 4,
+  "active_structurally_reconstructable_count": 2,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -59,7 +39,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-23T00:34:06Z",
+  "generated_at": "2026-12-23T11:38:44Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -67,16 +47,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 3
+      "no_observable_competitive_prices": 15
     },
-    "resolved": 16,
-    "structurally_reconstructable": 17,
-    "with_observable_quote_totals": 13,
-    "with_purchase_order_indicator": 8
+    "resolved": 18,
+    "structurally_reconstructable": 5,
+    "with_observable_quote_totals": 3,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-23T00:34:06Z"
+    "changed_to": "2026-12-23T11:38:44Z"
   }
 }
