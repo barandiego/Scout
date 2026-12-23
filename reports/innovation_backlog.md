@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 296
+Candidates: 297
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -219,18 +219,6 @@ Candidates: 296
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://linkin.cl/catalogo; https://www.aither.cl/tap/; https://www.tuk.cl/es-cl/pages/para-empresas
-
-## NFC review-and-contact hardware reseller for Chilean service businesses
-- Status: watch | chile_localization
-- Current idea: A generic NFC tag is not an attractive standalone opportunity. A testable wedge is a standardized, industry-specific installation bundle—for example, a review/contact station for independently operated salons, restaurants, or accommodation properties—where the physical item is paired with placement instructions, destination configuration, and a measurable scan-to-contact or review workflow.
-- Potential economic capture: Revenue would come from selling configured physical units or small batches, potentially through local business-supplier channels or direct outreach. The evidence supports observed retail prices, not a new margin, repeat-purchase rate, or buyer commitment.
-- **Research routes to test (NOT validated claims):**
-  - Find the smallest Chilean workflow whose economics differ from the original geography.
-  - Secure lawful access, partners and after-sales support rather than copy protected technology.
-  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.aither.cl/tap/; https://pymevisible.cl/productos
 
 ## NFC review-and-menu tags for Chilean small businesses
 - Status: watch | chile_localization
@@ -2152,6 +2140,18 @@ Candidates: 296
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.bcentral.cl/documents/33528/7849961/Informe%2Bde%2BEstabilidad%2BFinanciera%2BSegundo%2BSemestre%2B2025.pdf/15e2cf9a-a349-21e8-9989-7660445cddf6?t=1763148232836
 
+## Chile SFA interoperability and consent-test harness for ATENA readiness
+- Status: watch | open_finance_chile
+- Current idea: Financial institutions and prospective SFA participants must test API interoperability, consent flows, security, uptime, versioning, and transaction limits before regulated participation. A narrowly scoped reusable test harness could reduce repeated integration and evidence-production work, but the sources do not establish that CMF or any institution will purchase it.
+- Potential economic capture: A downloadable or hosted conformance-test asset covering consent-state transitions, API schema validation, FAPI 2.0 checks, directory registration, error handling, and performance-test evidence. Potential cash flow would come from paid licenses or implementation support only if an institution agrees to buy; no verified price was found.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9c4909e02f8531edb9eae4566db8bf50VFdwQmVVNUVRVE5OUkUwd1QwUlpORTFSUFQwPQ%3D%3D&secuencia=-1&t=1774405444
+
 ## Chile SFA interoperability readiness kit for prospective PSBI/PSIP participants
 - Status: watch | open_finance_chile
 - Current idea: Prospective information-based and payment-initiation providers have a bounded implementation window before regulated interoperability becomes operational. The immediate value is reducing integration, consent, security and conformance risk rather than selling generic fintech software.
@@ -3423,6 +3423,18 @@ Candidates: 296
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.solinftec.com/en-us/solinftec-to-launch-ag-robotics-first-amazon-parts-store-as-us-solix/; https://www.sec.gov/Archives/edgar/data/1760404/000110465926104951/tm2617498d6_partiiandiii.htm
+
+## Per-acre robotic weeding service using commercially priced specialty-crop systems
+- Status: watch | robotics_agritech
+- Current idea: The gap between expensive ownership and published per-acre service pricing creates a testable equipment-utilization wedge: an operator could seek permission to coordinate short, paid weeding jobs through an existing manufacturer, dealer, custom farm operator, or equipment owner instead of buying a robot. The evidence does not prove utilization, local availability, insurance terms, or profitability.
+- Potential economic capture: A contracted robotic-weeding job priced per acre, with the robot owner or authorized operator retaining equipment ownership. The cash-flow source would be the farm's existing weed-control budget; published service pricing is evidence of a quoted mechanism, not evidence that a new operator can obtain those terms.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.edge-ai-vision.com/wp-content/uploads/2025/09/BW07_Chang_Tensorfield_2025.pdf; https://ag-alert.production.brws.cloud/california-ag-news/archives/november-19-2025/farm-tech-focuses-on-robotic-weeding-in-vegetables/; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
 
 ## Quote-led deployment of autonomous floor-cleaning robots for Chilean facilities
 - Status: watch | robotics_agritech

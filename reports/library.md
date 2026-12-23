@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-22T21:15:13.152374+00:00
+Generated: 2026-12-23T04:48:42.137282+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 296 (0 HQ survivors, 296 watches)
-- Rejected opportunities excluded: 179
+- Active research: 297 (0 HQ survivors, 297 watches)
+- Rejected opportunities excluded: 180
 - Critic-and-judge reviewed: 123
 - Autonomous execution authorization: 0
 
@@ -1423,6 +1423,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/111273%3ANorma-de-Caracter-General-N-569; https://www.cmfchile.cl/educa/621/w3-article-85051.html; https://www.cmfchile.cl/portal/prensa/625/articles-84294_doc_pdf.pdf
 
+### Chile SFA interoperability and consent-test harness for ATENA readiness [opp_bf9d3af5f8ea5c1e8931]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Financial institutions and prospective SFA participants must test API interoperability, consent flows, security, uptime, versioning, and transaction limits before regulated participation. A narrowly scoped reusable test harness could reduce repeated integration and evidence-production work, but the sources do not establish that CMF or any institution will purchase it.
+- Value capture: A downloadable or hosted conformance-test asset covering consent-state transitions, API schema validation, FAPI 2.0 checks, directory registration, error handling, and performance-test evidence. Potential cash flow would come from paid licenses or implementation support only if an institution agrees to buy; no verified price was found.
+- Participation hypothesis: Build a minimal local test suite from the publicly described NCG 514 and ATENA requirements, without claiming official certification. Use CMF's developer materials and sandbox documentation to test one consent flow, one account-data flow, and one payment-initiation flow. Then contact a small Chilean fintech or regulated participant and ask whether it will run the suite against its own sandbox integration under written permission. Falsify cheaply by spending no more than a few days mapping the public requirements and seeking five qualified techn
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9c4909e02f8531edb9eae4566db8bf50VFdwQmVVNUVRVE5OUkUwd1QwUlpORTFSUFQwPQ%3D%3D&secuencia=-1&t=1774405444
+
 ### Chile SFA technical-conformance test harness for July 2027 implementation [opp_fb3cadb8fae90ba9ffb4]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Financial institutions and regulated SFA participants have a defined implementation deadline and technical requirements. A reusable conformance and regression-testing asset could reduce integration rework before production participation; this is narrower and more executable than general fintech consulting.
@@ -1642,6 +1652,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://pymevisible.cl/productos/tarjeta-google; https://tarjetas-nfc.com/precios; https://www.ondda.cl/
+
+### Per-acre robotic weeding service using commercially priced specialty-crop systems [opp_19b4f359e3a003ce3058]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States, initially California specialty crops
+- Thesis: The gap between expensive ownership and published per-acre service pricing creates a testable equipment-utilization wedge: an operator could seek permission to coordinate short, paid weeding jobs through an existing manufacturer, dealer, custom farm operator, or equipment owner instead of buying a robot. The evidence does not prove utilization, local availability, insurance terms, or profitability.
+- Value capture: A contracted robotic-weeding job priced per acre, with the robot owner or authorized operator retaining equipment ownership. The cash-flow source would be the farm's existing weed-control budget; published service pricing is evidence of a quoted mechanism, not evidence that a new operator can obtain those terms.
+- Participation hypothesis: Do not purchase equipment initially. Select one crop and region where hand-weeding or precision spraying is already used. Ask five growers or farm-service contractors for recent per-acre weed-control costs and whether they would permit a paid demonstration by an authorized robot provider. Separately contact the relevant manufacturer or dealer to verify territory, insurance, operator requirements, and whether subcontracted service work is permitted. Falsify if growers will not share a target price, no authorized provider will permit a pilot, or
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.edge-ai-vision.com/wp-content/uploads/2025/09/BW07_Chang_Tensorfield_2025.pdf; https://ag-alert.production.brws.cloud/california-ag-news/archives/november-19-2025/farm-tech-focuses-on-robotic-weeding-in-vegetables/; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
 
 ### Pre-registration and interoperability testing kit for Chilean Open Finance participants [opp_0e376520007ff15ddff6]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -2542,16 +2562,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://nfcid.cl/; https://www.kvmarketing.cl/tienda
-
-### NFC review-and-contact hardware reseller for Chilean service businesses [opp_4597c36d99d4f69a9e20]
-- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
-- Thesis: A generic NFC tag is not an attractive standalone opportunity. A testable wedge is a standardized, industry-specific installation bundle—for example, a review/contact station for independently operated salons, restaurants, or accommodation properties—where the physical item is paired with placement instructions, destination configuration, and a measurable scan-to-contact or review workflow.
-- Value capture: Revenue would come from selling configured physical units or small batches, potentially through local business-supplier channels or direct outreach. The evidence supports observed retail prices, not a new margin, repeat-purchase rate, or buyer commitment.
-- Participation hypothesis: Buy one existing Chilean unit at the advertised retail price, create a single industry-specific configuration, and offer a paid pilot to five nearby businesses through an existing merchant association, local supplier, or direct in-person outreach. Track installation acceptance and scans for two weeks. Falsify if businesses will not pay the prevailing hardware price, cannot identify a useful placement, or show no measurable usage; do not build software or inventory before that test.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.aither.cl/tap/; https://pymevisible.cl/productos
 
 ### No-app NFC lost-pet identification tags for Chilean pet-service distribution [opp_87a7640317fea2e03b93]
 - Status: WATCH_REQUIRES_VALIDATION | physical_distribution | Chile
