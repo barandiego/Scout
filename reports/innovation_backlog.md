@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 297
+Candidates: 299
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -2716,6 +2716,18 @@ Candidates: 297
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block; https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514
 
+## Pre-production interoperability test harness for Chile’s Open Finance rollout
+- Status: watch | open_finance_chile
+- Current idea: A narrowly scoped software asset that validates API fields, consent flows, uptime behavior, historical-data limits and directory interoperability could be sold as a repeatable pre-registration test package rather than as general consulting. The evidence supports a timing window for testing demand, but does not establish a buyer, budget or procurement route.
+- Potential economic capture: Paid per-environment test run or fixed-price self-serve test package; pricing, buyer identity and margins are unknown.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf
+
 ## Pre-registration and interoperability testing kit for Chilean Open Finance participants
 - Status: watch | open_finance_chile
 - Current idea: Small regulated entities and prospective participants face a concrete integration and testing requirement before production participation. A narrowly scoped implementation asset could reduce the cost of validating APIs, directory interoperability and required test evidence; this is an implementation wedge, not proof of recurring software demand.
@@ -3207,6 +3219,18 @@ Candidates: 297
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://recalar.cl/categorias/robots-industriales-otros/; https://robusto.cl/en/about/
+
+## Contracted DJI Agras application service for Chilean orchards and vineyards
+- Status: watch | robotics_agritech
+- Current idea: The executable wedge is not importing the drone itself; Chile already has sellers and service providers. A small operator could test a local contracted-application service in a defined crop/territory using rented, financed or partner-owned equipment, but the evidence does not establish utilization, regulatory permissions, customer willingness to pay or profitability.
+- Potential economic capture: Per-hectare or per-application service revenue from agricultural operators; buyer, price per hectare and margin remain unverified.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://agricolatech.cl/; https://agridrones.cl/
 
 ## Farm-robot deployment brokerage and field-integration testing for specialty growers
 - Status: watch | robotics_agritech

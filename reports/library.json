@@ -16692,6 +16692,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-23T15:30:40.530389+00:00",
+      "discovery_lens": "chile_technology_import",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Chilean supplier lists current DJI Agras models, availability, commissioning, training and technical service, and invites crop/hectare-based quotations.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "AgrícolaTech | Drones agrícolas DJI Agras en Chile",
+          "url": "https://agricolatech.cl/"
+        },
+        {
+          "claim": "Chilean seller publicly lists a DJI Agras T100 kit from CLP 32,725,000 including VAT and describes sales, service and certification support.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Agridrones - Venta y servicio de drones agricolas Chile",
+          "url": "https://agridrones.cl/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.83,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_fc829abd9c448216da64",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-23T15:30:40.651609+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Do not purchase equipment initially. Select one crop area within reach of an existing authorized operator, obtain written quotes for a small application job, and pre-sell or secure a non-binding trial from growers before arranging service through the existing supplier network. Falsification step: contact ten growers or agricultural contractors in one locality with a specific application use case and ask for a paid or scheduled trial; stop if fewer than two provide a concrete site, date or budget indication. Confirm Chilean aviation, pesticide and operator requirements before any flight.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The executable wedge is not importing the drone itself; Chile already has sellers and service providers. A small operator could test a local contracted-application service in a defined crop/territory using rented, financed or partner-owned equipment, but the evidence does not establish utilization, regulatory permissions, customer willingness to pay or profitability.",
+      "title": "Contracted DJI Agras application service for Chilean orchards and vineyards",
+      "type": "equipment_as_a_service",
+      "unknowns": [],
+      "value_capture_mechanism": "Per-hectare or per-application service revenue from agricultural operators; buyer, price per hectare and margin remain unverified.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-21T12:07:01.381115+00:00",
       "discovery_lens": "mining_materials",
       "estimated_capital": "",
@@ -19230,6 +19284,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-23T15:30:40.529693+00:00",
+      "discovery_lens": "underserved_buyers",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF consultation dated December 22, 2026 describes proposed technical changes, sandbox-related work and a planned SFA start of July 3, 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF inicia consulta pública sobre ajustes normativos y técnicos al Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas"
+        },
+        {
+          "claim": "ATENA provides a controlled environment for institutions to test integrations, interoperability and readiness before SFA production participation.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF lanza Sandbox Tecnológico ATENA para la implementación del Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_9477ae9d686ac319f274",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-23T15:30:40.651455+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Build a minimal validator against publicly documented SFA/ATENA specifications, without claiming CMF approval. Test it with one technically eligible fintech, payment institution or financial-data participant obtained through a public outreach list or the CMF ecosystem directory. Falsification step: spend no more than one week creating five representative API/consent test cases and ask at least five potential participants whether they would run the validator on a real integration or pay for a pilot. Stop if no participant supplies test material, requests a trial, or confirms a concrete pre-production problem.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrowly scoped software asset that validates API fields, consent flows, uptime behavior, historical-data limits and directory interoperability could be sold as a repeatable pre-registration test package rather than as general consulting. The evidence supports a timing window for testing demand, but does not establish a buyer, budget or procurement route.",
+      "title": "Pre-production interoperability test harness for Chile’s Open Finance rollout",
+      "type": "compliance_testing_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Paid per-environment test run or fixed-price self-serve test package; pricing, buyer identity and margins are unknown.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-11T15:52:01.647928+00:00",
       "discovery_lens": "public_markets",
       "estimated_capital": "",
@@ -20633,13 +20741,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-23T04:48:42.137282+00:00",
+  "generated_at": "2026-12-23T15:30:57.438337+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 180,
+  "rejected_excluded": 181,
   "reviewed_cards": 123,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 477,
-  "watch": 297
+  "total_distinct_opportunities": 480,
+  "watch": 299
 }

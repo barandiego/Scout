@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-23T04:48:42.137282+00:00
+Generated: 2026-12-23T15:30:57.438337+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 297 (0 HQ survivors, 297 watches)
-- Rejected opportunities excluded: 180
+- Active research: 299 (0 HQ survivors, 299 watches)
+- Rejected opportunities excluded: 181
 - Critic-and-judge reviewed: 123
 - Autonomous execution authorization: 0
 
@@ -2253,6 +2253,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://arxiv.org/abs/2611.33394; https://arxiv.org/abs/2611.05392
 
+### Contracted DJI Agras application service for Chilean orchards and vineyards [opp_fc829abd9c448216da64]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile
+- Thesis: The executable wedge is not importing the drone itself; Chile already has sellers and service providers. A small operator could test a local contracted-application service in a defined crop/territory using rented, financed or partner-owned equipment, but the evidence does not establish utilization, regulatory permissions, customer willingness to pay or profitability.
+- Value capture: Per-hectare or per-application service revenue from agricultural operators; buyer, price per hectare and margin remain unverified.
+- Participation hypothesis: Do not purchase equipment initially. Select one crop area within reach of an existing authorized operator, obtain written quotes for a small application job, and pre-sell or secure a non-binding trial from growers before arranging service through the existing supplier network. Falsification step: contact ten growers or agricultural contractors in one locality with a specific application use case and ask for a paid or scheduled trial; stop if fewer than two provide a concrete site, date or budget indication. Confirm Chilean aviation, pesticide a
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://agricolatech.cl/; https://agridrones.cl/
+
 ### Copper-scrap traceability and recovery-data wedge for midstream processors [opp_cd5e31fc6a8389ae6cbc]
 - Status: WATCH_REQUIRES_VALIDATION | physical_distribution | United States
 - Thesis: The actionable wedge is not speculative copper exposure or a new mine. It is a traceable intake-and-assay data package for scrap aggregators or small processors that need to document grade, origin, contamination and recovery potential before placing material with a downstream processor.
@@ -2722,6 +2732,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block; https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514
+
+### Pre-production interoperability test harness for Chile’s Open Finance rollout [opp_9477ae9d686ac319f274]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A narrowly scoped software asset that validates API fields, consent flows, uptime behavior, historical-data limits and directory interoperability could be sold as a repeatable pre-registration test package rather than as general consulting. The evidence supports a timing window for testing demand, but does not establish a buyer, budget or procurement route.
+- Value capture: Paid per-environment test run or fixed-price self-serve test package; pricing, buyer identity and margins are unknown.
+- Participation hypothesis: Build a minimal validator against publicly documented SFA/ATENA specifications, without claiming CMF approval. Test it with one technically eligible fintech, payment institution or financial-data participant obtained through a public outreach list or the CMF ecosystem directory. Falsification step: spend no more than one week creating five representative API/consent test cases and ask at least five potential participants whether they would run the validator on a real integration or pay for a pilot. Stop if no participant supplies test material,
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf
 
 ### Pre-spin-off event-driven position in Flex’s Cloud and Power Infrastructure separation [opp_ec860c3b7cc73965afb4]
 - Status: WATCH_REQUIRES_VALIDATION | public_markets | United States

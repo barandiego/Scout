@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-23T04:48:42.137282+00:00",
+  "generated_at": "2026-12-23T15:30:57.438337+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 118,
+      "other_cards_in_theme": 119,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -103,7 +103,7 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 119,
+      "cards": 120,
       "share": 0.401,
       "theme": "chile_open_finance"
     }
@@ -111,7 +111,7 @@
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 129,
+  "theme_count": 130,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -233,9 +233,10 @@
         "opp_5799ce37469fa3360a4c",
         "opp_5c603a2e6caca8c56d4c",
         "opp_174a8ae7c761bebe0936",
-        "opp_67d280b7a8b5705f678c"
+        "opp_67d280b7a8b5705f678c",
+        "opp_9477ae9d686ac319f274"
       ],
-      "count": 119,
+      "count": 120,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 73,
       "theme": "chile_open_finance"
@@ -1201,6 +1202,15 @@
     },
     {
       "all_opportunity_ids": [
+        "opp_fc829abd9c448216da64"
+      ],
+      "count": 1,
+      "representative_id": "opp_fc829abd9c448216da64",
+      "reviewed_count": 0,
+      "theme": "robotics_agritech:contracted_dji_agras"
+    },
+    {
+      "all_opportunity_ids": [
         "opp_24a39e9439651503c0e1"
       ],
       "count": 1,
@@ -1443,6 +1453,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 297,
+  "total_original_cards": 299,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }
