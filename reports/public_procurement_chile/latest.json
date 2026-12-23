@@ -1,35 +1,53 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 390000.0,
-      "buyer": "CENTRO DE REFERENCIA DE SALUD HOSPITAL PROVINCIA CORDILLERA",
-      "closes_at": "2026-12-24T13:54:00",
-      "code": "1076710-49-COT26",
-      "estimated_budget": 390000.0,
-      "name": "Adquisición de Monsel Miel frasco para el CRS HPC",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "available_budget_clp": 1965280.0,
+      "buyer": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+      "closes_at": "2026-12-24T08:00:00",
+      "code": "1126922-1290-COT26",
+      "estimated_budget": 1965280.0,
+      "name": "Adquisición de 4.000 kg de pellet de madera a granel para la caldera y de 120 sacos de pellet de 15 a 18 kg para la oficina del Servicio en Los Muermos.",
+      "products": 2,
+      "region": "Región de los Lagos"
     },
     {
-      "available_budget_clp": 460000.0,
-      "buyer": "CENTRO DE REFERENCIA DE SALUD HOSPITAL PROVINCIA CORDILLERA",
-      "closes_at": "2026-12-24T13:06:00",
-      "code": "1076710-50-COT26",
-      "estimated_budget": 460000.0,
-      "name": "Adquisición de Pramipexol para el CRS HPC",
+      "available_budget_clp": 715000.0,
+      "buyer": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+      "closes_at": "2026-12-24T08:00:00",
+      "code": "1126922-1289-COT26",
+      "estimated_budget": 715000.0,
+      "name": "Adquisición de 01 horno microondas y 01 horno eléctrico, por reposición, para el comedor de funcionarios de Casa Richter, y de 02 dispensadores de toalla de papel, 06 de papel higiénico y 02 de jabón",
+      "products": 5,
+      "region": "Región de los Lagos"
+    },
+    {
+      "available_budget_clp": 4000000.0,
+      "buyer": "I. Municipalidad de General Lagos",
+      "closes_at": "2026-12-23T21:00:00",
+      "code": "835727-309-COT26",
+      "estimated_budget": 4000000.0,
+      "name": "CONTRATACIÓN SERVICIO DE RENOVACIÓN DE CASILLAS DE CORREOS ELECTRÓNICOS MUNICIPALES Y OTROS SERVICIOS",
       "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región de Arica y Parinacota"
+    },
+    {
+      "available_budget_clp": 7279839.0,
+      "buyer": "I MUNICIPALIDAD DE ANTOFAGASTA",
+      "closes_at": "2026-12-23T20:50:00",
+      "code": "2429-1606-COT26",
+      "estimated_budget": 7279839.0,
+      "name": "ADQUISICIÓN DE VESTUARIO,CASA DEL ADULTO MAYOR URGENTE",
+      "products": 14,
+      "region": "Región de Antofagasta"
     }
   ],
-  "active_structurally_reconstructable_count": 2,
+  "active_structurally_reconstructable_count": 4,
   "diagnostics": {
-    "api_failures": {
-      "api_rate_limited": 5
-    },
+    "api_failures": {},
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 15,
+    "details_fetched": 20,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -41,24 +59,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-22T19:28:06Z",
-  "inserted_history": 15,
+  "generated_at": "2026-12-23T00:34:06Z",
+  "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_API_ERRORS",
+  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
   "phase1": {
-    "records": 15,
+    "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 4
+      "no_observable_competitive_prices": 3
     },
-    "resolved": 13,
-    "structurally_reconstructable": 11,
-    "with_observable_quote_totals": 9,
-    "with_purchase_order_indicator": 5
+    "resolved": 16,
+    "structurally_reconstructable": 17,
+    "with_observable_quote_totals": 13,
+    "with_purchase_order_indicator": 8
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-22T19:28:06Z"
+    "changed_to": "2026-12-23T00:34:06Z"
   }
 }
