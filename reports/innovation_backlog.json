@@ -4539,6 +4539,42 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Construir una versión mínima usando únicamente documentación pública: implementar 3-5 endpoints o contratos de API descritos por la CMF, generar datos sintéticos y producir un informe reproducible de fallos. Publicar el resultado como demo técnica y solicitar acceso o participación en ATENA cuando corresponda, sin asumir autorización regulatoria. Falsificación de menor costo: entrevistar a 5 equipos chilenos que estén preparando integraciones SFA y ofrecerles ejecutar gratuitamente el test sobre una API de prueba; abandonar si ninguno acepta compartir una especificación, caso de prueba o problema concreto.",
+      "current_thesis": "Existe una ventana acotada para convertir las especificaciones públicas en un paquete reutilizable de pruebas automatizadas, fixtures de datos sintéticos, validación de consentimiento y reportes de conformidad. La evidencia demuestra infraestructura regulatoria y necesidad técnica, pero no demuestra todavía demanda pagada.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance API conformance-test asset",
+      "opportunity_id": "opp_117a9c0aef934ba77868",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
+        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Licenciar o vender acceso recurrente a un paquete de pruebas y actualizaciones de especificaciones; alternativamente, usarlo como activo propio para acelerar implementaciones de participantes. El comprador y precio deben validarse, no se presuponen.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Build a minimal open-source-compatible harness covering one documented flow: account-list, balance, and transaction retrieval using synthetic customers and consent states. Use ATENA and the CMF developer materials as the integration target; do not claim production access or regulatory approval. Contact a small sample of Chilean fintechs, banks, and integration vendors with a working demo and ask for a paid pilot or a written statement of the exact test artifacts they currently lack. Lowest-cost falsification: spend one week implementing the three endpoints and obtain at least five discovery calls; abandon if no target will review the demo or pay for a narrowly scoped pilot.",
       "current_thesis": "Financial institutions and prospective information/payment service providers have a defined technical target and a pre-production environment, creating a narrow opportunity for a reusable test-data generator, API contract tester, consent-flow simulator, and regression suite rather than a broad consulting practice.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9965,6 +10001,43 @@
       "category": "public_markets",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Crear una hoja de seguimiento de 10-15 emisores con columnas para MW contratados, contraparte, duración, garantías, capex, aprobación regulatoria, fecha de operación y condiciones de terminación; verificar cada actualización contra EDGAR y comparar posteriormente el movimiento bursátil con un grupo de control. Falsificación de menor costo: durante 30 días registrar únicamente anuncios y filings nuevos de cinco emisores, sin operar, y comprobar si los hitos contractuales producen cambios observables y diferenciables frente al mercado; abandonar si la información es demasiado ambigua o no permite codificación consistente.",
+      "current_thesis": "Los contratos, capacidad contratada, pagos iniciales, aprobaciones regulatorias y fechas de energización pueden formar una base de datos verificable para distinguir activos con flujo contratado de narrativas de demanda. El mecanismo económico es la posible revalorización o deterioro de emisores cuando se confirman, retrasan o cancelan hitos; no implica que exista una ventaja de inversión.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Estados Unidos",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Seguimiento sistemático de contratos de energía para infraestructura de cómputo",
+      "opportunity_id": "opp_72f09583f31e50c904ba",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Find overlooked fundamentals and a named accessible security with dated primary filings.",
+        "Compare risked intrinsic value, market expectations and specific downside scenarios.",
+        "Define catalysts and invalidation thresholds before any governed investment decision."
+      ],
+      "supporting_source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/18672/000108981926000017/cnl-20260930.htm",
+        "https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/fcel-20261031x10k.htm"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Usar un registro propio de contratos, hitos y riesgos para investigación pública, alertas o decisiones de inversión propias. No se afirma que el registro tenga compradores ni que produzca rentabilidad.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "public_markets",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Create a paper basket or watchlist limited to WCC, EROC, and AMRC; record price, backlog, bookings, cancellations, gross margin, free cash flow, debt, and recurring-service revenue at the next two reported quarters. Falsify the thesis if backlog does not convert into revenue/cash flow, cancellations rise materially, or operating metrics lag the companies’ stated schedules. Only after that test should an investor evaluate position sizing and valuation independently.",
       "current_thesis": "The investable mechanism is not generic AI demand but conversion of signed power-infrastructure orders into revenue, cash flow, and recurring operations-and-maintenance revenue. The main downside cases are order cancellations, financing stress, execution delays, customer concentration, and valuation already discounting the backlog.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11232,44 +11305,6 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Use the publicly listed CLP 4,790,000 100 m² system as a capital benchmark and request a written quotation for a smaller sunlight-based NFT installation. Before purchasing, secure nonbinding product specifications and price commitments from at least three prospective local buyers such as restaurants, specialty grocers, or produce distributors; then run one crop cycle with documented labor hours, energy, water, sell-through, rejection, and realized price. Falsify by spending only on buyer interviews, samples, and a small test bed; abandon the production route if buyers will not commit to a price or recurring pickup schedule that covers measured direct costs.",
-      "current_thesis": "The evidence does not support building a capital-intensive LED vertical farm as a small-operator opportunity. A narrower, testable mechanism is selling or operating sunlight-based NFT capacity near a verified local buyer, where the offer is fresher or more reliable supply rather than lower commodity cost. Payback remains unproven because the cited Chilean gross-margin study is not directly comparable to every commercial NFT design and does not establish a buyer contract.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile, especially northern and central regions",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Sunlit NFT hydroponic production or retrofit pilots instead of LED vertical farming",
-      "opportunity_id": "opp_cfc46692cbd4d25d1a9c",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
-        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
-        "Arrange a bounded field validation with an actual farm operator before scaling."
-      ],
-      "supporting_source_urls": [
-        "https://www.invernadero.cl/",
-        "https://www.mdpi.com/2311-7524/12/8/972",
-        "https://www.inside-grower.com/utility/PDF.aspx?id=26248&pagename=viewarticle.aspx&pub=IG",
-        "https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Possible cash flows are equipment sale, installation, crop-management support, or production of a contracted crop. The lowest-risk asset position is a small retrofit or pilot system using commercially listed components, not ownership of a large indoor farm. No margin, crop price, or utilization rate should be assumed until measured locally.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "robotics_agritech",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Select one local manufacturing workflow and publish a one-page checklist covering payload, reach, controller, software-license transfer, safety equipment and required peripherals. Use publicly listed inventory from iGAM or comparable dealers to create three candidate configurations. Falsification step: contact 10 small manufacturers or fabrication shops with a specific used-robot configuration and ask whether they would pay for an independent pre-purchase inspection or written compatibility review; do not buy inventory or represent yourself as an authorized integrator. A positive test requires at least one paid inspection or written purchase commitment, not merely interest.",
       "current_thesis": "The executable wedge is not generic automation consulting; it is a narrowly scoped sourcing-and-verification service for one repeatable application, such as machine tending or palletizing. The economic mechanism is reducing search, mis-purchase and commissioning risk before a capital purchase.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11348,7 +11383,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-23T15:30:57.611942+00:00",
+  "generated_at": "2026-12-23T21:04:52.598148+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

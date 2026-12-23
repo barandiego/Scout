@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-23T15:30:57.438337+00:00
+Generated: 2026-12-23T21:04:52.438730+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 299 (0 HQ survivors, 299 watches)
-- Rejected opportunities excluded: 181
+- Active research: 300 (0 HQ survivors, 300 watches)
+- Rejected opportunities excluded: 182
 - Critic-and-judge reviewed: 123
 - Autonomous execution authorization: 0
 
@@ -1253,16 +1253,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.cl/GDA/; https://autoconsumo.minenergia.cl/?page_id=3664; https://www.cne.cl/nuestros-servicios/licitaciones-y-suministros/licitacion-2026/; https://www.iea.org/policies/25754-call-for-tenders-electrical-energy-storage-systems
 
-### Sunlit NFT hydroponic production or retrofit pilots instead of LED vertical farming [opp_cfc46692cbd4d25d1a9c]
-- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile, especially northern and central regions
-- Thesis: The evidence does not support building a capital-intensive LED vertical farm as a small-operator opportunity. A narrower, testable mechanism is selling or operating sunlight-based NFT capacity near a verified local buyer, where the offer is fresher or more reliable supply rather than lower commodity cost. Payback remains unproven because the cited Chilean gross-margin study is not directly comparable to every commercial NFT design and does not establish a buyer contract.
-- Value capture: Possible cash flows are equipment sale, installation, crop-management support, or production of a contracted crop. The lowest-risk asset position is a small retrofit or pilot system using commercially listed components, not ownership of a large indoor farm. No margin, crop price, or utilization rate should be assumed until measured locally.
-- Participation hypothesis: Use the publicly listed CLP 4,790,000 100 m² system as a capital benchmark and request a written quotation for a smaller sunlight-based NFT installation. Before purchasing, secure nonbinding product specifications and price commitments from at least three prospective local buyers such as restaurants, specialty grocers, or produce distributors; then run one crop cycle with documented labor hours, energy, water, sell-through, rejection, and realized price. Falsify by spending only on buyer interviews, samples, and a small test bed; abandon the pr
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.invernadero.cl/; https://www.mdpi.com/2311-7524/12/8/972; https://www.inside-grower.com/utility/PDF.aspx?id=26248&pagename=viewarticle.aspx&pub=IG; https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf
-
 ### ATENA-ready interoperability test harness for Chilean open-finance participants [opp_270032cf1d021a18d1b3]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Participants and prospective participants need to reduce integration and conformance risk before production access. A narrowly scoped test harness, fixture library, API contract checker, and reproducible ATENA test pack could be sold as a technical asset or implementation package rather than as generic consulting.
@@ -1713,6 +1703,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf; https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf; https://www.sciencedirect.com/science/article/abs/pii/S2352152X2604867X
 
+### Seguimiento sistemático de contratos de energía para infraestructura de cómputo [opp_72f09583f31e50c904ba]
+- Status: WATCH_REQUIRES_VALIDATION | public_markets | Estados Unidos
+- Thesis: Los contratos, capacidad contratada, pagos iniciales, aprobaciones regulatorias y fechas de energización pueden formar una base de datos verificable para distinguir activos con flujo contratado de narrativas de demanda. El mecanismo económico es la posible revalorización o deterioro de emisores cuando se confirman, retrasan o cancelan hitos; no implica que exista una ventaja de inversión.
+- Value capture: Usar un registro propio de contratos, hitos y riesgos para investigación pública, alertas o decisiones de inversión propias. No se afirma que el registro tenga compradores ni que produzca rentabilidad.
+- Participation hypothesis: Crear una hoja de seguimiento de 10-15 emisores con columnas para MW contratados, contraparte, duración, garantías, capex, aprobación regulatoria, fecha de operación y condiciones de terminación; verificar cada actualización contra EDGAR y comparar posteriormente el movimiento bursátil con un grupo de control. Falsificación de menor costo: durante 30 días registrar únicamente anuncios y filings nuevos de cinco emisores, sin operar, y comprobar si los hitos contractuales producen cambios observables y diferenciables frente al mercado; abandonar
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm; https://www.sec.gov/Archives/edgar/data/18672/000108981926000017/cnl-20260930.htm; https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/fcel-20261031x10k.htm
+
 ### Small-grower mechanical-weeding pilot using a purchasable low-cost robot [opp_b8237dc109cf362e77c0]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States; potentially other row-crop markets subject to import and service feasibility
 - Thesis: The actionable wedge is not inventing a robot or claiming broad farm automation demand. It is a low-capital field-validation and deployment service around a specific, orderable pilot unit for farms where manual row weeding is costly and herbicide reduction matters. The commercial uncertainty is crop/bed compatibility and delivered operating cost.
@@ -1942,6 +1942,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.sipa.columbia.edu/sites/default/files/2026-06/IDB_Sotelino_FinalReport_ForPublication.pdf
+
+### Chile Open Finance API conformance-test asset [opp_117a9c0aef934ba77868]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Existe una ventana acotada para convertir las especificaciones públicas en un paquete reutilizable de pruebas automatizadas, fixtures de datos sintéticos, validación de consentimiento y reportes de conformidad. La evidencia demuestra infraestructura regulatoria y necesidad técnica, pero no demuestra todavía demanda pagada.
+- Value capture: Licenciar o vender acceso recurrente a un paquete de pruebas y actualizaciones de especificaciones; alternativamente, usarlo como activo propio para acelerar implementaciones de participantes. El comprador y precio deben validarse, no se presuponen.
+- Participation hypothesis: Construir una versión mínima usando únicamente documentación pública: implementar 3-5 endpoints o contratos de API descritos por la CMF, generar datos sintéticos y producir un informe reproducible de fallos. Publicar el resultado como demo técnica y solicitar acceso o participación en ATENA cuando corresponda, sin asumir autorización regulatoria. Falsificación de menor costo: entrevistar a 5 equipos chilenos que estén preparando integraciones SFA y ofrecerles ejecutar gratuitamente el test sobre una API de prueba; abandonar si ninguno acepta co
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf; https://www.cmfchile.cl/normativa/ncg_569_2026.pdf
 
 ### Chile Open Finance conformance and sandbox-testing wedge [opp_5799ce37469fa3360a4c]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

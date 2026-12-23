@@ -10935,74 +10935,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-30T04:23:23.734758+00:00",
-      "discovery_lens": "vertical_farming_economics",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "A Chilean supplier publicly lists a 100 m² hydroponic greenhouse with NFT equipment for CLP 4,790,000, including capacity for 1,250 plants and training.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Invernadero hidropónico 100 m² con sistema NFT",
-          "url": "https://www.invernadero.cl/"
-        },
-        {
-          "claim": "A Chile-specific study reports seasonal direct costs, labor as the largest cost component, gross income of CLP 226,800–243,000, and gross margins of CLP 154,005–183,928 for the evaluated hydroponic system; it cautions that infrastructure, labor, energy, sanitation, and price fluctuations matter.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Water Productivity and Seasonal Performance of Floating-Root Hydroponic Lettuce Under Coastal Desert Conditions in Northern Chile",
-          "url": "https://www.mdpi.com/2311-7524/12/8/972"
-        },
-        {
-          "claim": "The article identifies energy as a major indoor-farming operating cost and discusses lighting intensity and unit economics for indoor crops.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "The Cost of Indoor Farming",
-          "url": "https://www.inside-grower.com/utility/PDF.aspx?id=26248&pagename=viewarticle.aspx&pub=IG"
-        },
-        {
-          "claim": "The report compares vertical and open-field lettuce economics and finds higher landed costs for vertical farming, with electricity, labor, substrate, and overhead among the principal cost drivers.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "2022 Specialty Crop Automation Report",
-          "url": "https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.87,
-      "falsification_conditions": [],
-      "geography": "Chile, especially northern and central regions",
-      "id": "opp_cfc46692cbd4d25d1a9c",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-30T04:23:23.796340+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Use the publicly listed CLP 4,790,000 100 m² system as a capital benchmark and request a written quotation for a smaller sunlight-based NFT installation. Before purchasing, secure nonbinding product specifications and price commitments from at least three prospective local buyers such as restaurants, specialty grocers, or produce distributors; then run one crop cycle with documented labor hours, energy, water, sell-through, rejection, and realized price. Falsify by spending only on buyer interviews, samples, and a small test bed; abandon the production route if buyers will not commit to a price or recurring pickup schedule that covers measured direct costs.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "The evidence does not support building a capital-intensive LED vertical farm as a small-operator opportunity. A narrower, testable mechanism is selling or operating sunlight-based NFT capacity near a verified local buyer, where the offer is fresher or more reliable supply rather than lower commodity cost. Payback remains unproven because the cited Chilean gross-margin study is not directly comparable to every commercial NFT design and does not establish a buyer contract.",
-      "title": "Sunlit NFT hydroponic production or retrofit pilots instead of LED vertical farming",
-      "type": "hydroponic_production_and_retrofit",
-      "unknowns": [],
-      "value_capture_mechanism": "Possible cash flows are equipment sale, installation, crop-management support, or production of a contracted crop. The lowest-risk asset position is a small retrofit or pilot system using commercially listed components, not ownership of a large indoor farm. No margin, crop price, or utilization rate should be assumed until measured locally.",
-      "verified_sales": null,
-      "vertical": "robotics_agritech",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-05T19:29:41.538240+00:00",
       "discovery_lens": "geographic_arbitrage",
       "estimated_capital": "",
@@ -13748,6 +13680,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-23T21:04:22.464241+00:00",
+      "discovery_lens": "early_adoption_investing",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Vistra reportó PPAs de 20 años con Meta por un total de 2.609 MW de energía y capacidad nuclear, con entregas parciales previstas desde finales de 2026 y completas a finales de 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Vistra Corp. Form 10-Q, September 30, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm"
+        },
+        {
+          "claim": "Cleco reportó un acuerdo de servicio eléctrico para un proyecto de centro de datos de aproximadamente 430 MW, sujeto a aprobaciones, con carta de crédito, aportes anticipados y pagos de cancelación.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Cleco Power Form 10-Q, September 30, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/18672/000108981926000017/cnl-20260930.htm"
+        },
+        {
+          "claim": "FuelCell Energy reportó un acuerdo de compra de equipos de hasta 380 MW en cuatro fases, con obligaciones de pago por fases y un primer tramo de 30 MW efectivo.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "FuelCell Energy Form 10-K, October 31, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/fcel-20261031x10k.htm"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.9,
+      "falsification_conditions": [],
+      "geography": "Estados Unidos",
+      "id": "opp_72f09583f31e50c904ba",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-23T21:04:22.547828+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Crear una hoja de seguimiento de 10-15 emisores con columnas para MW contratados, contraparte, duración, garantías, capex, aprobación regulatoria, fecha de operación y condiciones de terminación; verificar cada actualización contra EDGAR y comparar posteriormente el movimiento bursátil con un grupo de control. Falsificación de menor costo: durante 30 días registrar únicamente anuncios y filings nuevos de cinco emisores, sin operar, y comprobar si los hitos contractuales producen cambios observables y diferenciables frente al mercado; abandonar si la información es demasiado ambigua o no permite codificación consistente.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Los contratos, capacidad contratada, pagos iniciales, aprobaciones regulatorias y fechas de energización pueden formar una base de datos verificable para distinguir activos con flujo contratado de narrativas de demanda. El mecanismo económico es la posible revalorización o deterioro de emisores cuando se confirman, retrasan o cancelan hitos; no implica que exista una ventaja de inversión.",
+      "title": "Seguimiento sistemático de contratos de energía para infraestructura de cómputo",
+      "type": "public_equity_research_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Usar un registro propio de contratos, hitos y riesgos para investigación pública, alertas o decisiones de inversión propias. No se afirma que el registro tenga compradores ni que produzca rentabilidad.",
+      "verified_sales": null,
+      "vertical": "public_markets",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-22T05:04:01.918045+00:00",
       "discovery_lens": "adoption_lag",
       "estimated_capital": "",
@@ -15008,6 +15001,60 @@
       "type": "software_asset",
       "unknowns": [],
       "value_capture_mechanism": "A narrowly scoped automated test harness, mock API environment or certification-preparation package could charge for software access or paid test execution. No public evidence was found here that a specific participant already budgets for or purchases this product.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-23T21:04:22.463664+00:00",
+      "discovery_lens": "asset_ownership",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "La CMF describe el Portal Desarrollador, APIs de cuentas, operaciones de crédito y APIs para proveedores de servicios basados en información e iniciación de pagos.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Avances en implementación regulatoria: SFA y Ley de Fraudes",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf"
+        },
+        {
+          "claim": "La norma establece hitos graduales para la disponibilidad de APIs y enumera categorías de información que deben implementarse.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "NCG 569 de 2026",
+          "url": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_117a9c0aef934ba77868",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-23T21:04:22.547964+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Construir una versión mínima usando únicamente documentación pública: implementar 3-5 endpoints o contratos de API descritos por la CMF, generar datos sintéticos y producir un informe reproducible de fallos. Publicar el resultado como demo técnica y solicitar acceso o participación en ATENA cuando corresponda, sin asumir autorización regulatoria. Falsificación de menor costo: entrevistar a 5 equipos chilenos que estén preparando integraciones SFA y ofrecerles ejecutar gratuitamente el test sobre una API de prueba; abandonar si ninguno acepta compartir una especificación, caso de prueba o problema concreto.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Existe una ventana acotada para convertir las especificaciones públicas en un paquete reutilizable de pruebas automatizadas, fixtures de datos sintéticos, validación de consentimiento y reportes de conformidad. La evidencia demuestra infraestructura regulatoria y necesidad técnica, pero no demuestra todavía demanda pagada.",
+      "title": "Chile Open Finance API conformance-test asset",
+      "type": "repeatable_software_or_dataset",
+      "unknowns": [],
+      "value_capture_mechanism": "Licenciar o vender acceso recurrente a un paquete de pruebas y actualizaciones de especificaciones; alternativamente, usarlo como activo propio para acelerar implementaciones de participantes. El comprador y precio deben validarse, no se presuponen.",
       "verified_sales": null,
       "vertical": "open_finance_chile",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
@@ -20741,13 +20788,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-23T15:30:57.438337+00:00",
+  "generated_at": "2026-12-23T21:04:52.438730+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 181,
+  "rejected_excluded": 182,
   "reviewed_cards": 123,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 480,
-  "watch": 299
+  "total_distinct_opportunities": 482,
+  "watch": 300
 }

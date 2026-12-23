@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 299
+Candidates: 300
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1455,6 +1455,18 @@ Candidates: 299
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.sipa.columbia.edu/sites/default/files/2026-06/IDB_Sotelino_FinalReport_ForPublication.pdf
+
+## Chile Open Finance API conformance-test asset
+- Status: watch | open_finance_chile
+- Current idea: Existe una ventana acotada para convertir las especificaciones públicas en un paquete reutilizable de pruebas automatizadas, fixtures de datos sintéticos, validación de consentimiento y reportes de conformidad. La evidencia demuestra infraestructura regulatoria y necesidad técnica, pero no demuestra todavía demanda pagada.
+- Potential economic capture: Licenciar o vender acceso recurrente a un paquete de pruebas y actualizaciones de especificaciones; alternativamente, usarlo como activo propio para acelerar implementaciones de participantes. El comprador y precio deben validarse, no se presuponen.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf; https://www.cmfchile.cl/normativa/ncg_569_2026.pdf
 
 ## Chile Open Finance API conformance-testing harness for early participants
 - Status: watch | open_finance_chile
@@ -3148,6 +3160,18 @@ Candidates: 299
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/1519061/000110465926066376/tm2615591d1_ex99-1.htm; https://www.sec.gov/Archives/edgar/data/1519061/000110465926092456/tm265903d2_ars.pdf
 
+## Seguimiento sistemático de contratos de energía para infraestructura de cómputo
+- Status: watch | public_markets
+- Current idea: Los contratos, capacidad contratada, pagos iniciales, aprobaciones regulatorias y fechas de energización pueden formar una base de datos verificable para distinguir activos con flujo contratado de narrativas de demanda. El mecanismo económico es la posible revalorización o deterioro de emisores cuando se confirman, retrasan o cancelan hitos; no implica que exista una ventaja de inversión.
+- Potential economic capture: Usar un registro propio de contratos, hitos y riesgos para investigación pública, alertas o decisiones de inversión propias. No se afirma que el registro tenga compradores ni que produzca rentabilidad.
+- **Research routes to test (NOT validated claims):**
+  - Find overlooked fundamentals and a named accessible security with dated primary filings.
+  - Compare risked intrinsic value, market expectations and specific downside scenarios.
+  - Define catalysts and invalidation thresholds before any governed investment decision.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm; https://www.sec.gov/Archives/edgar/data/18672/000108981926000017/cnl-20260930.htm; https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/fcel-20261031x10k.htm
+
 ## Speed-to-power infrastructure exposure: researchable public-company basket with a falsifiable backlog catalyst
 - Status: watch | public_markets
 - Current idea: The investable mechanism is not generic AI demand but conversion of signed power-infrastructure orders into revenue, cash flow, and recurring operations-and-maintenance revenue. The main downside cases are order cancellations, financing stress, execution delays, customer concentration, and valuation already discounting the backlog.
@@ -3555,18 +3579,6 @@ Candidates: 299
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://es.scribd.com/document/1014311150/BOLETIN-1-INIA-FIA-Manejo-Sanitario-y-Otros-InIA-Chile; https://www.mdpi.com/2311-7524/12/8/972; https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF
-
-## Sunlit NFT hydroponic production or retrofit pilots instead of LED vertical farming
-- Status: watch | robotics_agritech
-- Current idea: The evidence does not support building a capital-intensive LED vertical farm as a small-operator opportunity. A narrower, testable mechanism is selling or operating sunlight-based NFT capacity near a verified local buyer, where the offer is fresher or more reliable supply rather than lower commodity cost. Payback remains unproven because the cited Chilean gross-margin study is not directly comparable to every commercial NFT design and does not establish a buyer contract.
-- Potential economic capture: Possible cash flows are equipment sale, installation, crop-management support, or production of a contracted crop. The lowest-risk asset position is a small retrofit or pilot system using commercially listed components, not ownership of a large indoor farm. No margin, crop price, or utilization rate should be assumed until measured locally.
-- **Research routes to test (NOT validated claims):**
-  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
-  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
-  - Arrange a bounded field validation with an actual farm operator before scaling.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.invernadero.cl/; https://www.mdpi.com/2311-7524/12/8/972; https://www.inside-grower.com/utility/PDF.aspx?id=26248&pagename=viewarticle.aspx&pub=IG; https://coloradoproduce.org/wp-content/uploads/2023/07/cit_97817_2022-harvest-report_r6-digital_prod.pdf
 
 ## Transparent used-robot sourcing and pre-purchase inspection for small manufacturers
 - Status: watch | robotics_agritech
