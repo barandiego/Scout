@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-24T15:26:06.823708+00:00",
+  "generated_at": "2026-12-24T21:01:21.234139+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -104,7 +104,7 @@
   "high_concentration": [
     {
       "cards": 122,
-      "share": 0.405,
+      "share": 0.404,
       "theme": "chile_open_finance"
     }
   ],
@@ -326,6 +326,16 @@
       "representative_id": "opp_9806dd7c2bc14a3373b4",
       "reviewed_count": 2,
       "theme": "data_center_infrastructure"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_522cb8c36d847dd7dba3",
+        "opp_ca675a86c8755b85846c"
+      ],
+      "count": 2,
+      "representative_id": "opp_522cb8c36d847dd7dba3",
+      "reviewed_count": 0,
+      "theme": "document_extraction"
     },
     {
       "all_opportunity_ids": [
@@ -562,15 +572,6 @@
       "representative_id": "opp_06b910f70f74161042ec",
       "reviewed_count": 0,
       "theme": "competitive_positioning:task_specific_automation"
-    },
-    {
-      "all_opportunity_ids": [
-        "opp_522cb8c36d847dd7dba3"
-      ],
-      "count": 1,
-      "representative_id": "opp_522cb8c36d847dd7dba3",
-      "reviewed_count": 0,
-      "theme": "document_extraction"
     },
     {
       "all_opportunity_ids": [
@@ -1455,6 +1456,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 301,
+  "total_original_cards": 302,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

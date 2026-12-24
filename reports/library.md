@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-24T15:26:06.823708+00:00
+Generated: 2026-12-24T21:01:21.234139+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 301 (0 HQ survivors, 301 watches)
-- Rejected opportunities excluded: 184
+- Active research: 302 (0 HQ survivors, 302 watches)
+- Rejected opportunities excluded: 185
 - Critic-and-judge reviewed: 123
 - Autonomous execution authorization: 0
 
@@ -1712,6 +1712,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm; https://www.sec.gov/Archives/edgar/data/18672/000108981926000017/cnl-20260930.htm; https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/fcel-20261031x10k.htm
+
+### Self-hosted Spanish document-extraction evaluation pack for invoices and contracts [opp_ca675a86c8755b85846c]
+- Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Chile and Spanish-speaking Latin America
+- Thesis: A narrowly scoped Spanish-language evaluation asset could turn an otherwise vague AI capability into a fixed deliverable: a versioned corpus of permissioned or synthetic invoices/contracts, schemas for Chilean tax and billing fields, exact-match and citation-grounding tests, and a local runner that compares models by accuracy, latency, and cost. The economic mechanism is procurement risk reduction before a company adopts an extraction system.
+- Value capture: Potential sale of a one-time evaluation package, paid benchmark run, or annual update license to teams selecting OCR/document-AI infrastructure. Public sources establish the tools and benchmarks, but not a verified market price or confirmed buyer demand for a Chilean Spanish pack; those must be tested rather than assumed.
+- Participation hypothesis: Start with synthetic documents and documents whose redistribution rights are explicit; do not copy private benchmark contracts or commercial datasets. Implement 30–50 cases covering Chilean invoice fields, dates, currency, tax identifiers, tables, and scanned layouts using permissively licensed local tools such as LiteParse or DocSlight. Publish the scoring harness and a redacted sample, then offer a paid private evaluation using a prospect’s own documents without retaining them. Lowest-cost falsification: run the pack against two locally deplo
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://github.com/flexprice/fineprint; https://github.com/ComPDFKit/docslight; https://github.com/run-llama/liteparse
 
 ### Small-grower mechanical-weeding pilot using a purchasable low-cost robot [opp_b8237dc109cf362e77c0]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States; potentially other row-crop markets subject to import and service feasibility

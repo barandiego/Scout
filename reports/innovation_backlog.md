@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 301
+Candidates: 302
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1347,6 +1347,18 @@ Candidates: 301
 - Critical gaps: Which exact workflow, buyer, and Chilean industry are targeted.; Whether the workflow is legally and contractually automatable, including portal terms, credential-sharing rules, and data-processing obligations.; Human labor minutes per case, fully loaded labor cost, error cost, transaction volume, and achievable net savings.
 - Possible initial budget:
 - Source URLs: https://github.com/cereon-labs/cereon-browser-operator; https://github.com/smouj/agent-browser
+
+## Self-hosted Spanish document-extraction evaluation pack for invoices and contracts
+- Status: watch | innovation_adoption
+- Current idea: A narrowly scoped Spanish-language evaluation asset could turn an otherwise vague AI capability into a fixed deliverable: a versioned corpus of permissioned or synthetic invoices/contracts, schemas for Chilean tax and billing fields, exact-match and citation-grounding tests, and a local runner that compares models by accuracy, latency, and cost. The economic mechanism is procurement risk reduction before a company adopts an extraction system.
+- Potential economic capture: Potential sale of a one-time evaluation package, paid benchmark run, or annual update license to teams selecting OCR/document-AI infrastructure. Public sources establish the tools and benchmarks, but not a verified market price or confirmed buyer demand for a Chilean Spanish pack; those must be tested rather than assumed.
+- **Research routes to test (NOT validated claims):**
+  - Identify a real technical capability not yet adopted in one buyer's high-value workflow.
+  - Create a repeatable owned product/data/workflow asset rather than one-off AI agency services.
+  - Measure the fully loaded operating cost, human exceptions and distribution against the status quo.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://github.com/flexprice/fineprint; https://github.com/ComPDFKit/docslight; https://github.com/run-llama/liteparse
 
 ## Tokenized-securities operational tooling around DTC/Nasdaq eligibility and settlement
 - Status: watch | innovation_adoption
