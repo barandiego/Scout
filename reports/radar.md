@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-23T19:12:29.236583+00:00
+Generated: 2026-12-24T00:35:21.888035+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 167
+- New this cycle: 177
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 718, ai 88, commerce 1, energy 623, robotics 370
+- Categories: agriculture 714, ai 85, commerce 1, energy 631, robotics 369
 
 ## Recently encountered signals
+
+### Darsan01/KrishiSathi
+- Source: https://github.com/Darsan01/KrishiSathi
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### vedantsalunkhe11/agrofuture-2.0
 - Source: https://github.com/vedantsalunkhe11/agrofuture-2.0
@@ -452,12 +458,6 @@ Generated: 2026-12-23T19:12:29.236583+00:00
 
 ### srilekhyavanamadi/Smart-Assistant-Farming
 - Source: https://github.com/srilekhyavanamadi/Smart-Assistant-Farming
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### NachirUddin75/Agrivision
-- Source: https://github.com/NachirUddin75/Agrivision
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
