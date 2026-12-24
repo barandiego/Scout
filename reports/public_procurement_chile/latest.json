@@ -1,65 +1,73 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 700000.0,
-      "buyer": "SUBSECRETARIA DE DESARROLLO REGIONAL Y ADMINISTRATIVO",
-      "closes_at": "2026-12-27T15:07:00",
-      "code": "761-259-COT26",
-      "estimated_budget": 700000.0,
-      "name": "Requiere Mantencion de los 80.000 km, correspondiente a  vehiculo institucional de nivel central  E15375/2026",
+      "available_budget_clp": 418800.0,
+      "buyer": "SERVICIO DE SALUD COQUIMBO HOSPITAL LA SERENA",
+      "closes_at": "2026-12-28T08:30:00",
+      "code": "1058043-2236-COT26",
+      "estimated_budget": 418800.0,
+      "name": "216-0003- ACIDO TRANEXAMICO AM 1 GM/10 ML",
+      "products": 1,
+      "region": "Región de Coquimbo"
+    },
+    {
+      "available_budget_clp": null,
+      "buyer": "SERVICIO DE BIODIVERSIDAD Y ÁREAS PROTEGIDAS",
+      "closes_at": "2026-12-28T12:00:00",
+      "code": "1385462-132-COT26",
+      "estimated_budget": 173.0,
+      "name": "CONTRATACIÓN DEL SERVICIO DE SEGUROS GENERALES DE CONTENIDOS PARA LA DIRECCIÓN NACIONAL DEL SERVICIO DE BIODIVERSIDAD Y ÁREAS PROTEGIDAS (SBAP)",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 1600000.0,
-      "buyer": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
-      "closes_at": "2026-12-26T12:00:00",
-      "code": "1126922-1294-COT26",
-      "estimated_budget": 1600000.0,
-      "name": "Adquisición de Equipamiento e Insumos Musicales – Liceo Pedro Aguirre Cerda",
+      "available_budget_clp": 116025.0,
+      "buyer": "SERVICIO DE SALUD MAGALLANES HOSPITAL DE PTO NATALES",
+      "closes_at": "2026-12-26T07:31:00",
+      "code": "1540-1684-COT26",
+      "estimated_budget": 116025.0,
+      "name": "CARRO MULTIUSO",
+      "products": 1,
+      "region": "Región de Magallanes y de la Antártica"
+    },
+    {
+      "available_budget_clp": 132000.0,
+      "buyer": "CORPORACION CULTURAL Y DE TURISMO MUNICIPAL DE PELARCO",
+      "closes_at": "2026-12-25T09:00:00",
+      "code": "1367960-219-COT26",
+      "estimated_budget": 132000.0,
+      "name": "Confección de 6 Palomas Publicitarias con instalación, DIFUSION AÑO NUEVO PELARCO 2026",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 1900000.0,
+      "buyer": "HOSPITAL DOCTOR HERNAN HENRIQUEZ ARAVENA",
+      "closes_at": "2026-12-28T09:00:00",
+      "code": "1380-5934-COT26",
+      "estimated_budget": 1900000.0,
+      "name": "816-0123\tRASBURICASA 7,5 MG INY",
+      "products": 1,
+      "region": "Región de la Araucanía"
+    },
+    {
+      "available_budget_clp": 3900000.0,
+      "buyer": "I MUNICIPALIDAD DE QUINCHAO",
+      "closes_at": "2026-12-28T15:00:00",
+      "code": "3769-13-COT26",
+      "estimated_budget": 3900000.0,
+      "name": "GENERACION Y TRAMITACION CARPETAS TECNICAS PROYECTOS ALCANTARILLADO Y/O AGUA POTABLE",
       "products": 1,
       "region": "Región de los Lagos"
-    },
-    {
-      "available_budget_clp": 900000.0,
-      "buyer": "I MUNICIPALIDAD DE QUIRIHUE",
-      "closes_at": "2026-12-24T21:00:00",
-      "code": "4174-183-COT26",
-      "estimated_budget": 900000.0,
-      "name": "AGRUPACION MUSICAL RANCHERA PARA ACTIVIDAD DE AÑO NUEVO 2027",
-      "products": 1,
-      "region": "Región del Ñuble"
-    },
-    {
-      "available_budget_clp": 1100000.0,
-      "buyer": "CORPORACION MUNICIPAL DE CULTURA Y TURISMO DE LA COMUNA DE QUINTERO",
-      "closes_at": "2026-12-29T08:00:00",
-      "code": "1218392-124-COT26",
-      "estimated_budget": 1100000.0,
-      "name": "ADQUISICION DE MOBILIARIO",
-      "products": 4,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 4500000.0,
-      "buyer": "Servicio de Registro Civil e Identificación",
-      "closes_at": "2026-12-26T13:00:00",
-      "code": "1355-38-COT26",
-      "estimated_budget": 4500000.0,
-      "name": "ADQUISICION MATERIALES OFICINA ALMACEN REGIONAL",
-      "products": 1,
-      "region": "Región de Tarapacá"
     }
   ],
-  "active_structurally_reconstructable_count": 5,
+  "active_structurally_reconstructable_count": 6,
   "diagnostics": {
-    "api_failures": {
-      "api_rate_limited": 2
-    },
+    "api_failures": {},
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 18,
+    "details_fetched": 20,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -71,24 +79,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-24T00:30:04Z",
-  "inserted_history": 18,
+  "generated_at": "2026-12-24T11:42:26Z",
+  "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_API_ERRORS",
+  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
   "phase1": {
-    "records": 18,
+    "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 9
+      "no_observable_competitive_prices": 4
     },
-    "resolved": 13,
-    "structurally_reconstructable": 9,
-    "with_observable_quote_totals": 4,
-    "with_purchase_order_indicator": 1
+    "resolved": 14,
+    "structurally_reconstructable": 16,
+    "with_observable_quote_totals": 10,
+    "with_purchase_order_indicator": 5
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-24T00:30:04Z"
+    "changed_to": "2026-12-24T11:42:26Z"
   }
 }
