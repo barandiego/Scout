@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-24T11:47:33.970431+00:00
+Generated: 2026-12-24T19:02:48.376583+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 162
+- New this cycle: 178
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): crossref_agriculture:unavailable_or_invalid, chile_nfc_commerce_news:unavailable_or_invalid
-- Categories: agriculture 716, ai 85, commerce 1, energy 629, robotics 369
+- Feed failures (fail-open for public intake only): none
+- Categories: agriculture 709, ai 85, commerce 1, energy 627, robotics 378
 
 ## Recently encountered signals
+
+### Dhyan-17/AgriSmart_AI
+- Source: https://github.com/Dhyan-17/AgriSmart_AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Two‐Stage Control Strategy for Optimal Microgrid Energy Management with Battery and Hydrogen Storage†
 - Source: https://doi.org/10.1002/tee.70494
@@ -452,12 +458,6 @@ Generated: 2026-12-24T11:47:33.970431+00:00
 
 ### BATTERY CHEMISTRY, SOLID ELECTROLYTES, AND ADVANCED ENERGY STORAGE MATERIALS: FUNDAMENTALS, ELECTROCHEMICAL CHARACTERIZATION, APPLICATIONS, AND FUTURE PERSPECTIVES
 - Source: https://doi.org/10.58532/nbennurests2b1p1c2
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Reliability‐Aware Co‐Planning of Hybrid Battery and Hydrogen Energy Storage in Spatially‐Constrained ‹scp›RES‹/scp› ‐Rich Power Distribution Grids
-- Source: https://doi.org/10.1002/est2.70593
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
