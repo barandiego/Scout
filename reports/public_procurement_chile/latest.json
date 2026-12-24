@@ -1,67 +1,17 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 418800.0,
-      "buyer": "SERVICIO DE SALUD COQUIMBO HOSPITAL LA SERENA",
-      "closes_at": "2026-12-28T08:30:00",
-      "code": "1058043-2236-COT26",
-      "estimated_budget": 418800.0,
-      "name": "216-0003- ACIDO TRANEXAMICO AM 1 GM/10 ML",
+      "available_budget_clp": 1500000.0,
+      "buyer": "COMANDO ANFIBIO Y TRANSPORTES NAVALES",
+      "closes_at": "2026-12-28T10:00:00",
+      "code": "592884-40-COT26",
+      "estimated_budget": 1500000.0,
+      "name": "ADQUISICIÓN DE PASAJES TERRESTRES",
       "products": 1,
-      "region": "Región de Coquimbo"
-    },
-    {
-      "available_budget_clp": null,
-      "buyer": "SERVICIO DE BIODIVERSIDAD Y ÁREAS PROTEGIDAS",
-      "closes_at": "2026-12-28T12:00:00",
-      "code": "1385462-132-COT26",
-      "estimated_budget": 173.0,
-      "name": "CONTRATACIÓN DEL SERVICIO DE SEGUROS GENERALES DE CONTENIDOS PARA LA DIRECCIÓN NACIONAL DEL SERVICIO DE BIODIVERSIDAD Y ÁREAS PROTEGIDAS (SBAP)",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 116025.0,
-      "buyer": "SERVICIO DE SALUD MAGALLANES HOSPITAL DE PTO NATALES",
-      "closes_at": "2026-12-26T07:31:00",
-      "code": "1540-1684-COT26",
-      "estimated_budget": 116025.0,
-      "name": "CARRO MULTIUSO",
-      "products": 1,
-      "region": "Región de Magallanes y de la Antártica"
-    },
-    {
-      "available_budget_clp": 132000.0,
-      "buyer": "CORPORACION CULTURAL Y DE TURISMO MUNICIPAL DE PELARCO",
-      "closes_at": "2026-12-25T09:00:00",
-      "code": "1367960-219-COT26",
-      "estimated_budget": 132000.0,
-      "name": "Confección de 6 Palomas Publicitarias con instalación, DIFUSION AÑO NUEVO PELARCO 2026",
-      "products": 1,
-      "region": "Región del Maule"
-    },
-    {
-      "available_budget_clp": 1900000.0,
-      "buyer": "HOSPITAL DOCTOR HERNAN HENRIQUEZ ARAVENA",
-      "closes_at": "2026-12-28T09:00:00",
-      "code": "1380-5934-COT26",
-      "estimated_budget": 1900000.0,
-      "name": "816-0123\tRASBURICASA 7,5 MG INY",
-      "products": 1,
-      "region": "Región de la Araucanía"
-    },
-    {
-      "available_budget_clp": 3900000.0,
-      "buyer": "I MUNICIPALIDAD DE QUINCHAO",
-      "closes_at": "2026-12-28T15:00:00",
-      "code": "3769-13-COT26",
-      "estimated_budget": 3900000.0,
-      "name": "GENERACION Y TRAMITACION CARPETAS TECNICAS PROYECTOS ALCANTARILLADO Y/O AGUA POTABLE",
-      "products": 1,
-      "region": "Región de los Lagos"
+      "region": "Región del Biobío"
     }
   ],
-  "active_structurally_reconstructable_count": 6,
+  "active_structurally_reconstructable_count": 1,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -79,7 +29,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-24T11:42:26Z",
+  "generated_at": "2026-12-24T18:57:09Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -87,16 +37,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 4
+      "no_observable_competitive_prices": 11
     },
-    "resolved": 14,
-    "structurally_reconstructable": 16,
-    "with_observable_quote_totals": 10,
-    "with_purchase_order_indicator": 5
+    "resolved": 19,
+    "structurally_reconstructable": 9,
+    "with_observable_quote_totals": 8,
+    "with_purchase_order_indicator": 1
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-24T11:42:26Z"
+    "changed_to": "2026-12-24T18:57:09Z"
   }
 }
