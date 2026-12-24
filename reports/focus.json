@@ -1,11 +1,11 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-24T04:53:41.423557+00:00",
+  "generated_at": "2026-12-24T15:26:06.823708+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
-      "other_cards_in_theme": 14,
+      "other_cards_in_theme": 13,
       "reviewed": true,
       "status": "watch",
       "theme": "nfc_products",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 120,
+      "other_cards_in_theme": 121,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -103,15 +103,15 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 121,
-      "share": 0.403,
+      "cards": 122,
+      "share": 0.405,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 129,
+  "theme_count": 130,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -200,6 +200,7 @@
         "opp_fa6e97e559b7ba83decd",
         "opp_38939e057b7ede352444",
         "opp_bf9d3af5f8ea5c1e8931",
+        "opp_9199bfbd8bf13c6f2d96",
         "opp_993ac5d080c7042af44c",
         "opp_82f282d8dc0896390ee7",
         "opp_92eda67d89877601fa5b",
@@ -237,7 +238,7 @@
         "opp_9477ae9d686ac319f274",
         "opp_117a9c0aef934ba77868"
       ],
-      "count": 121,
+      "count": 122,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 73,
       "theme": "chile_open_finance"
@@ -290,7 +291,6 @@
         "opp_ce69273ce3b3b5fec478",
         "opp_ce00c60c8ebfd1d48cd2",
         "opp_43736da56580a644bdce",
-        "opp_7a4c2697266c85e82693",
         "opp_f12f2bcd2619c1f61247",
         "opp_1eccc3541019ecf68a4c",
         "opp_afbd1209046c5dfe1383",
@@ -299,7 +299,7 @@
         "opp_c726ef50d9c70a45080e",
         "opp_87a7640317fea2e03b93"
       ],
-      "count": 15,
+      "count": 14,
       "representative_id": "opp_def87ec156069bf156db",
       "reviewed_count": 7,
       "theme": "nfc_products"
@@ -715,6 +715,15 @@
       "representative_id": "opp_4d35ac86771c99fe0eec",
       "reviewed_count": 1,
       "theme": "general:api_security_compliance"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_396697bf7f5adc1399ba"
+      ],
+      "count": 1,
+      "representative_id": "opp_396697bf7f5adc1399ba",
+      "reviewed_count": 0,
+      "theme": "general:apply_eligible_outlier"
     },
     {
       "all_opportunity_ids": [
@@ -1446,6 +1455,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 300,
+  "total_original_cards": 301,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

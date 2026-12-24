@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-24T04:53:41.423557+00:00
+Generated: 2026-12-24T15:26:06.823708+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 300 (0 HQ survivors, 300 watches)
-- Rejected opportunities excluded: 183
+- Active research: 301 (0 HQ survivors, 301 watches)
+- Rejected opportunities excluded: 184
 - Critic-and-judge reviewed: 123
 - Autonomous execution authorization: 0
 
@@ -1283,6 +1283,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.spec.cl/en/publicaciones/2026-almacenamiento-corta-duracion/; https://www.iea.org/files/2fcd8719-121f-4248-914a-75ea2485be21/Chile2050EnergyTransitionRoadmap.pdf; https://economiacircular.mma.gob.cl/wp-content/uploads/2024/11/18.-SP-Global-Commodity-Insights-2023-Chile-advances-regulation-to-support-storage-goals.pdf
 
+### Build a sandbox-only Open Finance Chile transaction-normalization prototype for regulated participants [opp_9199bfbd8bf13c6f2d96]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: The near-term executable wedge is not selling a financial product or claiming regulatory approval; it is testing a narrow integration asset such as transaction-schema mapping, consent-flow QA, API conformance checks or reconciliation tooling against sandbox/test data. A future payer could be a fintech or supervised institution preparing for SFA participation, but no buyer, contract or price was verified.
+- Value capture: Create a demonstrable test harness or normalization layer and use it to seek a paid pilot only after a prospective regulated participant confirms a real integration problem and procurement route. Avoid handling live customer credentials or data during the first test.
+- Participation hypothesis: Lowest-cost falsification: review the official developer documentation, access the available sandbox/onboarding path, implement one account-and-transactions mapping using simulated data, and test whether the result can reproduce documented API responses or identify integration defects. Then contact named potential participants only with the artifact and ask whether they will sponsor a scoped paid validation; do not assume permission, registration, production access, demand or payment.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://openfinancechile.atlassian.net/wiki/spaces/OFAC/overview?homepageId=12222466
+
 ### Chile commercial BESS peak-shaving feasibility wedge using 15-minute meter data [opp_13c386e9cabe10c8389b]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile
 - Thesis: A small operator does not need to finance or own batteries initially. It can test whether a standardized load-profile calculation produces investment-grade savings cases for sites with demand charges, solar exports or outage costs. The measurable economic mechanism is avoided peak-demand cost, increased self-consumption or reduced outage exposure.
@@ -1623,16 +1633,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://pymevisible.cl/productos/tarjeta-google; https://credencialeschile.cl/categoria-producto/nfc/; https://www.tuk.cl/es-cl/pages/para-empresas
 
-### NFC review-and-discovery stations for Chilean restaurants and local retailers [opp_7a4c2697266c85e82693]
-- Status: WATCH_REQUIRES_VALIDATION | physical_distribution | Chile
-- Thesis: The hardware itself is commoditized, so the executable wedge is not inventing NFC technology. It is packaging inexpensive NFC plaques, table cards, shelf labels, or counter displays around one measurable action such as opening a menu, requesting a review, joining a loyalty list, or viewing a product page. The available retail prices provide a visible customer price anchor, but do not establish sustainable margins or demand for a new operator.
-- Value capture: One-time sale of configured NFC displays, potentially with replacement or reprogramming fees. A small operator should avoid assuming subscription revenue unless customers explicitly request ongoing management. The defensible asset could be a reusable template library and deployment process for specific Chilean business formats, not the NFC chip itself.
-- Participation hypothesis: Buy or locally source a small batch of NFC cards, plaques, or tags; create three narrowly scoped prototypes for restaurants, salons, and retail shelves; approach businesses already displaying QR codes or collecting Google reviews; offer a paid pilot at or below the observed CLP 10,000–25,000 hardware price and measure scans, completed actions, and repeat-order interest. Falsify cheaply by pre-selling five pilots before buying inventory beyond samples. Do not assume Google-review compliance, attribution quality, or permission to place hardware u
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://pymevisible.cl/productos/tarjeta-google; https://tarjetas-nfc.com/precios; https://nfcid.cl/
-
 ### NFC review-and-menu tags for Chilean small businesses [opp_1eccc3541019ecf68a4c]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile, initially Santiago
 - Thesis: The executable wedge is not inventing NFC hardware; it is packaging one physical tag around a measurable local conversion event such as Google reviews, digital menu visits, appointment requests or repeat-order links. Existing prices establish customer-facing willingness to pay for the physical/configured unit, while the lack of demonstrated recurring revenue means a subscription or agency model should not be assumed.
@@ -1772,6 +1772,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.bcn.cl/leychile/navegar?i=1212631; https://www.cne.cl/tarificacion/electrica/
+
+### Apply to Chile-eligible Outlier software-engineering AI evaluation projects [opp_396697bf7f5adc1399ba]
+- Status: WATCH_REQUIRES_VALIDATION | general | Chile
+- Thesis: A qualified Chile-based software engineer can test a direct paid-work channel without buying equipment, inventory or access. The advertised rate is not guaranteed income: acceptance, available projects, qualification assessments, onboarding and payable hours remain uncertain.
+- Value capture: Complete the employer/platform application and qualifying assessments, then earn only for accepted and completed project work under the platform's payment terms.
+- Participation hypothesis: Lowest-cost falsification: apply through the official Outlier opportunity page, confirm Chile residence and work authorization, complete the skills assessment, and record whether the applicant receives an accepted project, stated payable rate and payment schedule. Do not treat application or onboarding as income; do not pay any fee or deposit. The opportunity requires software-engineering experience and strong written/spoken English.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://app.outlier.ai/opportunities/4549070005; https://outlier.ai/legal/flexible-working-guidelines
 
 ### Apply to Outlier Spanish–Chile AI-training evaluation work [opp_93e4ca60385e20e286ec]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile

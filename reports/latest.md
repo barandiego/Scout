@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-24T04:53:40.932251+00:00
+Generated: 2026-12-24T15:26:06.451176+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['nfc_smart_commerce', 'vertical_farming_economics', 'energy_localization']
-- raw_candidates: 1
-- parseable_candidates: 1
-- normalized_candidates: 1
+- lenses: ['wildcard', 'remote_paid_evaluation', 'inventoryless_product_validation']
+- raw_candidates: 2
+- parseable_candidates: 2
+- normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 2
+- grounded_sources: 5
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 0
 - critic_reviews: 1
 - judge_reviews: 0
 - survivors: 0
-- watches: 0
+- watches: 2
 - rejected: 1
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.0291051
+- cost_usd: 0.02890145
 - cost_uncertain: False
-- budget_remaining_usd: 0.0508949
+- budget_remaining_usd: 0.05109855
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,8 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Critical-mineral chain-of-custody data pack for small exporters and processors: deferred_by_review_cap
-- Small-scale storage project screening tied to published PV and storage benchmarks: deferred_by_review_cap
 - Small-lot sourcing and resale of discontinued industrial-control spares: deferred_by_review_cap
 - Chile agricultural-drone deployment and service partner wedge: deferred_by_review_cap
 - Harvest-season autonomous transport demonstration for Chilean berry farms: deferred_by_review_cap
@@ -51,13 +49,15 @@ No survivors. Scout does not manufacture a daily winner.
 - Contracted DJI Agras application service for Chilean orchards and vineyards: deferred_by_review_cap
 - Seguimiento sistemático de contratos de energía para infraestructura de cómputo: deferred_by_review_cap
 - Chile Open Finance API conformance-test asset: deferred_by_review_cap
+- Apply to Chile-eligible Outlier software-engineering AI evaluation projects: deferred_by_review_cap
+- Build a sandbox-only Open Finance Chile transaction-normalization prototype for regulated participants: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
-    "research_queue_unreviewed=161"
+    "deep_review_lane=backlog",
+    "research_queue_unreviewed=162"
   ],
   "stages": [
     {
@@ -65,30 +65,26 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 22,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://apnews.com/article/c149facc7ca5227e61db4739ace27c4f",
-        "https://apnews.com/article/e9ac60e043f5fc6bb2a13cf95ddc2f7b",
-        "https://cashergroup.com/products/maquinita-de-cobro-point-mini-mercado-pago",
-        "https://centra.uai.cl/website/wp-content/uploads/G-2411-06687_Full_Technical_Report_VPP_Chile.pdf",
-        "https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF",
-        "https://link.springer.com/article/10.1007/s13593-025-01055-w",
-        "https://payscan.cl/contacto/",
-        "https://publico.transbank.cl/es/productos-y-servicios/soluciones-para-ventas-presenciales/pocket-pos",
-        "https://web.flow.cl/en-cl/pos/",
-        "https://web.flow.cl/es-cl/pos/",
-        "https://www.bcipagos.cl/tarifas-y-comisiones",
+        "https://app.outlier.ai/opportunities/4549070005",
+        "https://imaginasoft.cl/noticias/finanzas-abiertas-seguros-calendario-cmf-2027-2030/",
+        "https://openfinancechile.atlassian.net/wiki/spaces/OFAC/overview?homepageId=12222466",
+        "https://outlier.ai/",
+        "https://outlier.ai/legal/flexible-working-guidelines",
+        "https://ozoneapi.com/blog/what-our-regional-gms-are-expecting-in-open-finance-this-h2/",
+        "https://ozoneapi.com/the-open-finance-tracker/library/open-finance-system-sistema-de-finanzas-abiertas-sfa-chile/",
+        "https://www.anguitaosorio.cl/es/open-finance-chile/",
         "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/82752%3ACMF-issues-regulation-governing-the-Open-Finance-System-as-part-of-the-Fintech-Act",
-        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2024041585&seq=1",
-        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2024041585&seq=1",
-        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2025111249&seq=1",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-82778_doc_pdf.pdf",
         "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
-        "https://www.energiaestrategica.com/en/notes/chile-alcanza-a-bulgaria-en-storage-y-se-posiciona-entre-los-lideres-del-anytime-solar",
-        "https://www.kiplinger.com/investing/ai-investing-power-infrastructure",
-        "https://www.kiplinger.com/investing/tech-stocks/ai-investing-in-2027-5-predictions-from-a-tech-pro",
-        "https://www.mdpi.com/2311-7524/12/8/972",
-        "https://www.whitecase.com/insight-alert/gigawatts-bess-opportunities-chile-key-risk-considerations-owners-and-investors"
+        "https://www.cmfchile.cl/portal/principal/623/articles-115601_doc_pdf.pdf?ts=1797017913",
+        "https://www.cmfchile.cl/portal/principal/623/articles-96504_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-112579.html",
+        "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf",
+        "https://www.synaptic.cl/proyectos/boufin/"
       ]
     },
     {
@@ -107,35 +103,52 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
+      "index": 1,
+      "stage": "normalization",
+      "outcome": "accepted",
+      "reasons": [],
+      "changes": [
+        "contrary_evidence:list_sanitized",
+        "major_risks:list_sanitized",
+        "unknowns:list_sanitized",
+        "falsification_conditions:list_sanitized",
+        "material_update:unknown_false"
+      ],
+      "grounded_sources": 3,
+      "retry_justified": false
+    },
+    {
       "stage": "critic",
-      "candidate_id": "opp_25e85c3c268145254524",
+      "candidate_id": "opp_7a4c2697266c85e82693",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 20,
       "search_source_urls": [
-        "https://centra.uai.cl/generacion-distribuida-entre-los-pilares-del-sistema-electrico-nacional/?lang=en",
-        "https://energia.gob.cl/consultas-publicas/modificaciones-al-reglamento-ds-88-para-medios-de-generacion-de-pequena-escala",
-        "https://energia.gob.cl/sites/default/files/documentos/20241213_proyecto_definitivo_plan_sectorial_energia_13_dic_pagenumber.pdf",
-        "https://energypartnership.cl/fileadmin/chile/highlights/Agro_y_Floating_PV_Oportunidad_para_la_agricultura_y_la_transici%C3%B3n/Resumen_Manual_AgriPV_English.pdf",
-        "https://energypartnership.cl/fileadmin/chile/highlights/Agro_y_Floating_PV_Oportunidad_para_la_agricultura_y_la_transici%C3%B3n/Resumen_Manual_AgriPV_English.pdf",
-        "https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF",
-        "https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF",
-        "https://energypartnership.cl/highlights/launch-manual-for-the-development-of-agrivoltaic-projects-in-chile/",
-        "https://nuevo.leychile.cl/navegar?idNorma=246461",
-        "https://prod-bo.ibanet.org/opportunities-challenges-distributed-energy-chile",
-        "https://unopuntocinco.org/publicaciones/estado-del-netbilling-y-la-generacion-distribuida-para-el-autoconsumo-en-chile-2026",
-        "https://www.bcn.cl/leychile/Navegar?idNorma=1150437&idParte=10165969&idVersion=2026-07-14",
-        "https://www.coordinador.cl/wp-content/uploads/2025/03/informe_pmgd_2025_02.pdf",
-        "https://www.mdpi.com/2071-1050/15/3/2233",
-        "https://www.pv-magazine.com/2026/07/02/pv-capacity-under-chiles-net-billing-scheme-exceeds-500-mw/",
-        "https://www.researchgate.net/publication/401093663_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile",
-        "https://www.solarprochile.com/pmgd",
-        "https://www.sunandwind.cl/en/guides/what-is-a-pmgd"
+        "https://canalhoreca.cl/wp-content/uploads/2024/08/HORECA-AGO-2024-A.pdf",
+        "https://chilepay.org/wp-content/uploads/2025/08/Estudio-Completo-Medios-de-Pago-ChilePay_CNC-2025.pdf",
+        "https://es.wikipedia.org/wiki/Tarjetas_NFC",
+        "https://flavoo.club/wp-content/uploads/2022/04/FLAVOO-Ecommerce-Chile.pdf",
+        "https://ir.transbank.cl/documents/20396514/50981132/Memoria%2BCorporativa%2BIntegrada%2B2024.pdf/cabc4c0f-6dfa-f89e-9ee4-8feedd945609?download=true&t=1748897375381&version=1.0",
+        "https://linktap.cl/tarjeta-nfc/",
+        "https://nfctech.cl/",
+        "https://nfctech.cl/tarjetas-nfc-resenas-google",
+        "https://puntua.cl/",
+        "https://pure.eur.nl/files/53304518/GoogleMaps_final_with_authors.pdf",
+        "https://support.google.com/contributionpolicy/answer/16597558?hl=en",
+        "https://support.google.com/contributionpolicy/answer/7400114?cId=cj",
+        "https://tarjetas-nfc.com/",
+        "https://tarjetas-nfc.com/producto/tarjeta-google",
+        "https://tucalificacion.cl/products/stand-resenas-google-qr-nfc",
+        "https://www.mercadolibre.cl/tarjeta-nfc-para-resenas-de-google-maps-aumenta-tus-ventas/p/MLC2121432010",
+        "https://www.reddit.com/r/chile/comments/1u4iu1k",
+        "https://www.resename.cl/products/placa-de-resenas-de-google",
+        "https://www.subturismo.gob.cl/wp-content/uploads/2024/10/guia-de-estandares-gastronomicos-de-diseno-y-operacion-compressed-1.pdf",
+        "https://www.tuk.cl/es-cl"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_25e85c3c268145254524",
+      "candidate_id": "opp_7a4c2697266c85e82693",
       "coercions": []
     }
   ],
@@ -143,30 +156,30 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 391,
-      "cache_write_tokens": 5764,
+      "reasoning_tokens": 138,
+      "cache_write_tokens": 5328,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0144148,
+      "cumulative_cost_usd": 0.014418,
       "model": "gpt-5.6-luna",
-      "input_tokens": 14213,
+      "input_tokens": 13612,
       "cached_tokens": 0,
-      "output_tokens": 1070,
+      "output_tokens": 1191,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0144148
+      "estimated_cost_usd": 0.014418
     },
     {
       "stage": "critic",
       "available": true,
       "reasoning_tokens": 130,
-      "cache_write_tokens": 5442,
+      "cache_write_tokens": 5341,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0291051,
+      "cumulative_cost_usd": 0.02890145,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13889,
+      "input_tokens": 13714,
       "cached_tokens": 0,
-      "output_tokens": 1367,
+      "output_tokens": 1228,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0146903
+      "estimated_cost_usd": 0.01448345
     }
   ]
 }

@@ -2603,6 +2603,42 @@
       "category": "general",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Lowest-cost falsification: apply through the official Outlier opportunity page, confirm Chile residence and work authorization, complete the skills assessment, and record whether the applicant receives an accepted project, stated payable rate and payment schedule. Do not treat application or onboarding as income; do not pay any fee or deposit. The opportunity requires software-engineering experience and strong written/spoken English.",
+      "current_thesis": "A qualified Chile-based software engineer can test a direct paid-work channel without buying equipment, inventory or access. The advertised rate is not guaranteed income: acceptance, available projects, qualification assessments, onboarding and payable hours remain uncertain.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Apply to Chile-eligible Outlier software-engineering AI evaluation projects",
+      "opportunity_id": "opp_396697bf7f5adc1399ba",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Name a specific payer, customer job and credible reason existing alternatives fail.",
+        "Choose a low-cost differentiation wedge (availability, price, experience, distribution or technology).",
+        "Test channel, willingness to pay, ownership and contribution margin before building."
+      ],
+      "supporting_source_urls": [
+        "https://app.outlier.ai/opportunities/4549070005",
+        "https://outlier.ai/legal/flexible-working-guidelines"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Complete the employer/platform application and qualifying assessments, then earn only for accepted and completed project work under the platform's payment terms.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "general",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Track regional capacity markets, congestion, curtailment, interconnection queues, and utility procurement; pilot storage paired with solar or industrial loads.",
       "current_thesis": "Storage is shifting from an intermittency add-on toward core grid infrastructure, increasing the value of flexible capacity, ancillary services, and interconnection-ready projects.",
       "founder_hours_initial_unverified_estimate": "",
@@ -4419,6 +4455,43 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Offer a narrowly scoped, fixed-output API conformance or sandbox-readiness assessment using the public CMF documentation. Any payment, buyer, permissions, production access, or regulatory status must be confirmed directly; the public evidence does not establish them.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Lowest-cost falsification: review the official developer documentation, access the available sandbox/onboarding path, implement one account-and-transactions mapping using simulated data, and test whether the result can reproduce documented API responses or identify integration defects. Then contact named potential participants only with the artifact and ask whether they will sponsor a scoped paid validation; do not assume permission, registration, production access, demand or payment.",
+      "current_thesis": "The near-term executable wedge is not selling a financial product or claiming regulatory approval; it is testing a narrow integration asset such as transaction-schema mapping, consent-flow QA, API conformance checks or reconciliation tooling against sandbox/test data. A future payer could be a fintech or supervised institution preparing for SFA participation, but no buyer, contract or price was verified.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Build a sandbox-only Open Finance Chile transaction-normalization prototype for regulated participants",
+      "opportunity_id": "opp_9199bfbd8bf13c6f2d96",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
+        "https://openfinancechile.atlassian.net/wiki/spaces/OFAC/overview?homepageId=12222466"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Create a demonstrable test harness or normalization layer and use it to seek a paid pilot only after a prospective regulated participant confirms a real integration problem and procurement route. Avoid handling live customer credentials or data during the first test.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -9360,43 +9433,6 @@
       "category": "physical_distribution",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Buy or locally source a small batch of NFC cards, plaques, or tags; create three narrowly scoped prototypes for restaurants, salons, and retail shelves; approach businesses already displaying QR codes or collecting Google reviews; offer a paid pilot at or below the observed CLP 10,000–25,000 hardware price and measure scans, completed actions, and repeat-order interest. Falsify cheaply by pre-selling five pilots before buying inventory beyond samples. Do not assume Google-review compliance, attribution quality, or permission to place hardware until each business confirms it.",
-      "current_thesis": "The hardware itself is commoditized, so the executable wedge is not inventing NFC technology. It is packaging inexpensive NFC plaques, table cards, shelf labels, or counter displays around one measurable action such as opening a menu, requesting a review, joining a loyalty list, or viewing a product page. The available retail prices provide a visible customer price anchor, but do not establish sustainable margins or demand for a new operator.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "NFC review-and-discovery stations for Chilean restaurants and local retailers",
-      "opportunity_id": "opp_7a4c2697266c85e82693",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Compare local product availability to supplier catalogs and independent consumer interest.",
-        "Check import, tax, return, certification and delivery economics before estimating margin.",
-        "Try a legitimate pre-order/waitlist test with transparent fulfillment conditions."
-      ],
-      "supporting_source_urls": [
-        "https://pymevisible.cl/productos/tarjeta-google",
-        "https://tarjetas-nfc.com/precios",
-        "https://nfcid.cl/"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "One-time sale of configured NFC displays, potentially with replacement or reprogramming fees. A small operator should avoid assuming subscription revenue unless customers explicitly request ongoing management. The defensible asset could be a reusable template library and deployment process for specific Chilean business formats, not the NFC chip itself.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "physical_distribution",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Start with one vertical where the action is easy to measure, such as cafés or salons. Build a one-page landing page and one physical prototype using an inexpensive NFC tag and QR code. Approach 20 nearby businesses in person or through publicly listed contact channels; offer a seven-day unpaid or deposit-backed test only if the merchant agrees to place it at the point of sale and provide baseline and post-test scan/review counts. Falsify if fewer than three businesses agree to place the prototype, or if no tested merchant records a measurable action attributable to it. Do not assume permission to edit business profiles, collect customer data or make claims about incremental sales.",
       "current_thesis": "A small operator should not compete on generic NFC business cards. A narrower offer is a preconfigured countertop or packaging plaque that sends customers to one measurable action—Google review, WhatsApp reorder, menu, booking or loyalty stamp—sold with a simple setup fee and optional replacement/update service. The economic mechanism is paid physical placement plus measurable reduction in friction between offline traffic and a merchant-owned digital channel.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11383,7 +11419,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-24T04:53:41.633910+00:00",
+  "generated_at": "2026-12-24T15:26:06.968108+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

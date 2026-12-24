@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 300
+Candidates: 301
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -844,6 +844,18 @@ Candidates: 300
 - Possible initial budget:
 - Source URLs: https://job-boards.greenhouse.io/agency/jobs/4655007101; https://welocalize-4.careers-page.com/jobs/50b2a78d-b9fe-44e6-a2e5-b5e3749fc251; https://lemonr.careers-page.com/jobs/51c79bdb-c61d-43b9-856b-2cc5bf4cffca
 
+## Apply to Chile-eligible Outlier software-engineering AI evaluation projects
+- Status: watch | general
+- Current idea: A qualified Chile-based software engineer can test a direct paid-work channel without buying equipment, inventory or access. The advertised rate is not guaranteed income: acceptance, available projects, qualification assessments, onboarding and payable hours remain uncertain.
+- Potential economic capture: Complete the employer/platform application and qualifying assessments, then earn only for accepted and completed project work under the platform's payment terms.
+- **Research routes to test (NOT validated claims):**
+  - Name a specific payer, customer job and credible reason existing alternatives fail.
+  - Choose a low-cost differentiation wedge (availability, price, experience, distribution or technology).
+  - Test channel, willingness to pay, ownership and contribution margin before building.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://app.outlier.ai/opportunities/4549070005; https://outlier.ai/legal/flexible-working-guidelines
+
 ## Battery storage deployment accelerates as a grid-scale economic asset
 - Status: watch | general
 - Current idea: Storage is shifting from an intermittency add-on toward core grid infrastructure, increasing the value of flexible capacity, ancillary services, and interconnection-ready projects.
@@ -1419,6 +1431,18 @@ Candidates: 300
 - Critical gaps: Whether any target entity has a funded budget for external conformance, sandbox-readiness, security, or payment-initiation testing.; Whether the CMF sandbox exposes sufficient functionality and documentation for participants to self-serve without external help.; The exact number, size, and implementation maturity of entities expected to participate in the first operating phases.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812
+
+## Build a sandbox-only Open Finance Chile transaction-normalization prototype for regulated participants
+- Status: watch | open_finance_chile
+- Current idea: The near-term executable wedge is not selling a financial product or claiming regulatory approval; it is testing a narrow integration asset such as transaction-schema mapping, consent-flow QA, API conformance checks or reconciliation tooling against sandbox/test data. A future payer could be a fintech or supervised institution preparing for SFA participation, but no buyer, contract or price was verified.
+- Potential economic capture: Create a demonstrable test harness or normalization layer and use it to seek a paid pilot only after a prospective regulated participant confirms a real integration problem and procurement route. Avoid handling live customer credentials or data during the first test.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://openfinancechile.atlassian.net/wiki/spaces/OFAC/overview?homepageId=12222466
 
 ## Chile Open Finance API conformance and consent-flow test harness
 - Status: watch | open_finance_chile
@@ -2955,18 +2979,6 @@ Candidates: 300
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://pymevisible.cl/productos/tarjeta-google; https://credencialeschile.cl/categoria-producto/nfc/; https://www.tuk.cl/es-cl/pages/para-empresas
-
-## NFC review-and-discovery stations for Chilean restaurants and local retailers
-- Status: watch | physical_distribution
-- Current idea: The hardware itself is commoditized, so the executable wedge is not inventing NFC technology. It is packaging inexpensive NFC plaques, table cards, shelf labels, or counter displays around one measurable action such as opening a menu, requesting a review, joining a loyalty list, or viewing a product page. The available retail prices provide a visible customer price anchor, but do not establish sustainable margins or demand for a new operator.
-- Potential economic capture: One-time sale of configured NFC displays, potentially with replacement or reprogramming fees. A small operator should avoid assuming subscription revenue unless customers explicitly request ongoing management. The defensible asset could be a reusable template library and deployment process for specific Chilean business formats, not the NFC chip itself.
-- **Research routes to test (NOT validated claims):**
-  - Compare local product availability to supplier catalogs and independent consumer interest.
-  - Check import, tax, return, certification and delivery economics before estimating margin.
-  - Try a legitimate pre-order/waitlist test with transparent fulfillment conditions.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://pymevisible.cl/productos/tarjeta-google; https://tarjetas-nfc.com/precios; https://nfcid.cl/
 
 ## NFC review-and-reorder plaques for Chilean independent merchants
 - Status: watch | physical_distribution

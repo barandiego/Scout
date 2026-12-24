@@ -11118,6 +11118,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-24T15:25:46.750201+00:00",
+      "discovery_lens": "wildcard",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF says ATENA enables institutions to test integrations, interoperability with the participant directory and business models before the Open Finance System's scheduled July 2027 entry into force.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System"
+        },
+        {
+          "claim": "CMF states on December 22, 2026 that it is consulting technical and regulatory adjustments to NCG 514 while maintaining a planned July 3, 2027 start date.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF consultation on adjustments to Open Finance System",
+          "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas"
+        },
+        {
+          "claim": "The CMF-created developer documentation contains Open Finance API specifications, examples, endpoint references and integration guides.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Official Open Finance Chile developer documentation",
+          "url": "https://openfinancechile.atlassian.net/wiki/spaces/OFAC/overview?homepageId=12222466"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_9199bfbd8bf13c6f2d96",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-24T15:25:46.823181+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Lowest-cost falsification: review the official developer documentation, access the available sandbox/onboarding path, implement one account-and-transactions mapping using simulated data, and test whether the result can reproduce documented API responses or identify integration defects. Then contact named potential participants only with the artifact and ask whether they will sponsor a scoped paid validation; do not assume permission, registration, production access, demand or payment.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The near-term executable wedge is not selling a financial product or claiming regulatory approval; it is testing a narrow integration asset such as transaction-schema mapping, consent-flow QA, API conformance checks or reconciliation tooling against sandbox/test data. A future payer could be a fintech or supervised institution preparing for SFA participation, but no buyer, contract or price was verified.",
+      "title": "Build a sandbox-only Open Finance Chile transaction-normalization prototype for regulated participants",
+      "type": "open_finance_chile",
+      "unknowns": [],
+      "value_capture_mechanism": "Create a demonstrable test harness or normalization layer and use it to seek a paid pilot only after a prospective regulated participant confirms a real integration problem and procurement route. Avoid handling live customer credentials or data during the first test.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-01T20:09:57.799717+00:00",
       "discovery_lens": "energy_localization",
       "estimated_capital": "",
@@ -13192,67 +13253,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-30T04:23:23.733801+00:00",
-      "discovery_lens": "nfc_smart_commerce",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "A Chilean supplier lists a configured NFC Google-review card at CLP 10,000, with volume discounts, local delivery, and NFC setup included.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Tarjeta Google NFC en Chile",
-          "url": "https://pymevisible.cl/productos/tarjeta-google"
-        },
-        {
-          "claim": "A Chilean supplier publicly lists NFC products from CLP 9,990 to CLP 28,790, including review cards, restaurant plastics, acrylic business displays, and digital-profile products.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Precios Tarjetas NFC Chile",
-          "url": "https://tarjetas-nfc.com/precios"
-        },
-        {
-          "claim": "A Chilean NFC-card supplier lists per-unit prices of CLP 19,990 for one to five cards, falling to CLP 13,990 for 21 to 50 cards, with profile configuration included.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "NFCID - Tarjetas de Presentación Inteligentes",
-          "url": "https://nfcid.cl/"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.82,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_7a4c2697266c85e82693",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-30T04:23:23.796593+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Buy or locally source a small batch of NFC cards, plaques, or tags; create three narrowly scoped prototypes for restaurants, salons, and retail shelves; approach businesses already displaying QR codes or collecting Google reviews; offer a paid pilot at or below the observed CLP 10,000–25,000 hardware price and measure scans, completed actions, and repeat-order interest. Falsify cheaply by pre-selling five pilots before buying inventory beyond samples. Do not assume Google-review compliance, attribution quality, or permission to place hardware until each business confirms it.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "The hardware itself is commoditized, so the executable wedge is not inventing NFC technology. It is packaging inexpensive NFC plaques, table cards, shelf labels, or counter displays around one measurable action such as opening a menu, requesting a review, joining a loyalty list, or viewing a product page. The available retail prices provide a visible customer price anchor, but do not establish sustainable margins or demand for a new operator.",
-      "title": "NFC review-and-discovery stations for Chilean restaurants and local retailers",
-      "type": "physical_hardware_offer",
-      "unknowns": [],
-      "value_capture_mechanism": "One-time sale of configured NFC displays, potentially with replacement or reprogramming fees. A small operator should avoid assuming subscription revenue unless customers explicitly request ongoing management. The defensible asset could be a reusable template library and deployment process for specific Chilean business formats, not the NFC chip itself.",
-      "verified_sales": null,
-      "vertical": "physical_distribution",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-16T04:45:18.242449+00:00",
       "discovery_lens": "nfc_smart_commerce",
       "estimated_capital": "",
@@ -14085,6 +14085,60 @@
       "value_capture_mechanism": "Charge for a paid bill-and-interval-data audit, then earn from implementation through a fixed-fee control retrofit or a documented share of verified bill savings. Do not assume savings until a baseline and tariff calculation are completed.",
       "verified_sales": null,
       "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-24T15:25:46.749698+00:00",
+      "discovery_lens": "remote_paid_evaluation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Official Outlier opportunity page lists Chile among eligible locations, requires software-engineering experience and English communication, and states project work can earn up to USD 34/hour, while noting rates vary and onboarding/non-core work may pay less.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Software Engineer AI Trainer opportunity",
+          "url": "https://app.outlier.ai/opportunities/4549070005"
+        },
+        {
+          "claim": "Official Outlier policy lists Chile as a country where contributors may work and states location/identity verification may be required.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Flexible Working Guidelines",
+          "url": "https://outlier.ai/legal/flexible-working-guidelines"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.9,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_396697bf7f5adc1399ba",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-24T15:25:46.823035+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Lowest-cost falsification: apply through the official Outlier opportunity page, confirm Chile residence and work authorization, complete the skills assessment, and record whether the applicant receives an accepted project, stated payable rate and payment schedule. Do not treat application or onboarding as income; do not pay any fee or deposit. The opportunity requires software-engineering experience and strong written/spoken English.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A qualified Chile-based software engineer can test a direct paid-work channel without buying equipment, inventory or access. The advertised rate is not guaranteed income: acceptance, available projects, qualification assessments, onboarding and payable hours remain uncertain.",
+      "title": "Apply to Chile-eligible Outlier software-engineering AI evaluation projects",
+      "type": "remote_paid_evaluation",
+      "unknowns": [],
+      "value_capture_mechanism": "Complete the employer/platform application and qualifying assessments, then earn only for accepted and completed project work under the platform's payment terms.",
+      "verified_sales": null,
+      "vertical": "general",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -20788,13 +20842,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-24T04:53:41.423557+00:00",
+  "generated_at": "2026-12-24T15:26:06.823708+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 183,
+  "rejected_excluded": 184,
   "reviewed_cards": 123,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 483,
-  "watch": 300
+  "total_distinct_opportunities": 485,
+  "watch": 301
 }
