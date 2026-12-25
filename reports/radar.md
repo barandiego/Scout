@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-24T19:02:48.376583+00:00
+Generated: 2026-12-25T00:28:37.499426+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 178
+- New this cycle: 170
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 709, ai 85, commerce 1, energy 627, robotics 378
+- Categories: agriculture 705, ai 82, commerce 1, energy 638, robotics 374
 
 ## Recently encountered signals
+
+### Co-Design of a Shared Battery–Hydrogen Storage for Photovoltaic Households Under Intermittent Grid Supply: Aggregation Threshold and Relevance of Hydrogen
+- Source: https://doi.org/10.1016/j.ijhydene.2026.159415
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Participation of battery energy storage systems in voltage and grid frequency stabilisation with consideration of photovoltaic integration during black start restoration
+- Source: https://doi.org/10.21203/rs.3.rs-12152469/v1
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
 
 ### Dhyan-17/AgriSmart_AI
 - Source: https://github.com/Dhyan-17/AgriSmart_AI
@@ -448,16 +460,4 @@ Generated: 2026-12-24T19:02:48.376583+00:00
 - Source: https://github.com/alisherml/AI-Smart-Farming-Assistant
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Daksh1196/KrishiBuddy
-- Source: https://github.com/Daksh1196/KrishiBuddy
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### BATTERY CHEMISTRY, SOLID ELECTROLYTES, AND ADVANCED ENERGY STORAGE MATERIALS: FUNDAMENTALS, ELECTROCHEMICAL CHARACTERIZATION, APPLICATIONS, AND FUTURE PERSPECTIVES
-- Source: https://doi.org/10.58532/nbennurests2b1p1c2
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
