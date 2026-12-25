@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-25T04:40:19.212163+00:00
+Generated: 2026-12-25T15:29:10.773091+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 304 (0 HQ survivors, 304 watches)
+- Active research: 305 (0 HQ survivors, 305 watches)
 - Rejected opportunities excluded: 185
-- Critic-and-judge reviewed: 124
+- Critic-and-judge reviewed: 125
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -1222,6 +1222,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether July 2027 entry into force will be met without further delay or phased restrictions.; The exact cost of licensing, certification, security compliance, audits, insurance, capital and ongoing supervision for the intended provider category.; Actual API uptime, latency, data completeness, historical depth, error rates, consent completion and dispute-resolution performance across participating institutions
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://cmfchile.atlassian.net/wiki/spaces/OFAC/pages/267649439/API%2BCuentas%2BOpen%2BFinance%2BChile%2Bv1.0.0; https://www.cmfchile.cl/portal/principal/623/w4-article-102557.html
+
+### Symbotic Walmart commitment creates a monitorable public-market execution catalyst [opp_0ff6680ec55557928076]
+- Status: WATCH_REQUIRES_VALIDATION | public_markets | United States
+- Thesis: The disclosed commitment provides a concrete, publicly verifiable order-book and execution mechanism rather than a general automation trend. The economic risk is whether the commitment converts into recognized revenue, gross profit, cash collection, and delivery without excessive working-capital or implementation problems.
+- Value capture: Potential value capture is through public-market exposure to Symbotic if subsequent filings show conversion of the Walmart commitment into backlog, revenue, cash flow, and acceptable margins. No return, valuation, or purchase price is assumed.
+- Participation hypothesis: Use only public filings and earnings releases. Build a one-page event tracker for the next quarterly filings: Walmart system orders or deployments, remaining performance obligations, revenue recognized from Walmart, gross margin, operating cash flow, receivables, inventory, and any revisions to the $6.0 billion commitment. The lowest-cost falsification test is to compare the next two filings against the disclosed commitment and reject the thesis if backlog or revenue conversion is not visible, cash flow deteriorates materially, or the commitmen
+- Critic/judge: The Walmart agreement is supported by a dated primary SEC source and creates a specific, monitorable execution question for a listed U.S. security rather than relying mainly on a broad robotics narrative. The catalyst is not wholly stale: while the contract announcement has occurred, the relevant potential catalysts are subsequent project awards, backlog/RPO conversion, revenue recognition, margin, and cash-flow evidence. However, this
+- Next evidence gaps: The exact annual phasing of the $6.0 billion commitment and how much is represented by binding purchase orders, statements of work, options, or conditional project a; The portion of the commitment that will be recognized as revenue in fiscal 2027 and subsequent years.; Expected gross margin, operating margin, working-capital intensity, and free-cash-flow conversion for the new deployments.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/R31.htm; https://ifr.org/news/presidents-report-by-jane-heffner-3-2026/1
 
 ### Symbotic: public-market exposure to contracted warehouse automation, with concentration and execution risk [opp_decc33f3027f68ae3faf]
 - Status: WATCH_REQUIRES_VALIDATION | public_markets | United States

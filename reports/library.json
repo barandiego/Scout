@@ -10686,6 +10686,90 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": true,
+      "discovered_at": "2026-12-25T15:28:43.905468+00:00",
+      "discovery_lens": "robotics_automation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Symbotic disclosed Walmart's initial aggregate commitment of approximately $6.0 billion, a $125 million development program, and potential remaining performance obligations of up to $6.9 billion.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Symbotic Form 8-K / Exhibit: Enterprise Master Automation Agreement with Walmart",
+          "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/R31.htm"
+        },
+        {
+          "claim": "The International Federation of Robotics reported that 2025 global industrial-robot installations surpassed 600,000 units and that United States installations increased 12%, supporting the existence of a broader automation-adoption backdrop without proving Symbotic profitability.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "IFR President's Report 2026",
+          "url": "https://ifr.org/news/presidents-report-by-jane-heffner-3-2026/1"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.89,
+      "falsification_conditions": [
+        "Within the next two quarterly filings, no material increase in disclosed Walmart-related backlog, project awards, deployment activity, or revenue attributable to the new agreement.",
+        "Management materially reduces, qualifies, defers, or recharacterizes the $6.0 billion commitment or the expected $6.92 billion backlog contribution.",
+        "Walmart-related revenue growth materially trails the implied deployment schedule, especially if the company continues to cite timing, acceptance, or installation delays.",
+        "Gross margin or operating margin deteriorates materially as deployments scale, indicating that revenue growth is being purchased through cost overruns or weak project economics.",
+        "Operating cash flow or free cash flow remains persistently negative because inventory, receivables, contract assets, or other working-capital requirements grow faster than revenue.",
+        "A major Walmart project is cancelled, materially delayed, renegotiated, or fails performance-acceptance standards.",
+        "Customer concentration remains near current levels while Walmart gains additional commercial leverage or Symbotic loses the ability to win non-Walmart customers.",
+        "Competitors win comparable large-scale deployments or Symbotic's new e-commerce and item-level products fail to achieve competitive throughput, reliability, or total cost of ownership.",
+        "The stock's valuation implies substantial successful execution before operating evidence appears, leaving insufficient downside protection even if the contract is ultimately fulfilled."
+      ],
+      "geography": "United States",
+      "id": "opp_0ff6680ec55557928076",
+      "judge_reviewed": true,
+      "judgment": "The Walmart agreement is supported by a dated primary SEC source and creates a specific, monitorable execution question for a listed U.S. security rather than relying mainly on a broad robotics narrative. The catalyst is not wholly stale: while the contract announcement has occurred, the relevant potential catalysts are subsequent project awards, backlog/RPO conversion, revenue recognition, margin, and cash-flow evidence. However, this is not yet a Survivor-quality investment thesis because no valuation or risked intrinsic-value work is provided, the agreement’s bindingness and annual conversion profile are unclear, and the company’s economics remain highly exposed to execution and Walmart concentration. It should remain a filings-driven watchlist research item, not an investment conclusion, until market expectations, enterprise value, liquidity, balance-sheet capacity, dilution/financing risk, and project-level cash economics are assessed.",
+      "last_record_updated_at": "2026-12-25T15:29:09.973492+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "The exact annual phasing of the $6.0 billion commitment and how much is represented by binding purchase orders, statements of work, options, or conditional project addenda.",
+        "The portion of the commitment that will be recognized as revenue in fiscal 2027 and subsequent years.",
+        "Expected gross margin, operating margin, working-capital intensity, and free-cash-flow conversion for the new deployments.",
+        "Whether the $6.92 billion potential backlog increase is gross contract value, includes pass-through or support components, or differs materially from expected revenue and contribution profit.",
+        "The incremental backlog, revenue, and cash flow attributable specifically to the October 29, 2026 agreement versus prior Walmart agreements."
+      ],
+      "participation_path": "Use only public filings and earnings releases. Build a one-page event tracker for the next quarterly filings: Walmart system orders or deployments, remaining performance obligations, revenue recognized from Walmart, gross margin, operating cash flow, receivables, inventory, and any revisions to the $6.0 billion commitment. The lowest-cost falsification test is to compare the next two filings against the disclosed commitment and reject the thesis if backlog or revenue conversion is not visible, cash flow deteriorates materially, or the commitment is reduced or qualified. A small operator could participate through a regulated brokerage only after independently assessing price, liquidity, concentration, and loss risk; this is not evidence of an attractive valuation.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The disclosed commitment provides a concrete, publicly verifiable order-book and execution mechanism rather than a general automation trend. The economic risk is whether the commitment converts into recognized revenue, gross profit, cash collection, and delivery without excessive working-capital or implementation problems.",
+      "title": "Symbotic Walmart commitment creates a monitorable public-market execution catalyst",
+      "type": "public_market_catalyst",
+      "unknowns": [
+        "The exact annual phasing of the $6.0 billion commitment and how much is represented by binding purchase orders, statements of work, options, or conditional project addenda.",
+        "The portion of the commitment that will be recognized as revenue in fiscal 2027 and subsequent years.",
+        "Expected gross margin, operating margin, working-capital intensity, and free-cash-flow conversion for the new deployments.",
+        "Whether the $6.92 billion potential backlog increase is gross contract value, includes pass-through or support components, or differs materially from expected revenue and contribution profit.",
+        "The incremental backlog, revenue, and cash flow attributable specifically to the October 29, 2026 agreement versus prior Walmart agreements.",
+        "Installation capacity, supplier constraints, labor requirements, defect rates, acceptance delays, and customer-change-order exposure.",
+        "The current share price, enterprise value, dilution risk, short interest, trading liquidity, and valuation relative to execution-adjusted earnings or free cash flow.",
+        "Whether Walmart retains practical leverage to defer deployments, alter sequencing, or terminate particular projects under the agreement's project-level terms.",
+        "Whether new products funded by the $125 million development program will achieve commercial performance and margins comparable to established systems.",
+        "The extent to which Walmart concentration limits Symbotic's ability to diversify customers and weakens negotiating power.",
+        "Exact contractual enforceability, termination provisions, project-addendum conditions, and annual deployment/revenue schedule of the approximately $6.0 billion commitment.",
+        "Incremental backlog, revenue, gross profit, and cash flow attributable to this agreement relative to prior Walmart arrangements.",
+        "Whether forthcoming filings demonstrate orders, RPO/backlog conversion, deployment progress, acceptable gross margin, and operating-cash-flow conversion.",
+        "Current share price, market capitalization, enterprise value, trading liquidity, capital structure, and realistic risked intrinsic value under base and downside cases.",
+        "Balance-sheet headroom, likely working-capital needs, and probability of debt or equity financing/dilution.",
+        "Customer diversification trajectory and whether Symbotic can retain negotiating leverage while scaling Walmart projects."
+      ],
+      "value_capture_mechanism": "Potential value capture is through public-market exposure to Symbotic if subsequent filings show conversion of the Walmart commitment into backlog, revenue, cash flow, and acceptable margins. No return, valuation, or purchase price is assumed.",
+      "verified_sales": null,
+      "vertical": "public_markets",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": true,
       "discovered_at": "2026-10-18T20:13:57.441420+00:00",
       "discovery_lens": "early_adoption_investing",
       "estimated_capital": "",
@@ -21040,13 +21124,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-25T04:40:19.212163+00:00",
+  "generated_at": "2026-12-25T15:29:10.773091+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 185,
-  "reviewed_cards": 124,
+  "reviewed_cards": 125,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 489,
-  "watch": 304
+  "total_distinct_opportunities": 490,
+  "watch": 305
 }

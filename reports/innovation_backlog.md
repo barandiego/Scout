@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 304
+Candidates: 305
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -3231,6 +3231,18 @@ Candidates: 304
 - Critical gaps: Current share prices, enterprise values, forward revenue and EBITDA multiples, and whether valuation already discounts the cited backlog.; Backlog cancellation, termination, change-order, milestone-payment, and customer-concentration terms for each company.; Gross-margin and free-cash-flow economics by data-center project, including working-capital requirements, warranty exposure, liquidated damages, and financing costs.
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/929008/000092900826000021/wcc-2q2026slides.htm; https://www.sec.gov/Archives/edgar/data/2110029/000119312526344714/eroc-ex99_1.htm; https://www.sec.gov/Archives/edgar/data/1488139/000162828026051825/amerescoq22026supplement.htm
+
+## Symbotic Walmart commitment creates a monitorable public-market execution catalyst
+- Status: watch | public_markets
+- Current idea: The disclosed commitment provides a concrete, publicly verifiable order-book and execution mechanism rather than a general automation trend. The economic risk is whether the commitment converts into recognized revenue, gross profit, cash collection, and delivery without excessive working-capital or implementation problems.
+- Potential economic capture: Potential value capture is through public-market exposure to Symbotic if subsequent filings show conversion of the Walmart commitment into backlog, revenue, cash flow, and acceptable margins. No return, valuation, or purchase price is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Find overlooked fundamentals and a named accessible security with dated primary filings.
+  - Compare risked intrinsic value, market expectations and specific downside scenarios.
+  - Define catalysts and invalidation thresholds before any governed investment decision.
+- Critical gaps: The exact annual phasing of the $6.0 billion commitment and how much is represented by binding purchase orders, statements of work, options, or conditional project addenda.; The portion of the commitment that will be recognized as revenue in fiscal 2027 and subsequent years.; Expected gross margin, operating margin, working-capital intensity, and free-cash-flow conversion for the new deployments.
+- Possible initial budget:
+- Source URLs: https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/R31.htm; https://ifr.org/news/presidents-report-by-jane-heffner-3-2026/1
 
 ## Symbotic: public-market exposure to contracted warehouse automation, with concentration and execution risk
 - Status: watch | public_markets

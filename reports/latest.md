@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-25T04:40:18.748158+00:00
+Generated: 2026-12-25T15:29:10.297172+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['public_markets', 'physical_commerce', 'regulation_infrastructure']
-- raw_candidates: 2
-- parseable_candidates: 2
-- normalized_candidates: 2
+- lenses: ['robotics_automation', 'energy_industrial', 'mining_materials']
+- raw_candidates: 1
+- parseable_candidates: 1
+- normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 4
+- grounded_sources: 2
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
 - critic_reviews: 1
 - judge_reviews: 1
 - survivors: 0
-- watches: 3
+- watches: 1
 - rejected: 0
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.0398546
+- cost_usd: 0.043931
 - cost_uncertain: False
-- budget_remaining_usd: 0.0401454
+- budget_remaining_usd: 0.036069
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Chile Open Finance sandbox-readiness package for small fintechs: The regulatory premise is sufficiently grounded by CMF primary material: a technical annex, developer resources, sandbox/ATENA path, and a July 2027 formal entry date support a legitimate preparation window. The proposed product is research- and readiness-oriented rather than an attempt to operate a regulated data-access service, so no fatal API/data-access or license-perimeter failure is established. However, its commercial wedge is unproven and likely weak as stated: CMF-provided sandbox capabilities, synthetic data, technical documentation, and simplified participation reduce the standalone value of a generic harness, checklist, or submission-support package. Existing ecosystem vendors with direct CMF, integration, and distribution credibility further compress differentiation. Survival depends on identifying a tightly defined regulated buyer and a paid, unmet workflow—e.g., evidence-pack preparation plus institution-specific conformance-gap remediation—without claiming accreditation or handling production customer data absent the required authorization and contractual access.
 - Small floating-root hydroponic lettuce unit in northern Chile as a paid pilot, not a vertical-farm buildout: deferred_by_review_cap
 - Spanish-LATAM math evaluation projects on Outlier: deferred_by_review_cap
 - Remote Chilean-Spanish audio/video review applications: deferred_by_review_cap
@@ -51,12 +50,13 @@ No survivors. Scout does not manufacture a daily winner.
 - Self-hosted Spanish document-extraction evaluation pack for invoices and contracts: deferred_by_review_cap
 - ATENA-compatible Open Finance conformance test harness for Chilean fintechs: deferred_by_review_cap
 - Chile low-value import landed-cost and VAT-readiness layer for cross-border sellers: deferred_by_review_cap
+- Symbotic Walmart commitment creates a monitorable public-market execution catalyst: The Walmart agreement is supported by a dated primary SEC source and creates a specific, monitorable execution question for a listed U.S. security rather than relying mainly on a broad robotics narrative. The catalyst is not wholly stale: while the contract announcement has occurred, the relevant potential catalysts are subsequent project awards, backlog/RPO conversion, revenue recognition, margin, and cash-flow evidence. However, this is not yet a Survivor-quality investment thesis because no valuation or risked intrinsic-value work is provided, the agreement’s bindingness and annual conversion profile are unclear, and the company’s economics remain highly exposed to execution and Walmart concentration. It should remain a filings-driven watchlist research item, not an investment conclusion, until market expectations, enterprise value, liquidity, balance-sheet capacity, dilution/financing risk, and project-level cash economics are assessed.
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
+    "deep_review_lane=fresh",
     "research_queue_unreviewed=164"
   ],
   "stages": [
@@ -67,24 +67,24 @@ No survivors. Scout does not manufacture a daily winner.
       "incomplete_reason": "",
       "grounded_source_count": 18,
       "search_source_urls": [
-        "https://ayuda.alaslatinas.com/support/solutions/articles/80001027602-envios-courier-ecommerce-a-chile",
-        "https://best.cmfchile.cl/api",
-        "https://cnc.cl/wp-content/uploads/2025/10/26.-YA-ENTRO-EN-VIGENCIA-ARANCEL-POR-COMPRAS-DESDE-EL-EXTRANJERO.pdf",
-        "https://sellercentral.amazon.com/help/hub/reference/external/GNGH4LV7UTXDJ382?locale=en_us",
-        "https://tools.investchile.gob.cl/hubfs/01-%20Descargables%20InvestChile/Gu%C3%ADa%20inversionista/EN/How-to-invest-in-chile-2025.pdf?hsLang=en-gb",
-        "https://www.axios.com/newsletters/axios-pro-rata-5064f2e4-5722-4d1d-a1bc-95e0d8c6b336",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/102547%3ACMF-pone-en-consulta-publica-modificaciones-al-Anexo-Tecnico-de-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-82778_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
-        "https://www.correos.cl/proceso-de-internacion-e-impuestos",
-        "https://www.fedex.com/content/dam/fedex/us-united-states/International/Chile_New_Tax_Law_Compliance_Law_Modifies_De_Minimis_Treatment.pdf",
-        "https://www.sii.cl/destacados/iva_bienes/",
-        "https://www.sii.cl/noticias/2025/220925noti01pcr.htm?share=twitter",
-        "https://www.sii.cl/preguntas_frecuentes/impuestos_mensuales/001_130_1543.htm",
-        "https://www.sii.cl/vat/general_instruction_39_2025.pdf",
-        "https://www.stocktitan.net/sec-filings/ENVA/8-k.html",
-        "https://www.trade.gov/country-commercial-guides/chile-ecommerce"
+        "https://ifr.org/downloads/press_docs/2025-09-25-IFR_press_release_Americas_in_English.pdf",
+        "https://ifr.org/downloads/press_docs/2026_06_24_IFR_Executive_Roundtable_market_presentation.pdf",
+        "https://ifr.org/downloads/press_docs/PressConference2025_presentation.pdf",
+        "https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years?stream=top",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/img/worldrobotics/Foreword_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/news/",
+        "https://ifr.org/news/presidents-report-by-jane-heffner-3-2026/1",
+        "https://ifr.org/post/exciting-times-for-robot-suppliers",
+        "https://www.energy.gov/cmei/systems/solar-photovoltaic-system-cost-benchmarks?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security/executive-summary",
+        "https://www.iea.org/reports/rare-earth-elements/executive-summary",
+        "https://www.sec.gov/Archives/edgar/data/1832483/000183248326000048/serv-20260930_ex991earning.htm",
+        "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/R31.htm",
+        "https://www.sec.gov/Archives/edgar/data/2028027/000121390026090997/ea030129401ex99-2.htm",
+        "https://www.sec.gov/Archives/edgar/data/2074973/000121390026071287/ea029548401ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/ex_1059412.htm"
       ]
     },
     {
@@ -103,51 +103,42 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
       "stage": "critic",
-      "candidate_id": "opp_042d45b316edf1e31943",
+      "candidate_id": "opp_0ff6680ec55557928076",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 12,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4869418101",
-        "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4983647101",
-        "https://participant-help.prolific.com/en/articles/445007-who-can-participate-in-studies-on-prolific",
-        "https://researcher-help.prolific.com/en/articles/445224-who-are-the-participants-on-prolific",
-        "https://www.dataannotation.tech/?projects=ES&worker_src=G",
-        "https://www.dataannotation.tech/faqs",
-        "https://www.dataannotation.tech/faqs?category=Guides",
-        "https://www.dataannotation.tech/faqs?category=Work+from+home",
-        "https://www.dataannotation.tech/job-board/spanish-expert",
-        "https://www.prolific.com/participants",
-        "https://www.prolific.com/participants-frequently-asked-questions",
-        "https://www.prolific.com/participants-how-it-works"
+        "https://fintel.io/doc/sec-symbotic-inc-1837240-10k-2026-november-23-20781-2401",
+        "https://ir.symbotic.com/node/11261/ixbrl-viewer",
+        "https://ir.symbotic.com/static-files/5d6377a4-0753-40b5-b512-bcfbb05ceb81",
+        "https://ir.symbotic.com/static-files/5d6377a4-0753-40b5-b512-bcfbb05ceb81",
+        "https://symbotic.gcs-web.com/static-files/84f81582-e836-4c1c-8e21-b9cfc9f21065",
+        "https://symbotic.gcs-web.com/static-files/84f81582-e836-4c1c-8e21-b9cfc9f21065",
+        "https://www.abiresearch.com/market-research/insight/7788789-retail-warehouse-automation-plans-roll-on-?hsLang=en",
+        "https://www.sec.gov/Archives/edgar/data/1837240/000119312525007370/d916752dex21.htm",
+        "https://www.sec.gov/Archives/edgar/data/1837240/000119312525013845/d905462dex101.htm",
+        "https://www.sec.gov/Archives/edgar/data/1837240/000119312526015495/ars_2025.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1837240/000119312526015495/ars_2025.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1837240/000119312526437874/d182210d8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1837240/000119312526437874/d182210dex101.htm",
+        "https://www.sec.gov/Archives/edgar/data/1837240/000119312526437874/d182210dex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm",
+        "https://www.stocktitan.net/sec-filings/SYM/10-k-symbotic-inc-files-annual-report-18c867bb0982.html",
+        "https://www.stocktitan.net/sec-filings/SYM/8-k-symbotic-inc-reports-material-event-9e96ecbc5d4d.html",
+        "https://www.stocktitan.net/sec-filings/SYM/8-k.html"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_042d45b316edf1e31943",
+      "candidate_id": "opp_0ff6680ec55557928076",
       "coercions": [
         "contrary_evidence"
       ]
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_042d45b316edf1e31943",
+      "candidate_id": "opp_0ff6680ec55557928076",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -155,7 +146,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_042d45b316edf1e31943",
+      "candidate_id": "opp_0ff6680ec55557928076",
       "coercions": []
     }
   ],
@@ -163,44 +154,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 175,
-      "cache_write_tokens": 5247,
+      "reasoning_tokens": 287,
+      "cache_write_tokens": 5449,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01455115,
+      "cumulative_cost_usd": 0.01410645,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13614,
+      "input_tokens": 13746,
       "cached_tokens": 0,
-      "output_tokens": 1305,
+      "output_tokens": 904,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01455115
+      "estimated_cost_usd": 0.01410645
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 163,
-      "cache_write_tokens": 5155,
+      "reasoning_tokens": 160,
+      "cache_write_tokens": 5351,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0288731,
+      "cumulative_cost_usd": 0.028966,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13571,
+      "input_tokens": 13834,
       "cached_tokens": 0,
-      "output_tokens": 1125,
+      "output_tokens": 1521,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01432195
+      "estimated_cost_usd": 0.01485955
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 93,
-      "cache_write_tokens": 1947,
+      "reasoning_tokens": 140,
+      "cache_write_tokens": 2734,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0398546,
+      "cumulative_cost_usd": 0.043931,
       "model": "gpt-5.6-terra",
-      "input_tokens": 1950,
+      "input_tokens": 2737,
       "cached_tokens": 0,
-      "output_tokens": 509,
+      "output_tokens": 677,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.0109815
+      "estimated_cost_usd": 0.014965
     }
   ]
 }

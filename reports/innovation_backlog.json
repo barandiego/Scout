@@ -10228,6 +10228,46 @@
       "category": "public_markets",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use only public filings and earnings releases. Build a one-page event tracker for the next quarterly filings: Walmart system orders or deployments, remaining performance obligations, revenue recognized from Walmart, gross margin, operating cash flow, receivables, inventory, and any revisions to the $6.0 billion commitment. The lowest-cost falsification test is to compare the next two filings against the disclosed commitment and reject the thesis if backlog or revenue conversion is not visible, cash flow deteriorates materially, or the commitment is reduced or qualified. A small operator could participate through a regulated brokerage only after independently assessing price, liquidity, concentration, and loss risk; this is not evidence of an attractive valuation.",
+      "current_thesis": "The disclosed commitment provides a concrete, publicly verifiable order-book and execution mechanism rather than a general automation trend. The economic risk is whether the commitment converts into recognized revenue, gross profit, cash collection, and delivery without excessive working-capital or implementation problems.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States",
+      "hypothesis_evaluation_questions": [
+        "The exact annual phasing of the $6.0 billion commitment and how much is represented by binding purchase orders, statements of work, options, or conditional project addenda.",
+        "The portion of the commitment that will be recognized as revenue in fiscal 2027 and subsequent years.",
+        "Expected gross margin, operating margin, working-capital intensity, and free-cash-flow conversion for the new deployments.",
+        "Whether the $6.92 billion potential backlog increase is gross contract value, includes pass-through or support components, or differs materially from expected revenue and contribution profit.",
+        "The incremental backlog, revenue, and cash flow attributable specifically to the October 29, 2026 agreement versus prior Walmart agreements.",
+        "Installation capacity, supplier constraints, labor requirements, defect rates, acceptance delays, and customer-change-order exposure.",
+        "The current share price, enterprise value, dilution risk, short interest, trading liquidity, and valuation relative to execution-adjusted earnings or free cash flow."
+      ],
+      "investment_authorized": false,
+      "name": "Symbotic Walmart commitment creates a monitorable public-market execution catalyst",
+      "opportunity_id": "opp_0ff6680ec55557928076",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Find overlooked fundamentals and a named accessible security with dated primary filings.",
+        "Compare risked intrinsic value, market expectations and specific downside scenarios.",
+        "Define catalysts and invalidation thresholds before any governed investment decision."
+      ],
+      "supporting_source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/R31.htm",
+        "https://ifr.org/news/presidents-report-by-jane-heffner-3-2026/1"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential value capture is through public-market exposure to Symbotic if subsequent filings show conversion of the Walmart commitment into backlog, revenue, cash flow, and acceptable margins. No return, valuation, or purchase price is assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "public_markets",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use the company’s SEC filing as the baseline, then compare the next two reported quarters against backlog conversion, operating cash flow, gross margin, share count, and Walmart/GreenBox concentration. The lowest-cost falsification step is paper-trading or taking no position while recording the expected metrics before each earnings release. A thesis fails if backlog grows without corresponding revenue and cash conversion, if customer concentration worsens materially, or if dilution and implementation costs overwhelm operating improvement. This does not establish that the security is undervalued.",
       "current_thesis": "The concrete mechanism is exposure to warehouse-automation revenue conversion and recurring support revenue through a publicly traded security, rather than an unlisted technology theme. The key falsifiable question is whether backlog converts into reported revenue and cash flow without excessive customer concentration, implementation delays, or dilution. The backlog is not equivalent to guaranteed near-term earnings.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11532,7 +11572,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-25T04:40:19.438408+00:00",
+  "generated_at": "2026-12-25T15:29:11.004021+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
