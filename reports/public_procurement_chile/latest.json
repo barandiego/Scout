@@ -1,37 +1,6 @@
 {
-  "active_candidates": [
-    {
-      "available_budget_clp": 3500000.0,
-      "buyer": "MUSEO NACIONAL DE BELLAS ARTES",
-      "closes_at": "2026-12-25T23:17:00",
-      "code": "1171234-148-COT26",
-      "estimated_budget": 3500000.0,
-      "name": "SERVICIO DE EMBALAJE Y TRASLADO DE OBRAS DE ARTE CON CONTRATACIÓN DE SEGURO TODO RIESGO PARA OBJETOS VALIOSOS",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 600000.0,
-      "buyer": "DIRECCIÓN DE ADMINISTRACIÓN DE SALUD DAS",
-      "closes_at": "2026-12-28T10:00:00",
-      "code": "952751-326-COT26",
-      "estimated_budget": 600000.0,
-      "name": "OPI 24.144 ADQUISICION E INSTALACION DE SIRENA AMBULANCIA SPC",
-      "products": 1,
-      "region": "Región del Biobío"
-    },
-    {
-      "available_budget_clp": 100000.0,
-      "buyer": "DIRECCIÓN DE ADMINISTRACIÓN DE SALUD DAS",
-      "closes_at": "2026-12-28T10:00:00",
-      "code": "952751-325-COT26",
-      "estimated_budget": 100000.0,
-      "name": "OPI 24.029 SERVICIO TRASLADO GRUA SAN PEDRO DE LA PAZ",
-      "products": 1,
-      "region": "Región del Biobío"
-    }
-  ],
-  "active_structurally_reconstructable_count": 3,
+  "active_candidates": [],
+  "active_structurally_reconstructable_count": 0,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -49,7 +18,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-25T00:22:30Z",
+  "generated_at": "2026-12-25T06:35:51Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -57,16 +26,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 11
+      "no_observable_competitive_prices": 3
     },
-    "resolved": 17,
-    "structurally_reconstructable": 9,
-    "with_observable_quote_totals": 6,
-    "with_purchase_order_indicator": 3
+    "resolved": 20,
+    "structurally_reconstructable": 17,
+    "with_observable_quote_totals": 17,
+    "with_purchase_order_indicator": 1
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-25T00:22:30Z"
+    "changed_to": "2026-12-25T06:35:51Z"
   }
 }
