@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 302
+Candidates: 304
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1092,7 +1092,7 @@ Candidates: 302
   - Name a specific payer, customer job and credible reason existing alternatives fail.
   - Choose a low-cost differentiation wedge (availability, price, experience, distribution or technology).
   - Test channel, willingness to pay, ownership and contribution margin before building.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Critical gaps: Whether the Concepción-specific listing is still accepting applications and whether it is a live hiring need rather than a standing talent-pool advertisement.; The probability of passing the language and suitability assessment.; Whether a successful Chilean applicant receives any paid tasks, and the expected number of paid hours per week or month.
 - Possible initial budget:
 - Source URLs: https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4869418101; https://www.dataannotation.tech/spanish-es
 
@@ -1395,6 +1395,18 @@ Candidates: 302
 - Critical gaps: Number of institutions and technology vendors that must participate in the first implementation phases.; Which entities will have a budget and procurement authority for external conformance tooling.; Whether ATENA exposes sufficient automated interfaces for third-party test execution, result export, CI integration, and repeatable regression testing.
 - Possible initial budget:
 - Source URLs: https://cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html
+
+## ATENA-compatible Open Finance conformance test harness for Chilean fintechs
+- Status: watch | open_finance_chile
+- Current idea: Participants preparing for the July 2027 regime will need repeatable integration and conformance testing before production participation. The narrow opportunity is not generic compliance consulting: it is a reusable test asset that validates API behavior, consent flows, directory interaction, version changes and throughput against published CMF specifications.
+- Potential economic capture: Offer a paid or sponsored pre-production test harness, test-data pack and failure-reporting workflow to a fintech, financial institution or technology vendor that needs to validate its implementation. Payer, pricing and procurement route are unverified; do not assume a sale until an identified participant confirms the need and budget.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/102547%3ACMF-pone-en-consulta-publica-modificaciones-al-Anexo-Tecnico-de-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas
 
 ## ATENA-ready interoperability test harness for Chilean Open Finance participants
 - Status: watch | open_finance_chile
@@ -2859,6 +2871,18 @@ Candidates: 302
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.flashdrop.cl/; https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf
+
+## Chile low-value import landed-cost and VAT-readiness layer for cross-border sellers
+- Status: watch | physical_distribution
+- Current idea: Cross-border sellers and marketplaces must distinguish checkout-collected VAT from import-collected VAT and communicate landed cost, documentation and delivery implications. A narrow executable wedge is a product-level rules and checkout-audit dataset for a defined category or seller cohort, not a broad import consultancy.
+- Potential economic capture: Potential payer is an identified cross-border seller, marketplace operator or logistics intermediary that needs SKU-level tax and delivery-rule checks. No buyer, price or recurring budget is evidenced; the opportunity should be treated as a validation target rather than a presumed business.
+- **Research routes to test (NOT validated claims):**
+  - Compare local product availability to supplier catalogs and independent consumer interest.
+  - Check import, tax, return, certification and delivery economics before estimating margin.
+  - Try a legitimate pre-order/waitlist test with transparent fulfillment conditions.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.sii.cl/destacados/iva_bienes/; https://www.correos.cl/proceso-de-internacion-e-impuestos
 
 ## Copper-scrap traceability and recovery-data wedge for midstream processors
 - Status: watch | physical_distribution

@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-24T21:01:21.234139+00:00
+Generated: 2026-12-25T04:40:19.212163+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 302 (0 HQ survivors, 302 watches)
+- Active research: 304 (0 HQ survivors, 304 watches)
 - Rejected opportunities excluded: 185
-- Critic-and-judge reviewed: 123
+- Critic-and-judge reviewed: 124
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -1123,6 +1123,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/1802457/000180245726000025/originmaterials-specialmee.htm; https://www.sec.gov/Archives/edgar/data/1802457/000180245726000021/orgn-20260501.htm
 
+### Paid Spanish AI-training studies through Prolific [opp_042d45b316edf1e31943]
+- Status: WATCH_REQUIRES_VALIDATION | general | Chile; remote, with a Concepción-specific listing
+- Thesis: A Chile-based Spanish speaker with strong writing and attention to detail can test a paid-study route that monetizes language judgment rather than requiring a business or customer pipeline. Task allocation is conditional on passing suitability checks and is not guaranteed.
+- Value capture: Payment for completed AI-training studies through the Prolific participant system; the listing requires a PayPal account and self-employed income declaration.
+- Participation hypothesis: Apply through the Prolific-hosted Greenhouse listing, complete the skills verification, and confirm that the participant account can be used from Chile and that PayPal withdrawals are available before doing unpaid preparation. Lowest-cost falsification: complete only the initial application and eligibility check; stop if Chile access, payment method, age requirement, or task availability is not confirmed. No fee or deposit is indicated.
+- Critic/judge: The premise is grounded in a primary employer-hosted Prolific listing and a separate provider’s Spanish-AI-work page, and there is a plausible payer path: researchers/platform clients pay for completed evaluation work. Participation is realistically testable at low capital cost through application, eligibility verification, and assessment. However, the advertised $30/hour is not evidence of dependable earnings: it is conditional on acce
+- Next evidence gaps: Whether the Concepción-specific listing is still accepting applications and whether it is a live hiring need rather than a standing talent-pool advertisement.; The probability of passing the language and suitability assessment.; Whether a successful Chilean applicant receives any paid tasks, and the expected number of paid hours per week or month.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4869418101; https://www.dataannotation.tech/spanish-es
+
 ### Permitting and transmission-process modernization is opening a bottleneck-sensitive infrastructure opportunity [opp_7209beea24406589b8bc]
 - Status: WATCH_REQUIRES_VALIDATION | general | United States
 - Thesis: Projects and service providers that reduce permitting time, improve documentation, standardize environmental review, or connect constrained generation and large loads may capture value as grid investment accelerates.
@@ -1823,6 +1833,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html; https://www.losandes.com.ar/economia/comprar-chile-manera-online-como-funcionan-los-envios-la-argentina-n5955924
 
+### ATENA-compatible Open Finance conformance test harness for Chilean fintechs [opp_12daa88fddc67f1cf2e1]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Participants preparing for the July 2027 regime will need repeatable integration and conformance testing before production participation. The narrow opportunity is not generic compliance consulting: it is a reusable test asset that validates API behavior, consent flows, directory interaction, version changes and throughput against published CMF specifications.
+- Value capture: Offer a paid or sponsored pre-production test harness, test-data pack and failure-reporting workflow to a fintech, financial institution or technology vendor that needs to validate its implementation. Payer, pricing and procurement route are unverified; do not assume a sale until an identified participant confirms the need and budget.
+- Participation hypothesis: Use the public CMF developer specifications and ATENA documentation to build a minimal local simulator covering one account-data flow, consent handling and one directory interaction. Apply for or access ATENA if eligibility permits; otherwise demonstrate against published schemas. Contact named participants or fintech engineering teams only after producing a reproducible failure report. Falsification test: spend no more than one day implementing a single endpoint and ask at least five Chilean fintech or banking engineers whether they would run
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/102547%3ACMF-pone-en-consulta-publica-modificaciones-al-Anexo-Tecnico-de-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas
+
 ### ATENA-ready interoperability test harness for Chilean Open Finance participants [opp_39c7ecad0f54d46c3dea]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Entities that intend to participate have a defined pre-production environment and a dated implementation requirement, creating a bounded need for test fixtures, conformance checks, consent-flow demonstrations and integration troubleshooting before production access.
@@ -1932,6 +1952,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.flashdrop.cl/; https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf
+
+### Chile low-value import landed-cost and VAT-readiness layer for cross-border sellers [opp_a3a3f38200124003a25c]
+- Status: WATCH_REQUIRES_VALIDATION | physical_distribution | Chile
+- Thesis: Cross-border sellers and marketplaces must distinguish checkout-collected VAT from import-collected VAT and communicate landed cost, documentation and delivery implications. A narrow executable wedge is a product-level rules and checkout-audit dataset for a defined category or seller cohort, not a broad import consultancy.
+- Value capture: Potential payer is an identified cross-border seller, marketplace operator or logistics intermediary that needs SKU-level tax and delivery-rule checks. No buyer, price or recurring budget is evidenced; the opportunity should be treated as a validation target rather than a presumed business.
+- Participation hypothesis: Select one product category with no special permits and build a spreadsheet or API that classifies listings as: under/over USD 500, VAT collected at checkout or payable on import, and required customer messaging. Test 20 real listings from one foreign marketplace by comparing checkout tax treatment with CorreosChile/SII rules. Falsification test: ask three sellers or logistics operators to review the output and provide one live listing for audit; stop if they will not share a listing or cannot identify a costly classification error.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.sii.cl/destacados/iva_bienes/; https://www.correos.cl/proceso-de-internacion-e-impuestos
 
 ### Chile low-value import VAT and landed-cost decision asset [opp_aee80b389d96a34344be]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
@@ -2702,16 +2732,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.nifa.usda.gov/about-nifa/impacts/automation-specialty-crops; https://www.ars.usda.gov/research/project?accnNo=442310
-
-### Paid Spanish AI-training studies through Prolific [opp_042d45b316edf1e31943]
-- Status: WATCH_REQUIRES_VALIDATION | general | Chile; remote, with a Concepción-specific listing
-- Thesis: A Chile-based Spanish speaker with strong writing and attention to detail can test a paid-study route that monetizes language judgment rather than requiring a business or customer pipeline. Task allocation is conditional on passing suitability checks and is not guaranteed.
-- Value capture: Payment for completed AI-training studies through the Prolific participant system; the listing requires a PayPal account and self-employed income declaration.
-- Participation hypothesis: Apply through the Prolific-hosted Greenhouse listing, complete the skills verification, and confirm that the participant account can be used from Chile and that PayPal withdrawals are available before doing unpaid preparation. Lowest-cost falsification: complete only the initial application and eligibility check; stop if Chile access, payment method, age requirement, or task availability is not confirmed. No fee or deposit is indicated.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4869418101; https://www.dataannotation.tech/spanish-es
 
 ### Parts, field-service and refill-station support around commercial agricultural robots [opp_7de848baebeda1cae386]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States

@@ -3389,9 +3389,13 @@
       "founder_hours_ongoing_unverified_estimate": "",
       "geography": "Chile; remote, with a Concepción-specific listing",
       "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
+        "Whether the Concepción-specific listing is still accepting applications and whether it is a live hiring need rather than a standing talent-pool advertisement.",
+        "The probability of passing the language and suitability assessment.",
+        "Whether a successful Chilean applicant receives any paid tasks, and the expected number of paid hours per week or month.",
+        "The actual distribution of task rates, task durations, rejection rates, and unpaid screening or qualification time.",
+        "Whether the $30 rate is gross compensation before taxes, PayPal fees, currency conversion, and Chilean self-employment obligations.",
+        "Whether PayPal withdrawals work smoothly for the applicant's specific Chilean account and tax situation.",
+        "Whether Concepción is a meaningful eligibility requirement or merely the location label for a broader Chile recruitment campaign."
       ],
       "investment_authorized": false,
       "name": "Paid Spanish AI-training studies through Prolific",
@@ -4343,6 +4347,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "A small operator could package a self-hosted test harness that runs documented API checks, produces evidence logs and remediation tickets, and optionally adds an AI-assisted parser for failed responses. The potential payer is an institution preparing an ATENA integration or a technology vendor integrating on its behalf; no buyer, price, or procurement commitment is established by the evidence.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Use the public CMF developer specifications and ATENA documentation to build a minimal local simulator covering one account-data flow, consent handling and one directory interaction. Apply for or access ATENA if eligibility permits; otherwise demonstrate against published schemas. Contact named participants or fintech engineering teams only after producing a reproducible failure report. Falsification test: spend no more than one day implementing a single endpoint and ask at least five Chilean fintech or banking engineers whether they would run it before ATENA/production testing; abandon if no one agrees to test with real or representative integration artifacts.",
+      "current_thesis": "Participants preparing for the July 2027 regime will need repeatable integration and conformance testing before production participation. The narrow opportunity is not generic compliance consulting: it is a reusable test asset that validates API behavior, consent flows, directory interaction, version changes and throughput against published CMF specifications.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "ATENA-compatible Open Finance conformance test harness for Chilean fintechs",
+      "opportunity_id": "opp_12daa88fddc67f1cf2e1",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/102547%3ACMF-pone-en-consulta-publica-modificaciones-al-Anexo-Tecnico-de-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Offer a paid or sponsored pre-production test harness, test-data pack and failure-reporting workflow to a fintech, financial institution or technology vendor that needs to validate its implementation. Payer, pricing and procurement route are unverified; do not assume a sale until an identified participant confirms the need and budget.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -9063,6 +9103,42 @@
       "category": "physical_distribution",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Select one product category with no special permits and build a spreadsheet or API that classifies listings as: under/over USD 500, VAT collected at checkout or payable on import, and required customer messaging. Test 20 real listings from one foreign marketplace by comparing checkout tax treatment with CorreosChile/SII rules. Falsification test: ask three sellers or logistics operators to review the output and provide one live listing for audit; stop if they will not share a listing or cannot identify a costly classification error.",
+      "current_thesis": "Cross-border sellers and marketplaces must distinguish checkout-collected VAT from import-collected VAT and communicate landed cost, documentation and delivery implications. A narrow executable wedge is a product-level rules and checkout-audit dataset for a defined category or seller cohort, not a broad import consultancy.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile low-value import landed-cost and VAT-readiness layer for cross-border sellers",
+      "opportunity_id": "opp_a3a3f38200124003a25c",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Compare local product availability to supplier catalogs and independent consumer interest.",
+        "Check import, tax, return, certification and delivery economics before estimating margin.",
+        "Try a legitimate pre-order/waitlist test with transparent fulfillment conditions."
+      ],
+      "supporting_source_urls": [
+        "https://www.sii.cl/destacados/iva_bienes/",
+        "https://www.correos.cl/proceso-de-internacion-e-impuestos"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential payer is an identified cross-border seller, marketplace operator or logistics intermediary that needs SKU-level tax and delivery-rule checks. No buyer, price or recurring budget is evidenced; the opportunity should be treated as a validation target rather than a presumed business.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "physical_distribution",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Map publicly listed scrap yards, recyclers, assay laboratories and copper processors in one region. Obtain posted assay rates and sampling requirements, then create a standardized intake form and test it on a small, lawfully acquired mixed-copper sample. Lowest-cost falsification: pay for one independent assay and request written acceptance specifications or indicative terms from three processors; abandon the wedge if assay variance is too high, testing costs exceed plausible lot economics, or no processor provides a usable specification without a pre-existing commercial relationship.",
       "current_thesis": "The actionable wedge is not speculative copper exposure or a new mine. It is a traceable intake-and-assay data package for scrap aggregators or small processors that need to document grade, origin, contamination and recovery potential before placing material with a downstream processor.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11456,7 +11532,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-24T21:01:21.390867+00:00",
+  "generated_at": "2026-12-25T04:40:19.438408+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

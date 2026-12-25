@@ -9838,6 +9838,89 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": true,
+      "discovered_at": "2026-10-30T14:50:32.776807+00:00",
+      "discovery_lens": "remote_paid_evaluation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Employer-hosted listing targets Spanish speakers in Chile, describes AI evaluation tasks, requires a skills test and PayPal, and states researchers tend to pay $30/hour per completed AI task.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Spanish - Fluent Speakers - AI Training - Concepción",
+          "url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4869418101"
+        },
+        {
+          "claim": "Provider page describes remote Spanish AI-training work, states weekly payments and no registration fee, and lists Spanish fluency, analytical writing, and a university degree as requirements.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Earn Money Translating Spanish for AI",
+          "url": "https://www.dataannotation.tech/spanish-es"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.76,
+      "falsification_conditions": [
+        "The application page is closed, removed, or no longer accepts applicants from Chile.",
+        "Prolific confirms that Chilean residents cannot create or verify the required participant account, or PayPal withdrawals are unavailable.",
+        "The applicant fails the initial suitability assessment.",
+        "After acceptance, no paid task is offered within 30 days despite a complete verified profile.",
+        "Observed paid-task availability is less than 5 hours per month over a two-month test period.",
+        "The realized gross hourly rate, including mandatory screening and unpaid qualification time, falls below a personally acceptable threshold.",
+        "Any required fee, deposit, purchase, or paid training is requested.",
+        "Payments are delayed, rejected, materially reduced by fees, or inconsistent with the advertised terms.",
+        "The listing's $30/hour statement is shown to apply only to rare specialist tasks unavailable to ordinary advanced Spanish speakers."
+      ],
+      "geography": "Chile; remote, with a Concepción-specific listing",
+      "id": "opp_042d45b316edf1e31943",
+      "judge_reviewed": true,
+      "judgment": "The premise is grounded in a primary employer-hosted Prolific listing and a separate provider’s Spanish-AI-work page, and there is a plausible payer path: researchers/platform clients pay for completed evaluation work. Participation is realistically testable at low capital cost through application, eligibility verification, and assessment. However, the advertised $30/hour is not evidence of dependable earnings: it is conditional on acceptance, qualification, and task supply, with no demonstrated utilization rate, acceptance probability, or net realized hourly rate for a Chile-based participant. This is therefore a worthwhile, tightly bounded supplemental-income research lead, not an HQ-worthy reliable-income or scalable-business opportunity. Limit effort to a low-cost eligibility/application test and measure actual offered paid hours and net compensation before assigning meaningful Diego time.",
+      "last_record_updated_at": "2026-12-25T04:40:18.423928+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether the Concepción-specific listing is still accepting applications and whether it is a live hiring need rather than a standing talent-pool advertisement.",
+        "The probability of passing the language and suitability assessment.",
+        "Whether a successful Chilean applicant receives any paid tasks, and the expected number of paid hours per week or month.",
+        "The actual distribution of task rates, task durations, rejection rates, and unpaid screening or qualification time.",
+        "Whether the $30 rate is gross compensation before taxes, PayPal fees, currency conversion, and Chilean self-employment obligations."
+      ],
+      "participation_path": "Apply through the Prolific-hosted Greenhouse listing, complete the skills verification, and confirm that the participant account can be used from Chile and that PayPal withdrawals are available before doing unpaid preparation. Lowest-cost falsification: complete only the initial application and eligibility check; stop if Chile access, payment method, age requirement, or task availability is not confirmed. No fee or deposit is indicated.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A Chile-based Spanish speaker with strong writing and attention to detail can test a paid-study route that monetizes language judgment rather than requiring a business or customer pipeline. Task allocation is conditional on passing suitability checks and is not guaranteed.",
+      "title": "Paid Spanish AI-training studies through Prolific",
+      "type": "remote_paid_evaluation",
+      "unknowns": [
+        "Whether the Concepción-specific listing is still accepting applications and whether it is a live hiring need rather than a standing talent-pool advertisement.",
+        "The probability of passing the language and suitability assessment.",
+        "Whether a successful Chilean applicant receives any paid tasks, and the expected number of paid hours per week or month.",
+        "The actual distribution of task rates, task durations, rejection rates, and unpaid screening or qualification time.",
+        "Whether the $30 rate is gross compensation before taxes, PayPal fees, currency conversion, and Chilean self-employment obligations.",
+        "Whether PayPal withdrawals work smoothly for the applicant's specific Chilean account and tax situation.",
+        "Whether Concepción is a meaningful eligibility requirement or merely the location label for a broader Chile recruitment campaign.",
+        "The degree of competition from Spanish speakers in Chile and other supported countries.",
+        "Whether platform access can be revoked or task supply reduced based on quality scores, demand, or undisclosed screening criteria.",
+        "Whether the applicant has the required English ability, computer, reliable internet, writing quality, and uninterrupted work environment.",
+        "Whether the specific Greenhouse listing remains open and accepts the applicant's Chilean residency/profile.",
+        "Whether Chilean participants can complete verification and withdraw via the applicant's PayPal account without material friction or fees.",
+        "Assessment pass rate, time required, and whether any qualifications are unpaid.",
+        "Paid-task availability, realized hours per month, rejection rate, and net effective hourly earnings for this applicant.",
+        "Whether the applicant meets all unstated requirements, including English proficiency, degree/experience expectations, device, connectivity, and writing-quality thresholds."
+      ],
+      "value_capture_mechanism": "Payment for completed AI-training studies through the Prolific participant system; the listing requires a PayPal account and self-employed income declaration.",
+      "verified_sales": null,
+      "vertical": "general",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": true,
       "discovered_at": "2026-10-09T12:13:35.621636+00:00",
       "discovery_lens": "regulation_infrastructure",
       "estimated_capital": "",
@@ -14370,6 +14453,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-25T04:39:57.744622+00:00",
+      "discovery_lens": "regulation_infrastructure",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that ATENA enables controlled integration testing, participant-directory testing and business-model validation, with Open Finance entry scheduled for July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System"
+        },
+        {
+          "claim": "CMF identifies proposed technical changes including dynamic client registration, directory communications, versioning and transaction-throughput methodology.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF puts technical-annex modifications for the Open Finance System to public consultation",
+          "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/102547%3ACMF-pone-en-consulta-publica-modificaciones-al-Anexo-Tecnico-de-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.91,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_12daa88fddc67f1cf2e1",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-25T04:39:57.867705+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use the public CMF developer specifications and ATENA documentation to build a minimal local simulator covering one account-data flow, consent handling and one directory interaction. Apply for or access ATENA if eligibility permits; otherwise demonstrate against published schemas. Contact named participants or fintech engineering teams only after producing a reproducible failure report. Falsification test: spend no more than one day implementing a single endpoint and ask at least five Chilean fintech or banking engineers whether they would run it before ATENA/production testing; abandon if no one agrees to test with real or representative integration artifacts.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Participants preparing for the July 2027 regime will need repeatable integration and conformance testing before production participation. The narrow opportunity is not generic compliance consulting: it is a reusable test asset that validates API behavior, consent flows, directory interaction, version changes and throughput against published CMF specifications.",
+      "title": "ATENA-compatible Open Finance conformance test harness for Chilean fintechs",
+      "type": "infrastructure_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Offer a paid or sponsored pre-production test harness, test-data pack and failure-reporting workflow to a fintech, financial institution or technology vendor that needs to validate its implementation. Payer, pricing and procurement route are unverified; do not assume a sale until an identified participant confirms the need and budget.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-13T00:54:14.465305+00:00",
       "discovery_lens": "chile_technology_import",
       "estimated_capital": "",
@@ -14954,6 +15091,60 @@
       "type": "inventoryless_product_test",
       "unknowns": [],
       "value_capture_mechanism": "Potential spread between the operator's selling price and Flashdrop's supplier cost after delivery, platform, payment, tax, return and customer-acquisition costs. No net unit economics should be assumed from the displayed suggested prices.",
+      "verified_sales": null,
+      "vertical": "physical_distribution",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-25T04:39:57.745424+00:00",
+      "discovery_lens": "regulation_infrastructure",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "SII states that from October 25, 2025, foreign online goods up to USD 500 are subject to 19% VAT; registered platforms collect it and the import process is more expedited when VAT is collected at purchase.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "IVA Bienes: Servicio de Impuestos Internos",
+          "url": "https://www.sii.cl/destacados/iva_bienes/"
+        },
+        {
+          "claim": "CorreosChile states that Law 21.713 applies to international purchases from October 25, 2025 and describes the additional payment and notification process when the foreign platform is not registered.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Proceso de Internación e Impuestos",
+          "url": "https://www.correos.cl/proceso-de-internacion-e-impuestos"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.9,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_a3a3f38200124003a25c",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-25T04:39:57.867875+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Select one product category with no special permits and build a spreadsheet or API that classifies listings as: under/over USD 500, VAT collected at checkout or payable on import, and required customer messaging. Test 20 real listings from one foreign marketplace by comparing checkout tax treatment with CorreosChile/SII rules. Falsification test: ask three sellers or logistics operators to review the output and provide one live listing for audit; stop if they will not share a listing or cannot identify a costly classification error.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Cross-border sellers and marketplaces must distinguish checkout-collected VAT from import-collected VAT and communicate landed cost, documentation and delivery implications. A narrow executable wedge is a product-level rules and checkout-audit dataset for a defined category or seller cohort, not a broad import consultancy.",
+      "title": "Chile low-value import landed-cost and VAT-readiness layer for cross-border sellers",
+      "type": "compliance_data_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential payer is an identified cross-border seller, marketplace operator or logistics intermediary that needs SKU-level tax and delivery-rule checks. No buyer, price or recurring budget is evidenced; the opportunity should be treated as a validation target rather than a presumed business.",
       "verified_sales": null,
       "vertical": "physical_distribution",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
@@ -19122,60 +19313,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-30T14:50:32.776807+00:00",
-      "discovery_lens": "remote_paid_evaluation",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "Employer-hosted listing targets Spanish speakers in Chile, describes AI evaluation tasks, requires a skills test and PayPal, and states researchers tend to pay $30/hour per completed AI task.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Spanish - Fluent Speakers - AI Training - Concepción",
-          "url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4869418101"
-        },
-        {
-          "claim": "Provider page describes remote Spanish AI-training work, states weekly payments and no registration fee, and lists Spanish fluency, analytical writing, and a university degree as requirements.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Earn Money Translating Spanish for AI",
-          "url": "https://www.dataannotation.tech/spanish-es"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.88,
-      "falsification_conditions": [],
-      "geography": "Chile; remote, with a Concepción-specific listing",
-      "id": "opp_042d45b316edf1e31943",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-30T14:50:32.833316+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Apply through the Prolific-hosted Greenhouse listing, complete the skills verification, and confirm that the participant account can be used from Chile and that PayPal withdrawals are available before doing unpaid preparation. Lowest-cost falsification: complete only the initial application and eligibility check; stop if Chile access, payment method, age requirement, or task availability is not confirmed. No fee or deposit is indicated.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A Chile-based Spanish speaker with strong writing and attention to detail can test a paid-study route that monetizes language judgment rather than requiring a business or customer pipeline. Task allocation is conditional on passing suitability checks and is not guaranteed.",
-      "title": "Paid Spanish AI-training studies through Prolific",
-      "type": "remote_paid_evaluation",
-      "unknowns": [],
-      "value_capture_mechanism": "Payment for completed AI-training studies through the Prolific participant system; the listing requires a PayPal account and self-employed income declaration.",
-      "verified_sales": null,
-      "vertical": "general",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-09T04:40:22.514030+00:00",
       "discovery_lens": "adoption_lag",
       "estimated_capital": "",
@@ -20903,13 +21040,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-24T21:01:21.234139+00:00",
+  "generated_at": "2026-12-25T04:40:19.212163+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 185,
-  "reviewed_cards": 123,
+  "reviewed_cards": 124,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 487,
-  "watch": 302
+  "total_distinct_opportunities": 489,
+  "watch": 304
 }
