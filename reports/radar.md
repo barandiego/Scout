@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-25T15:53:07.420986+00:00
+Generated: 2026-12-25T21:25:27.173765+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 171
+- New this cycle: 179
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 699, ai 88, commerce 1, energy 630, robotics 382
+- Categories: agriculture 695, ai 86, commerce 1, energy 636, robotics 382
 
 ## Recently encountered signals
+
+### A Comparative Analysis of Battery Energy Storage System Sizing in Renewable-Integrated Power Grid Systems
+- Source: https://doi.org/10.1109/icefeet70000.2026.11840507
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
 
 ### Co-Design of a Shared Battery–Hydrogen Storage for Photovoltaic Households Under Intermittent Grid Supply: Aggregation Threshold and Relevance of Hydrogen
 - Source: https://doi.org/10.1016/j.ijhydene.2026.159415
@@ -454,10 +460,4 @@ Generated: 2026-12-25T15:53:07.420986+00:00
 - Source: https://doi.org/10.1016/j.est.2026.125942
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### alisherml/AI-Smart-Farming-Assistant
-- Source: https://github.com/alisherml/AI-Smart-Farming-Assistant
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
