@@ -11712,6 +11712,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-25T21:06:46.632127+00:00",
+      "discovery_lens": "business_model_migration",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that ATENA enables institutions to test integrations, digital credentials, participant-directory interactions and compliance preparation before the SFA’s scheduled July 2027 entry.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System"
+        },
+        {
+          "claim": "CMF identifies active implementation changes involving API fields, historical data, uptime, payment initiation, developer-portal details and a July 3, 2027 planned start.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF initiates public consultation on technical and regulatory adjustments to the Open Finance System",
+          "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas"
+        },
+        {
+          "claim": "CMF documentation lists standardized account, balance and transaction API endpoints and describes secure, consented access for PSBI and PSIP providers.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Avances en implementación regulatoria: SFA y Ley de Fraudes",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.9,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_f1a27575c5bf7e5ae3de",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-25T21:06:46.738657+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use CMF’s published API specifications and ATENA documentation to build a local test harness for one SFA workflow. Contact named participants or vendors through the CMF participant directory, developer ecosystem or public industry events only to request a technical discovery call; do not represent the service as CMF-approved. Lowest-cost falsification: build tests for the public account API specification, publish a sample conformance report using mocked data, and ask three Chilean fintech/API vendors whether the artifact addresses a currently budgeted pre-production requirement. Stop if the specifications are inaccessible, testable requirements are absent, or no prospective participant will review the sample.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Banks, fintechs and other prospective SFA participants will need repeatable technical evidence that their consent, authentication, API, security, availability and contingency flows work before production participation. The executable wedge is not generic consulting; it is a fixed-scope test harness, conformance report and remediation backlog for a narrow API or participant workflow.",
+      "title": "Chile Open Finance API conformance and sandbox testing for prospective PSBI/PSIP participants",
+      "type": "regulatory_infrastructure_wedge",
+      "unknowns": [],
+      "value_capture_mechanism": "A small operator could sell a narrowly defined implementation artifact—such as automated contract tests for account, balance and transaction endpoints plus consent and error-path evidence—to an identified prospective participant or integration vendor. No buyer, price or recurring revenue is established by the evidence.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-19T16:31:15.519969+00:00",
       "discovery_lens": "ai_open_source",
       "estimated_capital": "",
@@ -16859,60 +16920,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-30T14:50:32.777568+00:00",
-      "discovery_lens": "remote_paid_evaluation",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "CrowdGen/Appen-hosted listing requests native Chilean-Spanish speakers in Chile to record 400 sentences and states payment of $0.030 per completed unit.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Remote Work From Home: Record Chilean Spanish",
-          "url": "https://jobs.lever.co/appen/27404a7a-4fca-42e3-bae4-072148d17dce"
-        },
-        {
-          "claim": "Provider-hosted listing describes a fully remote Chilean-Spanish recording project, 400-sentence task, contractor status, and stated compensation of approximately $10–$12/hour with Payoneer and PayPal.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Audio Annotator- Chilean Spanish Recording (WFH remote)",
-          "url": "https://wizwizai.careers-page.com/jobs/1bdd95f3-53c1-4af2-9518-ed6d835244d4"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.83,
-      "falsification_conditions": [],
-      "geography": "Chile; fully remote",
-      "id": "opp_4ad89bd755e3b8334653",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-30T14:50:32.833463+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Apply only through the listed employer/project pages, confirm whether the project is still accepting Chile applicants, the exact number of accepted units, rejection rules, payout threshold, payment processor, age requirement, and expected total pay. Lowest-cost falsification: record or upload only a short qualification sample if requested and obtain written confirmation of the total compensation before completing all 400 sentences. Do not pay to apply.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "This is a narrowly defined, low-commitment data-collection task rather than recurring employment. The CrowdGen unit rate implies only about $12 gross for 400 accepted recordings before time and any payment costs; the WizWiz hourly claim requires verification because the two listings do not provide the same compensation basis.",
-      "title": "Chile-specific voice-data recording project",
-      "type": "remote_paid_evaluation",
-      "unknowns": [],
-      "value_capture_mechanism": "One-time or project-based payment for accepted voice recordings. No recurring work, guaranteed acceptance, or guaranteed effective hourly rate is evidenced.",
-      "verified_sales": null,
-      "vertical": "general",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-12-17T04:40:33.147590+00:00",
       "discovery_lens": "ai_open_source",
       "estimated_capital": "",
@@ -19937,6 +19944,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-25T21:06:46.632937+00:00",
+      "discovery_lens": "cost_curve",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The current text states that storage systems may provide complementary services, function as transmission-associated infrastructure, and operate in energy and capacity markets; it also permits charging withdrawals and distinguishes withdrawal and injection modes.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Decreto 125, Ministry of Energy, Chilean electrical-system regulations, current version",
+          "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1140253&idParte=10083525&idVersion=2026-06-17"
+        },
+        {
+          "claim": "The regulation addresses storage participation in complementary-service auctions or tenders and compatibility with energy-price arbitrage.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Decreto 113, complementary-services rules for storage systems",
+          "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=1129970.2020-01-01.0.0%23&nombrearchivo=Decreto-113_27-MAR-2019&radioExportar=Normas"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_064728c73b2e66cc636a",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-25T21:06:46.738987+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Start with public regulations and a spreadsheet model using one publicly identifiable Chilean storage or PV-plus-storage project. Produce a no-permission screening memo covering connection point, withdrawal/injection logic, complementary-service eligibility and missing data; then ask the project owner, engineering firm or market participant whether the memo is useful and what regulated professional work must be outsourced. Lowest-cost falsification: complete one screening from public documents and obtain written feedback from three project developers, EPC firms or electricity-market advisers. Stop if access to project data requires paid diligence before the screening is useful, or if every reviewed project already has an incumbent provider and no separable documentable task exists.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The regulatory change creates a concrete project-development and operating requirement: storage owners need to determine interconnection configuration, market eligibility, dispatch constraints and whether a project can stack complementary services with energy or capacity participation. A small operator can test a document-and-modeling wedge before owning assets: screen existing PV, industrial-load or storage projects for eligibility and prepare the technical package for a qualified electrical engineer, aggregator or market participant.",
+      "title": "Qualification and dispatch support for grid-connected battery storage projects in Chile",
+      "type": "market-entry_and_revenue-qualification",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential payment source is an existing storage, renewable-generation or industrial-energy project seeking interconnection, market participation or investment diligence. The evidence does not establish a standard price, buyer commitment or project-level margin.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-03T11:37:46.258456+00:00",
       "discovery_lens": "mining_materials",
       "estimated_capital": "",
@@ -21124,13 +21185,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-25T15:29:10.773091+00:00",
+  "generated_at": "2026-12-25T21:06:59.532030+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 185,
+  "rejected_excluded": 186,
   "reviewed_cards": 125,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 490,
-  "watch": 305
+  "total_distinct_opportunities": 492,
+  "watch": 306
 }

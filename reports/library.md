@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-25T15:29:10.773091+00:00
+Generated: 2026-12-25T21:06:59.532030+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 305 (0 HQ survivors, 305 watches)
-- Rejected opportunities excluded: 185
+- Active research: 306 (0 HQ survivors, 306 watches)
+- Rejected opportunities excluded: 186
 - Critic-and-judge reviewed: 125
 - Autonomous execution authorization: 0
 
@@ -1373,6 +1373,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://teclazo.com/blog/que-vender-en-mercado-libre-chile-2026; https://developers.mercadolibre.cl/en_us/manage-project-apps/trends; https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf
 
+### Chile Open Finance API conformance and sandbox testing for prospective PSBI/PSIP participants [opp_f1a27575c5bf7e5ae3de]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Banks, fintechs and other prospective SFA participants will need repeatable technical evidence that their consent, authentication, API, security, availability and contingency flows work before production participation. The executable wedge is not generic consulting; it is a fixed-scope test harness, conformance report and remediation backlog for a narrow API or participant workflow.
+- Value capture: A small operator could sell a narrowly defined implementation artifact—such as automated contract tests for account, balance and transaction endpoints plus consent and error-path evidence—to an identified prospective participant or integration vendor. No buyer, price or recurring revenue is established by the evidence.
+- Participation hypothesis: Use CMF’s published API specifications and ATENA documentation to build a local test harness for one SFA workflow. Contact named participants or vendors through the CMF participant directory, developer ecosystem or public industry events only to request a technical discovery call; do not represent the service as CMF-approved. Lowest-cost falsification: build tests for the public account API specification, publish a sample conformance report using mocked data, and ask three Chilean fintech/API vendors whether the artifact addresses a currently b
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
+
 ### Chile Open Finance API conformance-testing harness for early participants [opp_fa6e97e559b7ba83decd]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Financial institutions and prospective information/payment service providers have a defined technical target and a pre-production environment, creating a narrow opportunity for a reusable test-data generator, API contract tester, consent-flow simulator, and regression suite rather than a broad consulting practice.
@@ -2273,16 +2283,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://jobs.telusdigital.com/jobs/18154786-online-data-analyst-chile; https://jobs.telusdigital.com/search/jobs/in/country/chile
 
-### Chile-specific voice-data recording project [opp_4ad89bd755e3b8334653]
-- Status: WATCH_REQUIRES_VALIDATION | general | Chile; fully remote
-- Thesis: This is a narrowly defined, low-commitment data-collection task rather than recurring employment. The CrowdGen unit rate implies only about $12 gross for 400 accepted recordings before time and any payment costs; the WizWiz hourly claim requires verification because the two listings do not provide the same compensation basis.
-- Value capture: One-time or project-based payment for accepted voice recordings. No recurring work, guaranteed acceptance, or guaranteed effective hourly rate is evidenced.
-- Participation hypothesis: Apply only through the listed employer/project pages, confirm whether the project is still accepting Chile applicants, the exact number of accepted units, rejection rules, payout threshold, payment processor, age requirement, and expected total pay. Lowest-cost falsification: record or upload only a short qualification sample if requested and obtain written confirmation of the total compensation before completing all 400 sentences. Do not pay to apply.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://jobs.lever.co/appen/27404a7a-4fca-42e3-bae4-072148d17dce; https://wizwizai.careers-page.com/jobs/1bdd95f3-53c1-4af2-9518-ed6d835244d4
-
 ### Commercially reusable agent-skill packaging for one narrow workflow [opp_962781af4dc16e82949e]
 - Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Global; possible Chile localization
 - Thesis: The technical distribution cost of packaging a repeatable workflow has fallen: a small operator can ship an installable skill plus tests and examples rather than repeatedly performing the workflow manually. However, the evidence does not establish marketplace demand, paid distribution, or defensible differentiation.
@@ -2842,6 +2842,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm; https://investors.quantaservices.com/news-events/press-releases/detail/390/quanta-services-reports-fourth-quarter-and-full-year-2025-results
+
+### Qualification and dispatch support for grid-connected battery storage projects in Chile [opp_064728c73b2e66cc636a]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile
+- Thesis: The regulatory change creates a concrete project-development and operating requirement: storage owners need to determine interconnection configuration, market eligibility, dispatch constraints and whether a project can stack complementary services with energy or capacity participation. A small operator can test a document-and-modeling wedge before owning assets: screen existing PV, industrial-load or storage projects for eligibility and prepare the technical package for a qualified electrical engineer, aggregator or market p
+- Value capture: Potential payment source is an existing storage, renewable-generation or industrial-energy project seeking interconnection, market participation or investment diligence. The evidence does not establish a standard price, buyer commitment or project-level margin.
+- Participation hypothesis: Start with public regulations and a spreadsheet model using one publicly identifiable Chilean storage or PV-plus-storage project. Produce a no-permission screening memo covering connection point, withdrawal/injection logic, complementary-service eligibility and missing data; then ask the project owner, engineering firm or market participant whether the memo is useful and what regulated professional work must be outsourced. Lowest-cost falsification: complete one screening from public documents and obtain written feedback from three project deve
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.bcn.cl/leychile/Navegar?idNorma=1140253&idParte=10083525&idVersion=2026-06-17; https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResul
 
 ### Rare-earth magnet scrap aggregation for U.S. hydrometallurgical recyclers [opp_c8e6aafdbd5e82e3b4e5]
 - Status: WATCH_REQUIRES_VALIDATION | general | United States

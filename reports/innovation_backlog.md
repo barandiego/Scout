@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 305
+Candidates: 306
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -700,6 +700,18 @@ Candidates: 305
 - Possible initial budget:
 - Source URLs: https://www.iea.org/files/2fcd8719-121f-4248-914a-75ea2485be21/Chile2050EnergyTransitionRoadmap.pdf; https://doi.org/10.1016/j.est.2026.125203
 
+## Qualification and dispatch support for grid-connected battery storage projects in Chile
+- Status: watch | energy_infrastructure
+- Current idea: The regulatory change creates a concrete project-development and operating requirement: storage owners need to determine interconnection configuration, market eligibility, dispatch constraints and whether a project can stack complementary services with energy or capacity participation. A small operator can test a document-and-modeling wedge before owning assets: screen existing PV, industrial-load or storage projects for eligibility and prepare the technical package for a qualified electrical engineer, aggregator or market participant.
+- Potential economic capture: Potential payment source is an existing storage, renewable-generation or industrial-energy project seeking interconnection, market participation or investment diligence. The evidence does not establish a standard price, buyer commitment or project-level margin.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.bcn.cl/leychile/Navegar?idNorma=1140253&idParte=10083525&idVersion=2026-06-17; https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=1129970.2020-01-01.0.0%23&nombrearchivo=Decreto-113_27-MAR-2019&radioExportar=Normas
+
 ## Regional EV-charging procurement and installation bid-monitoring wedge
 - Status: watch | energy_infrastructure
 - Current idea: The actionable opportunity is not owning charging assets on speculation; it is identifying, qualifying, and packaging small regional charger-installation opportunities for licensed electrical contractors, property owners, or equipment suppliers. The sources establish public-program and procurement activity, but not contract value, margins, or repeat demand.
@@ -927,18 +939,6 @@ Candidates: 305
 - Critical gaps: The actual Chile-specific hourly rate after qualification.; Whether the USD 25/hour figure applies to Chilean workers or only the referenced U.S.-Spanish core project.; Acceptance rate and the share of applicants who receive project access.
 - Possible initial budget:
 - Source URLs: https://app.outlier.ai/opportunities/4505547005?referring_user=e564fcad286749c279b44e3284ca188b025ffb9e1a5d03d6c93cfbb1a908a1520034423690724c21b7d4ae35ef92f68a; https://app.outlier.ai/login?job_post_id=4476998005
-
-## Chile-specific voice-data recording project
-- Status: watch | general
-- Current idea: This is a narrowly defined, low-commitment data-collection task rather than recurring employment. The CrowdGen unit rate implies only about $12 gross for 400 accepted recordings before time and any payment costs; the WizWiz hourly claim requires verification because the two listings do not provide the same compensation basis.
-- Potential economic capture: One-time or project-based payment for accepted voice recordings. No recurring work, guaranteed acceptance, or guaranteed effective hourly rate is evidenced.
-- **Research routes to test (NOT validated claims):**
-  - Name a specific payer, customer job and credible reason existing alternatives fail.
-  - Choose a low-cost differentiation wedge (availability, price, experience, distribution or technology).
-  - Test channel, willingness to pay, ownership and contribution margin before building.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://jobs.lever.co/appen/27404a7a-4fca-42e3-bae4-072148d17dce; https://wizwizai.careers-page.com/jobs/1bdd95f3-53c1-4af2-9518-ed6d835244d4
 
 ## CMS is advancing standardized payer APIs and interoperability requirements
 - Status: watch | general
@@ -1491,6 +1491,18 @@ Candidates: 305
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
+
+## Chile Open Finance API conformance and sandbox testing for prospective PSBI/PSIP participants
+- Status: watch | open_finance_chile
+- Current idea: Banks, fintechs and other prospective SFA participants will need repeatable technical evidence that their consent, authentication, API, security, availability and contingency flows work before production participation. The executable wedge is not generic consulting; it is a fixed-scope test harness, conformance report and remediation backlog for a narrow API or participant workflow.
+- Potential economic capture: A small operator could sell a narrowly defined implementation artifact—such as automated contract tests for account, balance and transaction endpoints plus consent and error-path evidence—to an identified prospective participant or integration vendor. No buyer, price or recurring revenue is established by the evidence.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
 
 ## Chile Open Finance API conformance test harness for regulated participants
 - Status: watch | open_finance_chile

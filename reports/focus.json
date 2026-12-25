@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-25T15:29:10.773091+00:00",
+  "generated_at": "2026-12-25T21:06:59.532030+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 122,
+      "other_cards_in_theme": 123,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -21,7 +21,7 @@
     },
     {
       "opportunity_id": "opp_7ea6a495427da87c8c5c",
-      "other_cards_in_theme": 30,
+      "other_cards_in_theme": 31,
       "reviewed": true,
       "status": "watch",
       "theme": "energy_infrastructure",
@@ -103,15 +103,15 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 123,
-      "share": 0.403,
+      "cards": 124,
+      "share": 0.405,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 132,
+  "theme_count": 131,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -201,6 +201,7 @@
         "opp_38939e057b7ede352444",
         "opp_bf9d3af5f8ea5c1e8931",
         "opp_9199bfbd8bf13c6f2d96",
+        "opp_f1a27575c5bf7e5ae3de",
         "opp_993ac5d080c7042af44c",
         "opp_82f282d8dc0896390ee7",
         "opp_92eda67d89877601fa5b",
@@ -239,7 +240,7 @@
         "opp_117a9c0aef934ba77868",
         "opp_12daa88fddc67f1cf2e1"
       ],
-      "count": 123,
+      "count": 124,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 73,
       "theme": "chile_open_finance"
@@ -276,9 +277,10 @@
         "opp_72cb7e3a8238e9525cdb",
         "opp_694eafd609a3c4b801d4",
         "opp_ea7c6177f803c409dc74",
-        "opp_33e0b39937391ad67cf7"
+        "opp_33e0b39937391ad67cf7",
+        "opp_064728c73b2e66cc636a"
       ],
-      "count": 31,
+      "count": 32,
       "representative_id": "opp_7ea6a495427da87c8c5c",
       "reviewed_count": 10,
       "theme": "energy_infrastructure"
@@ -882,15 +884,6 @@
     },
     {
       "all_opportunity_ids": [
-        "opp_4ad89bd755e3b8334653"
-      ],
-      "count": 1,
-      "representative_id": "opp_4ad89bd755e3b8334653",
-      "reviewed_count": 0,
-      "theme": "general:specific_voice_data"
-    },
-    {
-      "all_opportunity_ids": [
         "opp_1426f3e0ac915111a8b6"
       ],
       "count": 1,
@@ -1475,6 +1468,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 305,
+  "total_original_cards": 306,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }
