@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-26T14:41:14.509727+00:00
+Generated: 2026-12-26T19:56:24.297179+00:00
 
-- outcome: DEGRADED_SUCCESS
+- outcome: SUCCESS
 - ok: True
-- lenses: ['seller_supply_gap', 'chile_technology_import', 'early_adoption_investing']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['market_positioning', 'asset_ownership', 'nfc_smart_commerce']
+- raw_candidates: 0
+- parseable_candidates: 0
+- normalized_candidates: 0
 - normalization_rejected: 0
-- grounded_sources: 6
+- grounded_sources: 0
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 0
 - critic_reviews: 1
 - judge_reviews: 0
 - survivors: 0
-- watches: 4
-- rejected: 0
-- errors_by_stage: {'critic': 1}
+- watches: 0
+- rejected: 1
+- errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.0292507
+- cost_usd: 0.0274411
 - cost_uncertain: False
-- budget_remaining_usd: 0.0507493
+- budget_remaining_usd: 0.0525589
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -57,8 +57,7 @@ No survivors. Scout does not manufacture a daily winner.
 {
   "notes": [
     "deep_review_lane=backlog",
-    "research_queue_unreviewed=169",
-    "critic:invalid_decision"
+    "research_queue_unreviewed=168"
   ],
   "stages": [
     {
@@ -66,117 +65,88 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 25,
+      "grounded_source_count": 14,
       "search_source_urls": [
-        "https://arc2.morningstar.com.au/Document/Preview/291827",
-        "https://bluerobotics.com/distributors/adentu-ingenieria-spa/",
-        "https://chile.ahk.de/es/socios/guia-de-socios/ceres",
-        "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-441091/0001193125-26-441091.pdf",
-        "https://moneyweek.com/investing/investment-trends",
-        "https://moneyweek.com/investments/share-tips/where-to-invest-moneyweek-writers-tips",
-        "https://moneyweek.com/investments/where-to-invest",
-        "https://mundos-virtuales.com/en/",
-        "https://smartcherry.cl/en/proveedores/unitec/",
-        "https://tecmundo.com/robot-para-la-agricultura",
-        "https://www.agrotechagricola.cl/",
-        "https://www.axios.com/newsletters/axios-closer-a57ee9ef-ea44-4117-8019-7abda916cf34",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=6478dda17297672085fb49eb6ad0fda4VFdwQmVVNXFRVEZOUkUweFQxUmpkMDlCUFQwPQ%3D%3D&secuencia=-1&t=1781887982",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.expocorma.cl/descargas/catalogo_expocorma_2026.pdf",
-        "https://www.kiplinger.com/investing/live/spacex-ipo-spcx-stock-updates-and-commentary",
-        "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today",
-        "https://www.kiplinger.com/investing/stocks/the-best-nasdaq-stocks-to-buy-for-long-term-upside",
-        "https://www.kiplinger.com/investing/tech-stocks/ai-investing-in-2027-5-predictions-from-a-tech-pro",
-        "https://www.klever-robotics.com/",
-        "https://www.linkedin.com/posts/impaqt-robotics_casemagiq-vaqgrip-cobotizur-activity-7460615480177803265-daym",
-        "https://www.qimarox.com/pat-industrial-solutions/"
+        "https://imperionfc.cl/collections/tarjetas/products/tarjeta-nfc-metalica-white-ntag-215-1356-mhz",
+        "https://linkin.cl/",
+        "https://linktap.cl/",
+        "https://nfcnexo.cl/",
+        "https://popl.cl/en/",
+        "https://popl.cl/es/",
+        "https://tarjetas-nfc.com/precios",
+        "https://tnfc.cl/",
+        "https://www.citytap.cl/pdf/CITYTAP_TARJETAYDOMO_LEADNET.pdf",
+        "https://www.mercadolibre.cl/tarjeta-inteligente-nfc-nexo-perfil-y-documentos-vehiculos/up/MLCU5259520646?picker=true",
+        "https://www.perfiltap.com/",
+        "https://www.smartnfc.cl/",
+        "https://www.subrei.gob.cl/docs/default-source/cuentas-p%C3%BAblicas-participativas/cpp2025_8_julio_2026.pdf",
+        "https://www.tuk.cl/es-cl/pages/para-empresas"
       ]
     },
     {
-      "index": 0,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
-      "index": 2,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
+      "stage": "critic",
+      "candidate_id": "opp_91d2d1e9524976272e95",
+      "response_status": "completed",
+      "incomplete_reason": "",
+      "grounded_source_count": 19,
+      "search_source_urls": [
+        "https://bondoro.com/content/files/2026/05/Trinseo_Deck-Summary_5.29.26-1.pdf",
+        "https://documents.elevenflo.com/uuid_database_8_14_23/713aa3fe-079f-4805-bff3-04f08fc633ff.pdf",
+        "https://documents.elevenflo.com/uuid_database_8_14_23/713aa3fe-079f-4805-bff3-04f08fc633ff.pdf",
+        "https://s29.q4cdn.com/805102073/files/doc_downloads/2026/10/Directors-Report-and-Financial-Statements.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000087666126000266/0000876661-26-000266-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000087666126000266/ruleprovisionnotice.htm",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000087666126000266/xslF25X02/primary_doc.xml",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000110465926022537/tse-20260302x8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000110465926027518/tse-20251231x10k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000110465926049440/tse-20251231x10ka.htm",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000110465926060590/tm2614481d1_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000110465926060590/tm2614481d1_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000110465926066376/tm2615591d1_8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000110465926066376/tm2615591d1_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000110465926066376/tm2615591d1_ex99-2.htm",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000110465926068944/tm2615985d1_8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000110465926092456/tm265903d2_ars.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1519061/000110465926124268/tse-20260930x10q.htm",
+        "https://www.sec.gov/Archives/edgar/data/1839530/000110465926051784/tm2613057d1_ars.pdf"
+      ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_2a886a90b40548f7a2a1",
-      "response_status": "completed",
-      "incomplete_reason": "",
-      "grounded_source_count": 0,
-      "search_source_urls": []
+      "candidate_id": "opp_91d2d1e9524976272e95",
+      "coercions": [
+        "contrary_evidence"
+      ]
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 199,
-      "cache_write_tokens": 5777,
+      "reasoning_tokens": 161,
+      "cache_write_tokens": 5265,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01517345,
+      "cumulative_cost_usd": 0.01316325,
       "model": "gpt-5.6-luna",
-      "input_tokens": 14211,
+      "input_tokens": 13468,
       "cached_tokens": 0,
-      "output_tokens": 1702,
+      "output_tokens": 172,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01517345
+      "estimated_cost_usd": 0.01316325
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 166,
-      "cache_write_tokens": 5353,
+      "reasoning_tokens": 239,
+      "cache_write_tokens": 5281,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0292507,
+      "cumulative_cost_usd": 0.0274411,
       "model": "gpt-5.6-luna",
-      "input_tokens": 9700,
+      "input_tokens": 13367,
       "cached_tokens": 0,
-      "output_tokens": 1558,
+      "output_tokens": 1117,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01407725
+      "estimated_cost_usd": 0.01427785
     }
   ]
 }
