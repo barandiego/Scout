@@ -1,16 +1,34 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-26T20:14:57.661104+00:00
+Generated: 2026-12-26T23:51:15.477512+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 175
+- New this cycle: 173
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 689, ai 93, commerce 1, energy 639, robotics 378
+- Categories: agriculture 695, ai 91, commerce 1, energy 633, robotics 380
 
 ## Recently encountered signals
+
+### Flexible and resilient microgrid scheduling with battery and electric vehicle energy storage and deferrable demand under renewable variability and grid outages
+- Source: https://doi.org/10.1016/j.est.2026.126467
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### Damylare/Smart-Farming-information-System
+- Source: https://github.com/Damylare/Smart-Farming-information-System
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### virtual-labs/exp-irrigation-scheduling-crop-dei
+- Source: https://github.com/virtual-labs/exp-irrigation-scheduling-crop-dei
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### basavarajbassu773-hub/my-first-project
 - Source: https://github.com/basavarajbassu773-hub/my-first-project
@@ -440,24 +458,6 @@ Generated: 2026-12-26T20:14:57.661104+00:00
 
 ### adabalaarchana74-create/AI-Powered-Smart-Agriculture-Guidance-Application
 - Source: https://github.com/adabalaarchana74-create/AI-Powered-Smart-Agriculture-Guidance-Application
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Raushan10012/Privacy-Preserving-Smart-Agriculture-System
-- Source: https://github.com/Raushan10012/Privacy-Preserving-Smart-Agriculture-System
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Ritik-006/JAL-SMART-AI2.0
-- Source: https://github.com/Ritik-006/JAL-SMART-AI2.0
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### ahmadzubairebadi/agrinova-flutter-smart-farming-app
-- Source: https://github.com/ahmadzubairebadi/agrinova-flutter-smart-farming-app
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
