@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-26T06:23:18.326298+00:00
+Generated: 2026-12-26T15:01:47.732735+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 187
+- New this cycle: 172
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 691, ai 93, commerce 1, energy 638, robotics 377
+- Categories: agriculture 690, ai 93, commerce 1, energy 639, robotics 377
 
 ## Recently encountered signals
+
+### maruthi200575/Dhartimitr-
+- Source: https://github.com/maruthi200575/Dhartimitr-
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Energy Management of an Agricultural Microgrid with Photovoltaic Generation and Battery Storage for Power Supply Resilience
 - Source: https://doi.org/10.54929/reicst-conf-2026-11-27-12-02
@@ -452,12 +458,6 @@ Generated: 2026-12-26T06:23:18.326298+00:00
 
 ### sandeep52003/Hydroponics-IoT-Based-Farming
 - Source: https://github.com/sandeep52003/Hydroponics-IoT-Based-Farming
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### darshika-03/Agriculture_website
-- Source: https://github.com/darshika-03/Agriculture_website
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
