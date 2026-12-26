@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-25T21:25:27.173765+00:00
+Generated: 2026-12-26T06:23:18.326298+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 179
+- New this cycle: 187
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 695, ai 86, commerce 1, energy 636, robotics 382
+- Categories: agriculture 691, ai 93, commerce 1, energy 638, robotics 377
 
 ## Recently encountered signals
+
+### Energy Management of an Agricultural Microgrid with Photovoltaic Generation and Battery Storage for Power Supply Resilience
+- Source: https://doi.org/10.54929/reicst-conf-2026-11-27-12-02
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### poojitha200631/Smart-Farming-Assistant
+- Source: https://github.com/poojitha200631/Smart-Farming-Assistant
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### A Comparative Analysis of Battery Energy Storage System Sizing in Renewable-Integrated Power Grid Systems
 - Source: https://doi.org/10.1109/icefeet70000.2026.11840507
@@ -448,16 +460,4 @@ Generated: 2026-12-25T21:25:27.173765+00:00
 - Source: https://github.com/darshika-03/Agriculture_website
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Yuvaraj13923/SmartAgri
-- Source: https://github.com/Yuvaraj13923/SmartAgri
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Four-stage adaptive robust-stochastic coordination of multi-hub energy microgrids with integrated battery and hydrogen storage using a nested decomposition approach with dual-reser
-- Source: https://doi.org/10.1016/j.est.2026.125942
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
