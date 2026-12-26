@@ -1,10 +1,10 @@
 # Scout — opportunity library
 
-Generated: 2026-12-26T04:37:03.017935+00:00
+Generated: 2026-12-26T14:41:15.098943+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 308 (0 HQ survivors, 308 watches)
+- Active research: 311 (0 HQ survivors, 311 watches)
 - Rejected opportunities excluded: 187
 - Critic-and-judge reviewed: 125
 - Autonomous execution authorization: 0
@@ -1598,7 +1598,7 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Thesis: The evidence supports testing a narrowly positioned accessibility/convenience bundle rather than another generic bathroom store. Demand for the exact bundle, conversion rate, delivery economics, returns, and legal/commercial permissions remain unverified.
 - Value capture: Sell a single localized offer—such as an elderly-care or renter-friendly bathroom-upgrade kit—using supplier-fulfilled products. The potential value capture is the spread between the publicly observable retail price and the supplier quote after marketplace/payment/shipping/returns costs; no margin is assumed until a written quote and completed test order are obtained.
 - Participation hypothesis: First contact Flashdrop and request, in writing, the exact landed supplier cost, available Chilean stock, dispatch SLA, return/warranty process, neutral or white-label packaging, and permission to resell the specific bidet and grab-bar SKUs. Separately verify that the products can legally and safely be marketed for the intended use. Before ads or Shopify, publish one compliant MercadoLibre or WhatsApp listing with a transparent price and collect at least five qualified inquiries or one paid order. Falsify if the supplier will not confirm stock/
-- Critic/judge: deferred_by_review_cap
+- Critic/judge: critic_invalid_output
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.mercadolibre.cl/mas-vendidos/MLC1616; https://proveedores.flashdrop.cl/; https://www.zagaimp.com/
@@ -1872,6 +1872,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html; https://www.losandes.com.ar/economia/comprar-chile-manera-online-como-funcionan-los-envios-la-argentina-n5955924
+
+### ATENA interoperability test harness for Chilean financial institutions [opp_ae47813de09751748896]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Financial institutions and prospective regulated participants will need practical integration testing, consent-flow validation, directory interoperability checks, and evidence of technical readiness before production participation.
+- Value capture: A narrowly scoped implementation asset: an ATENA-compatible test suite, mock participant-directory environment, consent and data-sharing test cases, and compliance-readiness report sold as a fixed-fee technical validation package. No buyer, price, margin, or permission is assumed.
+- Participation hypothesis: Build a small demonstrator using publicly available CMF technical materials and mock data only. Contact potential SFA participants or fintech developers through public channels and offer a no-cost 30-minute readiness diagnostic; proceed only if at least two independent organizations confirm a concrete testing problem and agree to review the demonstrator. The lowest-cost falsification step is to inspect ATENA documentation, reproduce one interoperability test with synthetic data, and seek three written expressions of interest before building pro
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640
 
 ### ATENA-compatible Open Finance conformance test harness for Chilean fintechs [opp_12daa88fddc67f1cf2e1]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -2523,6 +2533,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://arxiv.org/abs/2509.25056; https://www.lccmr.mn.gov/projects/2024/approved_work_plans/2024-076_approved_workplan.pdf
 
+### Independent technical integration around Chilean agricultural robotics and automation deployments [opp_5d9198d12a13de17a14b]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile
+- Thesis: The evidence supports a narrower opportunity than importing an undistributed product: low-capital subcontracted commissioning, data integration, spare-parts coordination, operator training, or maintenance for existing deployments. Seller scarcity is not established.
+- Value capture: Charge for a specific deployment-support asset or service only after identifying an installed system with an unresolved operational task, such as sensor-data export, field calibration, preventive-maintenance documentation, or operator training. No buyer or pricing is assumed.
+- Participation hypothesis: Map one local distributor’s installed-product ecosystem, then interview five operators or technicians about one recurring support failure. Create a single diagnostic checklist or integration adapter using vendor-approved interfaces only. Falsify cheaply by asking distributors whether they already provide the proposed support and whether they would refer a trial customer; abandon if no concrete gap or referral route appears.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://chile.ahk.de/es/socios/guia-de-socios/ceres; https://smartcherry.cl/en/proveedores/unitec/
+
 ### Interconnection-queue heatmap and cluster-readiness screening dataset for battery and solar developers [opp_1ea90f46c4dff6ae0e7e]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
 - Thesis: Developers must spend more effort before entering or remaining in an interconnection queue, while public heatmaps and queue data create a basis for structured site-screening and withdrawal-risk analysis. The opportunity is not generic consulting: it is a repeatable dataset that ranks candidate nodes and flags readiness, deposit, queue, and upgrade-risk conditions.
@@ -2922,6 +2942,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.invernadero.cl/inicio/183-invernadero-hidroponico-100-mts2-.html; https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF
+
+### Semiconductor-test exposure through Teradyne with a dated AI-driven demand inflection [opp_c81ac34afd261eb5e72c]
+- Status: WATCH_REQUIRES_VALIDATION | public_markets | United States/global
+- Thesis: The mechanism is not generic AI exposure but increased testing intensity and validation complexity for AI accelerators, HBM, advanced packaging, and high-speed interconnects. A public-market participant can access this through TER, subject to valuation and cyclical downside.
+- Value capture: Potential equity appreciation or avoided mispricing if semiconductor-test demand remains durable; downside includes customer concentration, semiconductor-cycle reversal, export restrictions, execution risk, and valuation compression. This is a researchable security, not a recommendation or guaranteed edge.
+- Participation hypothesis: Read Teradyne’s latest SEC filing, compare reported semiconductor-test growth with Advantest filings and industry order data, and build a simple bear/base/bull model using revenue growth, operating margin, and valuation multiples. The lowest-cost falsification step is to identify whether the reported growth is mostly one customer or a temporary inventory cycle; do not buy unless the thesis survives a conservative downside case and the security is available through the operator’s broker.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-441091/0001193125-26-441091.pdf; https://arc2.morningstar.com.au/Document/Preview/291827
 
 ### Shared-use pilot and service route for small specialty-crop growers priced out of agribots [opp_71b1e39898082ad0dcf6]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States specialty-crop regions; initial local cluster required

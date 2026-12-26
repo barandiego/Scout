@@ -13087,8 +13087,8 @@
       "geography": "Chile",
       "id": "opp_2a886a90b40548f7a2a1",
       "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-30T20:24:46.698276+00:00",
+      "judgment": "critic_invalid_output",
+      "last_record_updated_at": "2026-12-26T14:41:14.227487+00:00",
       "material_update": false,
       "missing_execution_proof": [
         "independent_critic_and_judge",
@@ -14712,6 +14712,60 @@
       "value_capture_mechanism": "Potential fixed coordination fee or referral/lead fee, but willingness to pay, retailer referral permissions, taxes, consumer-protection obligations, and feasible pickup handoff economics are unverified.",
       "verified_sales": null,
       "vertical": "geographic_arbitrage",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-26T14:40:56.265862+00:00",
+      "discovery_lens": "chile_technology_import",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that ATENA allows institutions to test integrations, use the participant directory, and validate business models for Chile’s Open Finance System.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System"
+        },
+        {
+          "claim": "CMF identifies July 2027 as the planned entry into force and describes preparatory steps, participating entity categories, and pre-registration.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Preguntas Frecuentes: Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.88,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_ae47813de09751748896",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-26T14:40:56.421618+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Build a small demonstrator using publicly available CMF technical materials and mock data only. Contact potential SFA participants or fintech developers through public channels and offer a no-cost 30-minute readiness diagnostic; proceed only if at least two independent organizations confirm a concrete testing problem and agree to review the demonstrator. The lowest-cost falsification step is to inspect ATENA documentation, reproduce one interoperability test with synthetic data, and seek three written expressions of interest before building production software.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Financial institutions and prospective regulated participants will need practical integration testing, consent-flow validation, directory interoperability checks, and evidence of technical readiness before production participation.",
+      "title": "ATENA interoperability test harness for Chilean financial institutions",
+      "type": "regulatory_implementation_wedge",
+      "unknowns": [],
+      "value_capture_mechanism": "A narrowly scoped implementation asset: an ATENA-compatible test suite, mock participant-directory environment, consent and data-sharing test cases, and compliance-readiness report sold as a fixed-fee technical validation package. No buyer, price, margin, or permission is assumed.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -18230,6 +18284,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-26T14:40:56.267097+00:00",
+      "discovery_lens": "chile_technology_import",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CERES represents international agricultural technology brands in Chile, including LELY robotics and PTx precision agriculture, with nationwide distribution and technical support.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "CERES – Tecnología agrícola y mecanización de precisión en Chile",
+          "url": "https://chile.ahk.de/es/socios/guia-de-socios/ceres"
+        },
+        {
+          "claim": "UNITEC Chile supplies fruit-processing automation, robotics, traceability, and machine-vision systems to Chilean horticultural operations.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "UNITEC - Smartcherry",
+          "url": "https://smartcherry.cl/en/proveedores/unitec/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.72,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_5d9198d12a13de17a14b",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-26T14:40:56.422032+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Map one local distributor’s installed-product ecosystem, then interview five operators or technicians about one recurring support failure. Create a single diagnostic checklist or integration adapter using vendor-approved interfaces only. Falsify cheaply by asking distributors whether they already provide the proposed support and whether they would refer a trial customer; abandon if no concrete gap or referral route appears.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The evidence supports a narrower opportunity than importing an undistributed product: low-capital subcontracted commissioning, data integration, spare-parts coordination, operator training, or maintenance for existing deployments. Seller scarcity is not established.",
+      "title": "Independent technical integration around Chilean agricultural robotics and automation deployments",
+      "type": "local_integration_service",
+      "unknowns": [],
+      "value_capture_mechanism": "Charge for a specific deployment-support asset or service only after identifying an installed system with an unresolved operational task, such as sensor-data export, field calibration, preventive-maintenance documentation, or operator training. No buyer or pricing is assumed.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-10-31T14:18:14.336050+00:00",
       "discovery_lens": "regulation_infrastructure",
       "estimated_capital": "",
@@ -20390,6 +20498,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-26T14:40:56.268200+00:00",
+      "discovery_lens": "early_adoption_investing",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Teradyne reports semiconductor-test revenue above $1 billion for the third consecutive quarter, 77% year-over-year growth, and collaboration involving advanced packaging, HBM, silicon photonics, and AI data-center equipment.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Teradyne 10-Q, October 30, 2026",
+          "url": "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-441091/0001193125-26-441091.pdf"
+        },
+        {
+          "claim": "Morningstar’s analysis describes AI-silicon volume growth, rising manufacturing complexity, and a concentrated semiconductor-test market dominated by Advantest and Teradyne, while noting valuation and market-rotation risks.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Equity Best Ideas September 2026",
+          "url": "https://arc2.morningstar.com.au/Document/Preview/291827"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.79,
+      "falsification_conditions": [],
+      "geography": "United States/global",
+      "id": "opp_c81ac34afd261eb5e72c",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-26T14:40:56.421881+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Read Teradyne’s latest SEC filing, compare reported semiconductor-test growth with Advantest filings and industry order data, and build a simple bear/base/bull model using revenue growth, operating margin, and valuation multiples. The lowest-cost falsification step is to identify whether the reported growth is mostly one customer or a temporary inventory cycle; do not buy unless the thesis survives a conservative downside case and the security is available through the operator’s broker.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The mechanism is not generic AI exposure but increased testing intensity and validation complexity for AI accelerators, HBM, advanced packaging, and high-speed interconnects. A public-market participant can access this through TER, subject to valuation and cyclical downside.",
+      "title": "Semiconductor-test exposure through Teradyne with a dated AI-driven demand inflection",
+      "type": "public_equity_watchlist",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential equity appreciation or avoided mispricing if semiconductor-test demand remains durable; downside includes customer concentration, semiconductor-cycle reversal, export restrictions, execution risk, and valuation compression. This is a researchable security, not a recommendation or guaranteed edge.",
+      "verified_sales": null,
+      "vertical": "public_markets",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-04T20:18:50.700579+00:00",
       "discovery_lens": "adoption_lag",
       "estimated_capital": "",
@@ -21307,13 +21469,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-26T04:37:03.017935+00:00",
+  "generated_at": "2026-12-26T14:41:15.098943+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 187,
   "reviewed_cards": 125,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 495,
-  "watch": 308
+  "total_distinct_opportunities": 498,
+  "watch": 311
 }

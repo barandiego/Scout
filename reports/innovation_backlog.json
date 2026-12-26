@@ -4354,6 +4354,42 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Build a small demonstrator using publicly available CMF technical materials and mock data only. Contact potential SFA participants or fintech developers through public channels and offer a no-cost 30-minute readiness diagnostic; proceed only if at least two independent organizations confirm a concrete testing problem and agree to review the demonstrator. The lowest-cost falsification step is to inspect ATENA documentation, reproduce one interoperability test with synthetic data, and seek three written expressions of interest before building production software.",
+      "current_thesis": "Financial institutions and prospective regulated participants will need practical integration testing, consent-flow validation, directory interoperability checks, and evidence of technical readiness before production participation.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "ATENA interoperability test harness for Chilean financial institutions",
+      "opportunity_id": "opp_ae47813de09751748896",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A narrowly scoped implementation asset: an ATENA-compatible test suite, mock participant-directory environment, consent and data-sharing test cases, and compliance-readiness report sold as a fixed-fee technical validation package. No buyer, price, margin, or permission is assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use the public CMF developer specifications and ATENA documentation to build a minimal local simulator covering one account-data flow, consent handling and one directory interaction. Apply for or access ATENA if eligibility permits; otherwise demonstrate against published schemas. Contact named participants or fintech engineering teams only after producing a reproducible failure report. Falsification test: spend no more than one day implementing a single endpoint and ask at least five Chilean fintech or banking engineers whether they would run it before ATENA/production testing; abandon if no one agrees to test with real or representative integration artifacts.",
       "current_thesis": "Participants preparing for the July 2027 regime will need repeatable integration and conformance testing before production participation. The narrow opportunity is not generic compliance consulting: it is a reusable test asset that validates API behavior, consent flows, directory interaction, version changes and throughput against published CMF specifications.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10224,6 +10260,42 @@
       "category": "public_markets",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Read Teradyne’s latest SEC filing, compare reported semiconductor-test growth with Advantest filings and industry order data, and build a simple bear/base/bull model using revenue growth, operating margin, and valuation multiples. The lowest-cost falsification step is to identify whether the reported growth is mostly one customer or a temporary inventory cycle; do not buy unless the thesis survives a conservative downside case and the security is available through the operator’s broker.",
+      "current_thesis": "The mechanism is not generic AI exposure but increased testing intensity and validation complexity for AI accelerators, HBM, advanced packaging, and high-speed interconnects. A public-market participant can access this through TER, subject to valuation and cyclical downside.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States/global",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Semiconductor-test exposure through Teradyne with a dated AI-driven demand inflection",
+      "opportunity_id": "opp_c81ac34afd261eb5e72c",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Find overlooked fundamentals and a named accessible security with dated primary filings.",
+        "Compare risked intrinsic value, market expectations and specific downside scenarios.",
+        "Define catalysts and invalidation thresholds before any governed investment decision."
+      ],
+      "supporting_source_urls": [
+        "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-441091/0001193125-26-441091.pdf",
+        "https://arc2.morningstar.com.au/Document/Preview/291827"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential equity appreciation or avoided mispricing if semiconductor-test demand remains durable; downside includes customer concentration, semiconductor-cycle reversal, export restrictions, execution risk, and valuation compression. This is a researchable security, not a recommendation or guaranteed edge.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "public_markets",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Create a paper basket or watchlist limited to WCC, EROC, and AMRC; record price, backlog, bookings, cancellations, gross margin, free cash flow, debt, and recurring-service revenue at the next two reported quarters. Falsify the thesis if backlog does not convert into revenue/cash flow, cancellations rise materially, or operating metrics lag the companies’ stated schedules. Only after that test should an investor evaluate position sizing and valuation independently.",
       "current_thesis": "The investable mechanism is not generic AI demand but conversion of signed power-infrastructure orders into revenue, cash flow, and recurring operations-and-maintenance revenue. The main downside cases are order cancellations, financing stress, execution delays, customer concentration, and valuation already discounting the backlog.",
       "founder_hours_initial_unverified_estimate": "",
@@ -10862,6 +10934,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Charge for a narrowly defined field trial: crop-row mapping, safety setup, autonomous-pass supervision, weed-detection benchmarking and a measured comparison with the farm’s existing method. Cash flow could come from a farm, university, equipment maker or public demonstration grant; no verified purchase order, price or margin was found.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Map one local distributor’s installed-product ecosystem, then interview five operators or technicians about one recurring support failure. Create a single diagnostic checklist or integration adapter using vendor-approved interfaces only. Falsify cheaply by asking distributors whether they already provide the proposed support and whether they would refer a trial customer; abandon if no concrete gap or referral route appears.",
+      "current_thesis": "The evidence supports a narrower opportunity than importing an undistributed product: low-capital subcontracted commissioning, data integration, spare-parts coordination, operator training, or maintenance for existing deployments. Seller scarcity is not established.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Independent technical integration around Chilean agricultural robotics and automation deployments",
+      "opportunity_id": "opp_5d9198d12a13de17a14b",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://chile.ahk.de/es/socios/guia-de-socios/ceres",
+        "https://smartcherry.cl/en/proveedores/unitec/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Charge for a specific deployment-support asset or service only after identifying an installed system with an unresolved operational task, such as sensor-data export, field calibration, preventive-maintenance documentation, or operator training. No buyer or pricing is assumed.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -11683,7 +11791,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-26T04:37:03.180028+00:00",
+  "generated_at": "2026-12-26T14:41:15.340667+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

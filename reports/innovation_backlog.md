@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 308
+Candidates: 311
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1395,6 +1395,18 @@ Candidates: 308
 - Critical gaps: Number of institutions and technology vendors that must participate in the first implementation phases.; Which entities will have a budget and procurement authority for external conformance tooling.; Whether ATENA exposes sufficient automated interfaces for third-party test execution, result export, CI integration, and repeatable regression testing.
 - Possible initial budget:
 - Source URLs: https://cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html
+
+## ATENA interoperability test harness for Chilean financial institutions
+- Status: watch | open_finance_chile
+- Current idea: Financial institutions and prospective regulated participants will need practical integration testing, consent-flow validation, directory interoperability checks, and evidence of technical readiness before production participation.
+- Potential economic capture: A narrowly scoped implementation asset: an ATENA-compatible test suite, mock participant-directory environment, consent and data-sharing test cases, and compliance-readiness report sold as a fixed-fee technical validation package. No buyer, price, margin, or permission is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640
 
 ## ATENA-compatible Open Finance conformance test harness for Chilean fintechs
 - Status: watch | open_finance_chile
@@ -3232,6 +3244,18 @@ Candidates: 308
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm; https://www.sec.gov/Archives/edgar/data/18672/000108981926000017/cnl-20260930.htm; https://www.sec.gov/Archives/edgar/data/886128/000110465926138447/fcel-20261031x10k.htm
 
+## Semiconductor-test exposure through Teradyne with a dated AI-driven demand inflection
+- Status: watch | public_markets
+- Current idea: The mechanism is not generic AI exposure but increased testing intensity and validation complexity for AI accelerators, HBM, advanced packaging, and high-speed interconnects. A public-market participant can access this through TER, subject to valuation and cyclical downside.
+- Potential economic capture: Potential equity appreciation or avoided mispricing if semiconductor-test demand remains durable; downside includes customer concentration, semiconductor-cycle reversal, export restrictions, execution risk, and valuation compression. This is a researchable security, not a recommendation or guaranteed edge.
+- **Research routes to test (NOT validated claims):**
+  - Find overlooked fundamentals and a named accessible security with dated primary filings.
+  - Compare risked intrinsic value, market expectations and specific downside scenarios.
+  - Define catalysts and invalidation thresholds before any governed investment decision.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-441091/0001193125-26-441091.pdf; https://arc2.morningstar.com.au/Document/Preview/291827
+
 ## Speed-to-power infrastructure exposure: researchable public-company basket with a falsifiable backlog catalyst
 - Status: watch | public_markets
 - Current idea: The investable mechanism is not generic AI demand but conversion of signed power-infrastructure orders into revenue, cash flow, and recurring operations-and-maintenance revenue. The main downside cases are order cancellations, financing stress, execution delays, customer concentration, and valuation already discounting the backlog.
@@ -3435,6 +3459,18 @@ Candidates: 308
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://arxiv.org/abs/2509.25056; https://www.lccmr.mn.gov/projects/2024/approved_work_plans/2024-076_approved_workplan.pdf
+
+## Independent technical integration around Chilean agricultural robotics and automation deployments
+- Status: watch | robotics_agritech
+- Current idea: The evidence supports a narrower opportunity than importing an undistributed product: low-capital subcontracted commissioning, data integration, spare-parts coordination, operator training, or maintenance for existing deployments. Seller scarcity is not established.
+- Potential economic capture: Charge for a specific deployment-support asset or service only after identifying an installed system with an unresolved operational task, such as sensor-data export, field calibration, preventive-maintenance documentation, or operator training. No buyer or pricing is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://chile.ahk.de/es/socios/guia-de-socios/ceres; https://smartcherry.cl/en/proveedores/unitec/
 
 ## Indoor-farm lighting and energy audit wedge for existing Chilean growers
 - Status: watch | robotics_agritech
