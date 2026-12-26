@@ -10982,6 +10982,43 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Choose one crop and one task, then compare the published capacity and price of two existing robots with local labor and current mechanical-weeding costs. Seek a distributor-approved pilot or subcontracting arrangement; do not represent yourself as an authorized dealer. Lowest-cost falsification: secure field data from three growers and a written pilot quote from one existing distributor. Abandon the wedge if the platform cannot handle the crop, local service is unavailable, or the expected utilization cannot support a paid test.",
+      "current_thesis": "The neglected segment is not a generic 'farmers' market but smaller specialty-crop operations needing one narrow task, local setup and maintenance rather than a multifunctional autonomous fleet. A competitive wedge could be crop-specific implementation around an existing lower-cost platform, subject to distributor and manufacturer permissions.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Specialty-crop regions in North America, Europe and Australia",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Low-cost crop-specific robotics integration for growers priced out of full autonomous systems",
+      "opportunity_id": "opp_b9c624ca981b77e5b45b",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://www.dpi.qld.gov.au/__data/assets/pdf_file/0004/2144218/gatton-agtech-showcase-directory.pdf",
+        "https://www.haggertyagrobotics.com/oz",
+        "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Possible mechanisms include paid crop/field suitability assessments, integration kits, operator training, maintenance coordination or a per-acre service using equipment owned by a distributor or grower. No verified public price for these intermediary services was found.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use the public BOM and documentation to build one demonstrator only after confirming component availability and license/commercial-use constraints. Publish a fixed-scope quotation or refundable preorder for one assembled-and-tested unit, then contact robotics educators, university labs and independent developers whose public projects use reBot/ROS2/LeRobot. Treat the listed $1,197-$1,499 arm prices as a verifiable purchase-price benchmark, not as evidence of achievable margin. Falsification test: spend only enough to prepare a one-page specification and a sample calibration report; send it to 10 identifiable prospective users and require at least one paid deposit or written request for a quote before purchasing inventory or tooling.",
       "current_thesis": "The price and documentation reduce the hardware barrier for small robotics labs, educators and developers, but leave a concrete implementation gap: sourcing the BOM, assembling the arm, validating calibration, and producing a repeatable camera/teleoperation setup. The opportunity is not generic robotics consulting; it is a standardized, reproducible physical kit and acceptance-test asset.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11313,6 +11350,43 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Start as a validation and brokerage test, not an equipment purchase: identify one specialty-crop region, contact growers and existing distributors, and offer a non-binding list for a one-week or one-season weeding demonstration using an already marketed robot. Falsify cheaply by obtaining written indications from at least three growers of acreage, crop, current weeding cost and willingness to trial at a specified price; do not buy equipment unless a distributor confirms availability, service terms and a signed paid pilot.",
+      "current_thesis": "The adoption bottleneck is financing, utilization and local operating support rather than proof that the machines exist. A small operator could potentially capture value by arranging short-term access, field deployment, maintenance coordination or crop-specific contracting instead of selling robots.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States and other markets with specialty-crop labor constraints",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Shared-use or rental deployment of small autonomous weeding robots for specialty-crop growers",
+      "opportunity_id": "opp_19c46d36ae439406f2f8",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/",
+        "https://www.haggertyagrobotics.com/oz",
+        "https://directdriller.com/robots-find-their-way-into-farmers-fields/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potential cash-flow sources are per-acre rental, seasonal deployment fees, or equipment brokerage/service revenue. The cited sources verify a rental mechanism for one platform, but do not establish a local buyer, achievable margin or permission to resell.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Lowest-cost falsification: select one crop and field geometry within a drivable cluster; collect written quotes and operating constraints from ROXVER or another vendor; interview 10 growers, crop consultants and farm-labor contractors; request deposits or signed paid-trial commitments for a single field day before purchasing equipment. Run one supervised trial and measure labor hours, weed-control quality, downtime, crop damage and delivered cost per treated acre against the grower’s current method. Abandon the wedge if no grower will pay a deposit or if field suitability requires substantial custom engineering.",
       "current_thesis": "The executable wedge is not manufacturing a robot or claiming farm-wide savings. It is testing whether several nearby growers will pay for a narrowly defined, supervised mechanical-weeding service or shared pilot using a low-cost unit, converting a large fixed equipment purchase into a field-day purchase. The economic mechanism is utilization pooling and local operating support; actual utilization, labor savings and service price remain unknown.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11609,7 +11683,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-25T21:06:59.720819+00:00",
+  "generated_at": "2026-12-26T04:37:03.180028+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

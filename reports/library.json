@@ -13176,6 +13176,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-26T04:36:46.669277+00:00",
+      "discovery_lens": "underserved_buyers",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Official Queensland directory lists FarmDroid as marketed, with over 500 units globally, a $200,000-$250,000 price, and compatibility with numerous small-seed crops.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Gatton AgTech Showcase 2025 Official Directory",
+          "url": "https://www.dpi.qld.gov.au/__data/assets/pdf_file/0004/2144218/gatton-agtech-showcase-directory.pdf"
+        },
+        {
+          "claim": "Distributor page lists the Oz robot at CAD 54,200, with seeding/weeding attachments, approximately 10 acres per week capacity and support terms.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Oz - Naio Technologies",
+          "url": "https://www.haggertyagrobotics.com/oz"
+        },
+        {
+          "claim": "University of Georgia identifies capital cost, applicability, ease of use, maintenance and payback period as practical adoption constraints.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Agribots: Autonomous Ground Robots for Specialty Crops",
+          "url": "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.78,
+      "falsification_conditions": [],
+      "geography": "Specialty-crop regions in North America, Europe and Australia",
+      "id": "opp_b9c624ca981b77e5b45b",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-26T04:36:46.760315+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Choose one crop and one task, then compare the published capacity and price of two existing robots with local labor and current mechanical-weeding costs. Seek a distributor-approved pilot or subcontracting arrangement; do not represent yourself as an authorized dealer. Lowest-cost falsification: secure field data from three growers and a written pilot quote from one existing distributor. Abandon the wedge if the platform cannot handle the crop, local service is unavailable, or the expected utilization cannot support a paid test.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The neglected segment is not a generic 'farmers' market but smaller specialty-crop operations needing one narrow task, local setup and maintenance rather than a multifunctional autonomous fleet. A competitive wedge could be crop-specific implementation around an existing lower-cost platform, subject to distributor and manufacturer permissions.",
+      "title": "Low-cost crop-specific robotics integration for growers priced out of full autonomous systems",
+      "type": "competitive_entry_wedge",
+      "unknowns": [],
+      "value_capture_mechanism": "Possible mechanisms include paid crop/field suitability assessments, integration kits, operator training, maintenance coordination or a per-acre service using equipment owned by a distributor or grower. No verified public price for these intermediary services was found.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-05T19:29:41.540016+00:00",
       "discovery_lens": "public_markets",
       "estimated_capital": "",
@@ -14022,6 +14083,67 @@
       "value_capture_mechanism": "Potential sale of a one-time evaluation package, paid benchmark run, or annual update license to teams selecting OCR/document-AI infrastructure. Public sources establish the tools and benchmarks, but not a verified market price or confirmed buyer demand for a Chilean Spanish pack; those must be tested rather than assumed.",
       "verified_sales": null,
       "vertical": "innovation_adoption",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-26T04:36:46.668426+00:00",
+      "discovery_lens": "adoption_lag",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "University of Georgia field report describes commercial agricultural robots, prices from about $20,000 to above $400,000, and capital-cost barriers for small and medium growers.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Agribots: Autonomous Ground Robots for Specialty Crops",
+          "url": "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/"
+        },
+        {
+          "claim": "Distributor listing gives a published price of CAD 54,200, approximately 10 acres per week capacity, and active deployment/support claims.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Oz autonomous agricultural robot listing",
+          "url": "https://www.haggertyagrobotics.com/oz"
+        },
+        {
+          "claim": "Article reports an approximately £175,000 Robotti list price and a £35,000-per-year rental model offered as an alternative to purchase.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Robots find their way into farmers fields",
+          "url": "https://directdriller.com/robots-find-their-way-into-farmers-fields/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [],
+      "geography": "United States and other markets with specialty-crop labor constraints",
+      "id": "opp_19c46d36ae439406f2f8",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-26T04:36:46.760160+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Start as a validation and brokerage test, not an equipment purchase: identify one specialty-crop region, contact growers and existing distributors, and offer a non-binding list for a one-week or one-season weeding demonstration using an already marketed robot. Falsify cheaply by obtaining written indications from at least three growers of acreage, crop, current weeding cost and willingness to trial at a specified price; do not buy equipment unless a distributor confirms availability, service terms and a signed paid pilot.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The adoption bottleneck is financing, utilization and local operating support rather than proof that the machines exist. A small operator could potentially capture value by arranging short-term access, field deployment, maintenance coordination or crop-specific contracting instead of selling robots.",
+      "title": "Shared-use or rental deployment of small autonomous weeding robots for specialty-crop growers",
+      "type": "service_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential cash-flow sources are per-acre rental, seasonal deployment fees, or equipment brokerage/service revenue. The cited sources verify a rental mechanism for one platform, but do not establish a local buyer, achievable margin or permission to resell.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -21185,13 +21307,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-25T21:06:59.532030+00:00",
+  "generated_at": "2026-12-26T04:37:03.017935+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 186,
+  "rejected_excluded": 187,
   "reviewed_cards": 125,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 492,
-  "watch": 306
+  "total_distinct_opportunities": 495,
+  "watch": 308
 }

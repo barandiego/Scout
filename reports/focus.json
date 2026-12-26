@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-25T21:06:59.532030+00:00",
+  "generated_at": "2026-12-26T04:37:03.017935+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -104,14 +104,14 @@
   "high_concentration": [
     {
       "cards": 124,
-      "share": 0.405,
+      "share": 0.403,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 131,
+  "theme_count": 133,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -1334,6 +1334,15 @@
     },
     {
       "all_opportunity_ids": [
+        "opp_b9c624ca981b77e5b45b"
+      ],
+      "count": 1,
+      "representative_id": "opp_b9c624ca981b77e5b45b",
+      "reviewed_count": 0,
+      "theme": "robotics_agritech:low_cost_crop"
+    },
+    {
+      "all_opportunity_ids": [
         "opp_69de13877f3ba84ecfbb"
       ],
       "count": 1,
@@ -1415,6 +1424,15 @@
     },
     {
       "all_opportunity_ids": [
+        "opp_19c46d36ae439406f2f8"
+      ],
+      "count": 1,
+      "representative_id": "opp_19c46d36ae439406f2f8",
+      "reviewed_count": 0,
+      "theme": "robotics_agritech:shared_use_or"
+    },
+    {
+      "all_opportunity_ids": [
         "opp_71b1e39898082ad0dcf6"
       ],
       "count": 1,
@@ -1468,6 +1486,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 306,
+  "total_original_cards": 308,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

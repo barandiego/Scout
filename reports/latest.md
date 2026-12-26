@@ -1,15 +1,15 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-25T21:06:59.035184+00:00
+Generated: 2026-12-26T04:37:02.664109+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['tokenization_finance', 'business_model_migration', 'cost_curve']
-- raw_candidates: 2
-- parseable_candidates: 2
-- normalized_candidates: 2
+- lenses: ['open_finance_chile', 'adoption_lag', 'underserved_buyers']
+- raw_candidates: 3
+- parseable_candidates: 3
+- normalized_candidates: 3
 - normalization_rejected: 0
-- grounded_sources: 5
+- grounded_sources: 9
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 0
@@ -20,9 +20,9 @@ Generated: 2026-12-25T21:06:59.035184+00:00
 - rejected: 1
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.0288514
+- cost_usd: 0.0422777
 - cost_uncertain: False
-- budget_remaining_usd: 0.0511486
+- budget_remaining_usd: 0.0377223
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,8 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Remote Chilean-Spanish audio/video review applications: deferred_by_review_cap
-- Chile Online Data Analyst — map, business and search evaluation: The role has credible primary-source evidence and a realistic, low-capital participation path for an eligible Chile-based bilingual applicant. There is a direct payer (TELUS Digital) and defined task-based compensation. However, it is not HQ-worthy as a dependable income or differentiated business opportunity: assignment, task availability, acceptance rates, realized net hourly earnings, and duration are all unverified, while the stated USD 7.80/hour is explicitly only an estimate. Treat it solely as a tightly bounded access-and-earnings experiment, not a recurring-income thesis.
 - Argentine tourist purchase-and-pickup coordination for Chilean retail: deferred_by_review_cap
 - Pre-launch reusable Open Finance Chile API conformance test asset: deferred_by_review_cap
 - Chile Open Finance conformance harness for API participants: deferred_by_review_cap
@@ -51,13 +49,15 @@ No survivors. Scout does not manufacture a daily winner.
 - Symbotic Walmart commitment creates a monitorable public-market execution catalyst: The Walmart agreement is supported by a dated primary SEC source and creates a specific, monitorable execution question for a listed U.S. security rather than relying mainly on a broad robotics narrative. The catalyst is not wholly stale: while the contract announcement has occurred, the relevant potential catalysts are subsequent project awards, backlog/RPO conversion, revenue recognition, margin, and cash-flow evidence. However, this is not yet a Survivor-quality investment thesis because no valuation or risked intrinsic-value work is provided, the agreement’s bindingness and annual conversion profile are unclear, and the company’s economics remain highly exposed to execution and Walmart concentration. It should remain a filings-driven watchlist research item, not an investment conclusion, until market expectations, enterprise value, liquidity, balance-sheet capacity, dilution/financing risk, and project-level cash economics are assessed.
 - Chile Open Finance API conformance and sandbox testing for prospective PSBI/PSIP participants: deferred_by_review_cap
 - Qualification and dispatch support for grid-connected battery storage projects in Chile: deferred_by_review_cap
+- Shared-use or rental deployment of small autonomous weeding robots for specialty-crop growers: deferred_by_review_cap
+- Low-cost crop-specific robotics integration for growers priced out of full autonomous systems: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
-    "research_queue_unreviewed=165"
+    "deep_review_lane=fresh",
+    "research_queue_unreviewed=167"
   ],
   "stages": [
     {
@@ -65,26 +65,50 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 42,
       "search_source_urls": [
-        "https://chambers.com/practice-guides/guides/fintech/chile/law-and-practice",
-        "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=1129970.2020-01-01.0.0%23&nombrearchivo=Decreto-113_27-MAR-2019&radioExportar=Normas",
-        "https://openfinanceconnect.cl/en/",
-        "https://ozoneapi.com/the-open-finance-tracker/library/open-finance-system-sistema-de-finanzas-abiertas-sfa-chile/",
-        "https://www.bcn.cl/leychile/Navegar?idNorma=1140253&idParte=10083525&idVersion=2026-06-17",
-        "https://www.carey.cl/en/cmf-amends-ncg-no-514-and-incorporates-technical-standards-for-the-implementation-of-the-open-finance-system",
+        "https://apnews.com/article/46ec590b882188ee6d7428df8f04bb9e",
+        "https://directdriller.com/robots-find-their-way-into-farmers-fields/",
+        "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/",
+        "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/",
+        "https://protmed.uoradea.ro/nou/images/Publicatii/Ecotox/2024A/Agroturism/14._Donca.pdf",
+        "https://smartsoilai.com/shop/autonomous-weeding-robot",
+        "https://stpsprodwe.blob.core.windows.net/media-blobs/e480bc933b00f0d24a2b8446ea89d9d3.pdf",
+        "https://workingrobots.org/prices/",
+        "https://www.agricultural-robotics.com/robot/sanka",
+        "https://www.agricultural-robotics.com/robot/zurama-ai-inrow-weeder",
+        "https://www.agtecher.com/en/robotics/carre-anatis/",
+        "https://www.agtecher.com/en/robotics/farmwise-vulcan-autonomous-weeding-robot/",
+        "https://www.bcn.cl/leychile/navegar?f=2023-02-03&i=1187323&p=10393558",
+        "https://www.bcn.cl/leychile/navegar?idNorma=1187323&trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas",
         "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/82752%3ACMF-issues-regulation-governing-the-Open-Finance-System-as-part-of-the-Fintech-Act",
-        "https://www.cmfchile.cl/institucional/inc/dictamenes.php?aa=2026",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-114902_doc_pdf.pdf?ts=1794429804",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-115601_doc_pdf.pdf?ts=1797017913",
-        "https://www.cmfchile.cl/portal/principal/623/articles-97315_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
-        "https://www.globallegalinsights.com/practice-areas/banking-and-finance-laws-and-regulations/chile/",
-        "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/financial-consumer-protection/Compendium-of-Effective-Approaches.pdf",
-        "https://www.sii.cl/destacados/iva_bienes/index.html"
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/92449%3AComision-para-el-Mercado-Financiero-firma-convenio-con-la-CAF-para-construir-el-sitio-web-del-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Fintec-tecnologia-financiera/",
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
+        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa2.php?entidad_web=ALL&enviado=1&hidden_mercado=%25&materia=ALL&numero=514&tiponorma=NCG",
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa2.php?entidad_web=RGAGF&hidden_mercado=V",
+        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
+        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-80431_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-82737_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-84294_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-99098_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-96458.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d28f25a53a1129d6f6781b4a0d9d281dVFdwQmVVNXFRVEpOUkUweVRYcEpNMDFSUFQwPQ%3D%3D&secuencia=-1&t=1781695927",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.dpi.qld.gov.au/__data/assets/pdf_file/0004/2144218/gatton-agtech-showcase-directory.pdf",
+        "https://www.dpi.qld.gov.au/__data/assets/pdf_file/0004/2144218/gatton-agtech-showcase-directory.pdf",
+        "https://www.farmersjournal.ie/machinery/farm-machinery/ireland-first-autonomous-seed-n-weed-robot-gets-to-work-in-the-southeast-769012",
+        "https://www.haggertyagrobotics.com/oz",
+        "https://www.isdb.org/sites/default/files/media/documents/2022-02/HIGHRES_IsDB_agrifood_online.pdf",
+        "https://www.opico.co.uk/media/360982/robots-take-on-the-tasks-cpm-may-2022.pdf",
+        "https://www.torque.works/en_GB/srbc",
+        "https://www.wallpaper.com/tech/ardan-ai-powered-autonomous-worker-heir-loom-verne-robotics",
+        "https://www.youtube.com/watch?v=RbL4THIA17k",
+        "https://www.youtube.com/watch?v=qGdY7dxokC0"
       ]
     },
     {
@@ -114,36 +138,56 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
+      "retry_justified": false
+    },
+    {
+      "index": 2,
+      "stage": "normalization",
+      "outcome": "accepted",
+      "reasons": [],
+      "changes": [
+        "contrary_evidence:list_sanitized",
+        "major_risks:list_sanitized",
+        "unknowns:list_sanitized",
+        "falsification_conditions:list_sanitized",
+        "material_update:unknown_false"
+      ],
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_4ad89bd755e3b8334653",
+      "candidate_id": "opp_a04531987eaf0ceb169b",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 14,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://jobs.lever.co/weloglobal/8d0b1595-aa5d-498a-a195-425e9f20761a/apply",
-        "https://wizwizai.careers-page.com/?page=1",
-        "https://wizwizai.careers-page.com/?page=2",
-        "https://wizwizai.careers-page.com/?page=4",
-        "https://wizwizai.careers-page.com/?page=5",
-        "https://wizwizai.careers-page.com/?page=5",
-        "https://wizwizai.careers-page.com/?page=6",
-        "https://wizwizai.careers-page.com/jobs/1bdd95f3-53c1-4af2-9518-ed6d835244d4",
-        "https://wizwizai.careers-page.com/jobs/1bdd95f3-53c1-4af2-9518-ed6d835244d4",
-        "https://wizwizai.careers-page.com/jobs/350f9131-cf05-4613-a4bf-39d45414f93f",
-        "https://wizwizai.careers-page.com/jobs/87b242c8-8e83-47c9-9b6c-812335415373",
-        "https://wizwizai.careers-page.com/jobs/87b242c8-8e83-47c9-9b6c-812335415373/apply",
-        "https://wizwizai.careers-page.com/jobs/c475ffc6-1dab-42e7-8722-2afad034d406",
-        "https://wizwizai.careers-page.com/jobs/c475ffc6-1dab-42e7-8722-2afad034d406/apply"
+        "https://cmfchile.cl/portal/principal/613/articles-84462_doc_pdf.pdf",
+        "https://fycom.cl/es/atena-como-pueden-prepararse-las-instituciones-financieras-para-la-entrada-en-operacion-del-sistema-de-finanzas-abiertas/",
+        "https://sfasandbox.cl/",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/92449%3AComision-para-el-Mercado-Financiero-firma-convenio-con-la-CAF-para-construir-el-sitio-web-del-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Fintec-tecnologia-financiera/",
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa2.php?entidad_web=ALL&enviado=1&hidden_mercado=%25&materia=ALL&numero=514&tiponorma=NCG",
+        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-100979_doc_pdf.pdf?ts=1764095949",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-94764_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.sensedia.com.es/customer-story/open-finance-chile-directorio-participantes-cmf-sensedia",
+        "https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_4ad89bd755e3b8334653",
+      "candidate_id": "opp_a04531987eaf0ceb169b",
       "coercions": [
+        "critic_case",
         "contrary_evidence"
       ]
     }
@@ -152,30 +196,30 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 235,
-      "cache_write_tokens": 5699,
+      "reasoning_tokens": 332,
+      "cache_write_tokens": 5448,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01500855,
+      "cumulative_cost_usd": 0.0275004,
       "model": "gpt-5.6-luna",
-      "input_tokens": 14108,
+      "input_tokens": 22352,
       "cached_tokens": 0,
-      "output_tokens": 1585,
-      "web_search_calls": 1,
-      "estimated_cost_usd": 0.01500855
+      "output_tokens": 2298,
+      "web_search_calls": 2,
+      "estimated_cost_usd": 0.0275004
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 278,
-      "cache_write_tokens": 5289,
+      "reasoning_tokens": 164,
+      "cache_write_tokens": 5770,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0288514,
+      "cumulative_cost_usd": 0.0422777,
       "model": "gpt-5.6-luna",
-      "input_tokens": 11238,
+      "input_tokens": 14212,
       "cached_tokens": 0,
-      "output_tokens": 1109,
+      "output_tokens": 1372,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01384285
+      "estimated_cost_usd": 0.0147773
     }
   ]
 }

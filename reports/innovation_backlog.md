@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 306
+Candidates: 308
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -3472,6 +3472,18 @@ Candidates: 306
 - Possible initial budget:
 - Source URLs: https://www.torque.works/en_GB/srbc; https://www.haggertyagrobotics.com/farmdroid-fd20
 
+## Low-cost crop-specific robotics integration for growers priced out of full autonomous systems
+- Status: watch | robotics_agritech
+- Current idea: The neglected segment is not a generic 'farmers' market but smaller specialty-crop operations needing one narrow task, local setup and maintenance rather than a multifunctional autonomous fleet. A competitive wedge could be crop-specific implementation around an existing lower-cost platform, subject to distributor and manufacturer permissions.
+- Potential economic capture: Possible mechanisms include paid crop/field suitability assessments, integration kits, operator training, maintenance coordination or a per-acre service using equipment owned by a distributor or grower. No verified public price for these intermediary services was found.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.dpi.qld.gov.au/__data/assets/pdf_file/0004/2144218/gatton-agtech-showcase-directory.pdf; https://www.haggertyagrobotics.com/oz; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
+
 ## Low-cost open-source robot-arm assembly and validation kits around Seeed reBot B601
 - Status: watch | robotics_agritech
 - Current idea: The price and documentation reduce the hardware barrier for small robotics labs, educators and developers, but leave a concrete implementation gap: sourcing the BOM, assembling the arm, validating calibration, and producing a repeatable camera/teleoperation setup. The opportunity is not generic robotics consulting; it is a standardized, reproducible physical kit and acceptance-test asset.
@@ -3579,6 +3591,18 @@ Candidates: 306
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.invernadero.cl/inicio/183-invernadero-hidroponico-100-mts2-.html; https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF
+
+## Shared-use or rental deployment of small autonomous weeding robots for specialty-crop growers
+- Status: watch | robotics_agritech
+- Current idea: The adoption bottleneck is financing, utilization and local operating support rather than proof that the machines exist. A small operator could potentially capture value by arranging short-term access, field deployment, maintenance coordination or crop-specific contracting instead of selling robots.
+- Potential economic capture: Potential cash-flow sources are per-acre rental, seasonal deployment fees, or equipment brokerage/service revenue. The cited sources verify a rental mechanism for one platform, but do not establish a local buyer, achievable margin or permission to resell.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://www.haggertyagrobotics.com/oz; https://directdriller.com/robots-find-their-way-into-farmers-fields/
 
 ## Shared-use pilot and service route for small specialty-crop growers priced out of agribots
 - Status: watch | robotics_agritech

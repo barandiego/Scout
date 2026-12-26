@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-25T21:06:59.532030+00:00
+Generated: 2026-12-26T04:37:03.017935+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 306 (0 HQ survivors, 306 watches)
-- Rejected opportunities excluded: 186
+- Active research: 308 (0 HQ survivors, 308 watches)
+- Rejected opportunities excluded: 187
 - Critic-and-judge reviewed: 125
 - Autonomous execution authorization: 0
 
@@ -1613,6 +1613,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://github.com/datalab-to/indra; https://github.com/zellux/paperwise; https://arxiv.org/abs/2608.18289
 
+### Low-cost crop-specific robotics integration for growers priced out of full autonomous systems [opp_b9c624ca981b77e5b45b]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Specialty-crop regions in North America, Europe and Australia
+- Thesis: The neglected segment is not a generic 'farmers' market but smaller specialty-crop operations needing one narrow task, local setup and maintenance rather than a multifunctional autonomous fleet. A competitive wedge could be crop-specific implementation around an existing lower-cost platform, subject to distributor and manufacturer permissions.
+- Value capture: Possible mechanisms include paid crop/field suitability assessments, integration kits, operator training, maintenance coordination or a per-acre service using equipment owned by a distributor or grower. No verified public price for these intermediary services was found.
+- Participation hypothesis: Choose one crop and one task, then compare the published capacity and price of two existing robots with local labor and current mechanical-weeding costs. Seek a distributor-approved pilot or subcontracting arrangement; do not represent yourself as an authorized dealer. Lowest-cost falsification: secure field data from three growers and a written pilot quote from one existing distributor. Abandon the wedge if the platform cannot handle the crop, local service is unavailable, or the expected utilization cannot support a paid test.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.dpi.qld.gov.au/__data/assets/pdf_file/0004/2144218/gatton-agtech-showcase-directory.pdf; https://www.haggertyagrobotics.com/oz; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
+
 ### Merger-arbitrage screening around the Paramount-Warner Bros. Discovery transaction [opp_94f35432533ab548a1f0]
 - Status: WATCH_REQUIRES_VALIDATION | public_markets | United States
 - Thesis: The transaction creates a directly observable spread-or-no-spread event whose value depends on the current WBD price, closing probability, timing, financing, regulatory conditions, and any adjustment mechanics. This is an executable public-market research setup, not a claim that the spread is attractive without a live price and risk calculation.
@@ -1752,6 +1762,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://github.com/flexprice/fineprint; https://github.com/ComPDFKit/docslight; https://github.com/run-llama/liteparse
+
+### Shared-use or rental deployment of small autonomous weeding robots for specialty-crop growers [opp_19c46d36ae439406f2f8]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States and other markets with specialty-crop labor constraints
+- Thesis: The adoption bottleneck is financing, utilization and local operating support rather than proof that the machines exist. A small operator could potentially capture value by arranging short-term access, field deployment, maintenance coordination or crop-specific contracting instead of selling robots.
+- Value capture: Potential cash-flow sources are per-acre rental, seasonal deployment fees, or equipment brokerage/service revenue. The cited sources verify a rental mechanism for one platform, but do not establish a local buyer, achievable margin or permission to resell.
+- Participation hypothesis: Start as a validation and brokerage test, not an equipment purchase: identify one specialty-crop region, contact growers and existing distributors, and offer a non-binding list for a one-week or one-season weeding demonstration using an already marketed robot. Falsify cheaply by obtaining written indications from at least three growers of acreage, crop, current weeding cost and willingness to trial at a specified price; do not buy equipment unless a distributor confirms availability, service terms and a signed paid pilot.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://www.haggertyagrobotics.com/oz; https://directdriller.com/robots-find-their-way-into-farmers-fields/
 
 ### Small-grower mechanical-weeding pilot using a purchasable low-cost robot [opp_b8237dc109cf362e77c0]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States; potentially other row-crop markets subject to import and service feasibility
