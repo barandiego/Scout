@@ -1,17 +1,97 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 240000.0,
-      "buyer": "Dirección Regional de Gendarmeria - Metropolitana",
+      "available_budget_clp": 3600000.0,
+      "buyer": "I MUNICIPALIDAD DE CANELA",
       "closes_at": "2026-12-28T10:00:00",
-      "code": "1411-1896-COT26",
-      "estimated_budget": 240000.0,
-      "name": "Adquisición. Dispensador de aroma ambiental pasivos de muro y recargas neutralizadoras de olores para el C.A.I.S MELIPILLA",
-      "products": 2,
+      "code": "2288-903-COT26",
+      "estimated_budget": 3600000.0,
+      "name": "TÉCNICA EVENTO NOCHE VIEJA Y AÑO NUEVO 2027. (SONIDO, ILUMINACIÓN, PANTALLA)",
+      "products": 1,
+      "region": "Región de Coquimbo"
+    },
+    {
+      "available_budget_clp": 7189980.0,
+      "buyer": "MINISTERIO PUBLICO",
+      "closes_at": "2026-12-27T12:00:00",
+      "code": "696217-117-COT26",
+      "estimated_budget": 7189980.0,
+      "name": "MOBILIARIO PARA EL MINISTERIO PUBLICO",
+      "products": 1,
+      "region": "Región de Tarapacá"
+    },
+    {
+      "available_budget_clp": 50000.0,
+      "buyer": "Hospital Psiquiátrico El Peral",
+      "closes_at": "2026-12-29T09:00:00",
+      "code": "2196-429-COT26",
+      "estimated_budget": 50000.0,
+      "name": "ADQUISICION SLACK MEZCLILLA DIELECTRICO",
+      "products": 1,
       "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 61000.0,
+      "buyer": "I MUNICIPALIDAD DE SANTIAGO",
+      "closes_at": "2026-12-29T10:30:00",
+      "code": "2343-728-COT26",
+      "estimated_budget": 61000.0,
+      "name": "Cubiertos desechables  //  PED 1709",
+      "products": 3,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 450000.0,
+      "buyer": "Servicio de Salud del Reloncaví",
+      "closes_at": "2026-12-28T10:00:00",
+      "code": "1661-275-COT26",
+      "estimated_budget": 450000.0,
+      "name": "COMPRA DE SILLAS",
+      "products": 1,
+      "region": "Región de los Lagos"
+    },
+    {
+      "available_budget_clp": 2000000.0,
+      "buyer": "FUNDACION MUNICIPAL DE CULTURA DE ZAPALLAR",
+      "closes_at": "2026-12-27T11:46:00",
+      "code": "1447928-75-COT26",
+      "estimated_budget": 2000000.0,
+      "name": "Combustible para producciones temporada Verano",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 950000.0,
+      "buyer": "CORP MUNICIPAL DE EDUCACION Y SAL",
+      "closes_at": "2026-12-28T09:31:00",
+      "code": "1213002-493-COT26",
+      "estimated_budget": 950000.0,
+      "name": "CAPACITACION Y AUTOCUIDADO",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 3950000.0,
+      "buyer": "DIRECCION SERVICIO DE SALUD TALCAHUANO",
+      "closes_at": "2026-12-29T10:00:00",
+      "code": "1057541-714-COT26",
+      "estimated_budget": 3950000.0,
+      "name": "VideoLaringoscopio Portátil",
+      "products": 1,
+      "region": "Región del Biobío"
+    },
+    {
+      "available_budget_clp": 1000000.0,
+      "buyer": "Servicio de Salud del Reloncaví",
+      "closes_at": "2026-12-28T10:00:00",
+      "code": "1661-274-COT26",
+      "estimated_budget": 1000000.0,
+      "name": "SABANAS ADULTO COLOR BLANCO 260 CM LARGO POR 160 ANCHO CON DOBLADILLO 60% ALGODON Y 40 % POLIESTER",
+      "products": 1,
+      "region": "Región de los Lagos"
     }
   ],
-  "active_structurally_reconstructable_count": 1,
+  "active_structurally_reconstructable_count": 9,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -29,7 +109,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-26T06:14:20Z",
+  "generated_at": "2026-12-26T14:58:58Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -37,16 +117,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 5
+      "no_observable_competitive_prices": 7
     },
-    "resolved": 19,
-    "structurally_reconstructable": 15,
-    "with_observable_quote_totals": 14,
-    "with_purchase_order_indicator": 5
+    "resolved": 11,
+    "structurally_reconstructable": 13,
+    "with_observable_quote_totals": 4,
+    "with_purchase_order_indicator": 1
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-26T06:14:20Z"
+    "changed_to": "2026-12-26T14:58:58Z"
   }
 }
