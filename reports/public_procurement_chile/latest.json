@@ -1,97 +1,87 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 3600000.0,
-      "buyer": "I MUNICIPALIDAD DE CANELA",
+      "available_budget_clp": 5000000.0,
+      "buyer": "Hospital Sanatorio San José de Maipo",
       "closes_at": "2026-12-28T10:00:00",
-      "code": "2288-903-COT26",
-      "estimated_budget": 3600000.0,
-      "name": "TÉCNICA EVENTO NOCHE VIEJA Y AÑO NUEVO 2027. (SONIDO, ILUMINACIÓN, PANTALLA)",
-      "products": 1,
-      "region": "Región de Coquimbo"
+      "code": "2153-560-COT26",
+      "estimated_budget": 5000000.0,
+      "name": "MATERIALES COSAM PISO PATIO CENTRAL",
+      "products": 7,
+      "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 7189980.0,
-      "buyer": "MINISTERIO PUBLICO",
-      "closes_at": "2026-12-27T12:00:00",
-      "code": "696217-117-COT26",
-      "estimated_budget": 7189980.0,
-      "name": "MOBILIARIO PARA EL MINISTERIO PUBLICO",
-      "products": 1,
-      "region": "Región de Tarapacá"
-    },
-    {
-      "available_budget_clp": 50000.0,
-      "buyer": "Hospital Psiquiátrico El Peral",
-      "closes_at": "2026-12-29T09:00:00",
-      "code": "2196-429-COT26",
-      "estimated_budget": 50000.0,
-      "name": "ADQUISICION SLACK MEZCLILLA DIELECTRICO",
+      "available_budget_clp": 6664000.0,
+      "buyer": "HOSPITAL PADRE ALBERTO HURTADO",
+      "closes_at": "2026-12-27T17:30:00",
+      "code": "1057503-3263-COT26",
+      "estimated_budget": 6664000.0,
+      "name": "OP: SERVICIO DE LABVADO Y SANITIZACION DE ESTANQUES DE AGUA POTABLE SANITARIA CON TOMA DE MUESTRA POR LABORATORIO ACREDITADO.",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 61000.0,
-      "buyer": "I MUNICIPALIDAD DE SANTIAGO",
-      "closes_at": "2026-12-29T10:30:00",
-      "code": "2343-728-COT26",
-      "estimated_budget": 61000.0,
-      "name": "Cubiertos desechables  //  PED 1709",
-      "products": 3,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 450000.0,
-      "buyer": "Servicio de Salud del Reloncaví",
-      "closes_at": "2026-12-28T10:00:00",
-      "code": "1661-275-COT26",
-      "estimated_budget": 450000.0,
-      "name": "COMPRA DE SILLAS",
+      "available_budget_clp": 1.0,
+      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
+      "closes_at": "2026-12-29T17:11:00",
+      "code": "418-1989-COT26",
+      "estimated_budget": 1.0,
+      "name": "CCD- Mantenimiento Preventivo Equipo Bellavista 1000 Hospital de Aysén",
       "products": 1,
-      "region": "Región de los Lagos"
+      "region": "Región Aysén del General Carlos Ibáñez del Campo"
     },
     {
-      "available_budget_clp": 2000000.0,
-      "buyer": "FUNDACION MUNICIPAL DE CULTURA DE ZAPALLAR",
-      "closes_at": "2026-12-27T11:46:00",
-      "code": "1447928-75-COT26",
-      "estimated_budget": 2000000.0,
-      "name": "Combustible para producciones temporada Verano",
-      "products": 1,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 950000.0,
-      "buyer": "CORP MUNICIPAL DE EDUCACION Y SAL",
-      "closes_at": "2026-12-28T09:31:00",
-      "code": "1213002-493-COT26",
-      "estimated_budget": 950000.0,
-      "name": "CAPACITACION Y AUTOCUIDADO",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 3950000.0,
-      "buyer": "DIRECCION SERVICIO DE SALUD TALCAHUANO",
-      "closes_at": "2026-12-29T10:00:00",
-      "code": "1057541-714-COT26",
-      "estimated_budget": 3950000.0,
-      "name": "VideoLaringoscopio Portátil",
+      "available_budget_clp": 7199500.0,
+      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE LEBU",
+      "closes_at": "2026-12-29T18:16:00",
+      "code": "2102-649-COT26",
+      "estimated_budget": 7199500.0,
+      "name": "EXAMENES ALTO COSTO HOSPITAL SANTA ISABEL DE LEBU",
       "products": 1,
       "region": "Región del Biobío"
     },
     {
-      "available_budget_clp": 1000000.0,
-      "buyer": "Servicio de Salud del Reloncaví",
-      "closes_at": "2026-12-28T10:00:00",
-      "code": "1661-274-COT26",
-      "estimated_budget": 1000000.0,
-      "name": "SABANAS ADULTO COLOR BLANCO 260 CM LARGO POR 160 ANCHO CON DOBLADILLO 60% ALGODON Y 40 % POLIESTER",
+      "available_budget_clp": 7000000.0,
+      "buyer": "INSTITUTO NACIONAL DE DEPORTES DE CHILE",
+      "closes_at": "2026-12-29T00:18:00",
+      "code": "928-280-COT26",
+      "estimated_budget": 7000000.0,
+      "name": "REQ 105 RADIO TAXI (I RIVERA)",
       "products": 1,
-      "region": "Región de los Lagos"
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 750000.0,
+      "buyer": "INSTITUTO PSIQUIATRICO DR JOSE HORWITZ BARAK",
+      "closes_at": "2026-12-28T22:04:00",
+      "code": "1057866-8-COT26",
+      "estimated_budget": 750000.0,
+      "name": "SECADORA A GAS 20KG CON INSTALACIÓN",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 5000000.0,
+      "buyer": "Hospital Sanatorio San José de Maipo",
+      "closes_at": "2026-12-28T10:00:00",
+      "code": "2153-559-COT26",
+      "estimated_budget": 5000000.0,
+      "name": "MATERIALES  COSAM PATIO CENTRAL",
+      "products": 31,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 7000000.0,
+      "buyer": "I. Municipalidad de General Lagos",
+      "closes_at": "2026-12-27T17:00:00",
+      "code": "835727-312-COT26",
+      "estimated_budget": 7000000.0,
+      "name": "CONSTRUCCIÓN E INSTALACIÓN DE 05 ESTRUCTURA METÁLICA FORRADA, PARA RESGUARDO DE ESTANQUES DE AGUA DE 2.000 LITROS PARA POBLADORES DE LA COMUNA DE GENERAL LAGOS",
+      "products": 1,
+      "region": "Región de Arica y Parinacota"
     }
   ],
-  "active_structurally_reconstructable_count": 9,
+  "active_structurally_reconstructable_count": 8,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -109,7 +99,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-26T14:58:58Z",
+  "generated_at": "2026-12-26T20:12:12Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -117,16 +107,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 7
+      "no_observable_competitive_prices": 10
     },
-    "resolved": 11,
-    "structurally_reconstructable": 13,
-    "with_observable_quote_totals": 4,
-    "with_purchase_order_indicator": 1
+    "resolved": 12,
+    "structurally_reconstructable": 10,
+    "with_observable_quote_totals": 2,
+    "with_purchase_order_indicator": 2
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-26T14:58:58Z"
+    "changed_to": "2026-12-26T20:12:12Z"
   }
 }
