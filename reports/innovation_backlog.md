@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 310
+Candidates: 311
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -532,6 +532,18 @@ Candidates: 310
 - Possible initial budget:
 - Source URLs: https://www.energy.gov/documents/formula-grant-program-infographic; https://www.energy.gov/oe/funding-opportunities-and-requests-information
 
+## Chile BESS congestion-and-curtailment screening service for renewable and industrial sites
+- Status: watch | energy_infrastructure
+- Current idea: A narrowly scoped asset could reduce uncertainty before a site commits capital: a paid screening model that combines nodal prices, curtailment exposure, load shape, interconnection constraints and storage dispatch assumptions to rank candidate sites or existing solar/industrial facilities. This is not evidence that a small operator can profitably own BESS; it is evidence of a potentially sellable decision-support wedge around projects already facing storage and congestion decisions.
+- Potential economic capture: Fixed-fee technical screening, data-cleaning and investment-memo preparation for an identified generator, industrial power user, engineering firm or storage developer. Buyer and price are unknown and must be validated rather than assumed.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.coordinador.cl/wp-content/uploads/2026/04/Informe-Monitoreo-2025.pdf; https://www.coordinador.cl/wp-content/uploads/2024/12/Informe-Preliminar-PET2025.pdf; https://energia.gob.cl/node/24995
+
 ## Chile commercial BESS peak-shaving feasibility wedge using 15-minute meter data
 - Status: watch | energy_infrastructure
 - Current idea: A small operator does not need to finance or own batteries initially. It can test whether a standardized load-profile calculation produces investment-grade savings cases for sites with demand charges, solar exports or outage costs. The measurable economic mechanism is avoided peak-demand cost, increased self-consumption or reduced outage exposure.
@@ -663,18 +675,6 @@ Candidates: 310
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid; https://www.energy.gov/documents/formula-grant-program-infographic
-
-## Interconnection-queue heatmap and cluster-readiness screening dataset for battery and solar developers
-- Status: watch | energy_infrastructure
-- Current idea: Developers must spend more effort before entering or remaining in an interconnection queue, while public heatmaps and queue data create a basis for structured site-screening and withdrawal-risk analysis. The opportunity is not generic consulting: it is a repeatable dataset that ranks candidate nodes and flags readiness, deposit, queue, and upgrade-risk conditions.
-- Potential economic capture: A paid downloadable or subscription dataset containing normalized queue records, heatmap extracts, cluster boundaries, site-control/readiness fields, and a reproducible screening score. A separate paid one-project screening may be possible, but no buyer, price, or conversion rate is assumed.
-- **Research routes to test (NOT validated claims):**
-  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
-  - Compare owned asset, installer/distributor and project-finance participation.
-  - Verify permits and installed net payback under conservative power price scenarios.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://ferc.gov/explainer-interconnection-final-rule; https://ferc.gov/news-events/news/fact-sheet-improvements-generator-interconnection-procedures-and-agreements
 
 ## Interconnection-queue intelligence as a paid research asset for project developers
 - Status: watch | energy_infrastructure
@@ -2691,6 +2691,18 @@ Candidates: 310
 - Critical gaps: No named prospective buyer has confirmed a specific unresolved implementation requirement.; No evidence of a paid pilot, target price, procurement path, or budget owner exists.; The number and characteristics of entities required to participate, including phased deadlines by entity type, are not mapped.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.cl/portal/principal/613/w3-article-92556.html
+
+## Open-finance implementation testing and data-quality tooling for Chilean fintechs
+- Status: watch | open_finance_chile
+- Current idea: The concrete wedge is not generic fintech consulting: it is a test harness and evidence package that checks API consent flows, schema mapping, historical-data handling, uptime logging and payment-initiation edge cases against the CMF's published technical materials. The economic mechanism is reducing failed integration and testing effort for firms preparing for the July 3, 2027 operating start.
+- Potential economic capture: Fixed-price implementation-readiness audit, automated test suite or data-mapping package sold to a specific fintech, payment provider, lender or software integrator. No buyer, price or regulatory approval is assumed.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas
 
 ## Open-finance implementation-readiness toolkit for Chilean fintech software vendors
 - Status: watch | open_finance_chile

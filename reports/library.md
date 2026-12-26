@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-26T19:56:24.775757+00:00
+Generated: 2026-12-26T23:24:35.920712+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 310 (0 HQ survivors, 310 watches)
-- Rejected opportunities excluded: 188
+- Active research: 311 (0 HQ survivors, 311 watches)
+- Rejected opportunities excluded: 190
 - Critic-and-judge reviewed: 125
 - Autonomous execution authorization: 0
 
@@ -1313,6 +1313,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://openfinancechile.atlassian.net/wiki/spaces/OFAC/overview?homepageId=12222466
 
+### Chile BESS congestion-and-curtailment screening service for renewable and industrial sites [opp_65ad5acaa30caa055f7e]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile, especially Norte Grande and Norte Chico
+- Thesis: A narrowly scoped asset could reduce uncertainty before a site commits capital: a paid screening model that combines nodal prices, curtailment exposure, load shape, interconnection constraints and storage dispatch assumptions to rank candidate sites or existing solar/industrial facilities. This is not evidence that a small operator can profitably own BESS; it is evidence of a potentially sellable decision-support wedge around projects already facing storage and congestion decisions.
+- Value capture: Fixed-fee technical screening, data-cleaning and investment-memo preparation for an identified generator, industrial power user, engineering firm or storage developer. Buyer and price are unknown and must be validated rather than assumed.
+- Participation hypothesis: Build a 2- to 4-week pilot using publicly available Coordinador data for one node or project area. Reconstruct hourly curtailment or price-spread exposure, model a few battery durations, and publish a concise before/after decision memo. Contact named project owners, engineering firms or storage developers identified from public project records only after the model produces a site-specific result. Falsification test: if no relevant operator will provide a real site, data input or paid pilot commitment after presenting the analysis, stop; do not
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.coordinador.cl/wp-content/uploads/2026/04/Informe-Monitoreo-2025.pdf; https://www.coordinador.cl/wp-content/uploads/2024/12/Informe-Preliminar-PET2025.pdf; https://energia.gob.cl/node/24995
+
 ### Chile commercial BESS peak-shaving feasibility wedge using 15-minute meter data [opp_13c386e9cabe10c8389b]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile
 - Thesis: A small operator does not need to finance or own batteries initially. It can test whether a standardized load-profile calculation produces investment-grade savings cases for sites with demand charges, solar exports or outage costs. The measurable economic mechanism is avoided peak-demand cost, increased self-consumption or reduced outage exposure.
@@ -2543,16 +2553,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://chile.ahk.de/es/socios/guia-de-socios/ceres; https://smartcherry.cl/en/proveedores/unitec/
 
-### Interconnection-queue heatmap and cluster-readiness screening dataset for battery and solar developers [opp_1ea90f46c4dff6ae0e7e]
-- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
-- Thesis: Developers must spend more effort before entering or remaining in an interconnection queue, while public heatmaps and queue data create a basis for structured site-screening and withdrawal-risk analysis. The opportunity is not generic consulting: it is a repeatable dataset that ranks candidate nodes and flags readiness, deposit, queue, and upgrade-risk conditions.
-- Value capture: A paid downloadable or subscription dataset containing normalized queue records, heatmap extracts, cluster boundaries, site-control/readiness fields, and a reproducible screening score. A separate paid one-project screening may be possible, but no buyer, price, or conversion rate is assumed.
-- Participation hypothesis: Start with one RTO/ISO and one technology, such as battery storage. Download its public heatmap, queue, tariff, and cluster-study materials; build a small normalized table for 25–50 candidate nodes; publish a sample with source links; then ask identifiable developers, landowners, or energy-market participants whether the sample changes a real site-screening decision. Falsify if public data cannot be extracted reliably, if the output does not eliminate a concrete screening task, or if at least five relevant users decline to review the sample. Do
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://ferc.gov/explainer-interconnection-final-rule; https://ferc.gov/news-events/news/fact-sheet-improvements-generator-interconnection-procedures-and-agreements
-
 ### Interconnection-queue intelligence as a paid research asset for project developers [opp_471716894d06e79a4659]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
 - Thesis: The combination of a large, changing queue and withdrawals creates a narrowly defined data problem: normalize queue status, withdrawal history, transmission region, project technology, and likely time-to-interconnection into a research product. The economic value would depend on whether developers, lenders, brokers, or equipment suppliers pay for project-screening data; the evidence does not establish that willingness to pay.
@@ -2732,6 +2732,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence; https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile
+
+### Open-finance implementation testing and data-quality tooling for Chilean fintechs [opp_7f0eea4a6457e50e7e72]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: The concrete wedge is not generic fintech consulting: it is a test harness and evidence package that checks API consent flows, schema mapping, historical-data handling, uptime logging and payment-initiation edge cases against the CMF's published technical materials. The economic mechanism is reducing failed integration and testing effort for firms preparing for the July 3, 2027 operating start.
+- Value capture: Fixed-price implementation-readiness audit, automated test suite or data-mapping package sold to a specific fintech, payment provider, lender or software integrator. No buyer, price or regulatory approval is assumed.
+- Participation hypothesis: Use the CMF developer materials and published technical annexes to build a narrow mock-provider test suite covering one workflow, such as account-data consent or payment initiation. Offer the prototype to three identifiable Chilean fintech or payment firms for a technical review, seeking either a paid pilot or documented defect feedback. Falsification test: if target firms do not confirm that the workflow is on their implementation critical path or will not provide a redacted schema/test case, stop before investing in certification, production
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas
 
 ### Open-source LLM serving cost-and-capacity benchmark for a fixed workload [opp_7e19766fa1454a220574]
 - Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Global, initially deployable from the United States or Chile

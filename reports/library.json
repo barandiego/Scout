@@ -11346,6 +11346,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-26T23:24:13.114714+00:00",
+      "discovery_lens": "energy_localization",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The Coordinador reports recurring curtailment of large-scale variable renewable generation and provides the referenced curtailment-hour data.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Informe Monitoreo 2025",
+          "url": "https://www.coordinador.cl/wp-content/uploads/2026/04/Informe-Monitoreo-2025.pdf"
+        },
+        {
+          "claim": "Planning scenarios indicate a need for at least 6.9 GW of additional BESS, predominantly 6- and 8-hour systems, while identifying transmission congestion risks.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Informe Preliminar PET2025",
+          "url": "https://www.coordinador.cl/wp-content/uploads/2024/12/Informe-Preliminar-PET2025.pdf"
+        },
+        {
+          "claim": "Chile's regulatory work is intended to enable storage participation in energy and capacity-market segments under Law 21.505.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Reglamentos DS88-DS57",
+          "url": "https://energia.gob.cl/node/24995"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.88,
+      "falsification_conditions": [],
+      "geography": "Chile, especially Norte Grande and Norte Chico",
+      "id": "opp_65ad5acaa30caa055f7e",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-26T23:24:13.299914+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Build a 2- to 4-week pilot using publicly available Coordinador data for one node or project area. Reconstruct hourly curtailment or price-spread exposure, model a few battery durations, and publish a concise before/after decision memo. Contact named project owners, engineering firms or storage developers identified from public project records only after the model produces a site-specific result. Falsification test: if no relevant operator will provide a real site, data input or paid pilot commitment after presenting the analysis, stop; do not purchase hardware or claim dispatch revenue.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrowly scoped asset could reduce uncertainty before a site commits capital: a paid screening model that combines nodal prices, curtailment exposure, load shape, interconnection constraints and storage dispatch assumptions to rank candidate sites or existing solar/industrial facilities. This is not evidence that a small operator can profitably own BESS; it is evidence of a potentially sellable decision-support wedge around projects already facing storage and congestion decisions.",
+      "title": "Chile BESS congestion-and-curtailment screening service for renewable and industrial sites",
+      "type": "service_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Fixed-fee technical screening, data-cleaning and investment-memo preparation for an identified generator, industrial power user, engineering firm or storage developer. Buyer and price are unknown and must be validated rather than assumed.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-01T20:09:57.799717+00:00",
       "discovery_lens": "energy_localization",
       "estimated_capital": "",
@@ -18338,60 +18399,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-10-31T14:18:14.336050+00:00",
-      "discovery_lens": "regulation_infrastructure",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "FERC describes cluster studies, public heatmaps, stronger financial-readiness and site-control requirements, and treatment of battery storage in the reformed interconnection process.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Explainer on the Interconnection Final Rule",
-          "url": "https://ferc.gov/explainer-interconnection-final-rule"
-        },
-        {
-          "claim": "FERC states that transmission providers must adopt cluster-study procedures and that interconnection customers face deposit and site-control conditions.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Fact Sheet | Improvements to Generator Interconnection Procedures and Agreements",
-          "url": "https://ferc.gov/news-events/news/fact-sheet-improvements-generator-interconnection-procedures-and-agreements"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.9,
-      "falsification_conditions": [],
-      "geography": "United States",
-      "id": "opp_1ea90f46c4dff6ae0e7e",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-31T14:18:14.405885+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Start with one RTO/ISO and one technology, such as battery storage. Download its public heatmap, queue, tariff, and cluster-study materials; build a small normalized table for 25–50 candidate nodes; publish a sample with source links; then ask identifiable developers, landowners, or energy-market participants whether the sample changes a real site-screening decision. Falsify if public data cannot be extracted reliably, if the output does not eliminate a concrete screening task, or if at least five relevant users decline to review the sample. Do not enter a queue, represent a developer, or claim interconnection rights.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "Developers must spend more effort before entering or remaining in an interconnection queue, while public heatmaps and queue data create a basis for structured site-screening and withdrawal-risk analysis. The opportunity is not generic consulting: it is a repeatable dataset that ranks candidate nodes and flags readiness, deposit, queue, and upgrade-risk conditions.",
-      "title": "Interconnection-queue heatmap and cluster-readiness screening dataset for battery and solar developers",
-      "type": "data_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "A paid downloadable or subscription dataset containing normalized queue records, heatmap extracts, cluster boundaries, site-control/readiness fields, and a reproducible screening score. A separate paid one-project screening may be possible, but no buyer, price, or conversion rate is assumed.",
-      "verified_sales": null,
-      "vertical": "energy_infrastructure",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-10-14T20:22:41.899471+00:00",
       "discovery_lens": "asset_ownership",
       "estimated_capital": "",
@@ -19356,6 +19363,60 @@
       "value_capture_mechanism": "Estimated hourly contractor compensation for completed accepted tasks; TELUS explicitly labels USD 7.80/hour as an estimate and says participation depends on task availability and qualification. ([jobs.telusdigital.com](https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile?utm_source=openai))",
       "verified_sales": null,
       "vertical": "chile_localization",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-26T23:24:13.115674+00:00",
+      "discovery_lens": "wildcard",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The CMF describes the technical annex, developer portal, testing area, simplified participation and July 2027 entry into force.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex"
+        },
+        {
+          "claim": "The CMF's December 22, 2026 consultation covers API fields, historical data, uptime, maintenance, risk management and payment initiation.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF inicia consulta pública sobre ajustes normativos y técnicos al Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.94,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_7f0eea4a6457e50e7e72",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-26T23:24:13.299619+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use the CMF developer materials and published technical annexes to build a narrow mock-provider test suite covering one workflow, such as account-data consent or payment initiation. Offer the prototype to three identifiable Chilean fintech or payment firms for a technical review, seeking either a paid pilot or documented defect feedback. Falsification test: if target firms do not confirm that the workflow is on their implementation critical path or will not provide a redacted schema/test case, stop before investing in certification, production integrations or regulated-service registration.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The concrete wedge is not generic fintech consulting: it is a test harness and evidence package that checks API consent flows, schema mapping, historical-data handling, uptime logging and payment-initiation edge cases against the CMF's published technical materials. The economic mechanism is reducing failed integration and testing effort for firms preparing for the July 3, 2027 operating start.",
+      "title": "Open-finance implementation testing and data-quality tooling for Chilean fintechs",
+      "type": "compliance_technology_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Fixed-price implementation-readiness audit, automated test suite or data-mapping package sold to a specific fintech, payment provider, lender or software integrator. No buyer, price or regulatory approval is assumed.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -21415,13 +21476,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-26T19:56:24.775757+00:00",
+  "generated_at": "2026-12-26T23:24:35.920712+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 188,
+  "rejected_excluded": 190,
   "reviewed_cards": 125,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 498,
-  "watch": 310
+  "total_distinct_opportunities": 501,
+  "watch": 311
 }
