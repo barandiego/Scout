@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-26T15:01:47.732735+00:00
+Generated: 2026-12-26T20:14:57.661104+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 172
+- New this cycle: 175
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 690, ai 93, commerce 1, energy 639, robotics 377
+- Categories: agriculture 689, ai 93, commerce 1, energy 639, robotics 378
 
 ## Recently encountered signals
+
+### basavarajbassu773-hub/my-first-project
+- Source: https://github.com/basavarajbassu773-hub/my-first-project
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### maruthi200575/Dhartimitr-
 - Source: https://github.com/maruthi200575/Dhartimitr-
@@ -452,12 +458,6 @@ Generated: 2026-12-26T15:01:47.732735+00:00
 
 ### ahmadzubairebadi/agrinova-flutter-smart-farming-app
 - Source: https://github.com/ahmadzubairebadi/agrinova-flutter-smart-farming-app
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### sandeep52003/Hydroponics-IoT-Based-Farming
-- Source: https://github.com/sandeep52003/Hydroponics-IoT-Based-Farming
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
