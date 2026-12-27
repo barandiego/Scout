@@ -5962,42 +5962,6 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Download the CMF technical annex and developer-portal materials; implement only the publicly documented sandbox or mock endpoints, if available; create fixtures for consent, registration, data exchange, and payment-initiation flows; publish a failing/passing example. Contact prospective regulated or registered participants only to validate whether the harness catches a real integration defect. Falsify if the specification is incomplete enough that no deterministic tests can be written, if no public test environment or mock workflow exists, or if five relevant participants cannot identify a pre-entry validation need. Do not imply CMF approval or production access.",
-      "current_thesis": "Prospective participants have a defined implementation deadline and technical material against which integrations can be tested. A narrow opportunity is an independent conformance harness that validates request formats, consent flows, registration, error handling, and payment-initiation scenarios against the published specification before formal participation.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Chile Open Finance technical-conformance test harness for prospective participants",
-      "opportunity_id": "opp_92eda67d89877601fa5b",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
-        "Check license perimeter, API access, legal compliance and competitor pricing.",
-        "Test buyer procurement and technical access before writing integration infrastructure."
-      ],
-      "supporting_source_urls": [
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "A self-serve test package or paid implementation-validation run based only on the published CMF specification. No fee, buyer commitment, certification authority, or permission to access production systems is assumed.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "open_finance_chile",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Download the CMF developer documentation and build a minimal local validator for one documented flow, such as consent or participant-directory interaction. Publish a short technical demo and contact listed or discoverable Chilean fintech and integration vendors to ask whether they will run one test case and pay for a pre-compliance assessment. The lowest-cost falsification step is to spend no more than one day mapping the specification into automated checks and obtain three concrete responses from potential participants; abandon the wedge if the documentation is too incomplete to test or no respondent will provide a real integration artifact for evaluation.",
       "current_thesis": "A narrowly scoped test harness that validates consent flows, security metadata, endpoint behavior, error handling, and interoperability against the CMF specifications could reduce integration and testing work for prospective smaller participants and technology vendors. The evidence supports a compliance/testing wedge, not a claim of a confirmed paying market.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11792,7 +11756,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-26T23:24:36.183768+00:00",
+  "generated_at": "2026-12-27T04:20:05.791180+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

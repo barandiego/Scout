@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-26T23:24:35.396983+00:00
+Generated: 2026-12-27T04:20:05.096685+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['vertical_farming_economics', 'energy_localization', 'wildcard']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['remote_paid_evaluation', 'inventoryless_product_validation', 'fixed_scope_paid_research_asset']
+- raw_candidates: 2
+- parseable_candidates: 2
+- normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 6
+- grounded_sources: 4
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 1
+- judge_attempts: 0
 - critic_reviews: 1
-- judge_reviews: 1
+- judge_reviews: 0
 - survivors: 0
-- watches: 2
-- rejected: 2
+- watches: 0
+- rejected: 3
 - errors_by_stage: {}
-- rejection_reasons: {'discarded_ungrounded_url': 1, 'insufficient_unique_evidence': 1}
-- cost_usd: 0.0415911
+- rejection_reasons: {'discarded_ungrounded_url': 1, 'insufficient_unique_evidence': 1, 'not_actionable': 1}
+- cost_usd: 0.0407624
 - cost_uncertain: False
-- budget_remaining_usd: 0.0384089
+- budget_remaining_usd: 0.0392376
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -57,7 +57,7 @@ No survivors. Scout does not manufacture a daily winner.
 {
   "notes": [
     "deep_review_lane=backlog",
-    "research_queue_unreviewed=169"
+    "research_queue_unreviewed=168"
   ],
   "stages": [
     {
@@ -65,63 +65,41 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 21,
+      "grounded_source_count": 29,
       "search_source_urls": [
-        "https://energia.gob.cl/consultas-publicas/modificaciones-al-reglamento-ds-88-para-medios-de-generacion-de-pequena-escala",
-        "https://energia.gob.cl/node/24995",
-        "https://energia.gob.cl/node/27232",
-        "https://laccei.org/LACCEI2026-Chile/full-papers/Contribution_2757_final_a.pdf",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/60741%3ACMF-advances-in-its-implementation-of-the-Fintech-Act",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/82752%3ACMF-issues-regulation-governing-the-Open-Finance-System-as-part-of-the-Fintech-Act",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-86367_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-77242.html",
-        "https://www.coordinador.cl/novedades/energia-solar-y-eolica-marco-record-de-participacion-en-el-sistema-electrico-en-2025/",
-        "https://www.coordinador.cl/presentaciones/informe-monitoreo-de-la-competencia-en-el-mercado-electrico-2025/",
-        "https://www.coordinador.cl/wp-content/uploads/2024/12/Informe-Preliminar-PET2025.pdf",
-        "https://www.coordinador.cl/wp-content/uploads/2026/04/Informe-Monitoreo-2025.pdf",
-        "https://www.coordinador.cl/wp-content/uploads/2026/04/Informe-Monitoreo-2025.pdf",
-        "https://www.mdpi.com/2311-7524/12/8/972",
-        "https://www.mdpi.com/2311-7524/12/8/972"
+        "https://app.outlier.ai/opportunities/4421884005?referring_user=673a1cc319b63306e5eca21f",
+        "https://app.outlier.ai/opportunities/4498965005?referring_user=30b49ee655e4a620419b65d529fd99769f3ac17dd6b125fb95b13445ec73e44fd44893504093513d4033dbefa3cb624a",
+        "https://app.outlier.ai/opportunities/4647922005?location=United+States",
+        "https://app.outlier.ai/opportunities/4669745005",
+        "https://datos.gob.cl/dataset/02b8171a-dd45-4d63-95e0-72b7b749ef26/resource/3adb5e4c-53f7-4284-9ccf-2fa2cd228adf/download/copia-de-guia-reutilizador-datos.gob.pdf",
+        "https://datos.gob.cl/dataset/c3d3c81f-a30e-439e-aff2-483519e7b096/resource/a6d1fdab-2351-4c87-8205-3e340187be91/download/guia-publicador-datos.gob.pdf",
+        "https://droptrend.app/productos-ganadores-dropi/chile",
+        "https://forrate.cl/blog/que-vender-por-internet-chile",
+        "https://listado.mercadolibre.cl/herramientas/herramientas-electricas/perforacion/taladros/nuevo/_Color-Principal_Negro",
+        "https://news.mercadolivre.com/pt/node/178",
+        "https://outlier.ai/aether-faq",
+        "https://outlier.ai/faq",
+        "https://outlier.ai/legal/flexible-working-guidelines",
+        "https://outlier.ai/legal/terms-of-use?ajs=626a11d5-0096-45b8-8eda-36df039f2043",
+        "https://paymentscmi.com/e-commerce-infographics/2025_PCMI_Chile-E-commerce-Data-Portrait_EN.pdf",
+        "https://qiksellers.com/blog/start-selling-online-chile.html",
+        "https://teclazo.com/en/blog/what-to-sell-on-mercado-libre-chile-2026",
+        "https://tiendo.lat/herramientas/calculadora-dropshipping/",
+        "https://www.df.cl/empresas/retail/informe-de-la-fne-revela-los-datos-de-mercado-libre-en-chile-concentra-mas",
+        "https://www.dropdata.app/blog/proveedores-dropi-chile-precios",
+        "https://www.dropdata.app/productos-ganadores-droplatam/chile",
+        "https://www.dropi.cl/",
+        "https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf",
+        "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf",
+        "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/chile-resumen-ejecutivo-2026.pdf",
+        "https://www.mercadolibre.cl/kit-taladro-destornillador-inalambrico-21v-2-baterias/up/MLCU55750182?applied_product_filters=MLCU55750182&pdp_filters=item_id%3AMLC929903640&picker=true&product_trigger_id=MLC27507412",
+        "https://www.mercadolibre.cl/kit-taladro-destornillador-inalambrico-lernen-21v-2-baterias-color-gris/p/MLC27507412",
+        "https://www.mercadolibre.cl/kit-taladro-destornillador-inalambrico-lernen-21v-2-baterias-color-gris/p/MLC27507412?pdp_filters=deal%3AMLC1730738-1%7Cprice%3A1500.0-65000.0",
+        "https://www.mercadolibre.cl/tienda/lernen"
       ]
     },
     {
       "index": 0,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 3,
-      "retry_justified": false
-    },
-    {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
-      "index": 2,
       "stage": "normalization",
       "outcome": "accepted",
       "reasons": [
@@ -138,96 +116,83 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
+      "index": 1,
+      "stage": "normalization",
+      "outcome": "accepted",
+      "reasons": [],
+      "changes": [
+        "contrary_evidence:list_sanitized",
+        "major_risks:list_sanitized",
+        "unknowns:list_sanitized",
+        "falsification_conditions:list_sanitized",
+        "material_update:unknown_false"
+      ],
+      "grounded_sources": 3,
+      "retry_justified": false
+    },
+    {
       "stage": "critic",
-      "candidate_id": "opp_1ea90f46c4dff6ae0e7e",
+      "candidate_id": "opp_92eda67d89877601fa5b",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 19,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://app.nrgmap.com/queues?page=7&status=operational",
-        "https://eta-publications.lbl.gov/sites/default/files/2025-10/utility_scale_solar_2025_edition_slides.pdf",
-        "https://eta-publications.lbl.gov/sites/default/files/2025-12/queued_up_2025_edition_12.15.2025.pdf",
-        "https://eta-publications.lbl.gov/sites/default/files/2025-12/queued_up_2025_edition_12.15.2025.pdf",
-        "https://eta-publications.lbl.gov/sites/default/files/2026-10/utility_scale_solar_2026_edition_slides.pdf",
-        "https://eta.lbl.gov/publications/queued-2025-edition-characteristics",
-        "https://github.com/Noah-Parsons/western-queue-reporting",
-        "https://monitor.aixenergy.io/",
-        "https://pearlstreettechnologies.com/project-developers/",
-        "https://pinehaven.io/ventures/power-digital",
-        "https://www.energy.gov/documents/craig-order-202-26-31-pios-exhibits-3-01-3-07-july-24-2026",
-        "https://www.energy.gov/documents/motion-intervene-and-request-rehearing-and-stay-public-citizen-collectively-public-11",
-        "https://www.ferc.gov/explainer-interconnection-final-rule",
-        "https://www.kiplinger.com/investing/how-to-manage-risks-inside-every-ai-heavy-portfolio",
-        "https://www.linkedin.com/showcase/energy-markets-and-planning-group/",
-        "https://www.prnewswire.com/news-releases/grid8-launches-free-interconnection-dashboard-to-unlock-faster-smarter-grid-access-for-data-centers-and-renewable-developers-302520754.html",
-        "https://www.scribd.com/document/1099995779/FINAL-2025-LTRA-Review-pdf",
-        "https://www.vistashares.com/what-is-the-interconnection-queue/",
-        "https://www.woodmac.com/lens-power-and-renewables-feature-releases/interconnection-queue-data-and-insights"
+        "https://abes.org.br/en/sensedia-se-une-a-comissao-para-o-mercado-financeiro-do-chile-para-o-desenvolvimento-do-diretorio-de-participantes-do-open-finance-do-pais/",
+        "https://atlas.pimlicosolutions.com/news/chile-s-cmf-opens-ncg-514-consultation-keeps-3-july-2027-launch-my0n64xp",
+        "https://openfinancechile.atlassian.net/wiki/spaces/OFAC/pages/706413126/Gu%2Ba%2Bde%2Bfuncionalidades%2Bdel%2BDirectorio%2Bde%2BParticipantes",
+        "https://ozoneapi.com/the-open-finance-tracker/library/",
+        "https://platform.intelligence.regxelerator.com/updates/125733/chiles-cmf-consults-on-open-finance-rule-changes-keeps-july-2027-launch",
+        "https://www.3htp.com/open-banking-en-chile-implementacion-tecnica-del-sfa-con-apis/",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-99098_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782129720",
+        "https://www.dentons.com/en/ignacio-pera",
+        "https://www.nisum.com/es/servicio/open-finance-service",
+        "https://www.sensedia.com.es/customer-story/open-finance-chile-directorio-participantes-cmf-sensedia"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_1ea90f46c4dff6ae0e7e",
+      "candidate_id": "opp_92eda67d89877601fa5b",
       "coercions": [
         "contrary_evidence"
       ]
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_1ea90f46c4dff6ae0e7e",
-      "response_status": "completed",
-      "incomplete_reason": "",
-      "grounded_source_count": 0,
-      "search_source_urls": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_1ea90f46c4dff6ae0e7e",
-      "coercions": []
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 156,
-      "cache_write_tokens": 5470,
+      "reasoning_tokens": 352,
+      "cache_write_tokens": 5356,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0153541,
+      "cumulative_cost_usd": 0.026651,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13793,
+      "input_tokens": 21986,
       "cached_tokens": 0,
-      "output_tokens": 1935,
-      "web_search_calls": 1,
-      "estimated_cost_usd": 0.0153541
+      "output_tokens": 1655,
+      "web_search_calls": 2,
+      "estimated_cost_usd": 0.026651
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 149,
-      "cache_write_tokens": 5252,
+      "reasoning_tokens": 167,
+      "cache_write_tokens": 5248,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0299951,
+      "cumulative_cost_usd": 0.0407624,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13570,
+      "input_tokens": 13713,
       "cached_tokens": 0,
-      "output_tokens": 1387,
+      "output_tokens": 922,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.014641
-    },
-    {
-      "stage": "judge",
-      "available": true,
-      "reasoning_tokens": 19,
-      "cache_write_tokens": 2476,
-      "accounting_notes": [],
-      "cumulative_cost_usd": 0.0415911,
-      "model": "gpt-5.6-terra",
-      "input_tokens": 2479,
-      "cached_tokens": 0,
-      "output_tokens": 450,
-      "web_search_calls": 0,
-      "estimated_cost_usd": 0.011596
+      "estimated_cost_usd": 0.0141114
     }
   ]
 }

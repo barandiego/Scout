@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-26T23:24:35.920712+00:00
+Generated: 2026-12-27T04:20:05.562723+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 311 (0 HQ survivors, 311 watches)
-- Rejected opportunities excluded: 190
+- Active research: 310 (0 HQ survivors, 310 watches)
+- Rejected opportunities excluded: 193
 - Critic-and-judge reviewed: 125
 - Autonomous execution authorization: 0
 
@@ -2132,16 +2132,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System
-
-### Chile Open Finance technical-conformance test harness for prospective participants [opp_92eda67d89877601fa5b]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: Prospective participants have a defined implementation deadline and technical material against which integrations can be tested. A narrow opportunity is an independent conformance harness that validates request formats, consent flows, registration, error handling, and payment-initiation scenarios against the published specification before formal participation.
-- Value capture: A self-serve test package or paid implementation-validation run based only on the published CMF specification. No fee, buyer commitment, certification authority, or permission to access production systems is assumed.
-- Participation hypothesis: Download the CMF technical annex and developer-portal materials; implement only the publicly documented sandbox or mock endpoints, if available; create fixtures for consent, registration, data exchange, and payment-initiation flows; publish a failing/passing example. Contact prospective regulated or registered participants only to validate whether the harness catches a real integration defect. Falsify if the specification is incomplete enough that no deterministic tests can be written, if no public test environment or mock workflow exists, or i
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html
 
 ### Chile Open-Finance API conformance harness for smaller participants [opp_5d831cacc35f270199e8]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
