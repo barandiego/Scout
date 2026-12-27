@@ -1,6 +1,67 @@
 {
-  "active_candidates": [],
-  "active_structurally_reconstructable_count": 0,
+  "active_candidates": [
+    {
+      "available_budget_clp": 1500000.0,
+      "buyer": "HOSPITAL VILCUN",
+      "closes_at": "2026-12-28T12:30:00",
+      "code": "1383-227-COT26",
+      "estimated_budget": 1500000.0,
+      "name": "Aire acondicionado",
+      "products": 1,
+      "region": "Región de la Araucanía"
+    },
+    {
+      "available_budget_clp": 7000000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-29T12:00:00",
+      "code": "5684-538-COT26",
+      "estimated_budget": 7000000.0,
+      "name": "CONTAINERS",
+      "products": 2,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 400000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-29T12:00:00",
+      "code": "5684-537-COT26",
+      "estimated_budget": 400000.0,
+      "name": "PARCHE DEA ZOLL ADULTO",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 2500000.0,
+      "buyer": "I MUNICIPALIDAD DE CANELA",
+      "closes_at": "2026-12-29T10:44:00",
+      "code": "2288-901-COT26",
+      "estimated_budget": 2500000.0,
+      "name": "SERVICIO DE ARRIENDO DE BAÑOS QUIMICOS PARA SER INSTALADOS EN PLAYA AGUA DULCE Y AGUA DE LA ZORRA PERIODO ESTIVAL 2026",
+      "products": 3,
+      "region": "Región de Coquimbo"
+    },
+    {
+      "available_budget_clp": 400000.0,
+      "buyer": "SERV NAC SALUD HOSPITAL DE LOS ANDES",
+      "closes_at": "2026-12-28T12:00:00",
+      "code": "617807-3042-COT26",
+      "estimated_budget": 400000.0,
+      "name": "HAAV COMPRA DE ELECTRODO PEQUEÑO 20261341",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 300000.0,
+      "buyer": "I MUNICIPALIDAD DE CANELA",
+      "closes_at": "2026-12-28T11:00:00",
+      "code": "2288-905-COT26",
+      "estimated_budget": 300000.0,
+      "name": "SERVICIO DE COFEE BREAK ACTIVIDAD DIA MARTES 29/12",
+      "products": 1,
+      "region": "Región de Coquimbo"
+    }
+  ],
+  "active_structurally_reconstructable_count": 6,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -18,7 +79,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-27T06:00:12Z",
+  "generated_at": "2026-12-27T15:27:43Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -26,16 +87,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 2
+      "no_observable_competitive_prices": 6
     },
-    "resolved": 20,
-    "structurally_reconstructable": 18,
-    "with_observable_quote_totals": 18,
-    "with_purchase_order_indicator": 2
+    "resolved": 14,
+    "structurally_reconstructable": 14,
+    "with_observable_quote_totals": 8,
+    "with_purchase_order_indicator": 4
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-27T06:00:12Z"
+    "changed_to": "2026-12-27T15:27:43Z"
   }
 }
