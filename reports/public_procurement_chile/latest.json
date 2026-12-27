@@ -1,67 +1,6 @@
 {
-  "active_candidates": [
-    {
-      "available_budget_clp": 500000.0,
-      "buyer": "UNIVERSIDAD DE CHILE",
-      "closes_at": "2026-12-28T16:00:00",
-      "code": "5153-2343-COT26",
-      "estimated_budget": 500000.0,
-      "name": "IMB_ANALISIS Y MUESTREO DE AGUA_",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 800000.0,
-      "buyer": "I. Municipalidad de General Lagos",
-      "closes_at": "2026-12-27T20:00:00",
-      "code": "835727-313-COT26",
-      "estimated_budget": 800000.0,
-      "name": "ADQUISICIÓN DE 08 PENDONES, EN EL MARCO DE LA EJECUCIÓN DEL CONVENIO MODELO DE ATENCIÓN INTEGRAL DE SALUD FAMILIAR Y COMUNITARIA (MAISF),  AÑO 2026. PARA LA POSTA DE SALUD RURAL DE VISVIRI",
-      "products": 1,
-      "region": "Región de Arica y Parinacota"
-    },
-    {
-      "available_budget_clp": 285000.0,
-      "buyer": "UNIVERSIDAD DE TARAPACA",
-      "closes_at": "2026-12-29T21:29:00",
-      "code": "5965-271-COT26",
-      "estimated_budget": 285000.0,
-      "name": "Compra de una recarga de Nitrógeno instrumental",
-      "products": 1,
-      "region": "Región de Arica y Parinacota"
-    },
-    {
-      "available_budget_clp": 500000.0,
-      "buyer": "I MUNICIPALIDAD DE LOS VILOS",
-      "closes_at": "2026-12-28T12:00:00",
-      "code": "3712-585-COT26",
-      "estimated_budget": 500000.0,
-      "name": "SEGURO DE RESPONSABILIDAD CIVIL PARA ACTIVIDAD CARBONADA DE LOCOS",
-      "products": 1,
-      "region": "Región de Coquimbo"
-    },
-    {
-      "available_budget_clp": 300000.0,
-      "buyer": "Hospital Sanatorio San José de Maipo",
-      "closes_at": "2026-12-27T18:13:00",
-      "code": "2153-552-COT26",
-      "estimated_budget": 300000.0,
-      "name": "INSUMOS CLINICOS STOCK DICIEMBRE",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 7278092.0,
-      "buyer": "I MUNICIPALIDAD DE LA COMUNA DE EL BOSQUE",
-      "closes_at": "2026-12-29T00:21:00",
-      "code": "1736-988-COT26",
-      "estimated_budget": 7278092.0,
-      "name": "Insumos para el control de plagas",
-      "products": 5,
-      "region": "Región Metropolitana de Santiago"
-    }
-  ],
-  "active_structurally_reconstructable_count": 6,
+  "active_candidates": [],
+  "active_structurally_reconstructable_count": 0,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -79,7 +18,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-26T23:46:13Z",
+  "generated_at": "2026-12-27T06:00:12Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -87,16 +26,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 8
+      "no_observable_competitive_prices": 2
     },
-    "resolved": 14,
-    "structurally_reconstructable": 12,
-    "with_observable_quote_totals": 6,
+    "resolved": 20,
+    "structurally_reconstructable": 18,
+    "with_observable_quote_totals": 18,
     "with_purchase_order_indicator": 2
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-26T23:46:13Z"
+    "changed_to": "2026-12-27T06:00:12Z"
   }
 }
