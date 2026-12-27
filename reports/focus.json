@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-27T04:20:05.562723+00:00",
+  "generated_at": "2026-12-27T15:03:53.938209+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 124,
+      "other_cards_in_theme": 125,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -21,7 +21,7 @@
     },
     {
       "opportunity_id": "opp_7ea6a495427da87c8c5c",
-      "other_cards_in_theme": 31,
+      "other_cards_in_theme": 30,
       "reviewed": true,
       "status": "watch",
       "theme": "energy_infrastructure",
@@ -103,8 +103,8 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 125,
-      "share": 0.403,
+      "cards": 126,
+      "share": 0.406,
       "theme": "chile_open_finance"
     }
   ],
@@ -202,6 +202,7 @@
         "opp_bf9d3af5f8ea5c1e8931",
         "opp_9199bfbd8bf13c6f2d96",
         "opp_f1a27575c5bf7e5ae3de",
+        "opp_f422ea71e246381b3361",
         "opp_993ac5d080c7042af44c",
         "opp_82f282d8dc0896390ee7",
         "opp_e7a9536d3f60729fe159",
@@ -241,7 +242,7 @@
         "opp_ae47813de09751748896",
         "opp_7f0eea4a6457e50e7e72"
       ],
-      "count": 125,
+      "count": 126,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 73,
       "theme": "chile_open_finance"
@@ -266,7 +267,6 @@
         "opp_2a63ef90a807c2689fcc",
         "opp_72f09583f31e50c904ba",
         "opp_65ad5acaa30caa055f7e",
-        "opp_99cbde4d890de7c2b82f",
         "opp_71c647684dc9a170f988",
         "opp_5571f801955a232174a9",
         "opp_fae38501d518e3a074eb",
@@ -281,7 +281,7 @@
         "opp_33e0b39937391ad67cf7",
         "opp_064728c73b2e66cc636a"
       ],
-      "count": 32,
+      "count": 31,
       "representative_id": "opp_7ea6a495427da87c8c5c",
       "reviewed_count": 10,
       "theme": "energy_infrastructure"

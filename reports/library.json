@@ -12139,6 +12139,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-27T15:03:39.711908+00:00",
+      "discovery_lens": "geographic_arbitrage",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF consultation published December 22, 2026 describes proposed API, implementation, reporting, uptime, quality, and risk-management changes while maintaining a July 3, 2027 start date.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF publishes for consultation regulation on technical, regulatory adjustments to Open Finance System",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System"
+        },
+        {
+          "claim": "CMF materials identify the Open Finance developer portal and API specifications for accounts, balances, overdrafts, and transactions, including consented access by PSBI and PSIP providers.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Avances en implementación regulatoria: SFA y Ley de Fraudes",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf"
+        },
+        {
+          "claim": "CMF consultation material describes a simplified participation regime for entities below a 50,000-customer threshold and reduced API obligations.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Informe Normativo Consulta Pública NCG 514",
+          "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2025111249&seq=1"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.91,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_f422ea71e246381b3361",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-27T15:03:39.784334+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Build a minimum viable harness from the CMF developer specifications using synthetic data and mock endpoints; implement tests first for accounts, balances, and transactions. Publish a reproducible demo and invite entities listed in the CMF participant/developer materials to run their sandbox or mock API against it. The lowest-cost falsification step is to ask at least five identifiable prospective participants or vendors for one real API specification, test case, or paid pilot; stop if none will provide a technical artifact or discuss payment. Do not represent the tool as CMF-approved or as satisfying regulatory obligations without written confirmation.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrowly scoped, executable test harness could reduce integration and pre-production validation work for Chilean fintechs and smaller regulated or participating entities. The economic mechanism is paid access to automated contract tests, synthetic consent-flow fixtures, API observability checks, and evidence exports for internal implementation or vendor review. This is an implementation wedge, not evidence that a broad consulting market exists.",
+      "title": "Chile SFA API conformance and consent-flow test harness for small participants",
+      "type": "developer_tool",
+      "unknowns": [],
+      "value_capture_mechanism": "Offer a self-hosted or hosted package that validates API schemas, authorization/consent flows, required fields, error handling, uptime measurements, and sample transaction responses against the CMF-published specifications. Charge only if a real participant accepts a paid pilot, annual license, or implementation-support package; no price or buyer commitment is established by the evidence.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-29T01:02:47.534328+00:00",
       "discovery_lens": "open_finance_chile",
       "estimated_capital": "",
@@ -15095,60 +15156,6 @@
       "type": "qualification_asset",
       "unknowns": [],
       "value_capture_mechanism": "Sell a fixed-price evidence package: feedstock and assay register, process-flow documentation, supplier-quote file, mass-balance spreadsheet, recycling-chain traceability file and a gap assessment against a specific funding notice. The economic mechanism is payment for reducing application and diligence rework; funding approval or downstream project revenue must not be assumed.",
-      "verified_sales": null,
-      "vertical": "energy_infrastructure",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
-      "discovered_at": "2026-10-31T19:44:16.207544+00:00",
-      "discovery_lens": "mining_materials",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "DOE describes a $3 billion grant program for commercial-scale battery-component manufacturing, battery manufacturing, and recycling, and lists selected projects including black-mass refining and cathode-material recovery.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Battery Manufacturing and Recycling Grants",
-          "url": "https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants"
-        },
-        {
-          "claim": "DOE announced $500 million for seven selected projects expanding critical-mineral and battery-material processing, manufacturing, and recycling capacity.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Energy Department Announces $500 Million To Secure America's Critical Mineral and Battery Supply Chains",
-          "url": "https://www.energy.gov/articles/energy-department-announces-500-million-secure-americas-critical-mineral-and-battery"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.9,
-      "falsification_conditions": [],
-      "geography": "United States",
-      "id": "opp_99cbde4d890de7c2b82f",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-10-31T19:44:16.288374+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Select one announced project category, compile a 10-item evidence table of potential feedstock suppliers, equipment vendors, or regional service providers using public records, and send it unsolicited to the project entity or its publicly identified partners. Falsify after 10 targeted contacts if no recipient confirms a current procurement, diligence, or partnership need. Do not claim DOE affiliation, grant eligibility, or access to confidential procurement processes.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "The verifiable cash-flow source is federal project funding, but eligibility and project scale make direct participation unsuitable for most independents. A narrower wedge is evidence-backed partner, feedstock, equipment, or permitting research for applicants and selected project developers.",
-      "title": "Battery-materials grant application and partner-screening support around DOE processing and recycling awards",
-      "type": "public_funding_catalyst",
-      "unknowns": [],
-      "value_capture_mechanism": "A research deliverable or qualified-introduction workflow supporting an eligible applicant’s feedstock mapping, vendor screening, site comparison, or grant-document evidence collection. No grant award, buyer, price, or permission for brokerage was verified.",
       "verified_sales": null,
       "vertical": "energy_infrastructure",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
@@ -21422,13 +21429,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-27T04:20:05.562723+00:00",
+  "generated_at": "2026-12-27T15:03:53.938209+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 193,
+  "rejected_excluded": 194,
   "reviewed_cards": 125,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 503,
+  "total_distinct_opportunities": 504,
   "watch": 310
 }

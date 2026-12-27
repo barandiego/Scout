@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-27T04:20:05.562723+00:00
+Generated: 2026-12-27T15:03:53.938209+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 310 (0 HQ survivors, 310 watches)
-- Rejected opportunities excluded: 193
+- Rejected opportunities excluded: 194
 - Critic-and-judge reviewed: 125
 - Autonomous execution authorization: 0
 
@@ -1443,6 +1443,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-80365.html; https://www.cmfchile.cl/portal/prensa/625/articles-81097_doc_pdf.pdf; https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48739.html
 
+### Chile SFA API conformance and consent-flow test harness for small participants [opp_f422ea71e246381b3361]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A narrowly scoped, executable test harness could reduce integration and pre-production validation work for Chilean fintechs and smaller regulated or participating entities. The economic mechanism is paid access to automated contract tests, synthetic consent-flow fixtures, API observability checks, and evidence exports for internal implementation or vendor review. This is an implementation wedge, not evidence that a broad consulting market exists.
+- Value capture: Offer a self-hosted or hosted package that validates API schemas, authorization/consent flows, required fields, error handling, uptime measurements, and sample transaction responses against the CMF-published specifications. Charge only if a real participant accepts a paid pilot, annual license, or implementation-support package; no price or buyer commitment is established by the evidence.
+- Participation hypothesis: Build a minimum viable harness from the CMF developer specifications using synthetic data and mock endpoints; implement tests first for accounts, balances, and transactions. Publish a reproducible demo and invite entities listed in the CMF participant/developer materials to run their sandbox or mock API against it. The lowest-cost falsification step is to ask at least five identifiable prospective participants or vendors for one real API specification, test case, or paid pilot; stop if none will provide a technical artifact or discuss payment.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finan; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf; https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2025111249&seq=1
+
 ### Chile SFA API-conformance and consent-flow testing wedge before July 2027 [opp_ca5f5fb7d21aaf6f5b5a]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: The rule creates a defined pre-production integration and conformance problem for entities that must connect to or consume SFA APIs. A narrowly scoped test harness, consent-flow validator, API-mapping workbook, and evidence package could reduce implementation risk without becoming a generic fintech consultancy. The value is tied to a public regulatory deadline and technical specification rather than an unverified demand claim.
@@ -1942,16 +1952,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing; https://www.energy.gov/cmei/articles/does-office-critical-minerals-and-energy-innovation-unveils-new-strategy-and
-
-### Battery-materials grant application and partner-screening support around DOE processing and recycling awards [opp_99cbde4d890de7c2b82f]
-- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
-- Thesis: The verifiable cash-flow source is federal project funding, but eligibility and project scale make direct participation unsuitable for most independents. A narrower wedge is evidence-backed partner, feedstock, equipment, or permitting research for applicants and selected project developers.
-- Value capture: A research deliverable or qualified-introduction workflow supporting an eligible applicant’s feedstock mapping, vendor screening, site comparison, or grant-document evidence collection. No grant award, buyer, price, or permission for brokerage was verified.
-- Participation hypothesis: Select one announced project category, compile a 10-item evidence table of potential feedstock suppliers, equipment vendors, or regional service providers using public records, and send it unsolicited to the project entity or its publicly identified partners. Falsify after 10 targeted contacts if no recipient confirms a current procurement, diligence, or partnership need. Do not claim DOE affiliation, grant eligibility, or access to confidential procurement processes.
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants; https://www.energy.gov/articles/energy-department-announces-500-million-secure-americas-critical-mineral-and-battery
 
 ### Battery-storage supply-chain security as a narrowly testable vendor-verification product [opp_68a2c7e81a05d8f3fb8f]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States

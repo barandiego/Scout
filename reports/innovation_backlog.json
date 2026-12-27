@@ -1369,42 +1369,6 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Select one announced project category, compile a 10-item evidence table of potential feedstock suppliers, equipment vendors, or regional service providers using public records, and send it unsolicited to the project entity or its publicly identified partners. Falsify after 10 targeted contacts if no recipient confirms a current procurement, diligence, or partnership need. Do not claim DOE affiliation, grant eligibility, or access to confidential procurement processes.",
-      "current_thesis": "The verifiable cash-flow source is federal project funding, but eligibility and project scale make direct participation unsuitable for most independents. A narrower wedge is evidence-backed partner, feedstock, equipment, or permitting research for applicants and selected project developers.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "United States",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Battery-materials grant application and partner-screening support around DOE processing and recycling awards",
-      "opportunity_id": "opp_99cbde4d890de7c2b82f",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
-        "Compare owned asset, installer/distributor and project-finance participation.",
-        "Verify permits and installed net payback under conservative power price scenarios."
-      ],
-      "supporting_source_urls": [
-        "https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants",
-        "https://www.energy.gov/articles/energy-department-announces-500-million-secure-americas-critical-mineral-and-battery"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "A research deliverable or qualified-introduction workflow supporting an eligible applicant’s feedstock mapping, vendor screening, site comparison, or grant-document evidence collection. No grant award, buyer, price, or permission for brokerage was verified.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "energy_infrastructure",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Lowest-cost falsification: use public DOE component and supply-chain material to produce one sample dossier for a named BESS system, then contact five identifiable U.S. BESS integrators or EPCs with a precise paid-pilot question: whether they would pay for verification of component origin, parent-company changes, firmware/support continuity, and substitution risk before procurement. Stop if there are no requests for a sample, no access to a real project bill of materials, or no paid pilot. Do not represent DOE endorsement or access to confidential vendor data.",
       "current_thesis": "A narrowly scoped product could be a documented component-provenance and vendor-dependency dossier for one BESS project or integrator, rather than a broad AI or cybersecurity consultancy. The economic mechanism would be reducing procurement, compliance, commissioning, or operational-risk uncertainty before deployment; willingness to pay is unverified.",
       "founder_hours_initial_unverified_estimate": "",
@@ -6345,6 +6309,43 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Sell a narrowly scoped executable conformance package: automated API tests, mock participant endpoints, consent-flow test cases, schema validators, and a machine-readable compliance evidence report. A plausible payer is an entity preparing to participate as a PSBI, PSIP, or regulated data provider; whether any particular entity will purchase is unverified.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Build a minimum viable harness from the CMF developer specifications using synthetic data and mock endpoints; implement tests first for accounts, balances, and transactions. Publish a reproducible demo and invite entities listed in the CMF participant/developer materials to run their sandbox or mock API against it. The lowest-cost falsification step is to ask at least five identifiable prospective participants or vendors for one real API specification, test case, or paid pilot; stop if none will provide a technical artifact or discuss payment. Do not represent the tool as CMF-approved or as satisfying regulatory obligations without written confirmation.",
+      "current_thesis": "A narrowly scoped, executable test harness could reduce integration and pre-production validation work for Chilean fintechs and smaller regulated or participating entities. The economic mechanism is paid access to automated contract tests, synthetic consent-flow fixtures, API observability checks, and evidence exports for internal implementation or vendor review. This is an implementation wedge, not evidence that a broad consulting market exists.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile SFA API conformance and consent-flow test harness for small participants",
+      "opportunity_id": "opp_f422ea71e246381b3361",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2025111249&seq=1"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Offer a self-hosted or hosted package that validates API schemas, authorization/consent flows, required fields, error handling, uptime measurements, and sample transaction responses against the CMF-published specifications. Charge only if a real participant accepts a paid pilot, annual license, or implementation-support package; no price or buyer commitment is established by the evidence.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -11756,7 +11757,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-27T04:20:05.791180+00:00",
+  "generated_at": "2026-12-27T15:03:54.117632+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

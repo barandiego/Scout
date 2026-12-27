@@ -448,18 +448,6 @@ Candidates: 310
 - Possible initial budget:
 - Source URLs: https://www.iso-ne.com/static-assets/documents/100041/2026-summer-quarterly-markets-report.pdf; https://www.iso-ne.com/participate/support/participant-readiness-outlook; https://www.iso-ne.com/static-assets/documents/100035/2025-annual-markets-report.pdf
 
-## Battery-materials grant application and partner-screening support around DOE processing and recycling awards
-- Status: watch | energy_infrastructure
-- Current idea: The verifiable cash-flow source is federal project funding, but eligibility and project scale make direct participation unsuitable for most independents. A narrower wedge is evidence-backed partner, feedstock, equipment, or permitting research for applicants and selected project developers.
-- Potential economic capture: A research deliverable or qualified-introduction workflow supporting an eligible applicant’s feedstock mapping, vendor screening, site comparison, or grant-document evidence collection. No grant award, buyer, price, or permission for brokerage was verified.
-- **Research routes to test (NOT validated claims):**
-  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
-  - Compare owned asset, installer/distributor and project-finance participation.
-  - Verify permits and installed net payback under conservative power price scenarios.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants; https://www.energy.gov/articles/energy-department-announces-500-million-secure-americas-critical-mineral-and-battery
-
 ## Battery-storage supply-chain security as a narrowly testable vendor-verification product
 - Status: watch | energy_infrastructure
 - Current idea: A narrowly scoped product could be a documented component-provenance and vendor-dependency dossier for one BESS project or integrator, rather than a broad AI or cybersecurity consultancy. The economic mechanism would be reducing procurement, compliance, commissioning, or operational-risk uncertainty before deployment; willingness to pay is unverified.
@@ -2019,6 +2007,18 @@ Candidates: 310
 - Critical gaps: The number of entities that will actually need external conformance tooling, rather than using ATENA, internal engineering, vendors, or consultants.; Whether ATENA provides equivalent automated endpoint, consent, security, and evidence-reporting functionality or only a basic testing environment.; Whether CMF will require a formally accredited or recognized certification artifact, which could make an independent report commercially insufficient.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC/pages/267649439/API%2BCuentas%2BOpen%2BFinance%2BChile%2Bv1.0.0
+
+## Chile SFA API conformance and consent-flow test harness for small participants
+- Status: watch | open_finance_chile
+- Current idea: A narrowly scoped, executable test harness could reduce integration and pre-production validation work for Chilean fintechs and smaller regulated or participating entities. The economic mechanism is paid access to automated contract tests, synthetic consent-flow fixtures, API observability checks, and evidence exports for internal implementation or vendor review. This is an implementation wedge, not evidence that a broad consulting market exists.
+- Potential economic capture: Offer a self-hosted or hosted package that validates API schemas, authorization/consent flows, required fields, error handling, uptime measurements, and sample transaction responses against the CMF-published specifications. Charge only if a real participant accepts a paid pilot, annual license, or implementation-support package; no price or buyer commitment is established by the evidence.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf; https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2025111249&seq=1
 
 ## Chile SFA API conformance harness for ATENA and NCG 514 testing
 - Status: watch | open_finance_chile
