@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-27T15:03:53.418859+00:00
+Generated: 2026-12-27T20:21:44.286404+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['geographic_arbitrage', 'ai_open_source', 'public_markets']
+- lenses: ['physical_commerce', 'regulation_infrastructure', 'robotics_automation']
 - raw_candidates: 1
 - parseable_candidates: 1
 - normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 3
+- grounded_sources: 2
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 0
 - critic_reviews: 1
 - judge_reviews: 0
 - survivors: 0
-- watches: 1
+- watches: 0
 - rejected: 1
 - errors_by_stage: {}
-- rejection_reasons: {}
-- cost_usd: 0.0288556
+- rejection_reasons: {'discarded_ungrounded_url': 1}
+- cost_usd: 0.0289432
 - cost_uncertain: False
-- budget_remaining_usd: 0.0511444
+- budget_remaining_usd: 0.0510568
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -56,7 +56,7 @@ No survivors. Scout does not manufacture a daily winner.
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
+    "deep_review_lane=fresh",
     "research_queue_unreviewed=168"
   ],
   "stages": [
@@ -67,31 +67,33 @@ No survivors. Scout does not manufacture a daily winner.
       "incomplete_reason": "",
       "grounded_source_count": 18,
       "search_source_urls": [
-        "https://cmpcadmin.investor-relations.co/uploads/ER_CMPC_3_T2026_638be129e8.pdf",
-        "https://elpais.com/economia/2026-10-09/telefonica-y-kkr-ponen-a-la-venta-su-filial-de-fibra-en-chile-por-hasta-1800-millones.html",
-        "https://github.com/ArcGabito/invoice-bot",
-        "https://github.com/GabrielHuertasdl/invoice-ocr-system",
-        "https://github.com/RespinosaDev/bot-automatizacion-facturas",
-        "https://github.com/SebastianMalca/OCR-Invoice-Processor",
-        "https://github.com/binu59/invoice-parser",
-        "https://github.com/kassaiattila/58_jev_ai",
-        "https://qualitasenergy.com/wp-content/uploads/261028_PR_Qualitas-Energy-secures-US286-million-financing-for-a-259-MW-renewable-energy-portfolio-with-840-MWh-of-storage-in-Chile.pdf",
+        "https://ifr.org/downloads/press_docs/2026_06_24_IFR_Executive_Roundtable_market_presentation.pdf",
+        "https://ifr.org/downloads/press_docs/PressConference2025_presentation.pdf",
+        "https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years?stream=top",
+        "https://ifr.org/ifr-press-releases/news/record-of-4-million-robots-working-in-factories-worldwide?tap_cid=ca281bf0-034f-11ee-ae23-13384aaa20b9",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf?trk=public_post_comment-text",
+        "https://ifr.org/img/worldrobotics/Foreword_WR_2025_Industrial_Robots.pdf",
+        "https://ifr.org/news",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas",
         "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/60355%3AComision-para-el-Mercado-Financiero-inicia-implementacion-de-la-Ley-Fintec",
         "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/92449%3AComision-para-el-Mercado-Financiero-firma-convenio-con-la-CAF-para-construir-el-sitio-web-del-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
         "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/82752%3ACMF-issues-regulation-governing-the-Open-Finance-System-as-part-of-the-Fintech-Act",
-        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2025111249&seq=1",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-77242.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640"
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
+        "https://www.cmfchile.cl/educa/621/w3-article-85051.html"
       ]
     },
     {
       "index": 0,
       "stage": "normalization",
       "outcome": "accepted",
-      "reasons": [],
+      "reasons": [
+        "discarded_ungrounded_url"
+      ],
       "changes": [
         "contrary_evidence:list_sanitized",
         "major_risks:list_sanitized",
@@ -99,38 +101,39 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 3,
+      "grounded_sources": 2,
       "retry_justified": false
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_99cbde4d890de7c2b82f",
+      "candidate_id": "opp_b693d4c2d108bfcffa65",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 17,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://afdc.energy.gov/vehicles/electric-batteries",
-        "https://infrastructure-exchange.energy.gov/FileContent.aspx?FileID=41098a1f-4a43-4e84-b9b8-26ea63ac883c",
-        "https://infrastructure-exchange.energy.gov/FileContent.aspx?FileID=41098a1f-4a43-4e84-b9b8-26ea63ac883c",
-        "https://infrastructure-exchange.energy.gov/FileContent.aspx?FileID=41098a1f-4a43-4e84-b9b8-26ea63ac883c",
-        "https://www.energy.gov/articles/energy-department-announces-500-million-secure-americas-critical-mineral-and-battery",
-        "https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing",
-        "https://www.energy.gov/articles/energy-department-announces-actions-secure-american-critical-minerals-and-materials-supply",
-        "https://www.energy.gov/cmei/ammto/articles/america-recycles-day-turning-yesterdays-resources-tomorrows-supplies",
-        "https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants",
-        "https://www.energy.gov/cmei/mining/project-selections-foa-3105-critical-material-innovation-efficiency-and-alternatives",
-        "https://www.energy.gov/documents/doeea-2237-final-environmental-assessment-appendices-july-2026",
-        "https://www.energy.gov/infrastructure/electric-drive-vehicle-battery-recycling-and-2nd-life-apps",
-        "https://www.energy.gov/listings/recent-funding-opportunities-announcements",
-        "https://www.energy.gov/mesc/funding",
-        "https://www.energy.gov/oe/speed-power-stakeholder-input-and-doe-actions",
-        "https://www.energy.gov/sites/default/files/2026-06/final-ea-2236-mexichem-2026-06.pdf",
-        "https://www.energy.gov/sites/default/files/2026-12/draft-ea-2309-enersys-2026-12.pdf"
+        "https://chocale.cl/2026/10/sandbox-atena-el-gran-ensayo-antes-de-la-puesta-en-marcha-del-sistema-de-finanzas-abiertas/",
+        "https://docs.publicnow.com/viewDoc?filename=180701%5CEXT%5CDF6B3AF878A5D3ED0DD9357887F0E0679C53AD8B_098F91345B74D5B4C09FAE216FD637E2C78A8368.PDF",
+        "https://es.linkedin.com/posts/juanmanueljimenezrebollo_openfinance-sfa-openbanking-activity-7511255637805211649-9naD",
+        "https://fycom.cl/es/atena-como-pueden-prepararse-las-instituciones-financieras-para-la-entrada-en-operacion-del-sistema-de-finanzas-abiertas/",
+        "https://sfasandbox.cl/",
+        "https://www.3htp.com/2026/",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-100482_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-110411_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782129720",
+        "https://www.finerioconnect.com/exposicion.html",
+        "https://www.sensedia.com.es/customer-story/open-finance-chile-directorio-participantes-cmf-sensedia",
+        "https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_99cbde4d890de7c2b82f",
+      "candidate_id": "opp_b693d4c2d108bfcffa65",
       "coercions": [
         "contrary_evidence"
       ]
@@ -140,30 +143,30 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 348,
-      "cache_write_tokens": 5418,
+      "reasoning_tokens": 365,
+      "cache_write_tokens": 5765,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0143265,
+      "cumulative_cost_usd": 0.01435625,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13660,
+      "input_tokens": 14130,
       "cached_tokens": 0,
-      "output_tokens": 1103,
+      "output_tokens": 1035,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0143265
+      "estimated_cost_usd": 0.01435625
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 111,
-      "cache_write_tokens": 5210,
+      "reasoning_tokens": 168,
+      "cache_write_tokens": 5415,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0288556,
+      "cumulative_cost_usd": 0.0289432,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13639,
+      "input_tokens": 13613,
       "cached_tokens": 0,
-      "output_tokens": 1284,
+      "output_tokens": 1328,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0145291
+      "estimated_cost_usd": 0.01458695
     }
   ]
 }
