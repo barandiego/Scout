@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-27T20:51:04.321317+00:00
+Generated: 2026-12-28T07:08:26.520231+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
 - New this cycle: 152
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): none
-- Categories: agriculture 702, ai 83, commerce 1, energy 627, robotics 387
+- Feed failures (fail-open for public intake only): crossref_agriculture:unavailable_or_invalid, chile_vertical_farming_news:unavailable_or_invalid
+- Categories: agriculture 698, ai 83, commerce 1, energy 627, robotics 391
 
 ## Recently encountered signals
+
+### rachanakallem9948/AgroVision-AI
+- Source: https://github.com/rachanakallem9948/AgroVision-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### guruprasadn6308-dot/AgroSmart_AI_Advanced_Website
 - Source: https://github.com/guruprasadn6308-dot/AgroSmart_AI_Advanced_Website
@@ -452,12 +458,6 @@ Generated: 2026-12-27T20:51:04.321317+00:00
 
 ### Controlled Comparison of Regional Battery Sizing in Electricity-Heat Integrated Energy Systems with Fixed Thermal Storage
 - Source: https://doi.org/10.1109/acfpe71811.2026.11810348
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Modified reduced order generalised differentiator based control scheme for addressing power quality issues in grid-interfaced solar photovoltaic-battery energy storage system
-- Source: https://doi.org/10.1016/j.est.2026.126215
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
