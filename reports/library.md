@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-27T20:21:44.700845+00:00
+Generated: 2026-12-28T04:48:28.470074+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 310 (0 HQ survivors, 310 watches)
-- Rejected opportunities excluded: 195
+- Rejected opportunities excluded: 197
 - Critic-and-judge reviewed: 125
 - Autonomous execution authorization: 0
 
@@ -1483,16 +1483,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/cmf/normativa/Buscador-de-normativa-Consulta-Global/106895%3ANorma-de-Caracter-General-N-514; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9c4909e02f8531edb9eae4566db8bf50VFdwQmVVNUVRVE5OUkUwd1QwUlpORTFSUFQwPQ%3D%3D&secuencia=-1&t=1774405444
 
-### Chile SFA technical-conformance test harness for July 2027 implementation [opp_fb3cadb8fae90ba9ffb4]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: Financial institutions and regulated SFA participants have a defined implementation deadline and technical requirements. A reusable conformance and regression-testing asset could reduce integration rework before production participation; this is narrower and more executable than general fintech consulting.
-- Value capture: Sell or license a test package containing API contract tests, consent-flow test cases, schema-diff monitoring, error-condition fixtures, and implementation checklists aligned to the CMF technical annex. The potential payer is an entity preparing to participate in or connect to the SFA; no specific buyer, purchase order, or price was identified in the evidence.
-- Participation hypothesis: Use only the publicly available CMF NCG 514 materials, technical annex, and Developers’ Portal to build a minimal local test harness for the documented interfaces. Validate whether the schemas and requirements are sufficiently complete by implementing five to ten contract tests and publishing a redacted demonstration. Then request technical clarification or sandbox-access information through the official portal or CMF contact route; do not represent the harness as certified or sell it until a prospective participant confirms that the tests map
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html; https://www.cmfchile.cl/educa/621/w3-article-85051.html
-
 ### Chile SFA/ATENA interoperability test harness [opp_ad9d43c2037ad072d5c7]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Financial institutions and fintech participants must validate API interoperability, credentials, security flows, and required data/payment-initiation behavior before production participation. A narrowly scoped reusable test asset could reduce repeated integration and evidence-production work without acting as a regulated financial intermediary.
@@ -1952,6 +1942,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing; https://www.energy.gov/cmei/articles/does-office-critical-minerals-and-energy-innovation-unveils-new-strategy-and
+
+### Battery participation-readiness audit for small commercial demand-response assets [opp_61fa0dff4d976d1bd9a4]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
+- Thesis: A small commercial battery owner may have an underused economic asset, but eligibility, telemetry, dispatch constraints and tariff compliance determine whether it can participate. A concrete wedge is a decision asset that converts one facility's interval-load and battery data into an aggregator-ready participation package, rather than selling generic optimization.
+- Value capture: A fixed-fee feasibility package or referral-qualified lead for an existing demand-response or battery aggregator. The cash-flow source would be any verified capacity, demand-response or energy-market compensation available under the facility's tariff and aggregator contract; amount, buyer and margin are unknown.
+- Participation hypothesis: Use one publicly available commercial electricity bill plus 15-minute interval data, if available, to calculate peak-load reduction windows and battery operating constraints. Request written eligibility and compensation terms from at least three existing aggregators or utility demand-response programs; do not enroll or promise savings. Falsification step: test one facility and require at least one written offer or eligibility confirmation with a stated payment formula. If no program accepts the asset or the data cannot support dispatch verifica
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.ferc.gov/understanding-wholesale-capacity-markets; https://www.ferc.gov/sites/default/files/2026-11/2026%20Report%20on%20Enforcement.pdf
 
 ### Battery-storage supply-chain security as a narrowly testable vendor-verification product [opp_68a2c7e81a05d8f3fb8f]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States

@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-27T20:21:44.700845+00:00",
+  "generated_at": "2026-12-28T04:48:28.470074+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -13,7 +13,7 @@
     },
     {
       "opportunity_id": "opp_e65bfa2752c716623239",
-      "other_cards_in_theme": 125,
+      "other_cards_in_theme": 124,
       "reviewed": true,
       "status": "watch",
       "theme": "chile_open_finance",
@@ -21,7 +21,7 @@
     },
     {
       "opportunity_id": "opp_7ea6a495427da87c8c5c",
-      "other_cards_in_theme": 30,
+      "other_cards_in_theme": 31,
       "reviewed": true,
       "status": "watch",
       "theme": "energy_infrastructure",
@@ -103,8 +103,8 @@
   "headline_count": 12,
   "high_concentration": [
     {
-      "cards": 126,
-      "share": 0.406,
+      "cards": 125,
+      "share": 0.403,
       "theme": "chile_open_finance"
     }
   ],
@@ -188,7 +188,6 @@
         "opp_622921c1d4d434f9828e",
         "opp_7d0460a8723f281057ca",
         "opp_04173e3cb9017ce432d1",
-        "opp_fb3cadb8fae90ba9ffb4",
         "opp_270032cf1d021a18d1b3",
         "opp_1cb73388b22b0e44428c",
         "opp_ad9d43c2037ad072d5c7",
@@ -242,7 +241,7 @@
         "opp_ae47813de09751748896",
         "opp_7f0eea4a6457e50e7e72"
       ],
-      "count": 126,
+      "count": 125,
       "representative_id": "opp_e65bfa2752c716623239",
       "reviewed_count": 73,
       "theme": "chile_open_finance"
@@ -279,9 +278,10 @@
         "opp_694eafd609a3c4b801d4",
         "opp_ea7c6177f803c409dc74",
         "opp_33e0b39937391ad67cf7",
-        "opp_064728c73b2e66cc636a"
+        "opp_064728c73b2e66cc636a",
+        "opp_61fa0dff4d976d1bd9a4"
       ],
-      "count": 31,
+      "count": 32,
       "representative_id": "opp_7ea6a495427da87c8c5c",
       "reviewed_count": 10,
       "theme": "energy_infrastructure"

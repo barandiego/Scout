@@ -1332,6 +1332,42 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use one publicly available commercial electricity bill plus 15-minute interval data, if available, to calculate peak-load reduction windows and battery operating constraints. Request written eligibility and compensation terms from at least three existing aggregators or utility demand-response programs; do not enroll or promise savings. Falsification step: test one facility and require at least one written offer or eligibility confirmation with a stated payment formula. If no program accepts the asset or the data cannot support dispatch verification, stop. FERC market-capacity and demand-response participation is the public catalyst; no payment is assumed.",
+      "current_thesis": "A small commercial battery owner may have an underused economic asset, but eligibility, telemetry, dispatch constraints and tariff compliance determine whether it can participate. A concrete wedge is a decision asset that converts one facility's interval-load and battery data into an aggregator-ready participation package, rather than selling generic optimization.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Battery participation-readiness audit for small commercial demand-response assets",
+      "opportunity_id": "opp_61fa0dff4d976d1bd9a4",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://www.ferc.gov/understanding-wholesale-capacity-markets",
+        "https://www.ferc.gov/sites/default/files/2026-11/2026%20Report%20on%20Enforcement.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A fixed-fee feasibility package or referral-qualified lead for an existing demand-response or battery aggregator. The cash-flow source would be any verified capacity, demand-response or energy-market compensation available under the facility's tariff and aggregator contract; amount, buyer and margin are unknown.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use ISO-NE public participant materials to create a checklist covering registration, telemetry, bidding fields, state-of-charge constraints, and settlement data. Identify storage projects or market participants with publicly disclosed ISO-NE assets, then offer a narrowly scoped fixed deliverable: identify missing fields and reconcile one month of public or client-provided dispatch/settlement data. Lowest-cost falsification: ask three identifiable storage operators, aggregators, or engineering firms whether they will provide a redacted sample or pay for a limited readiness review; reject the wedge if none has an active ISO-NE storage project, a documented readiness gap, or willingness to share test data.",
       "current_thesis": "The opportunity is not a generic battery investment thesis. It is a testable operational wedge: help an already-constructed or contracted storage owner verify market-readiness, telemetry, state-of-charge controls, bidding configuration, and settlement reconciliation before entering or expanding participation. Falling historical revenue makes the falsification requirement important; technical readiness alone does not prove profitability.",
       "founder_hours_initial_unverified_estimate": "",
@@ -7521,43 +7557,6 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Use only the publicly available CMF NCG 514 materials, technical annex, and Developers’ Portal to build a minimal local test harness for the documented interfaces. Validate whether the schemas and requirements are sufficiently complete by implementing five to ten contract tests and publishing a redacted demonstration. Then request technical clarification or sandbox-access information through the official portal or CMF contact route; do not represent the harness as certified or sell it until a prospective participant confirms that the tests map to its implementation work. Lowest-cost falsification: spend one day attempting to implement the core schemas and consent/error flows; abandon the wedge if the public specifications are too incomplete to produce repeatable tests or if prospective participants do not confirm a concrete testing need.",
-      "current_thesis": "Financial institutions and regulated SFA participants have a defined implementation deadline and technical requirements. A reusable conformance and regression-testing asset could reduce integration rework before production participation; this is narrower and more executable than general fintech consulting.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Chile SFA technical-conformance test harness for July 2027 implementation",
-      "opportunity_id": "opp_fb3cadb8fae90ba9ffb4",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
-        "Check license perimeter, API access, legal compliance and competitor pricing.",
-        "Test buyer procurement and technical access before writing integration infrastructure."
-      ],
-      "supporting_source_urls": [
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
-        "https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html",
-        "https://www.cmfchile.cl/educa/621/w3-article-85051.html"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Sell or license a test package containing API contract tests, consent-flow test cases, schema-diff monitoring, error-condition fixtures, and implementation checklists aligned to the CMF technical annex. The potential payer is an entity preparing to participate in or connect to the SFA; no specific buyer, purchase order, or price was identified in the evidence.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "open_finance_chile",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Build a minimal sandbox harness covering the publicly documented SFA authentication, consent and data-exchange flows. Contact three Chilean regulated institutions or SFA technology vendors through public channels and offer a no-cost 60-minute test against a mock endpoint, asking whether they already have automated conformance coverage and what external testing budget or procurement route exists. Do not handle live customer data. Falsify if none will provide a technical contact, test documentation or paid pilot path after ten targeted outreaches.",
       "current_thesis": "Smaller banks, cooperatives, payment firms and regulated data providers may need repeatable testing for API authentication, consent records, data schemas, error handling and conformance before production participation. The value is in reducing implementation defects and external integration delays, not in reselling customer data.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11757,7 +11756,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-27T20:21:44.880313+00:00",
+  "generated_at": "2026-12-28T04:48:28.673328+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

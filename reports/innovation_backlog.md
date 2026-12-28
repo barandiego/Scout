@@ -436,6 +436,18 @@ Candidates: 310
 - Possible initial budget:
 - Source URLs: https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing; https://www.energy.gov/cmei/articles/does-office-critical-minerals-and-energy-innovation-unveils-new-strategy-and
 
+## Battery participation-readiness audit for small commercial demand-response assets
+- Status: watch | energy_infrastructure
+- Current idea: A small commercial battery owner may have an underused economic asset, but eligibility, telemetry, dispatch constraints and tariff compliance determine whether it can participate. A concrete wedge is a decision asset that converts one facility's interval-load and battery data into an aggregator-ready participation package, rather than selling generic optimization.
+- Potential economic capture: A fixed-fee feasibility package or referral-qualified lead for an existing demand-response or battery aggregator. The cash-flow source would be any verified capacity, demand-response or energy-market compensation available under the facility's tariff and aggregator contract; amount, buyer and margin are unknown.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.ferc.gov/understanding-wholesale-capacity-markets; https://www.ferc.gov/sites/default/files/2026-11/2026%20Report%20on%20Enforcement.pdf
+
 ## Battery-market participation readiness and telemetry/compliance wedge in ISO-NE
 - Status: watch | energy_infrastructure
 - Current idea: The opportunity is not a generic battery investment thesis. It is a testable operational wedge: help an already-constructed or contracted storage owner verify market-readiness, telemetry, state-of-charge controls, bidding configuration, and settlement reconciliation before entering or expanding participation. Falling historical revenue makes the falsification requirement important; technical readiness alone does not prove profitability.
@@ -2379,18 +2391,6 @@ Candidates: 310
 - Critical gaps: Number and categories of entities expected to participate during the first implementation waves.; Whether target participants already have incumbent systems integrators or internal teams assigned to SFA.; Actual pricing, procurement thresholds, and willingness to pay for independent readiness work.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/normativa/624/w4-article-111273.html; https://www.bcentral.cl/documents/d/banco-central/ief-1-semestre-2024-pdf?download=true
-
-## Chile SFA technical-conformance test harness for July 2027 implementation
-- Status: watch | open_finance_chile
-- Current idea: Financial institutions and regulated SFA participants have a defined implementation deadline and technical requirements. A reusable conformance and regression-testing asset could reduce integration rework before production participation; this is narrower and more executable than general fintech consulting.
-- Potential economic capture: Sell or license a test package containing API contract tests, consent-flow test cases, schema-diff monitoring, error-condition fixtures, and implementation checklists aligned to the CMF technical annex. The potential payer is an entity preparing to participate in or connect to the SFA; no specific buyer, purchase order, or price was identified in the evidence.
-- **Research routes to test (NOT validated claims):**
-  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
-  - Check license perimeter, API access, legal compliance and competitor pricing.
-  - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html; https://www.cmfchile.cl/educa/621/w3-article-85051.html
 
 ## Chile SFA technical-conformance testing and consent-flow tooling for smaller financial institutions
 - Status: watch | open_finance_chile
