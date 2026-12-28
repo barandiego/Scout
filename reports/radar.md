@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-28T07:08:26.520231+00:00
+Generated: 2026-12-28T19:17:26.128034+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 152
+- New this cycle: 180
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): crossref_agriculture:unavailable_or_invalid, chile_vertical_farming_news:unavailable_or_invalid
-- Categories: agriculture 698, ai 83, commerce 1, energy 627, robotics 391
+- Feed failures (fail-open for public intake only): none
+- Categories: agriculture 703, ai 83, commerce 1, energy 634, robotics 379
 
 ## Recently encountered signals
+
+### Optimal Integration of Battery–Hydrogen Energy Storage in Off-Grid PV–Wind Hybrid Renewable Energy Systems: Techno-Economic Optimization and Performance Assessment
+- Source: https://doi.org/10.20944/preprints202612.2728.v1
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### nagasriakkala180-cpu/Soil-Fertility-Prediction
+- Source: https://github.com/nagasriakkala180-cpu/Soil-Fertility-Prediction
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### rachanakallem9948/AgroVision-AI
 - Source: https://github.com/rachanakallem9948/AgroVision-AI
@@ -448,16 +460,4 @@ Generated: 2026-12-28T07:08:26.520231+00:00
 - Source: https://github.com/divyasri-24/AgriMind-AI
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Dhanush-Maturi/KRISHMITRA
-- Source: https://github.com/Dhanush-Maturi/KRISHMITRA
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Controlled Comparison of Regional Battery Sizing in Electricity-Heat Integrated Energy Systems with Fixed Thermal Storage
-- Source: https://doi.org/10.1109/acfpe71811.2026.11810348
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
