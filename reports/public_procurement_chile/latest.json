@@ -1,103 +1,195 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 340000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-29T08:30:00",
-      "code": "1057491-2335-COT26",
-      "estimated_budget": 340000.0,
-      "name": "LAPIZ ELECTROBISTURI COAGULADOR/SUCCIONADOR 15.24 CM 8 FR",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 2500000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-29T08:30:00",
-      "code": "1057491-2334-COT26",
-      "estimated_budget": 2500000.0,
-      "name": "IRRIGACIÓN PIEZO CORTA-DESECHABLE",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 4000000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-29T08:30:00",
-      "code": "1057491-2333-COT26",
-      "estimated_budget": 4000000.0,
-      "name": "ADQUISICIÓN DE ELECTRODOS Y CURETA PARA PROCEDIMIENTOS DERMATOLÓGICOS",
-      "products": 3,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 3550000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-29T08:30:00",
-      "code": "1057491-2332-COT26",
-      "estimated_budget": 3550000.0,
-      "name": "ADQUISICIÓN DE CÁNULAS DE TRAQUEOSTOMÍA PEDIÁTRICAS CON Y SIN BALÓN",
+      "available_budget_clp": 2300000.0,
+      "buyer": "I MUNICIPALIDAD DE COPIAPO",
+      "closes_at": "2027-01-05T08:00:00",
+      "code": "2381-1149-COT26",
+      "estimated_budget": 2300000.0,
+      "name": "ADQUISICIÓN DE MOBILIARIO Y ARTÍCULOS PARA OFICINA PARA HABILITACIÓN DE DEPENDENCIAS PASMI.",
       "products": 5,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región de Atacama"
     },
     {
-      "available_budget_clp": 5000000.0,
-      "buyer": "UNIVERSIDAD ARTURO PRAT",
-      "closes_at": "2026-12-29T02:20:00",
-      "code": "2013-2592-COT26",
-      "estimated_budget": 5000000.0,
-      "name": "Adquisición de Cámara Termográfica – UNAP",
+      "available_budget_clp": 400000.0,
+      "buyer": "Hospital de Quellón",
+      "closes_at": "2026-12-29T16:20:00",
+      "code": "1663-1171-COT26",
+      "estimated_budget": 400000.0,
+      "name": "REFRIGERADOR PORTATIL",
       "products": 1,
-      "region": "Región de Tarapacá"
+      "region": "Región de los Lagos"
     },
     {
-      "available_budget_clp": 2000000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-29T08:30:00",
-      "code": "1057491-2331-COT26",
-      "estimated_budget": 2000000.0,
-      "name": "ADQUISICIÓN DE KITS DE JERINGAS Y ACCESORIOS PARA INYECTOR",
-      "products": 2,
+      "available_budget_clp": 3700000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-30T10:00:00",
+      "code": "5441-634-COT26",
+      "estimated_budget": 3700000.0,
+      "name": "TPS / ADQUISICIÓN DE REGALOS PUBLICITARIOS PARA ESCUELA DE PREGRADO Y FAVET",
+      "products": 7,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 150000.0,
-      "buyer": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHACABUCO",
-      "closes_at": "2026-12-29T10:00:00",
-      "code": "354-152-COT26",
-      "estimated_budget": 150000.0,
-      "name": "COMPRA DE SILLA ERGONOMICA DPP CHACABUCO",
+      "available_budget_clp": 6500000.0,
+      "buyer": "I MUNICIPALIDAD DE PADRE LAS CASAS",
+      "closes_at": "2026-12-29T16:10:00",
+      "code": "2548-429-COT26",
+      "estimated_budget": 6500000.0,
+      "name": "SERVICIO DE MOVILIZACION DIALISIS",
       "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región de la Araucanía"
     },
     {
-      "available_budget_clp": 850000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-29T08:30:00",
-      "code": "1057491-2330-COT26",
-      "estimated_budget": 850000.0,
-      "name": "ADQUISICIÓN DE INSUMOS PARA EQUIPOS DE ULTRASONIDO E IMPRESIÓN MÉDICA",
+      "available_budget_clp": 4417220.0,
+      "buyer": "ILUSTRE MINICIPALIDAD DE COMBARBALA",
+      "closes_at": "2026-12-29T17:00:00",
+      "code": "527481-38-COT26",
+      "estimated_budget": 4417220.0,
+      "name": "ADQUISICIÓN DE MATERIALES DE CONSTRUCCIÓN Y EQUIPAMIENTO PARA ESPACIOS PÚBLICOS DE LA COMUNA DE COMBARBALÁ",
+      "products": 4,
+      "region": "Región de Coquimbo"
+    },
+    {
+      "available_budget_clp": 3600000.0,
+      "buyer": "CONTRALORIA GENERAL DE LA REPUBLICA",
+      "closes_at": "2026-12-31T14:00:00",
+      "code": "885-1074-COT26",
+      "estimated_budget": 3600000.0,
+      "name": "La Contraloría General de la República requiere el suministro e instalación de 36 m2 de pavimento Deck, y el suministro e instalación de un toldo retráctil manual de 5,00 m x 3,50 m",
       "products": 2,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región de Los Ríos"
+    },
+    {
+      "available_budget_clp": 2587179.0,
+      "buyer": "I MUNICIPALIDAD DE LA LIGUA",
+      "closes_at": "2026-12-29T16:10:00",
+      "code": "2783-427-COT26",
+      "estimated_budget": 2587179.0,
+      "name": "Adquisición de concentradores de oxígeno para Clínica Veterinaria Municipal",
+      "products": 2,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 800000.0,
+      "buyer": "ILUSTRE MUNICIPALIDAD DE RETIRO",
+      "closes_at": "2026-12-29T16:30:00",
+      "code": "3030-609-COT26",
+      "estimated_budget": 800000.0,
+      "name": "INSUMOS PARA CUIDADOS PALIATIVOS UNIVERSALES",
+      "products": 4,
+      "region": "Región del Maule"
     },
     {
       "available_budget_clp": 7250000.0,
-      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
-      "closes_at": "2026-12-29T08:30:00",
-      "code": "1057491-2328-COT26",
+      "buyer": "Instituto Nacional de Litio y Salares",
+      "closes_at": "2027-01-04T10:30:00",
+      "code": "1491978-99-COT26",
       "estimated_budget": 7250000.0,
-      "name": "ADQUISICIÓN DE INSUMOS Y DISPOSITIVOS MÉDICOS PARA PROCEDIMIENTOS QUIRÚRGICOS Y DIÁLISIS",
-      "products": 12,
+      "name": "Servicio integral de producción – Segundo aniversario INLiSa (19 de enero de 2027)",
+      "products": 1,
+      "region": "Región de Antofagasta"
+    },
+    {
+      "available_budget_clp": 3000000.0,
+      "buyer": "SERVICIO NACIONAL DEL PATRIMONIO CULTURAL",
+      "closes_at": "2027-01-04T10:00:00",
+      "code": "4380-28-COT26",
+      "estimated_budget": 3000000.0,
+      "name": "SERVICIO DE PRODUCCIÓN INTEGRAL PARA  DÍA DEL PATRIMONIO DE VERANO Y CARTELERA PARA PERÍODO DE VACACIONES",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 7280000.0,
+      "buyer": "Corporación Municipal de Valparaíso para el Desarrollo Social",
+      "closes_at": "2026-12-29T16:11:00",
+      "code": "799512-1924-COT26",
+      "estimated_budget": 7280000.0,
+      "name": "DROGUERIA ACIDO FOLICO 5 MG",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 1050960.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-31T09:00:00",
+      "code": "5178-6260-COT26",
+      "estimated_budget": 1050960.0,
+      "name": "REACTIVOS/ SP 1080484 DS",
+      "products": 6,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 2835000.0,
+      "buyer": "FUNDACION PARA EL DESARROLLO DE LA CULTURA Y LAS ARTES DE LA COMUNA DE",
+      "closes_at": "2026-12-30T10:00:00",
+      "code": "1224792-30-COT26",
+      "estimated_budget": 2835000.0,
+      "name": "SERVICIO DE GUARDIAS DE SEGURIDAD PARA “CHAPUZÓN KIDS EN EL ESTRECHO DE MAGALLANES 2027”",
+      "products": 1,
+      "region": "Región de Magallanes y de la Antártica"
+    },
+    {
+      "available_budget_clp": 262000.0,
+      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE C",
+      "closes_at": "2026-12-29T17:00:00",
+      "code": "2098-921-COT26",
+      "estimated_budget": 262000.0,
+      "name": "LORAZEPAM 4 MG 2 ML, FARMACIA HRAV.",
+      "products": 1,
+      "region": "Región del Biobío"
+    },
+    {
+      "available_budget_clp": 1700000.0,
+      "buyer": "UNIVERSIDAD DE ANTOFAGASTA",
+      "closes_at": "2026-12-30T10:00:00",
+      "code": "4291-2154-COT26",
+      "estimated_budget": 1700000.0,
+      "name": "SILLAS ERGONÓMICAS Y SIILON EJECUTIVO",
+      "products": 2,
+      "region": "Región de Antofagasta"
+    },
+    {
+      "available_budget_clp": 5100000.0,
+      "buyer": "SERVICIO DE SALUD VINA DEL MAR QUILLOTA",
+      "closes_at": "2026-12-29T16:10:00",
+      "code": "1704-4404-COT26",
+      "estimated_budget": 5100000.0,
+      "name": "TORNILLOS SCHANZ",
+      "products": 2,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 1000000.0,
+      "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL DE PUERTO AYSEN",
+      "closes_at": "2026-12-29T16:25:00",
+      "code": "418-1995-COT26",
+      "estimated_budget": 1000000.0,
+      "name": "2027 LRG - SUTURAS DE NYLON",
+      "products": 4,
+      "region": "Región Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "available_budget_clp": 1190000.0,
+      "buyer": "CENTRO DE REFERENCIA DE SALUD DE PENALOLEN CORDILLERA ORIENTE",
+      "closes_at": "2026-12-29T16:30:00",
+      "code": "1973-1194-COT26",
+      "estimated_budget": 1190000.0,
+      "name": "DESFIBRILADOR AUTOMÁTICO EXTERNO (DEA)",
+      "products": 1,
       "region": "Región Metropolitana de Santiago"
     }
   ],
-  "active_structurally_reconstructable_count": 9,
+  "active_structurally_reconstructable_count": 18,
   "diagnostics": {
-    "api_failures": {},
+    "api_failures": {
+      "api_rate_limited": 2
+    },
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 20,
+    "details_fetched": 18,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -109,24 +201,22 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-28T06:57:34Z",
-  "inserted_history": 20,
+  "generated_at": "2026-12-28T19:14:14Z",
+  "inserted_history": 18,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
+  "outcome": "DEGRADED_API_ERRORS",
   "phase1": {
-    "records": 20,
-    "rejection_reasons": {
-      "no_observable_competitive_prices": 2
-    },
-    "resolved": 11,
+    "records": 18,
+    "rejection_reasons": {},
+    "resolved": 0,
     "structurally_reconstructable": 18,
-    "with_observable_quote_totals": 9,
-    "with_purchase_order_indicator": 2
+    "with_observable_quote_totals": 0,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-28T06:57:34Z"
+    "changed_to": "2026-12-28T19:14:14Z"
   }
 }
