@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 310
+Candidates: 312
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -2044,6 +2044,18 @@ Candidates: 310
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html; https://www.cmfchile.cl/normativa/ncg_569_2026.pdf
 
+## Chile SFA API conformance harness for PSBI/PSIP integrations
+- Status: watch | open_finance_chile
+- Current idea: The regulatory change creates a bounded integration and testing requirement before financial institutions and voluntary SFA participants can operate reliably. A narrowly scoped test harness could reduce integration failures, regression-testing effort and certification risk without attempting to become a regulated financial provider.
+- Potential economic capture: A downloadable or hosted test suite that validates API schemas, authentication flows, consent handling, error codes, participant-directory interactions and payment-initiation sequences against the published technical specifications. Potential economic mechanisms are paid implementation support, test-environment subscriptions or one-time integration audits; no price or buyer commitment is established by the evidence.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Whether ATENA is free, restricted, sufficiently complete, or legally usable as the primary conformance environment for each participant.; Whether ATENA exposes automated test results, machine-readable fixtures, certification artifacts, API versioning, or CI/CD integration.; The final technical and regulatory requirements after the December 2026 consultation, including whether fields, flows, historical data, uptime, payment initiation, and consent rules will change again.
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
+
 ## Chile SFA API-conformance and consent-audit test harness
 - Status: watch | open_finance_chile
 - Current idea: A regulated or soon-to-be-integrated participant may need to prove that its API, consent lifecycle, authentication, revocation, error handling, and query-volume controls conform to the SFA specification. The economic mechanism is implementation and audit cost avoided, plus potentially fewer failed integrations or charge disputes. No evidence found that a particular customer or price already exists.
@@ -2331,6 +2343,18 @@ Candidates: 310
 - Critical gaps: Whether ATENA is sufficiently complete, usable, reliable, and supported for smaller participants.; Whether independent vendors are permitted to automate or reproduce sandbox flows and distribute evidence packs commercially.; Whether CMF, certifiers, banks, or technology vendors will accept third-party test evidence.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html
+
+## Chile SFA payment-initiation integration adapter for recurring transfers
+- Status: watch | open_finance_chile
+- Current idea: Payment initiation creates a concrete interoperability surface where merchants, billers or fintech applications may need standardized orchestration, consent-state handling, retries, reconciliation and confirmation-of-funds logic. The opportunity is limited to an adapter or testable middleware component, not a claim that payment volume or merchant demand already exists.
+- Potential economic capture: A reusable connector or hosted workflow component for one recurring-payment use case, potentially sold as integration software or implementation work to an eligible participant. The evidence does not establish a market price, production access, transaction volume or a confirmed payer.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/prensa/Comunicados/102547%3ACMF-pone-en-consulta-publica-modificaciones-al-Anexo-Tecnico-de-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec
 
 ## Chile SFA pre-registration and interoperability test harness
 - Status: watch | open_finance_chile

@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-28T04:48:28.470074+00:00
+Generated: 2026-12-28T18:33:40.127793+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 310 (0 HQ survivors, 310 watches)
+- Active research: 312 (0 HQ survivors, 312 watches)
 - Rejected opportunities excluded: 197
-- Critic-and-judge reviewed: 125
+- Critic-and-judge reviewed: 126
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -692,6 +692,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: The number of entities that will actually need external conformance tooling, rather than using ATENA, internal engineering, vendors, or consultants.; Whether ATENA provides equivalent automated endpoint, consent, security, and evidence-reporting functionality or only a basic testing environment.; Whether CMF will require a formally accredited or recognized certification artifact, which could make an independent report commercially insufficient.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC/pages/267649439/API%2BCuentas%2BOpen%2BFinance%2BChile%2Bv1.0.0
+
+### Chile SFA API conformance harness for PSBI/PSIP integrations [opp_c7d38a681cb07942a10a]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: The regulatory change creates a bounded integration and testing requirement before financial institutions and voluntary SFA participants can operate reliably. A narrowly scoped test harness could reduce integration failures, regression-testing effort and certification risk without attempting to become a regulated financial provider.
+- Value capture: A downloadable or hosted test suite that validates API schemas, authentication flows, consent handling, error codes, participant-directory interactions and payment-initiation sequences against the published technical specifications. Potential economic mechanisms are paid implementation support, test-environment subscriptions or one-time integration audits; no price or buyer commitment is established by the evidence.
+- Participation hypothesis: Use the CMF developer documentation and ATENA sandbox to implement a minimal validator for one flow, beginning with account-data consent and transaction retrieval. Test it against the sandbox or documented test fixtures, then publish a technical demonstration and approach Chilean fintechs, payment firms or financial institutions only as prospective users; do not assume procurement, regulatory approval or permission to access production data. Lowest-cost falsification: build validation for three documented endpoints and ask at least five identif
+- Critic/judge: The regulatory premise is adequately grounded in CMF primary materials: published technical specifications/developer tooling, ATENA testing activity, and a July 2027 effective date support a real pre-production integration need. A non-production conformance, regression, and audit-evidence tool does not inherently require access to customer financial data or operation as a regulated financial provider, so required API/data access is not
+- Next evidence gaps: Whether ATENA is free, restricted, sufficiently complete, or legally usable as the primary conformance environment for each participant.; Whether ATENA exposes automated test results, machine-readable fixtures, certification artifacts, API versioning, or CI/CD integration.; The final technical and regulatory requirements after the December 2026 consultation, including whether fields, flows, historical data, uptime, payment initiation, a
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html
 
 ### Chile SFA conformance-test harness for API, consent and payment-initiation flows [opp_9511a8b5519c4a31790e]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -2232,6 +2242,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html
+
+### Chile SFA payment-initiation integration adapter for recurring transfers [opp_de6099b8ea1c6a3c38e0]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Payment initiation creates a concrete interoperability surface where merchants, billers or fintech applications may need standardized orchestration, consent-state handling, retries, reconciliation and confirmation-of-funds logic. The opportunity is limited to an adapter or testable middleware component, not a claim that payment volume or merchant demand already exists.
+- Value capture: A reusable connector or hosted workflow component for one recurring-payment use case, potentially sold as integration software or implementation work to an eligible participant. The evidence does not establish a market price, production access, transaction volume or a confirmed payer.
+- Participation hypothesis: Implement a sandbox-only adapter for one documented flow, preferably fixed-amount recurring payment or confirmation of funds, using the CMF developer specifications and ATENA. Demonstrate consent, redirect, callback, failure and reconciliation states. Seek evaluation from prospective regulated or registered ecosystem participants without representing the prototype as production-ready or assuming that the operator can initiate live payments. Lowest-cost falsification: complete one end-to-end sandbox flow and obtain written technical feedback fro
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/prensa/Comunicados/102547%3ACMF-pone-en-consulta-publica-modificaciones-al-Anexo-Tecnico-de-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec
 
 ### Chile SFA sandbox adapter for small fintechs and account-information providers [opp_9ddb6b98eca555f03277]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

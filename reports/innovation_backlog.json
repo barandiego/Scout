@@ -6425,6 +6425,46 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use the CMF developer documentation and ATENA sandbox to implement a minimal validator for one flow, beginning with account-data consent and transaction retrieval. Test it against the sandbox or documented test fixtures, then publish a technical demonstration and approach Chilean fintechs, payment firms or financial institutions only as prospective users; do not assume procurement, regulatory approval or permission to access production data. Lowest-cost falsification: build validation for three documented endpoints and ask at least five identifiable SFA ecosystem participants whether the output would be used in their pre-production testing; abandon if the sandbox cannot support the test or no participant agrees to evaluate it.",
+      "current_thesis": "The regulatory change creates a bounded integration and testing requirement before financial institutions and voluntary SFA participants can operate reliably. A narrowly scoped test harness could reduce integration failures, regression-testing effort and certification risk without attempting to become a regulated financial provider.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Whether ATENA is free, restricted, sufficiently complete, or legally usable as the primary conformance environment for each participant.",
+        "Whether ATENA exposes automated test results, machine-readable fixtures, certification artifacts, API versioning, or CI/CD integration.",
+        "The final technical and regulatory requirements after the December 2026 consultation, including whether fields, flows, historical data, uptime, payment initiation, and consent rules will change again.",
+        "Number of PSBI, PSIP, IPI, IPC, banks, cooperatives, and fintechs that will actually need external testing support.",
+        "Whether target institutions have internal API QA and compliance teams or already contract incumbent system integrators.",
+        "Whether CMF or the BID/APIBox ecosystem will release additional open-source tooling that commoditizes the proposed harness.",
+        "Buyer willingness to pay, expected contract size, sales cycle, procurement requirements, and acceptable data-hosting model."
+      ],
+      "investment_authorized": false,
+      "name": "Chile SFA API conformance harness for PSBI/PSIP integrations",
+      "opportunity_id": "opp_c7d38a681cb07942a10a",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A downloadable or hosted test suite that validates API schemas, authentication flows, consent handling, error codes, participant-directory interactions and payment-initiation sequences against the published technical specifications. Potential economic mechanisms are paid implementation support, test-environment subscriptions or one-time integration audits; no price or buyer commitment is established by the evidence.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Lowest-cost falsification: extract the mandatory fields and flows from CMF NCG 514, its FAQ, and the later technical-annex consultation; build a small local validator covering one consent flow, one account-information response, one revocation event, and threshold logging. Then send the validator to identifiable Chilean fintechs or financial institutions listed in CMF registries and ask whether they already possess equivalent tests, whether an external validator would be used in procurement or integration, and whether a paid pilot is permissible. Do not access live financial data or represent the tool as CMF-approved. Continue only if at least one real organization agrees to test it against a non-production API or sample payload; otherwise return zero.",
       "current_thesis": "A regulated or soon-to-be-integrated participant may need to prove that its API, consent lifecycle, authentication, revocation, error handling, and query-volume controls conform to the SFA specification. The economic mechanism is implementation and audit cost avoided, plus potentially fewer failed integrations or charge disputes. No evidence found that a particular customer or price already exists.",
       "founder_hours_initial_unverified_estimate": "",
@@ -7352,6 +7392,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Sell a fixed-scope conformance test package: mocked-provider/API test environment, automated request-response validation, consent and error-case test scripts, and an exportable defect/evidence report. Cash flow would come from participating institutions or technology vendors that need pre-production testing; no buyer, price, or sale is asserted until validated.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Implement a sandbox-only adapter for one documented flow, preferably fixed-amount recurring payment or confirmation of funds, using the CMF developer specifications and ATENA. Demonstrate consent, redirect, callback, failure and reconciliation states. Seek evaluation from prospective regulated or registered ecosystem participants without representing the prototype as production-ready or assuming that the operator can initiate live payments. Lowest-cost falsification: complete one end-to-end sandbox flow and obtain written technical feedback from prospective participants; abandon if required APIs, credentials or participant status cannot be obtained through the documented route.",
+      "current_thesis": "Payment initiation creates a concrete interoperability surface where merchants, billers or fintech applications may need standardized orchestration, consent-state handling, retries, reconciliation and confirmation-of-funds logic. The opportunity is limited to an adapter or testable middleware component, not a claim that payment volume or merchant demand already exists.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile SFA payment-initiation integration adapter for recurring transfers",
+      "opportunity_id": "opp_de6099b8ea1c6a3c38e0",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/102547%3ACMF-pone-en-consulta-publica-modificaciones-al-Anexo-Tecnico-de-la-normativa-que-regula-el-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A reusable connector or hosted workflow component for one recurring-payment use case, potentially sold as integration software or implementation work to an eligible participant. The evidence does not establish a market price, production access, transaction volume or a confirmed payer.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -11756,7 +11832,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-28T04:48:28.673328+00:00",
+  "generated_at": "2026-12-28T18:33:40.324555+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
