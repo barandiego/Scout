@@ -1,27 +1,97 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 1882057.0,
-      "buyer": "GOBERNACION MARITIMA DE SAN ANTONIO",
-      "closes_at": "2026-12-29T13:00:00",
-      "code": "3190-225-COT26",
-      "estimated_budget": 1882057.0,
-      "name": "REPARACION ELECTROMECANICA DE MOTO ACUATICA L-021",
+      "available_budget_clp": 340000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-29T08:30:00",
+      "code": "1057491-2335-COT26",
+      "estimated_budget": 340000.0,
+      "name": "LAPIZ ELECTROBISTURI COAGULADOR/SUCCIONADOR 15.24 CM 8 FR",
       "products": 1,
-      "region": "Región del Libertador General Bernardo O´Higgins"
+      "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 120000.0,
-      "buyer": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE MAIPO",
-      "closes_at": "2026-12-28T16:32:00",
-      "code": "1461-72-COT26",
-      "estimated_budget": 120000.0,
-      "name": "DPP GET - PIN BANDERA",
+      "available_budget_clp": 2500000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-29T08:30:00",
+      "code": "1057491-2334-COT26",
+      "estimated_budget": 2500000.0,
+      "name": "IRRIGACIÓN PIEZO CORTA-DESECHABLE",
       "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 4000000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-29T08:30:00",
+      "code": "1057491-2333-COT26",
+      "estimated_budget": 4000000.0,
+      "name": "ADQUISICIÓN DE ELECTRODOS Y CURETA PARA PROCEDIMIENTOS DERMATOLÓGICOS",
+      "products": 3,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 3550000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-29T08:30:00",
+      "code": "1057491-2332-COT26",
+      "estimated_budget": 3550000.0,
+      "name": "ADQUISICIÓN DE CÁNULAS DE TRAQUEOSTOMÍA PEDIÁTRICAS CON Y SIN BALÓN",
+      "products": 5,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 5000000.0,
+      "buyer": "UNIVERSIDAD ARTURO PRAT",
+      "closes_at": "2026-12-29T02:20:00",
+      "code": "2013-2592-COT26",
+      "estimated_budget": 5000000.0,
+      "name": "Adquisición de Cámara Termográfica – UNAP",
+      "products": 1,
+      "region": "Región de Tarapacá"
+    },
+    {
+      "available_budget_clp": 2000000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-29T08:30:00",
+      "code": "1057491-2331-COT26",
+      "estimated_budget": 2000000.0,
+      "name": "ADQUISICIÓN DE KITS DE JERINGAS Y ACCESORIOS PARA INYECTOR",
+      "products": 2,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 150000.0,
+      "buyer": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHACABUCO",
+      "closes_at": "2026-12-29T10:00:00",
+      "code": "354-152-COT26",
+      "estimated_budget": 150000.0,
+      "name": "COMPRA DE SILLA ERGONOMICA DPP CHACABUCO",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 850000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-29T08:30:00",
+      "code": "1057491-2330-COT26",
+      "estimated_budget": 850000.0,
+      "name": "ADQUISICIÓN DE INSUMOS PARA EQUIPOS DE ULTRASONIDO E IMPRESIÓN MÉDICA",
+      "products": 2,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 7250000.0,
+      "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
+      "closes_at": "2026-12-29T08:30:00",
+      "code": "1057491-2328-COT26",
+      "estimated_budget": 7250000.0,
+      "name": "ADQUISICIÓN DE INSUMOS Y DISPOSITIVOS MÉDICOS PARA PROCEDIMIENTOS QUIRÚRGICOS Y DIÁLISIS",
+      "products": 12,
       "region": "Región Metropolitana de Santiago"
     }
   ],
-  "active_structurally_reconstructable_count": 2,
+  "active_structurally_reconstructable_count": 9,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -39,7 +109,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-27T20:47:08Z",
+  "generated_at": "2026-12-28T06:57:34Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -47,16 +117,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 7
+      "no_observable_competitive_prices": 2
     },
-    "resolved": 18,
-    "structurally_reconstructable": 13,
-    "with_observable_quote_totals": 11,
-    "with_purchase_order_indicator": 8
+    "resolved": 11,
+    "structurally_reconstructable": 18,
+    "with_observable_quote_totals": 9,
+    "with_purchase_order_indicator": 2
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-27T20:47:08Z"
+    "changed_to": "2026-12-28T06:57:34Z"
   }
 }
