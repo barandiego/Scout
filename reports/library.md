@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-29T12:00:44.484613+00:00
+Generated: 2026-12-29T19:51:53.714360+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 315 (0 HQ survivors, 315 watches)
+- Active research: 316 (0 HQ survivors, 316 watches)
 - Rejected opportunities excluded: 198
-- Critic-and-judge reviewed: 127
+- Critic-and-judge reviewed: 128
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -532,6 +532,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: The number and identity of eligible small Group 2 participants.; Which entities are actually planning to participate rather than rely on alternative mechanisms, defer, or use an integrator.; Whether ATENA, APIBox, or official CMF tooling already provides the exact proposed consent, error, logging, and evidence-reporting functionality.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.cl/portal/prensa/625/w4-article-100482.html
+
+### Chile Open Finance conformance sandbox for small participating entities [opp_e7a9536d3f60729fe159]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: The delay creates a defined pre-production window in which smaller regulated or participating entities may need repeatable testing, consent-flow documentation, API conformance checks, and implementation evidence before production obligations begin.
+- Value capture: A narrow, reusable test harness and compliance-evidence package could be sold as a fixed-price implementation asset or licensed to participating entities. The evidence supports the need for technical preparation, but does not establish a buyer, price, or purchase commitment.
+- Participation hypothesis: Build only a minimal sandbox against the published CMF technical specifications: implement one consent flow, one data-access flow, error logging, and an exportable test report. Use the CMF developer portal and sandbox where access is available; otherwise run against mocked endpoints. Falsification test: interview or cold-contact 10 listed prospective participant categories and ask whether they have an internal owner, budget, or external implementation plan for OFS testing. Do not build further unless at least one respondent agrees to review the
+- Critic/judge: The core regulatory premise is sufficiently grounded by CMF primary materials: technical specifications, a developer portal/sandbox, and a July 2027 operating start support a real implementation-preparation period. However, this does not yet establish an HQ-worthy commercial wedge. The official portal and ATENA environment may already deliver much of the proposed testing and evidence function at no marginal cost, while incumbent integra
+- Next evidence gaps: Number of small entities that must participate or will voluntarily participate before July 3, 2027.; Whether target entities lack internal engineering, compliance, QA, or regulatory implementation capacity.; Whether ATENA provides sufficiently complete automated conformance testing and exportable evidence for procurement or registration workflows.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html
 
 ### Chile Open Finance conformance test harness for early SFA participants [opp_33df5c0e60b44851d959]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -2133,16 +2143,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/623/w4-article-82752.html
 
-### Chile Open Finance conformance sandbox for small participating entities [opp_e7a9536d3f60729fe159]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: The delay creates a defined pre-production window in which smaller regulated or participating entities may need repeatable testing, consent-flow documentation, API conformance checks, and implementation evidence before production obligations begin.
-- Value capture: A narrow, reusable test harness and compliance-evidence package could be sold as a fixed-price implementation asset or licensed to participating entities. The evidence supports the need for technical preparation, but does not establish a buyer, price, or purchase commitment.
-- Participation hypothesis: Build only a minimal sandbox against the published CMF technical specifications: implement one consent flow, one data-access flow, error logging, and an exportable test report. Use the CMF developer portal and sandbox where access is available; otherwise run against mocked endpoints. Falsification test: interview or cold-contact 10 listed prospective participant categories and ask whether they have an internal owner, budget, or external implementation plan for OFS testing. Do not build further unless at least one respondent agrees to review the
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html
-
 ### Chile Open Finance implementation testing as a narrow compliance-integration asset [opp_229ba3103220a352ab91]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: The regulatory timetable creates a concrete, finite integration-testing need: organizations that expect to participate must validate API interoperability, directory interactions, consent/data flows and payment-initiation behavior before the implementation deadline. This is narrower and more testable than a generic fintech-consulting thesis.
@@ -2692,6 +2692,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las; https://developers.mercadolibre.cl/es_cl/referencias-de-precios
+
+### Measured NFC review/WhatsApp touchpoints for Chilean local businesses [opp_e7f297ae45d76502b61c]
+- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile, initially Santiago
+- Thesis: The defensible wedge is not generic NFC identity cards, which already have multiple Chilean suppliers. It is a narrowly packaged installation-and-measurement service for one customer journey, such as review requests at checkout or WhatsApp lead capture at reception, where each physical unit has a distinct destination and its usage can be audited. Revenue can come from the hardware/configuration sale; recurring revenue is unproven and should not be assumed.
+- Value capture: Sell a configured NFC+QR unit or small multi-point kit to an independently verified local business, with a distinct tracked destination per location. Charge only the published or experimentally tested hardware/configuration price; do not claim conversion lift, recurring software revenue or margin until measured.
+- Participation hypothesis: Buy or assemble one NFC+QR stand using a low-cost tag and a redirect URL, then approach 10 independently selected Santiago businesses that already display a Google Business Profile or WhatsApp contact. Offer a 7-day no-cost or refundable pilot at one checkout/reception point, using a unique redirect URL and a baseline count of review requests or inbound WhatsApp conversations. Falsification threshold: if fewer than 3 of 10 businesses agree to place the unit, or if no pilot produces a measurable tap/scan event during the test period, stop. A sma
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.aither.cl/tap/; https://pymevisible.cl/productos/tarjeta-google
 
 ### Micro-warehouse and local-fulfillment wedge for marketplace sellers exposed to delivery-price competition [opp_0942b576d27cd29e6e91]
 - Status: WATCH_REQUIRES_VALIDATION | physical_distribution | Chile

@@ -4749,6 +4749,87 @@
     {
       "ai_leverage": "",
       "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": true,
+      "discovered_at": "2026-11-01T14:44:41.511010+00:00",
+      "discovery_lens": "asset_ownership",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that the technical annex and developer portal make entities able to begin development; implementation is postponed until July 2027, with simplified participation and a technology sandbox.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
+        },
+        {
+          "claim": "CMF confirms the June 1, 2026 modification of NCG 514 and the inclusion of interoperability specifications and a developer portal.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF modifica la normativa que regula el Sistema de Finanzas Abiertas e incorpora anexo técnico",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [
+        "No respondent among at least 10 relevant prospective participants identifies a named owner and an active OFS testing or implementation budget.",
+        "ATENA or the CMF developer portal already produces equivalent conformance results, logs, documentation, and exportable evidence at no additional cost.",
+        "Prospects state that they will use internal resources, an incumbent integrator, or a bundled vendor rather than buy a standalone asset.",
+        "No respondent agrees to review a working artifact, provide a real test requirement, share sample API documentation, or authorize a paid discovery or pilot.",
+        "The December 2026 consultation or subsequent CMF release materially changes the tested APIs or evidence requirements before customer validation.",
+        "The smallest plausible customer segment has obligations deferred until 2028 and cannot justify purchase urgency in 2027.",
+        "A pilot cannot be priced at a level that covers build, localization, support, security review, and regulatory-change maintenance."
+      ],
+      "geography": "Chile",
+      "id": "opp_e7a9536d3f60729fe159",
+      "judge_reviewed": true,
+      "judgment": "The core regulatory premise is sufficiently grounded by CMF primary materials: technical specifications, a developer portal/sandbox, and a July 2027 operating start support a real implementation-preparation period. However, this does not yet establish an HQ-worthy commercial wedge. The official portal and ATENA environment may already deliver much of the proposed testing and evidence function at no marginal cost, while incumbent integrators, core vendors, and internal teams can reproduce a narrow harness. Smaller entities may also face deferred milestones, reducing 2027 urgency. No buyer, mandatory third-party artifact, budget, procurement path, or viable price has been evidenced. The hypothesis can survive only as a tightly bounded validation research item—not as a build decision—until paid or concrete customer demand and technical access are confirmed.",
+      "last_record_updated_at": "2026-12-29T19:51:53.089441+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Number of small entities that must participate or will voluntarily participate before July 3, 2027.",
+        "Whether target entities lack internal engineering, compliance, QA, or regulatory implementation capacity.",
+        "Whether ATENA provides sufficiently complete automated conformance testing and exportable evidence for procurement or registration workflows.",
+        "Whether CMF-generated test outputs are accepted as evidence and whether customers need a third-party report.",
+        "Actual buyer, budget owner, procurement cycle, price ceiling, and willingness to pay."
+      ],
+      "participation_path": "Build only a minimal sandbox against the published CMF technical specifications: implement one consent flow, one data-access flow, error logging, and an exportable test report. Use the CMF developer portal and sandbox where access is available; otherwise run against mocked endpoints. Falsification test: interview or cold-contact 10 listed prospective participant categories and ask whether they have an internal owner, budget, or external implementation plan for OFS testing. Do not build further unless at least one respondent agrees to review the artifact or provides a concrete test requirement.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The delay creates a defined pre-production window in which smaller regulated or participating entities may need repeatable testing, consent-flow documentation, API conformance checks, and implementation evidence before production obligations begin.",
+      "title": "Chile Open Finance conformance sandbox for small participating entities",
+      "type": "regulatory-enabled software asset",
+      "unknowns": [
+        "Number of small entities that must participate or will voluntarily participate before July 3, 2027.",
+        "Whether target entities lack internal engineering, compliance, QA, or regulatory implementation capacity.",
+        "Whether ATENA provides sufficiently complete automated conformance testing and exportable evidence for procurement or registration workflows.",
+        "Whether CMF-generated test outputs are accepted as evidence and whether customers need a third-party report.",
+        "Actual buyer, budget owner, procurement cycle, price ceiling, and willingness to pay.",
+        "Whether the proposed consent-flow and data-access scope covers the highest-value or mandatory test cases.",
+        "Final content of the December 2026 consultation amendments and resulting rework burden.",
+        "Competitive offerings from Chilean integrators, core-banking vendors, cybersecurity firms, accounting firms, and fintech consultants.",
+        "Access requirements, rate limits, technical stability, and commercial terms for ATENA and the developer portal.",
+        "Which exact small participant class has a mandatory 2027 implementation milestone and an externally funded testing need.",
+        "Whether ATENA access is legally and technically available to the proposed provider and whether its outputs/logs are complete, exportable, and accepted for customer compliance purposes.",
+        "Whether any target buyer has a named implementation owner, budget, procurement route, and willingness to pay for an external conformance artifact.",
+        "The final post-consultation API, consent, historical-data, and evidence requirements applicable to the chosen customer segment.",
+        "Competitor pricing, bundled implementation offerings, and whether the narrow workflow can command a price above localization, security, support, and maintenance costs.",
+        "Whether a third-party test harness can access customer test environments and data without a compliance burden incompatible with the expected value capture."
+      ],
+      "value_capture_mechanism": "A narrow, reusable test harness and compliance-evidence package could be sold as a fixed-price implementation asset or licensed to participating entities. The evidence supports the need for technical preparation, but does not establish a buyer, price, or purchase commitment.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
       "contrary_evidence": [
         "CMF officially confirms that the technical annex defines interoperability requirements and that implementation is scheduled for July 2027, supporting a genuine regulatory trigger. Source: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html",
         "CMF launched ATENA as a controlled environment for testing integrations, directory interoperability, and compliance readiness, validating that participants face real testing needs. Source: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
@@ -16209,60 +16290,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-11-01T14:44:41.511010+00:00",
-      "discovery_lens": "asset_ownership",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "CMF states that the technical annex and developer portal make entities able to begin development; implementation is postponed until July 2027, with simplified participation and a technology sandbox.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
-          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html"
-        },
-        {
-          "claim": "CMF confirms the June 1, 2026 modification of NCG 514 and the inclusion of interoperability specifications and a developer portal.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF modifica la normativa que regula el Sistema de Finanzas Abiertas e incorpora anexo técnico",
-          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.88,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_e7a9536d3f60729fe159",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-11-01T14:44:41.573717+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Build only a minimal sandbox against the published CMF technical specifications: implement one consent flow, one data-access flow, error logging, and an exportable test report. Use the CMF developer portal and sandbox where access is available; otherwise run against mocked endpoints. Falsification test: interview or cold-contact 10 listed prospective participant categories and ask whether they have an internal owner, budget, or external implementation plan for OFS testing. Do not build further unless at least one respondent agrees to review the artifact or provides a concrete test requirement.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "The delay creates a defined pre-production window in which smaller regulated or participating entities may need repeatable testing, consent-flow documentation, API conformance checks, and implementation evidence before production obligations begin.",
-      "title": "Chile Open Finance conformance sandbox for small participating entities",
-      "type": "regulatory-enabled software asset",
-      "unknowns": [],
-      "value_capture_mechanism": "A narrow, reusable test harness and compliance-evidence package could be sold as a fixed-price implementation asset or licensed to participating entities. The evidence supports the need for technical preparation, but does not establish a buyer, price, or purchase commitment.",
-      "verified_sales": null,
-      "vertical": "open_finance_chile",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-12-12T05:06:52.259052+00:00",
       "discovery_lens": "ai_open_source",
       "estimated_capital": "",
@@ -19233,6 +19260,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-29T19:51:25.541538+00:00",
+      "discovery_lens": "nfc_smart_commerce",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Chilean supplier publicly lists NFC+QR devices routing to Google Reviews, Instagram or WhatsApp, with per-device interaction metrics, a first-device price of CLP 34,990 and additional devices at CLP 24,990.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "AITHER TAP — NFC + QR para conectar con tus clientes",
+          "url": "https://www.aither.cl/tap/"
+        },
+        {
+          "claim": "Chilean supplier publicly lists a configured NFC Google-review card at CLP 10,000 per unit, with volume prices, delivery terms and configuration/testing included.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Tarjeta Google NFC en Chile | Pyme Visible",
+          "url": "https://pymevisible.cl/productos/tarjeta-google"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.87,
+      "falsification_conditions": [],
+      "geography": "Chile, initially Santiago",
+      "id": "opp_e7f297ae45d76502b61c",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-29T19:51:25.615933+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Buy or assemble one NFC+QR stand using a low-cost tag and a redirect URL, then approach 10 independently selected Santiago businesses that already display a Google Business Profile or WhatsApp contact. Offer a 7-day no-cost or refundable pilot at one checkout/reception point, using a unique redirect URL and a baseline count of review requests or inbound WhatsApp conversations. Falsification threshold: if fewer than 3 of 10 businesses agree to place the unit, or if no pilot produces a measurable tap/scan event during the test period, stop. A small operator can also first purchase one listed unit from Pyme Visible or AITHER to verify delivery, programming and analytics before selling anything.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The defensible wedge is not generic NFC identity cards, which already have multiple Chilean suppliers. It is a narrowly packaged installation-and-measurement service for one customer journey, such as review requests at checkout or WhatsApp lead capture at reception, where each physical unit has a distinct destination and its usage can be audited. Revenue can come from the hardware/configuration sale; recurring revenue is unproven and should not be assumed.",
+      "title": "Measured NFC review/WhatsApp touchpoints for Chilean local businesses",
+      "type": "physical_product_plus_configuration",
+      "unknowns": [],
+      "value_capture_mechanism": "Sell a configured NFC+QR unit or small multi-point kit to an independently verified local business, with a distinct tracked destination per location. Charge only the published or experimentally tested hardware/configuration price; do not claim conversion lift, recurring software revenue or margin until measured.",
+      "verified_sales": null,
+      "vertical": "chile_localization",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-14T20:25:48.898278+00:00",
       "discovery_lens": "underserved_buyers",
       "estimated_capital": "",
@@ -21770,13 +21851,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-29T12:00:44.484613+00:00",
+  "generated_at": "2026-12-29T19:51:53.714360+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 198,
-  "reviewed_cards": 127,
+  "reviewed_cards": 128,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 513,
-  "watch": 315
+  "total_distinct_opportunities": 514,
+  "watch": 316
 }

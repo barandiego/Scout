@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 315
+Candidates: 316
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -207,6 +207,18 @@ Candidates: 315
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.fne.gob.cl/en/fne-publica-informe-preliminar-de-estudio-de-mercado-sobre-comercio-electronico-con-completa-radiografia-del-sector-y-recomienda-mayor-transparencia-a-las-plataformas/; https://developers.mercadolibre.cl/es_cl/referencias-de-precios
+
+## Measured NFC review/WhatsApp touchpoints for Chilean local businesses
+- Status: watch | chile_localization
+- Current idea: The defensible wedge is not generic NFC identity cards, which already have multiple Chilean suppliers. It is a narrowly packaged installation-and-measurement service for one customer journey, such as review requests at checkout or WhatsApp lead capture at reception, where each physical unit has a distinct destination and its usage can be audited. Revenue can come from the hardware/configuration sale; recurring revenue is unproven and should not be assumed.
+- Potential economic capture: Sell a configured NFC+QR unit or small multi-point kit to an independently verified local business, with a distinct tracked destination per location. Charge only the published or experimentally tested hardware/configuration price; do not claim conversion lift, recurring software revenue or margin until measured.
+- **Research routes to test (NOT validated claims):**
+  - Find the smallest Chilean workflow whose economics differ from the original geography.
+  - Secure lawful access, partners and after-sales support rather than copy protected technology.
+  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.aither.cl/tap/; https://pymevisible.cl/productos/tarjeta-google
 
 ## NFC reputation-and-order touchpoints for Chilean restaurants and local service businesses
 - Status: watch | chile_localization
@@ -1656,7 +1668,7 @@ Candidates: 315
   - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
   - Check license perimeter, API access, legal compliance and competitor pricing.
   - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Critical gaps: Number of small entities that must participate or will voluntarily participate before July 3, 2027.; Whether target entities lack internal engineering, compliance, QA, or regulatory implementation capacity.; Whether ATENA provides sufficiently complete automated conformance testing and exportable evidence for procurement or registration workflows.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html
 

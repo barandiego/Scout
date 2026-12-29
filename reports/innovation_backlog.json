@@ -638,6 +638,42 @@
       "category": "chile_localization",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Buy or assemble one NFC+QR stand using a low-cost tag and a redirect URL, then approach 10 independently selected Santiago businesses that already display a Google Business Profile or WhatsApp contact. Offer a 7-day no-cost or refundable pilot at one checkout/reception point, using a unique redirect URL and a baseline count of review requests or inbound WhatsApp conversations. Falsification threshold: if fewer than 3 of 10 businesses agree to place the unit, or if no pilot produces a measurable tap/scan event during the test period, stop. A small operator can also first purchase one listed unit from Pyme Visible or AITHER to verify delivery, programming and analytics before selling anything.",
+      "current_thesis": "The defensible wedge is not generic NFC identity cards, which already have multiple Chilean suppliers. It is a narrowly packaged installation-and-measurement service for one customer journey, such as review requests at checkout or WhatsApp lead capture at reception, where each physical unit has a distinct destination and its usage can be audited. Revenue can come from the hardware/configuration sale; recurring revenue is unproven and should not be assumed.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile, initially Santiago",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Measured NFC review/WhatsApp touchpoints for Chilean local businesses",
+      "opportunity_id": "opp_e7f297ae45d76502b61c",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Find the smallest Chilean workflow whose economics differ from the original geography.",
+        "Secure lawful access, partners and after-sales support rather than copy protected technology.",
+        "Run a buyer interview or mock listing to falsify assumptions before capital commitment."
+      ],
+      "supporting_source_urls": [
+        "https://www.aither.cl/tap/",
+        "https://pymevisible.cl/productos/tarjeta-google"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a configured NFC+QR unit or small multi-point kit to an independently verified local business, with a distinct tracked destination per location. Charge only the published or experimentally tested hardware/configuration price; do not claim conversion lift, recurring software revenue or margin until measured.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "chile_localization",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Use publicly listed Chilean products as sourcing and price benchmarks. Order one competing product, then make 3–5 prototypes aimed at one narrow use case such as QR/NFC review-and-WhatsApp signs for independent restaurants. Place them with businesses only through permission-based outreach or an existing local-market stall/partner. Test whether at least three prospects will pay the observed market range or place a deposit before buying inventory. Falsify if prospects prefer existing vendors, refuse deposits, or only request free setup.",
       "current_thesis": "A generic NFC card is unlikely to be novel. A narrower wedge is a physical, replaceable NFC/QR point-of-interaction product for restaurants, salons, tourism operators or market vendors where the destination is operationally useful: review request, WhatsApp ordering, menu/catalog or booking. The economic mechanism is a one-time hardware sale plus optional setup/design or replacement revenue; no recurring willingness to pay beyond listed offers is established.",
       "founder_hours_initial_unverified_estimate": "",
@@ -5151,9 +5187,13 @@
       "founder_hours_ongoing_unverified_estimate": "",
       "geography": "Chile",
       "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
+        "Number of small entities that must participate or will voluntarily participate before July 3, 2027.",
+        "Whether target entities lack internal engineering, compliance, QA, or regulatory implementation capacity.",
+        "Whether ATENA provides sufficiently complete automated conformance testing and exportable evidence for procurement or registration workflows.",
+        "Whether CMF-generated test outputs are accepted as evidence and whether customers need a third-party report.",
+        "Actual buyer, budget owner, procurement cycle, price ceiling, and willingness to pay.",
+        "Whether the proposed consent-flow and data-access scope covers the highest-value or mandatory test cases.",
+        "Final content of the December 2026 consultation amendments and resulting rework burden."
       ],
       "investment_authorized": false,
       "name": "Chile Open Finance conformance sandbox for small participating entities",
@@ -11946,7 +11986,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-29T12:00:44.759773+00:00",
+  "generated_at": "2026-12-29T19:51:53.880191+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

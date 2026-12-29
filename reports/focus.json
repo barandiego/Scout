@@ -1,11 +1,11 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-29T12:00:44.484613+00:00",
+  "generated_at": "2026-12-29T19:51:53.714360+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
-      "other_cards_in_theme": 13,
+      "other_cards_in_theme": 14,
       "reviewed": true,
       "status": "watch",
       "theme": "nfc_products",
@@ -104,7 +104,7 @@
   "high_concentration": [
     {
       "cards": 129,
-      "share": 0.41,
+      "share": 0.408,
       "theme": "chile_open_finance"
     }
   ],
@@ -182,6 +182,7 @@
         "opp_c692e8312568453cf11f",
         "opp_f3fe202e8fef580525fb",
         "opp_047ea814b7b787205f3c",
+        "opp_e7a9536d3f60729fe159",
         "opp_e1151e64e9b1acb7c35d",
         "opp_169ce630010042fae406",
         "opp_e3d49fc15d0234dda9d7",
@@ -206,7 +207,6 @@
         "opp_f422ea71e246381b3361",
         "opp_993ac5d080c7042af44c",
         "opp_82f282d8dc0896390ee7",
-        "opp_e7a9536d3f60729fe159",
         "opp_b5b7cce5448f80487092",
         "opp_5c497caf7391eed68402",
         "opp_90206688faf7a9c3c21f",
@@ -247,7 +247,7 @@
       ],
       "count": 129,
       "representative_id": "opp_e65bfa2752c716623239",
-      "reviewed_count": 75,
+      "reviewed_count": 76,
       "theme": "chile_open_finance"
     },
     {
@@ -304,9 +304,10 @@
         "opp_6eeaeeb5a6e5ef8c8336",
         "opp_fa014b2293a26ad04e87",
         "opp_c726ef50d9c70a45080e",
-        "opp_87a7640317fea2e03b93"
+        "opp_87a7640317fea2e03b93",
+        "opp_e7f297ae45d76502b61c"
       ],
-      "count": 14,
+      "count": 15,
       "representative_id": "opp_def87ec156069bf156db",
       "reviewed_count": 7,
       "theme": "nfc_products"
@@ -1517,6 +1518,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 315,
+  "total_original_cards": 316,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }
