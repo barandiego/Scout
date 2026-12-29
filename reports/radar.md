@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-29T12:54:27.676102+00:00
+Generated: 2026-12-29T22:18:03.168738+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 172
+- New this cycle: 178
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 707, ai 76, commerce 1, energy 636, robotics 380
+- Categories: agriculture 710, ai 74, commerce 1, energy 639, robotics 376
 
 ## Recently encountered signals
+
+### vanimagadi4-alt/farmchat
+- Source: https://github.com/vanimagadi4-alt/farmchat
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### mohan991990/farmguard-vr-smart-farming
 - Source: https://github.com/mohan991990/farmguard-vr-smart-farming
@@ -454,10 +460,4 @@ Generated: 2026-12-29T12:54:27.676102+00:00
 - Source: https://github.com/GAHANAPS7/Smart-Agricultural-Advisor
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Stochastic energy management of a grid-connected microgrid with lifecycle-aware Na–NiCl2 battery storage
-- Source: https://doi.org/10.1186/s44147-026-01337-4
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
 - Status: **unverified research lead**
