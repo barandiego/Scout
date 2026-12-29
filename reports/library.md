@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-29T02:46:37.029869+00:00
+Generated: 2026-12-29T12:00:44.484613+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 313 (0 HQ survivors, 313 watches)
+- Active research: 315 (0 HQ survivors, 315 watches)
 - Rejected opportunities excluded: 198
-- Critic-and-judge reviewed: 126
+- Critic-and-judge reviewed: 127
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -92,6 +92,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether ATENA is fully accessible to prospective participants, whether it has stable APIs, complete documentation, test credentials, rate limits, logs, and exportabl; Whether CMF, auditors, banks, or counterparties recognize an independent conformance report as useful evidence rather than requiring their own tests or ATENA results; The number of institutions that lack adequate internal SFA testing capability and have discretionary budget for an external provider.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec; https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html
+
+### Chile Open-Finance compliance harness for small financial institutions [opp_a9392536781abebd561d]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Small regulated institutions and prospective participants may need repeatable API conformance tests, consent-flow validation, security evidence, and implementation documentation before participation. The opportunity is narrower than general fintech consulting: a reusable test harness and evidence package for one defined API or participant type.
+- Value capture: Concrete asset: a Spanish-language test suite that runs API contract checks, consent and authentication-flow tests, directory interoperability checks, audit-log validation, and produces an evidence report aligned to the applicable CMF technical specifications. Potential cash-flow sources are paid pilots or fixed-price implementation work from institutions preparing for ATENA testing; no buyer, price, or conversion is established.
+- Participation hypothesis: Use the public CMF developer specifications and ATENA materials to build a minimal local harness covering one account-data API and one consent flow. Test it against a mock participant endpoint, then contact two identifiable Chilean financial institutions or fintech associations through public channels with a request for technical feedback—not a sales assumption. Falsify cheaply by checking whether the target institutions already possess equivalent internal tooling or whether the published specifications are too incomplete to automate. Do not pr
+- Critic/judge: The regulatory and technical premise is sufficiently grounded to survive: CMF primary materials in the provided provenance support an SFA implementation path, a regulator sandbox (ATENA), consented API/data workflows, and a planned July 2027 start. This is therefore not an unverified-regulatory-change thesis, nor is access categorically unavailable. However, the proposed standalone compliance harness has not established that it solves a
+- Next evidence gaps: Which specific small financial institutions are required or economically motivated to participate in the first implementation phases.; Whether ATENA exposes sufficient automated interfaces, test fixtures, reports, and certification workflows to make an external harness materially better than using i; Whether CMF will recognize third-party evidence reports or whether participants must rely on regulator-defined testing and internal controls.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finan; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
 
 ### Chile Open-Finance readiness test for consented account-data products [opp_a2fbd8ab977c54bdcf99]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -1712,6 +1722,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.edge-ai-vision.com/wp-content/uploads/2025/09/BW07_Chang_Tensorfield_2025.pdf; https://ag-alert.production.brws.cloud/california-ag-news/archives/november-19-2025/farm-tech-focuses-on-robotic-weeding-in-vegetables/; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
+
+### Pre-deployment proof-of-value for warehouse AMRs in Chilean mid-market operations [opp_7f69d8889c88f777509f]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile
+- Thesis: The executable wedge is not importing generic robots or becoming a broad integrator. It is a paid or sponsored measurement-and-pilot package for one warehouse workflow—such as tote movement, picking replenishment, or cycle counting—using an existing supplier/integrator route and a customer-owned test area. Economic value must be demonstrated through measured throughput, labor-hour reduction, accuracy, or avoided expansion cost.
+- Value capture: Concrete offer: a fixed-scope 2-to-4-week warehouse workflow diagnostic followed by a controlled AMR or RFID proof of value. Possible payers include warehouse operators, 3PLs, retailers, or the incumbent integrator seeking qualified pilot leads; no buyer commitment, price, margin, or reseller authorization is established.
+- Participation hypothesis: Start without importing equipment: obtain written permission to observe one small warehouse process, measure baseline picks, travel time, errors, and peak-volume constraints, then reproduce the workflow in a spreadsheet or simulation. Ask STG or an established Chilean automation integrator whether a supervised demonstration is available and whether they accept independent referral or measurement partners; do not imply a partnership. Falsify by finding that the target workflow lacks sufficient volume, has no measurable bottleneck, or cannot just
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.trade.gov/country-commercial-guides/chile-strategic-technologies; https://www.geekplus.com/case-studies/transforming-sp-digitals-supply-chain-with-geek-and-boreal-automation; https://ecosistemastartup.com/stg-abre-en-lampa-un-centro-de-robotica-y-automatizacion/
 
 ### Pre-registration and interoperability testing kit for Chilean Open Finance participants [opp_0e376520007ff15ddff6]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

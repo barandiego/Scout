@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 313
+Candidates: 315
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1912,6 +1912,18 @@ Candidates: 313
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812
 
+## Chile Open-Finance compliance harness for small financial institutions
+- Status: watch | open_finance_chile
+- Current idea: Small regulated institutions and prospective participants may need repeatable API conformance tests, consent-flow validation, security evidence, and implementation documentation before participation. The opportunity is narrower than general fintech consulting: a reusable test harness and evidence package for one defined API or participant type.
+- Potential economic capture: Concrete asset: a Spanish-language test suite that runs API contract checks, consent and authentication-flow tests, directory interoperability checks, audit-log validation, and produces an evidence report aligned to the applicable CMF technical specifications. Potential cash-flow sources are paid pilots or fixed-price implementation work from institutions preparing for ATENA testing; no buyer, price, or conversion is established.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Which specific small financial institutions are required or economically motivated to participate in the first implementation phases.; Whether ATENA exposes sufficient automated interfaces, test fixtures, reports, and certification workflows to make an external harness materially better than using it directly.; Whether CMF will recognize third-party evidence reports or whether participants must rely on regulator-defined testing and internal controls.
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
+
 ## Chile Open-Finance conformance harness before July 2027 implementation
 - Status: watch | open_finance_chile
 - Current idea: A narrow reusable test harness could help prospective data providers, data-based service providers, and technical vendors validate API schemas, consent flows, error handling, and payment-initiation integration before production participation. The opportunity is implementation tooling, not a claim that regulated firms must buy it.
@@ -3627,6 +3639,18 @@ Candidates: 313
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.edge-ai-vision.com/wp-content/uploads/2025/09/BW07_Chang_Tensorfield_2025.pdf; https://ag-alert.production.brws.cloud/california-ag-news/archives/november-19-2025/farm-tech-focuses-on-robotic-weeding-in-vegetables/; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
+
+## Pre-deployment proof-of-value for warehouse AMRs in Chilean mid-market operations
+- Status: watch | robotics_agritech
+- Current idea: The executable wedge is not importing generic robots or becoming a broad integrator. It is a paid or sponsored measurement-and-pilot package for one warehouse workflow—such as tote movement, picking replenishment, or cycle counting—using an existing supplier/integrator route and a customer-owned test area. Economic value must be demonstrated through measured throughput, labor-hour reduction, accuracy, or avoided expansion cost.
+- Potential economic capture: Concrete offer: a fixed-scope 2-to-4-week warehouse workflow diagnostic followed by a controlled AMR or RFID proof of value. Possible payers include warehouse operators, 3PLs, retailers, or the incumbent integrator seeking qualified pilot leads; no buyer commitment, price, margin, or reseller authorization is established.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.trade.gov/country-commercial-guides/chile-strategic-technologies; https://www.geekplus.com/case-studies/transforming-sp-digitals-supply-chain-with-geek-and-boreal-automation; https://ecosistemastartup.com/stg-abre-en-lampa-un-centro-de-robotica-y-automatizacion/
 
 ## Quote-led deployment of autonomous floor-cleaning robots for Chilean facilities
 - Status: watch | robotics_agritech

@@ -5998,6 +5998,47 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use the public CMF developer specifications and ATENA materials to build a minimal local harness covering one account-data API and one consent flow. Test it against a mock participant endpoint, then contact two identifiable Chilean financial institutions or fintech associations through public channels with a request for technical feedback—not a sales assumption. Falsify cheaply by checking whether the target institutions already possess equivalent internal tooling or whether the published specifications are too incomplete to automate. Do not process live customer data or claim regulatory approval.",
+      "current_thesis": "Small regulated institutions and prospective participants may need repeatable API conformance tests, consent-flow validation, security evidence, and implementation documentation before participation. The opportunity is narrower than general fintech consulting: a reusable test harness and evidence package for one defined API or participant type.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Which specific small financial institutions are required or economically motivated to participate in the first implementation phases.",
+        "Whether ATENA exposes sufficient automated interfaces, test fixtures, reports, and certification workflows to make an external harness materially better than using it directly.",
+        "Whether CMF will recognize third-party evidence reports or whether participants must rely on regulator-defined testing and internal controls.",
+        "Actual number of Chilean target institutions, their engineering maturity, procurement budgets, and willingness to buy Spanish-language tooling.",
+        "Pricing, conversion rate, sales cycle, liability expectations, security-review burden, and support cost.",
+        "Whether the existing SFA-Sandbox product is commercially active, technically credible, widely adopted, or merely an early-stage competitor.",
+        "Whether final consultation changes alter API specifications, implementation sequencing, reporting duties, or the July 3, 2027 timetable."
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open-Finance compliance harness for small financial institutions",
+      "opportunity_id": "opp_a9392536781abebd561d",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Concrete asset: a Spanish-language test suite that runs API contract checks, consent and authentication-flow tests, directory interoperability checks, audit-log validation, and produces an evidence report aligned to the applicable CMF technical specifications. Potential cash-flow sources are paid pilots or fixed-price implementation work from institutions preparing for ATENA testing; no buyer, price, or conversion is established.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Download the CMF technical annex and developer materials, implement only one high-friction flow such as consented account-information retrieval or payment initiation, and publish a free validator that accepts sample payloads. Contact publicly listed Chilean fintech/API integrators and ask whether they will run a paid pilot against their existing sandbox; do not assume access, demand, or regulatory approval. Falsification threshold: if at least 10 targeted firms cannot identify a concrete validation problem or will not test a free prototype, stop. The lowest-cost test is a schema validator plus three simulated conformance cases, not a regulated production connection.",
       "current_thesis": "A narrow reusable test harness could help prospective data providers, data-based service providers, and technical vendors validate API schemas, consent flows, error handling, and payment-initiation integration before production participation. The opportunity is implementation tooling, not a claim that regulated firms must buy it.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11462,6 +11503,43 @@
       "category": "robotics_agritech",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Start without importing equipment: obtain written permission to observe one small warehouse process, measure baseline picks, travel time, errors, and peak-volume constraints, then reproduce the workflow in a spreadsheet or simulation. Ask STG or an established Chilean automation integrator whether a supervised demonstration is available and whether they accept independent referral or measurement partners; do not imply a partnership. Falsify by finding that the target workflow lacks sufficient volume, has no measurable bottleneck, or cannot justify a pilot after a baseline study. Only proceed to equipment trials after supplier authorization and site safety approval.",
+      "current_thesis": "The executable wedge is not importing generic robots or becoming a broad integrator. It is a paid or sponsored measurement-and-pilot package for one warehouse workflow—such as tote movement, picking replenishment, or cycle counting—using an existing supplier/integrator route and a customer-owned test area. Economic value must be demonstrated through measured throughput, labor-hour reduction, accuracy, or avoided expansion cost.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Pre-deployment proof-of-value for warehouse AMRs in Chilean mid-market operations",
+      "opportunity_id": "opp_7f69d8889c88f777509f",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Explore robotic equipment leasing versus local distribution versus managed equipment operation.",
+        "Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.",
+        "Arrange a bounded field validation with an actual farm operator before scaling."
+      ],
+      "supporting_source_urls": [
+        "https://www.trade.gov/country-commercial-guides/chile-strategic-technologies",
+        "https://www.geekplus.com/case-studies/transforming-sp-digitals-supply-chain-with-geek-and-boreal-automation",
+        "https://ecosistemastartup.com/stg-abre-en-lampa-un-centro-de-robotica-y-automatizacion/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Concrete offer: a fixed-scope 2-to-4-week warehouse workflow diagnostic followed by a controlled AMR or RFID proof of value. Possible payers include warehouse operators, 3PLs, retailers, or the incumbent integrator seeking qualified pilot leads; no buyer commitment, price, margin, or reseller authorization is established.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "robotics_agritech",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Select one use case with measurable floor area, such as warehouses, malls or campuses. Use the listed unit price as a benchmark, obtain a written supplier quotation including delivery, warranty, installation and spare parts, and identify facilities through public procurement portals or direct outbound—not by assuming a buyer. Falsification step: prepare a one-page site survey and request three written expressions of interest or paid pilot discussions from facilities with publicly observable cleaning operations; stop if no operator will share floor-area, labor-cost or pilot requirements. Do not import inventory before receiving a written order, refundable deposit or explicit supplier-backed trial terms.",
       "current_thesis": "A small operator could test whether a narrowly defined deployment-and-maintenance offer converts better than reselling hardware: site survey, cleaning-route configuration, operator training, consumables and service coordination. The public prices establish a purchase benchmark, but do not establish customer ROI, margin or seller scarcity.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11868,7 +11946,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-29T02:46:37.205415+00:00",
+  "generated_at": "2026-12-29T12:00:44.759773+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

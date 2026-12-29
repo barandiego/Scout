@@ -757,6 +757,99 @@
     {
       "ai_leverage": "",
       "authorized_for_execution": false,
+      "contrary_evidence": [
+        "CMF launched ATENA on September 30, 2026, explicitly providing a controlled environment for testing integrations, technical adequacy, interoperability with the participant directory, and preparation for compliance before July 2027: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "CMF's December 22, 2026 consultation retains July 3, 2027 as the planned start date and adds or clarifies security, privacy, gradual implementation, and API-performance-reporting requirements, which could increase testing demand: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
+        "CMF documentation describes developer specifications, API categories, participant-directory requirements, and pre-production sandbox testing, indicating a technically concrete compliance surface: https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
+        "Industry estimates reported by La Tercera place private-sector SFA implementation costs at approximately US$362 million over the first three years, suggesting that implementation spending is material, although this does not establish spending on an independent test harness: https://www.latercera.com/pulso/noticia/el-costo-para-los-privados-de-implementar-el-sistema-de-finanzas-abiertas-us362-millones-en-primeros-tres-anos/",
+        "The CMF has introduced or discussed simplified participation mechanisms for smaller entities, potentially reducing their required technical scope and weakening demand for a comprehensive harness: https://www.cmfchile.cl/portal/prensa/625/articles-111067_doc_pdf.pdf"
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-12-29T12:00:15.227335+00:00",
+      "discovery_lens": "chile_technology_import",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that ATENA enables institutions to test integrations, verify technical adequacy, interoperate with the participant directory, and validate business models before the Open Finance System enters into force in July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+        },
+        {
+          "claim": "CMF reports a December 22, 2026 consultation involving security, personal-data protection, gradual implementation, API performance reporting, and maintenance of the July 3, 2027 planned start date.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF publishes for consultation regulation on technical, regulatory adjustments to Open Finance System",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System"
+        },
+        {
+          "claim": "CMF documentation identifies developer-portal specifications and account, credit, and other APIs, including consent-based access to customer data.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Avances en implementación regulatoria: SFA y Ley de Fraudes",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.89,
+      "falsification_conditions": [
+        "Two or more target institutions confirm that they already have equivalent internal test automation or will use ATENA and existing vendors without purchasing separate tooling.",
+        "The published CMF specifications remain too incomplete, unstable, or access-restricted to automate a reliable conformance suite before the first meaningful buyer deadline.",
+        "CMF does not accept or value third-party evidence reports, making the product only a generic developer utility with weak willingness to pay.",
+        "The target segment is reduced by simplified participation rules, delayed rollout, exemptions, or phased requirements that remove the need for small institutions to implement the tested APIs.",
+        "A credible competitor offers an equivalent or superior Chile-specific suite at no cost or bundled with mandatory implementation services.",
+        "After direct outreach to at least ten identifiable target institutions, associations, or implementation partners, fewer than two request a pilot, technical review, or pricing discussion.",
+        "A narrowly scoped pilot cannot demonstrate measurable savings in engineering time, failed integration cycles, audit preparation, or launch risk."
+      ],
+      "geography": "Chile",
+      "id": "opp_a9392536781abebd561d",
+      "judge_reviewed": true,
+      "judgment": "The regulatory and technical premise is sufficiently grounded to survive: CMF primary materials in the provided provenance support an SFA implementation path, a regulator sandbox (ATENA), consented API/data workflows, and a planned July 2027 start. This is therefore not an unverified-regulatory-change thesis, nor is access categorically unavailable. However, the proposed standalone compliance harness has not established that it solves a paid problem distinct from the CMF sandbox, existing Chile-specific SFA-Sandbox tooling, or bundled services from implementation vendors. The appropriate wedge is one exact participant type and one API/consent workflow, with customer-owned or synthetic data only; it should be judged only after verifying sandbox automation/access, third-party evidence utility, and buyer willingness to pay.",
+      "last_record_updated_at": "2026-12-29T12:00:43.554228+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Which specific small financial institutions are required or economically motivated to participate in the first implementation phases.",
+        "Whether ATENA exposes sufficient automated interfaces, test fixtures, reports, and certification workflows to make an external harness materially better than using it directly.",
+        "Whether CMF will recognize third-party evidence reports or whether participants must rely on regulator-defined testing and internal controls.",
+        "Actual number of Chilean target institutions, their engineering maturity, procurement budgets, and willingness to buy Spanish-language tooling.",
+        "Pricing, conversion rate, sales cycle, liability expectations, security-review burden, and support cost."
+      ],
+      "participation_path": "Use the public CMF developer specifications and ATENA materials to build a minimal local harness covering one account-data API and one consent flow. Test it against a mock participant endpoint, then contact two identifiable Chilean financial institutions or fintech associations through public channels with a request for technical feedback—not a sales assumption. Falsify cheaply by checking whether the target institutions already possess equivalent internal tooling or whether the published specifications are too incomplete to automate. Do not process live customer data or claim regulatory approval.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Small regulated institutions and prospective participants may need repeatable API conformance tests, consent-flow validation, security evidence, and implementation documentation before participation. The opportunity is narrower than general fintech consulting: a reusable test harness and evidence package for one defined API or participant type.",
+      "title": "Chile Open-Finance compliance harness for small financial institutions",
+      "type": "regulatory-enablement_asset",
+      "unknowns": [
+        "Which specific small financial institutions are required or economically motivated to participate in the first implementation phases.",
+        "Whether ATENA exposes sufficient automated interfaces, test fixtures, reports, and certification workflows to make an external harness materially better than using it directly.",
+        "Whether CMF will recognize third-party evidence reports or whether participants must rely on regulator-defined testing and internal controls.",
+        "Actual number of Chilean target institutions, their engineering maturity, procurement budgets, and willingness to buy Spanish-language tooling.",
+        "Pricing, conversion rate, sales cycle, liability expectations, security-review burden, and support cost.",
+        "Whether the existing SFA-Sandbox product is commercially active, technically credible, widely adopted, or merely an early-stage competitor.",
+        "Whether final consultation changes alter API specifications, implementation sequencing, reporting duties, or the July 3, 2027 timetable.",
+        "Whether large vendors, banks, associations, or system integrators will distribute equivalent tools for free or bundle them into implementation services.",
+        "Which identifiable small regulated institutions are mandatory early participants and which have a concrete API implementation deadline.",
+        "Whether ATENA and CMF developer resources provide programmatic access, stable test fixtures, usable error cases, and outputs that an external test suite can automate.",
+        "Whether institutions can use external conformance evidence in internal audit, vendor assurance, regulator engagement, or launch-governance processes.",
+        "Current functionality, adoption, pricing, and commercial traction of SFA-Sandbox and other Chile-focused providers.",
+        "Buyer budget, procurement owner, acceptable fixed or recurring price, sales-cycle duration, and whether a standalone tool is preferred over a systems integrator.",
+        "Whether a narrowly scoped harness can quantify savings in failed integration cycles, engineering effort, audit preparation, or time to participation."
+      ],
+      "value_capture_mechanism": "Concrete asset: a Spanish-language test suite that runs API contract checks, consent and authentication-flow tests, directory interoperability checks, audit-log validation, and produces an evidence report aligned to the applicable CMF technical specifications. Potential cash-flow sources are paid pilots or fixed-price implementation work from institutions preparing for ATENA testing; no buyer, price, or conversion is established.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": true,
       "discovered_at": "2026-12-01T14:17:06.825646+00:00",
@@ -13811,6 +13904,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-29T12:00:15.228438+00:00",
+      "discovery_lens": "chile_technology_import",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The U.S. International Trade Administration describes Chilean demand for autonomous systems and robotics across mining, agriculture, logistics, and services, and identifies existing autonomous and agricultural deployments.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Chile Strategic Technologies",
+          "url": "https://www.trade.gov/country-commercial-guides/chile-strategic-technologies"
+        },
+        {
+          "claim": "Geek+ documents deployment of autonomous mobile robots for picking-process automation at SP Digital, a Chilean e-commerce company.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Transforming SP Digital’s Supply Chain with Geek+ and Boreal Automation",
+          "url": "https://www.geekplus.com/case-studies/transforming-sp-digitals-supply-chain-with-geek-and-boreal-automation"
+        },
+        {
+          "claim": "The report describes a Chilean robotics and automation experience center intended for companies to test logistics automation, including goods-to-person and inventory technologies.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "STG abre en Lampa un centro de robótica y automatización",
+          "url": "https://ecosistemastartup.com/stg-abre-en-lampa-un-centro-de-robotica-y-automatizacion/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_7f69d8889c88f777509f",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-29T12:00:15.387135+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Start without importing equipment: obtain written permission to observe one small warehouse process, measure baseline picks, travel time, errors, and peak-volume constraints, then reproduce the workflow in a spreadsheet or simulation. Ask STG or an established Chilean automation integrator whether a supervised demonstration is available and whether they accept independent referral or measurement partners; do not imply a partnership. Falsify by finding that the target workflow lacks sufficient volume, has no measurable bottleneck, or cannot justify a pilot after a baseline study. Only proceed to equipment trials after supplier authorization and site safety approval.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The executable wedge is not importing generic robots or becoming a broad integrator. It is a paid or sponsored measurement-and-pilot package for one warehouse workflow—such as tote movement, picking replenishment, or cycle counting—using an existing supplier/integrator route and a customer-owned test area. Economic value must be demonstrated through measured throughput, labor-hour reduction, accuracy, or avoided expansion cost.",
+      "title": "Pre-deployment proof-of-value for warehouse AMRs in Chilean mid-market operations",
+      "type": "robotics_integration_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Concrete offer: a fixed-scope 2-to-4-week warehouse workflow diagnostic followed by a controlled AMR or RFID proof of value. Possible payers include warehouse operators, 3PLs, retailers, or the incumbent integrator seeking qualified pilot leads; no buyer commitment, price, margin, or reseller authorization is established.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-06T22:38:35.632956+00:00",
       "discovery_lens": "geographic_arbitrage",
       "estimated_capital": "",
@@ -21616,13 +21770,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-29T02:46:37.029869+00:00",
+  "generated_at": "2026-12-29T12:00:44.484613+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 198,
-  "reviewed_cards": 126,
+  "reviewed_cards": 127,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 511,
-  "watch": 313
+  "total_distinct_opportunities": 513,
+  "watch": 315
 }
