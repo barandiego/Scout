@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-28T18:33:40.127793+00:00
+Generated: 2026-12-29T02:46:37.029869+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 312 (0 HQ survivors, 312 watches)
-- Rejected opportunities excluded: 197
+- Active research: 313 (0 HQ survivors, 313 watches)
+- Rejected opportunities excluded: 198
 - Critic-and-judge reviewed: 126
 - Autonomous execution authorization: 0
 
@@ -1893,6 +1893,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html; https://www.losandes.com.ar/economia/comprar-chile-manera-online-como-funcionan-los-envios-la-argentina-n5955924
 
+### Argentine-traveler Chile retail pickup and returns service [opp_7b8719a8cba298ac16b3]
+- Status: WATCH_REQUIRES_VALIDATION | physical_distribution | Chile-Argentina border corridor, especially Mendoza-Santiago
+- Thesis: A concrete service wedge exists around temporary storage, consolidated pickup, returns, and customer support for Argentine visitors who can buy online but cannot receive goods in Argentina. Existing service evidence supports the use case, but does not establish seller scarcity, market size, or profitability.
+- Value capture: Charge a disclosed per-parcel holding, consolidation, or returns-handling fee; alternatively earn a transparent service fee from customers for coordinating pickup. No price or margin is assumed because the cited report gives no verifiable tariff.
+- Participation hypothesis: Do not buy inventory. Create a bilingual landing page offering one defined service—secure pickup and 7-day holding near a documented crossing or retail cluster—with an explicit trial fee only after confirming local storage, tax, liability, and retailer handoff requirements. Run search/social ads or post in relevant traveler communities, accepting reservations rather than payment until permissions and handling terms are verified. Falsification threshold: fewer than five qualified reservation requests from a small, capped test audience means aban
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html; https://www.sii.cl/destacados/iva_bienes/
+
 ### ATENA interoperability test harness for Chilean financial institutions [opp_ae47813de09751748896]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Financial institutions and prospective regulated participants will need practical integration testing, consent-flow validation, directory interoperability checks, and evidence of technical readiness before production participation.
@@ -2072,6 +2082,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf; https://www.cmfchile.cl/normativa/ncg_569_2026.pdf
+
+### Chile Open Finance API conformance-test asset [opp_836c155dd09f10dd92a7]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: The capability to build and test against the interface is available before the regulated rollout is complete, creating a narrow window for a reusable validator, mock server, consent-flow test harness, or API uptime/reporting tool. This is an inference from the published implementation timetable and technical specifications, not evidence of confirmed customer demand.
+- Value capture: Sell a narrowly scoped testing package or software license covering selected CMF API endpoints, schema validation, error-code checks, consent-flow simulation, and performance-report generation. Do not assume regulated status or offer financial-data access; the initial product can remain a developer test asset.
+- Participation hypothesis: Use the CMF-published API specifications to build a minimal open-source validator for one endpoint family, then privately contact named or publicly listed OFS participants and fintech associations to ask whether they would pay for a pre-certification test. The lowest-cost test is a 1-week prototype plus five evidence-based outreach attempts; success requires at least one participant agreeing to a paid pilot or supplying a concrete test requirement. No buyer, price, permission, or sale is assumed.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finan; https://www.cmfchile.cl/portal/principal/623/w4-article-96504.html
 
 ### Chile Open Finance conformance and sandbox-testing wedge [opp_5799ce37469fa3360a4c]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -2432,16 +2452,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://sam.gov/workspace/contract/opp/cb336d90ddc149a2b42ecd76a58d8fdd/view; https://www.businessdefense.gov/investments.html
-
-### Energy-procurement comparison wedge for Chilean customers above 300 kW [opp_71c647684dc9a170f988]
-- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile
-- Thesis: A small operator can test whether mid-sized commercial or industrial sites need an independent eligibility screen and supplier-offer comparison before switching. The public rule creates a concrete trigger, but the existence of unmet demand, supplier spreads, and achievable commission or fee income remains unverified.
-- Value capture: Potential fixed-fee procurement analysis or referral arrangement with an authorized supplier; no fee, margin, buyer, or supplier agreement is evidenced here.
-- Participation hypothesis: Create a one-page eligibility calculator using connected-power data, then approach identifiable businesses near or above the 300 kW threshold through public facility directories and industrial associations. Ask for a recent electricity bill and permission to prepare a comparison; do not claim savings before receiving competing offers. Lowest-cost falsification: conduct ten interviews and request three real bills, then seek written indicative offers from multiple suppliers. Stop if businesses will not share bills, suppliers will not provide indi
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://energia.gob.cl/iniciativas/rebaja-del-umbral-para-optar-al-regimen-de-clientes-libres; https://www.trade.gov/country-commercial-guides/chile-strategic-technologies
 
 ### Food-manufacturing cobot retrofit and resale screening [opp_fba7a2ea7dc684a1929e]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States

@@ -1965,42 +1965,6 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Create a one-page eligibility calculator using connected-power data, then approach identifiable businesses near or above the 300 kW threshold through public facility directories and industrial associations. Ask for a recent electricity bill and permission to prepare a comparison; do not claim savings before receiving competing offers. Lowest-cost falsification: conduct ten interviews and request three real bills, then seek written indicative offers from multiple suppliers. Stop if businesses will not share bills, suppliers will not provide indicative terms, or no comparison can be produced without unauthorized activity.",
-      "current_thesis": "A small operator can test whether mid-sized commercial or industrial sites need an independent eligibility screen and supplier-offer comparison before switching. The public rule creates a concrete trigger, but the existence of unmet demand, supplier spreads, and achievable commission or fee income remains unverified.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Energy-procurement comparison wedge for Chilean customers above 300 kW",
-      "opportunity_id": "opp_71c647684dc9a170f988",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
-        "Compare owned asset, installer/distributor and project-finance participation.",
-        "Verify permits and installed net payback under conservative power price scenarios."
-      ],
-      "supporting_source_urls": [
-        "https://energia.gob.cl/iniciativas/rebaja-del-umbral-para-optar-al-regimen-de-clientes-libres",
-        "https://www.trade.gov/country-commercial-guides/chile-strategic-technologies"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Potential fixed-fee procurement analysis or referral arrangement with an authorized supplier; no fee, margin, buyer, or supplier agreement is evidenced here.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "energy_infrastructure",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Use the public DOE awardee and qualified-assessment-provider lists to identify manufacturers with funded projects involving VFDs, motors, pumps, compressors, monitors, or process sensors. Send a fixed-scope offer for one retrofit type, such as installing and commissioning VFDs on eligible motor loads. Lowest-cost test: select 10 awardees or assessment providers, verify each facility's project scope from public records, and ask whether they are accepting outside installation bids or subcontractors. Do not assume grant eligibility, procurement permission, or incumbent-free status until confirmed directly.",
       "current_thesis": "A small operator could sell a narrowly defined hardware-and-installation package that converts an already funded energy recommendation into an operating project, rather than selling an energy study or generic consulting.",
       "founder_hours_initial_unverified_estimate": "",
@@ -4792,6 +4756,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Licenciar o vender acceso recurrente a un paquete de pruebas y actualizaciones de especificaciones; alternativamente, usarlo como activo propio para acelerar implementaciones de participantes. El comprador y precio deben validarse, no se presuponen.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Use the CMF-published API specifications to build a minimal open-source validator for one endpoint family, then privately contact named or publicly listed OFS participants and fintech associations to ask whether they would pay for a pre-certification test. The lowest-cost test is a 1-week prototype plus five evidence-based outreach attempts; success requires at least one participant agreeing to a paid pilot or supplying a concrete test requirement. No buyer, price, permission, or sale is assumed.",
+      "current_thesis": "The capability to build and test against the interface is available before the regulated rollout is complete, creating a narrow window for a reusable validator, mock server, consent-flow test harness, or API uptime/reporting tool. This is an inference from the published implementation timetable and technical specifications, not evidence of confirmed customer demand.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance API conformance-test asset",
+      "opportunity_id": "opp_836c155dd09f10dd92a7",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-96504.html"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a narrowly scoped testing package or software license covering selected CMF API endpoints, schema validation, error-code checks, consent-flow simulation, and performance-report generation. Do not assume regulated status or offer financial-data access; the initial product can remain a developer test asset.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -9217,6 +9217,42 @@
       "category": "physical_distribution",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Do not buy inventory. Create a bilingual landing page offering one defined service—secure pickup and 7-day holding near a documented crossing or retail cluster—with an explicit trial fee only after confirming local storage, tax, liability, and retailer handoff requirements. Run search/social ads or post in relevant traveler communities, accepting reservations rather than payment until permissions and handling terms are verified. Falsification threshold: fewer than five qualified reservation requests from a small, capped test audience means abandon or narrow the wedge. Existing operators must be mapped before claiming an underserved location.",
+      "current_thesis": "A concrete service wedge exists around temporary storage, consolidated pickup, returns, and customer support for Argentine visitors who can buy online but cannot receive goods in Argentina. Existing service evidence supports the use case, but does not establish seller scarcity, market size, or profitability.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile-Argentina border corridor, especially Mendoza-Santiago",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Argentine-traveler Chile retail pickup and returns service",
+      "opportunity_id": "opp_7b8719a8cba298ac16b3",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Compare local product availability to supplier catalogs and independent consumer interest.",
+        "Check import, tax, return, certification and delivery economics before estimating margin.",
+        "Try a legitimate pre-order/waitlist test with transparent fulfillment conditions."
+      ],
+      "supporting_source_urls": [
+        "https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html",
+        "https://www.sii.cl/destacados/iva_bienes/"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Charge a disclosed per-parcel holding, consolidation, or returns-handling fee; alternatively earn a transparent service fee from customers for coordinating pickup. No price or margin is assumed because the cited report gives no verifiable tariff.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "physical_distribution",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Choose one small, non-regulated item from the public catalog, request written confirmation of current stock, delivery coverage, return handling, payment-on-delivery remittance and all fees, then test demand manually through a no-cost local listing or direct pre-order conversation before paying for ads, Shopify or inventory. Falsification threshold: if the supplier will not confirm fulfillment terms, or ten targeted outreach attempts produce no qualified buyer interest, stop. Treat the displayed supplier/suggested-price spread as unverified until a real order is fulfilled and reconciled after tax and returns.",
       "current_thesis": "The platform provides a concrete low-inventory participation route and visible gross price spreads, but the evidence does not establish actual buyer demand, marketplace conversion, return rates, taxes, failed-delivery costs or net margin. This is therefore only a controlled product-validation wedge, not a verified business opportunity.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11832,7 +11868,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-28T18:33:40.324555+00:00",
+  "generated_at": "2026-12-29T02:46:37.205415+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

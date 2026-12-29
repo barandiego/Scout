@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 312
+Candidates: 313
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -639,18 +639,6 @@ Candidates: 312
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.coordinador.cl/presentaciones/informe-monitoreo-de-la-competencia-en-el-mercado-electrico-2025/; https://www.coordinador.cl/novedades/coordinador-electrico-nacional-limita-operacion-de-17-pequenas-centrales-de-generacion-solares/; https://energia.gob.cl/Reglamento%20D.S.%20N%C2%B0%2088%20D.S.%20N%C2%B057
-
-## Energy-procurement comparison wedge for Chilean customers above 300 kW
-- Status: watch | energy_infrastructure
-- Current idea: A small operator can test whether mid-sized commercial or industrial sites need an independent eligibility screen and supplier-offer comparison before switching. The public rule creates a concrete trigger, but the existence of unmet demand, supplier spreads, and achievable commission or fee income remains unverified.
-- Potential economic capture: Potential fixed-fee procurement analysis or referral arrangement with an authorized supplier; no fee, margin, buyer, or supplier agreement is evidenced here.
-- **Research routes to test (NOT validated claims):**
-  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
-  - Compare owned asset, installer/distributor and project-finance participation.
-  - Verify permits and installed net payback under conservative power price scenarios.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://energia.gob.cl/iniciativas/rebaja-del-umbral-para-optar-al-regimen-de-clientes-libres; https://www.trade.gov/country-commercial-guides/chile-strategic-technologies
 
 ## Grant-aligned VFD and process-sensor retrofit package for small manufacturers
 - Status: watch | energy_infrastructure
@@ -1539,6 +1527,18 @@ Candidates: 312
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf; https://www.cmfchile.cl/normativa/ncg_569_2026.pdf
+
+## Chile Open Finance API conformance-test asset
+- Status: watch | open_finance_chile
+- Current idea: The capability to build and test against the interface is available before the regulated rollout is complete, creating a narrow window for a reusable validator, mock server, consent-flow test harness, or API uptime/reporting tool. This is an inference from the published implementation timetable and technical specifications, not evidence of confirmed customer demand.
+- Potential economic capture: Sell a narrowly scoped testing package or software license covering selected CMF API endpoints, schema validation, error-code checks, consent-flow simulation, and performance-report generation. Do not assume regulated status or offer financial-data access; the initial product can remain a developer test asset.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System; https://www.cmfchile.cl/portal/principal/623/w4-article-96504.html
 
 ## Chile Open Finance API conformance-testing harness for early participants
 - Status: watch | open_finance_chile
@@ -2907,6 +2907,18 @@ Candidates: 312
 - Critical gaps: Whether fund administrators, transfer agents, or tokenization platforms currently pay separately for external workflow-test tooling.; The identity of the economic buyer and whether the budget sits with compliance, operations, engineering, vendor management, or implementation teams.; Required test coverage across chains, smart-contract standards, transfer-agent systems, investor-accounting systems, and exception-management procedures.
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/843781/000003014626000437/cik0000843781_102708.htm; https://www.sec.gov/Archives/edgar/data/831114/000139834426000957/fp0097248-1_40app.htm
+
+## Argentine-traveler Chile retail pickup and returns service
+- Status: watch | physical_distribution
+- Current idea: A concrete service wedge exists around temporary storage, consolidated pickup, returns, and customer support for Argentine visitors who can buy online but cannot receive goods in Argentina. Existing service evidence supports the use case, but does not establish seller scarcity, market size, or profitability.
+- Potential economic capture: Charge a disclosed per-parcel holding, consolidation, or returns-handling fee; alternatively earn a transparent service fee from customers for coordinating pickup. No price or margin is assumed because the cited report gives no verifiable tariff.
+- **Research routes to test (NOT validated claims):**
+  - Compare local product availability to supplier catalogs and independent consumer interest.
+  - Check import, tax, return, certification and delivery economics before estimating margin.
+  - Try a legitimate pre-order/waitlist test with transparent fulfillment conditions.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html; https://www.sii.cl/destacados/iva_bienes/
 
 ## Chile inventoryless product route with visible supplier pricing, but demand and net economics still unproven
 - Status: watch | physical_distribution

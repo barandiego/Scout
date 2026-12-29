@@ -14867,6 +14867,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-29T02:46:20.112441+00:00",
+      "discovery_lens": "underserved_buyers",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Reports DNI-based online purchasing and Chile pickup by Argentine shoppers, cites more than 30,000 crossings since July 7, 2025, and names an existing parcel-storage service.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "“Golazo”: El cambio en la modalidad de compra online en Chile que preocupa al comercio argentino",
+          "url": "https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html"
+        },
+        {
+          "claim": "Chile's SII describes the current treatment of remote cross-border goods sales up to USD 500 and the operational importance of using registered platforms for smoother delivery and tax handling.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "IVA Bienes",
+          "url": "https://www.sii.cl/destacados/iva_bienes/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.79,
+      "falsification_conditions": [],
+      "geography": "Chile-Argentina border corridor, especially Mendoza-Santiago",
+      "id": "opp_7b8719a8cba298ac16b3",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-29T02:46:20.210703+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Do not buy inventory. Create a bilingual landing page offering one defined service—secure pickup and 7-day holding near a documented crossing or retail cluster—with an explicit trial fee only after confirming local storage, tax, liability, and retailer handoff requirements. Run search/social ads or post in relevant traveler communities, accepting reservations rather than payment until permissions and handling terms are verified. Falsification threshold: fewer than five qualified reservation requests from a small, capped test audience means abandon or narrow the wedge. Existing operators must be mapped before claiming an underserved location.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A concrete service wedge exists around temporary storage, consolidated pickup, returns, and customer support for Argentine visitors who can buy online but cannot receive goods in Argentina. Existing service evidence supports the use case, but does not establish seller scarcity, market size, or profitability.",
+      "title": "Argentine-traveler Chile retail pickup and returns service",
+      "type": "cross_border_pickup_logistics",
+      "unknowns": [],
+      "value_capture_mechanism": "Charge a disclosed per-parcel holding, consolidation, or returns-handling fee; alternatively earn a transparent service fee from customers for coordinating pickup. No price or margin is assumed because the cited report gives no verifiable tariff.",
+      "verified_sales": null,
+      "vertical": "physical_distribution",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-26T14:40:56.265862+00:00",
       "discovery_lens": "chile_technology_import",
       "estimated_capital": "",
@@ -15829,6 +15883,60 @@
       "type": "repeatable_software_or_dataset",
       "unknowns": [],
       "value_capture_mechanism": "Licenciar o vender acceso recurrente a un paquete de pruebas y actualizaciones de especificaciones; alternativamente, usarlo como activo propio para acelerar implementaciones de participantes. El comprador y precio deben validarse, no se presuponen.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-29T02:46:20.111842+00:00",
+      "discovery_lens": "adoption_lag",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that the OFS start date remains July 3, 2027 and describes API performance reporting, uptime disclosure, testing-related changes, and developer-portal modifications.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF publishes for consultation regulation on technical, regulatory adjustments to Open Finance System",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System"
+        },
+        {
+          "claim": "CMF describes technical API specifications including nomenclature, response codes, and pagination.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF publishes for consultation regulation adding Technical Annex, updating Open Finance System framework",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-96504.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_836c155dd09f10dd92a7",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-29T02:46:20.210561+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use the CMF-published API specifications to build a minimal open-source validator for one endpoint family, then privately contact named or publicly listed OFS participants and fintech associations to ask whether they would pay for a pre-certification test. The lowest-cost test is a 1-week prototype plus five evidence-based outreach attempts; success requires at least one participant agreeing to a paid pilot or supplying a concrete test requirement. No buyer, price, permission, or sale is assumed.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The capability to build and test against the interface is available before the regulated rollout is complete, creating a narrow window for a reusable validator, mock server, consent-flow test harness, or API uptime/reporting tool. This is an inference from the published implementation timetable and technical specifications, not evidence of confirmed customer demand.",
+      "title": "Chile Open Finance API conformance-test asset",
+      "type": "compliance_software_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Sell a narrowly scoped testing package or software license covering selected CMF API endpoints, schema validation, error-code checks, consent-flow simulation, and performance-report generation. Do not assume regulated status or offer financial-data access; the initial product can remain a developer test asset.",
       "verified_sales": null,
       "vertical": "open_finance_chile",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
@@ -17775,60 +17883,6 @@
       "value_capture_mechanism": "Resale or sourcing spread on industrial-control components; possible engineering/documentation fee only if a buyer explicitly accepts it. No margin or buyer economics are assumed.",
       "verified_sales": null,
       "vertical": "physical_distribution",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
-      "discovered_at": "2026-11-01T04:24:55.211532+00:00",
-      "discovery_lens": "underserved_buyers",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "Chile’s Ministry of Energy states that from February 2025 customers with connected power above 300 kW may voluntarily choose the free-customer regime, including their supplier and supply conditions.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Rebaja del umbral para optar al régimen de clientes libres",
-          "url": "https://energia.gob.cl/iniciativas/rebaja-del-umbral-para-optar-al-regimen-de-clientes-libres"
-        },
-        {
-          "claim": "The U.S. International Trade Administration describes Chilean industrial and technology adoption conditions, including regulatory and commercial constraints affecting deployment and supplier participation; it does not establish a specific procurement margin or buyer commitment.",
-          "grounded_in_provider_search": true,
-          "source_type": "independent",
-          "title": "Chile Strategic Technologies",
-          "url": "https://www.trade.gov/country-commercial-guides/chile-strategic-technologies"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.78,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_71c647684dc9a170f988",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-11-01T04:24:55.261194+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Create a one-page eligibility calculator using connected-power data, then approach identifiable businesses near or above the 300 kW threshold through public facility directories and industrial associations. Ask for a recent electricity bill and permission to prepare a comparison; do not claim savings before receiving competing offers. Lowest-cost falsification: conduct ten interviews and request three real bills, then seek written indicative offers from multiple suppliers. Stop if businesses will not share bills, suppliers will not provide indicative terms, or no comparison can be produced without unauthorized activity.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A small operator can test whether mid-sized commercial or industrial sites need an independent eligibility screen and supplier-offer comparison before switching. The public rule creates a concrete trigger, but the existence of unmet demand, supplier spreads, and achievable commission or fee income remains unverified.",
-      "title": "Energy-procurement comparison wedge for Chilean customers above 300 kW",
-      "type": "procurement_comparison_service",
-      "unknowns": [],
-      "value_capture_mechanism": "Potential fixed-fee procurement analysis or referral arrangement with an authorized supplier; no fee, margin, buyer, or supplier agreement is evidenced here.",
-      "verified_sales": null,
-      "vertical": "energy_infrastructure",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -21562,13 +21616,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-28T18:33:40.127793+00:00",
+  "generated_at": "2026-12-29T02:46:37.029869+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 197,
+  "rejected_excluded": 198,
   "reviewed_cards": 126,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 509,
-  "watch": 312
+  "total_distinct_opportunities": 511,
+  "watch": 313
 }
