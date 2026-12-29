@@ -1,97 +1,187 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 3428740.0,
-      "buyer": "Ilustre Municipalidad de Santa Barbara - Salud",
-      "closes_at": "2026-12-29T23:56:00",
-      "code": "3977-219-COT26",
-      "estimated_budget": 3428740.0,
-      "name": "Adquisición de insumos médicos y quirúrgicos para procedimientos clínicos – DSM Santa Bárbara (OP N° 147)",
-      "products": 15,
-      "region": "Región del Biobío"
+      "available_budget_clp": 300000.0,
+      "buyer": "HOSPITAL DR GUSTAVO FRICKE DE VINA DEL MAR",
+      "closes_at": "2026-12-30T10:00:00",
+      "code": "608-7756-COT26",
+      "estimated_budget": 300000.0,
+      "name": "err/ Timbre",
+      "products": 3,
+      "region": "Región de Valparaíso"
     },
     {
-      "available_budget_clp": 1500000.0,
-      "buyer": "CORPORACION MUNICIPAL DE DEPORTES Y RECREACION CURANILAHUE",
-      "closes_at": "2026-12-30T15:00:00",
-      "code": "1569995-6-COT26",
-      "estimated_budget": 1500000.0,
-      "name": "ADQUISIION POLERAS",
-      "products": 1,
-      "region": "Región del Biobío"
-    },
-    {
-      "available_budget_clp": 759000.0,
-      "buyer": "I MUNICIPALIDAD DE PLACILLA",
-      "closes_at": "2026-12-30T22:00:00",
-      "code": "3932-376-COT26",
-      "estimated_budget": 759000.0,
-      "name": "Mantención Preventiva Autoclave, Esterilización CESFAM PLACILLA, Sexta región.",
-      "products": 1,
-      "region": "Región del Libertador General Bernardo O´Higgins"
-    },
-    {
-      "available_budget_clp": 1214000.0,
-      "buyer": "I MUNICIPALIDAD DE PLACILLA",
-      "closes_at": "2026-12-30T22:00:00",
-      "code": "3932-375-COT26",
-      "estimated_budget": 1214000.0,
-      "name": "INSCRIPCIÓN AUTOCLAVES A VAPOR, CESFAM PLACILLA, SEXTA REGIÓN.",
-      "products": 1,
-      "region": "Región del Libertador General Bernardo O´Higgins"
-    },
-    {
-      "available_budget_clp": 2960000.0,
-      "buyer": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
-      "closes_at": "2026-12-30T08:00:00",
-      "code": "1126922-1300-COT26",
-      "estimated_budget": 2960000.0,
-      "name": "Adquisición de mobiliario ara oficinas el Servicio Local, con armado e instalación.",
-      "products": 5,
-      "region": "Región de los Lagos"
-    },
-    {
-      "available_budget_clp": 1654800.0,
-      "buyer": "Ilustre Municipalidad de Santa Barbara - Salud",
-      "closes_at": "2026-12-29T23:01:00",
-      "code": "3977-217-COT26",
-      "estimated_budget": 1654800.0,
-      "name": "Insumos Clínicos Programa Cuidados Paliativos Universales 2026 (OP 210)",
-      "products": 11,
-      "region": "Región del Biobío"
-    },
-    {
-      "available_budget_clp": 1900000.0,
-      "buyer": "I MUNICIPALIDAD DE CANELA",
-      "closes_at": "2026-12-29T23:00:00",
-      "code": "2288-908-COT26",
-      "estimated_budget": 1900000.0,
-      "name": "ADQ. DE LIBROS EJECUCION PROGRAMA DE 4 A 7 ESCUELA JUAN ANTONIO RIOS Y ESCUELA HECTOR JORQUERA VALENCIA",
-      "products": 2,
-      "region": "Región de Coquimbo"
-    },
-    {
-      "available_budget_clp": 930000.0,
-      "buyer": "Agencia Nacional de Inteligencia",
-      "closes_at": "2026-12-30T09:00:00",
-      "code": "1570-76-COT26",
-      "estimated_budget": 930000.0,
-      "name": "Adquisición de cajonera móvil compacta de oficina de 3 cajones en melamina laminada.",
+      "available_budget_clp": null,
+      "buyer": "INSTITUTO NACIONAL DE PROPIEDAD INDUSTRIAL",
+      "closes_at": "2026-12-31T11:00:00",
+      "code": "519302-103-COT26",
+      "estimated_budget": 150.0,
+      "name": "SUSCRIPCION VERCEL PRO",
       "products": 1,
       "region": "Región Metropolitana de Santiago"
     },
     {
-      "available_budget_clp": 5000000.0,
-      "buyer": "Dirección Regional de Gendarmeria - Concepcion",
-      "closes_at": "2026-12-29T22:35:00",
-      "code": "1969-970-COT26",
-      "estimated_budget": 5000000.0,
-      "name": "ADQUISICIÓN LINTERNAS DE EMERGENCIA PARA INFRAESTRUCTURA REGIONAL",
+      "available_budget_clp": 574012.0,
+      "buyer": "DIRECCIÓN DE ADMINISTRACIÓN DE SALUD DAS",
+      "closes_at": "2026-12-30T11:50:00",
+      "code": "952751-334-COT26",
+      "estimated_budget": 574012.0,
+      "name": "LICENCIA OFIMATICA - OPI 24195 (SALUD FAMILIAR Y ECICEP)",
+      "products": 2,
+      "region": "Región del Biobío"
+    },
+    {
+      "available_budget_clp": 175704.0,
+      "buyer": "I.Municipalidad de El Carmen",
+      "closes_at": "2026-12-30T09:50:00",
+      "code": "4157-1093-COT26",
+      "estimated_budget": 175704.0,
+      "name": "MATERIAL DE FERRETERIA ESCUELA NAVIDAD REQ° 960205-160JP<1152>",
+      "products": 20,
+      "region": "Región del Ñuble"
+    },
+    {
+      "available_budget_clp": 3000000.0,
+      "buyer": "UNIVERSIDAD DE ANTOFAGASTA",
+      "closes_at": "2026-12-30T10:00:00",
+      "code": "4291-2160-COT26",
+      "estimated_budget": 3000000.0,
+      "name": "PASAJES AEREO INTERNACIONAL (DESTINO ALMERIA/ESPAÑA)",
+      "products": 1,
+      "region": "Región de Antofagasta"
+    },
+    {
+      "available_budget_clp": 3900000.0,
+      "buyer": "AP Aquiles",
+      "closes_at": "2026-12-31T09:00:00",
+      "code": "3067-111-COT26",
+      "estimated_budget": 3900000.0,
+      "name": "FILTROS DE ACEITE",
+      "products": 3,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 3900000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-30T14:00:00",
+      "code": "5441-636-COT26",
+      "estimated_budget": 3900000.0,
+      "name": "TPS / ADQUISCION DE EQUIPOS COMPUTACIONALES ( Dirección de Extensión)",
+      "products": 6,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 83860.0,
+      "buyer": "SERVICIO DE VIVIENDA Y URBANIZACION VI REGION",
+      "closes_at": "2026-12-30T11:00:00",
+      "code": "642-57-COT26",
+      "estimated_budget": 83860.0,
+      "name": "Adquisición de Rotomartillo Eléctrico para SERVIU Región de O'Higgins.",
+      "products": 1,
+      "region": "Región del Libertador General Bernardo O´Higgins"
+    },
+    {
+      "available_budget_clp": 1632000.0,
+      "buyer": "HOSPITAL NAVAL ALMIRANTE NEF",
+      "closes_at": "2026-12-31T09:30:00",
+      "code": "3191-1216-COT26",
+      "estimated_budget": 1632000.0,
+      "name": "AG (MAT3) SERVICIO MANTENIMIENTO CORRECTIVO VEHICULO FISCAL",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    },
+    {
+      "available_budget_clp": 769740.0,
+      "buyer": "I MUNICIPALIDAD DE TENO",
+      "closes_at": "2026-12-30T09:44:00",
+      "code": "872535-631-COT26",
+      "estimated_budget": 769740.0,
+      "name": "\"SERVICIO DE IMPRESIÓN DE PALOMAS PUBLICITARIAS PARA DIFUSIÓN DE ACTIVIDADES CULTURALES EN MARCO DEL PROYECTO VINCULACIÓN TENO.",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 450000.0,
+      "buyer": "BASE NAVAL PUERTO MONTT",
+      "closes_at": "2026-12-30T10:00:00",
+      "code": "620279-205-COT26",
+      "estimated_budget": 450000.0,
+      "name": "VIDELA - ADQUISICION DE VIVERES FRESCOS",
+      "products": 12,
+      "region": "Región de los Lagos"
+    },
+    {
+      "available_budget_clp": 1300000.0,
+      "buyer": "CORP NACIONAL FORESTAL",
+      "closes_at": "2026-12-30T11:00:00",
+      "code": "1421-86-COT26",
+      "estimated_budget": 1300000.0,
+      "name": "Materiales para mantención y reparación de bases de brigadas",
+      "products": 4,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 3200000.0,
+      "buyer": "I MUNICIPALIDAD DE CHILE CHICO",
+      "closes_at": "2026-12-30T09:45:00",
+      "code": "4609-375-COT26",
+      "estimated_budget": 3200000.0,
+      "name": "ALIMENTOS PERECIBLES Y NO PERECIBLES",
+      "products": 1,
+      "region": "Región Aysén del General Carlos Ibáñez del Campo"
+    },
+    {
+      "available_budget_clp": 2070600.0,
+      "buyer": "SERVICIO DE SALUD NUBLE HOSPITAL DE SAN CARLOS DR BENICIO ARZOLA MEDIN",
+      "closes_at": "2026-12-30T09:50:00",
+      "code": "1057510-2246-COT26",
+      "estimated_budget": 2070600.0,
+      "name": "INUSMOS LABORATORIO ENERO 2027",
+      "products": 1,
+      "region": "Región del Ñuble"
+    },
+    {
+      "available_budget_clp": 4000000.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-30T10:00:00",
+      "code": "800-8425-COT26",
+      "estimated_budget": 4000000.0,
+      "name": "EC AGENTE RENAL",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 35000.0,
+      "buyer": "SERVICIO DE SALUD DEL MAULE HOSPITAL DE MOLINA",
+      "closes_at": "2026-12-30T10:00:00",
+      "code": "363-395-COT26",
+      "estimated_budget": 35000.0,
+      "name": "AGUA DESTILADA 5LT",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 3638604.0,
+      "buyer": "I MUNICIPALIDAD DE ARAUCO",
+      "closes_at": "2026-12-30T10:00:00",
+      "code": "4414-1018-COT26",
+      "estimated_budget": 3638604.0,
+      "name": "ADQUISICION DE PREMIOS, PROGRAMA TURISMO.",
       "products": 1,
       "region": "Región del Biobío"
+    },
+    {
+      "available_budget_clp": 7280200.0,
+      "buyer": "UNIVERSIDAD DE CHILE",
+      "closes_at": "2026-12-30T09:50:00",
+      "code": "5209-2328-COT26",
+      "estimated_budget": 7280200.0,
+      "name": "CLORHEXIDINA 2% ESPONJA COLOREADA 50ML",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
     }
   ],
-  "active_structurally_reconstructable_count": 9,
+  "active_structurally_reconstructable_count": 18,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -109,7 +199,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-29T03:03:29Z",
+  "generated_at": "2026-12-29T12:48:39Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -117,16 +207,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 6
+      "no_observable_competitive_prices": 1
     },
-    "resolved": 11,
-    "structurally_reconstructable": 14,
-    "with_observable_quote_totals": 5,
-    "with_purchase_order_indicator": 5
+    "resolved": 2,
+    "structurally_reconstructable": 19,
+    "with_observable_quote_totals": 1,
+    "with_purchase_order_indicator": 0
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-29T03:03:29Z"
+    "changed_to": "2026-12-29T12:48:39Z"
   }
 }
