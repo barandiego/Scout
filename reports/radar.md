@@ -1,16 +1,34 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-29T03:06:09.517815+00:00
+Generated: 2026-12-29T12:54:27.676102+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 166
+- New this cycle: 172
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 704, ai 80, commerce 1, energy 631, robotics 384
+- Categories: agriculture 707, ai 76, commerce 1, energy 636, robotics 380
 
 ## Recently encountered signals
+
+### mohan991990/farmguard-vr-smart-farming
+- Source: https://github.com/mohan991990/farmguard-vr-smart-farming
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### khavila678-hash/Harvest-AI
+- Source: https://github.com/khavila678-hash/Harvest-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### Sustainable Maritime Logistics Framework for the Deployment of Solar Photovoltaic and Battery Energy Storage Systems in Archipelagic Areas
+- Source: https://doi.org/10.59613/journaloftechnologyandengineering.v4i2.573
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
 
 ### Optimal Integration of Battery–Hydrogen Energy Storage in Off-Grid PV–Wind Hybrid Renewable Energy Systems: Techno-Economic Optimization and Performance Assessment
 - Source: https://doi.org/10.20944/preprints202612.2728.v1
@@ -442,22 +460,4 @@ Generated: 2026-12-29T03:06:09.517815+00:00
 - Source: https://doi.org/10.1186/s44147-026-01337-4
 - Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
 - First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Integrated control of a grid connected photovoltaic battery energy storage system with hybrid maximum power point tracking
-- Source: https://doi.org/10.1038/s41598-026-78271-1
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### bsr11457/KrishiMitra-AI
-- Source: https://github.com/bsr11457/KrishiMitra-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### divyasri-24/AgriMind-AI
-- Source: https://github.com/divyasri-24/AgriMind-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
