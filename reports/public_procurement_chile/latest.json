@@ -1,115 +1,53 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 6100000.0,
-      "buyer": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
-      "closes_at": "2027-01-07T15:00:00",
-      "code": "2271-144-COT26",
-      "estimated_budget": 6100000.0,
-      "name": "Adquisición de 238 de simcard con plan de datos para equipos de fiscalización y lectura de QR de la DGAC",
+      "available_budget_clp": 1.0,
+      "buyer": "DELEGACIÓN PRESIDENCIAL REGIONAL DE LOS RÍOS",
+      "closes_at": "2026-12-31T19:14:00",
+      "code": "5472-50-COT26",
+      "estimated_budget": 1.0,
+      "name": "ADQUISICIÓN SERVICIO DE CORRESPONDENCIA Y PAQUETERÍA INSTITUCIONAL 2027.",
       "products": 1,
-      "region": "Región Metropolitana de Santiago"
+      "region": "Región de Los Ríos"
     },
     {
-      "available_budget_clp": 1731700.0,
-      "buyer": "I MUNICIPALIDAD DE LA SERENA",
-      "closes_at": "2027-01-03T08:30:00",
-      "code": "2450-1137-COT26",
-      "estimated_budget": 1731700.0,
-      "name": "ADQUISICION DE TELAS PVC \"FERIA DEL LIBRO\" (Comunicaciones Estratégicas) I. M. LA SERENA.",
+      "available_budget_clp": 520000.0,
+      "buyer": "I MUNICIPALIDAD DE MALLOA",
+      "closes_at": "2026-12-31T18:52:00",
+      "code": "3635-246-COT26",
+      "estimated_budget": 520000.0,
+      "name": "Compra DAEM",
+      "products": 3,
+      "region": "Región del Libertador General Bernardo O´Higgins"
+    },
+    {
+      "available_budget_clp": 2500000.0,
+      "buyer": "AP Aquiles",
+      "closes_at": "2026-12-31T19:00:00",
+      "code": "3067-113-COT26",
+      "estimated_budget": 2500000.0,
+      "name": "CÁMARA FRIGORÍFICA",
       "products": 1,
-      "region": "Región de Coquimbo"
+      "region": "Región de Valparaíso"
     },
     {
-      "available_budget_clp": 2200000.0,
-      "buyer": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA VALLE DIGUILLÍN",
-      "closes_at": "2026-12-31T13:15:00",
-      "code": "1375761-434-COT26",
-      "estimated_budget": 2200000.0,
-      "name": "Servicio coffee break para jornada directores establecimientos SLEP VALLE DIGUILLIN",
-      "products": 1,
-      "region": "Región del Ñuble"
-    },
-    {
-      "available_budget_clp": 180000.0,
-      "buyer": "UNIVERSIDAD DE SANTIAGO DE CHILE",
-      "closes_at": "2026-12-31T13:30:00",
-      "code": "5067-3367-COT26",
-      "estimated_budget": 180000.0,
-      "name": "Adquisición de dispensador de agua",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 1048000.0,
-      "buyer": "HOSPITAL PUERTO MONTT SERVICIO DE SALUD DEL RELONCAVI",
-      "closes_at": "2026-12-31T13:30:00",
-      "code": "1058128-2329-COT26",
-      "estimated_budget": 1048000.0,
-      "name": "1140207\tTRAZODONA CLORHIDRATO 100 MG (TRONSALAN)",
-      "products": 1,
-      "region": "Región de los Lagos"
-    },
-    {
-      "available_budget_clp": 180000.0,
-      "buyer": "CORPORACION CULTURAL DE PENALOLEN",
-      "closes_at": "2027-01-04T10:00:00",
-      "code": "1227338-241-COT26",
-      "estimated_budget": 180000.0,
-      "name": "Toallas de mano Peña Lo Goza 2027",
-      "products": 1,
-      "region": "Región Metropolitana de Santiago"
-    },
-    {
-      "available_budget_clp": 6585124.0,
-      "buyer": "HOSPITAL PUERTO MONTT SERVICIO DE SALUD DEL RELONCAVI",
-      "closes_at": "2027-01-02T14:00:00",
-      "code": "1057539-5625-COT26",
-      "estimated_budget": 6585124.0,
-      "name": "COLCHONETA",
-      "products": 2,
-      "region": "Región de los Lagos"
-    },
-    {
-      "available_budget_clp": 373000.0,
-      "buyer": "HOSPITAL PUERTO MONTT SERVICIO DE SALUD DEL RELONCAVI",
-      "closes_at": "2026-12-31T13:30:00",
-      "code": "1058128-2330-COT26",
-      "estimated_budget": 373000.0,
-      "name": "2141111\tVIGABATRINA 500MG",
-      "products": 1,
-      "region": "Región de los Lagos"
-    },
-    {
-      "available_budget_clp": 5500000.0,
-      "buyer": "I MUNICIPALIDAD DE BULNES",
-      "closes_at": "2026-12-31T13:15:00",
-      "code": "3904-1189-COT26",
-      "estimated_budget": 5500000.0,
-      "name": "OP26-1850 ADQUISICIÓN DE AGUA POTABLE A GRANEL",
-      "products": 1,
-      "region": "Región del Ñuble"
-    },
-    {
-      "available_budget_clp": 3000000.0,
-      "buyer": "I MUNICIPALIDAD DE PUNITAQUI",
-      "closes_at": "2026-12-31T13:15:00",
-      "code": "3872-278-COT26",
-      "estimated_budget": 3000000.0,
-      "name": "servicio de internet dedicado",
-      "products": 4,
-      "region": "Región de Coquimbo"
+      "available_budget_clp": 1591689.0,
+      "buyer": "ILUSTRE MUNICIPALIDAD DE HUARA",
+      "closes_at": "2027-01-05T15:00:00",
+      "code": "1058345-109-COT26",
+      "estimated_budget": 1591689.0,
+      "name": "Adquisición de filtros de mantención y repuesto para generador JCB modelo Q33QS",
+      "products": 5,
+      "region": "Región de Tarapacá"
     }
   ],
-  "active_structurally_reconstructable_count": 10,
+  "active_structurally_reconstructable_count": 4,
   "diagnostics": {
-    "api_failures": {
-      "api_rate_limited": 4
-    },
+    "api_failures": {},
     "budget_exhausted": false,
     "detail_attempts": 20,
     "detail_cap_exhausted": true,
-    "details_fetched": 16,
+    "details_fetched": 20,
     "duplicate_listings": 0,
     "invalid_listing_items": 0,
     "malformed_details": 0,
@@ -121,24 +59,24 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-30T16:17:36Z",
-  "inserted_history": 16,
+  "generated_at": "2026-12-30T22:13:50Z",
+  "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
-  "outcome": "DEGRADED_API_ERRORS",
+  "outcome": "DEGRADED_INCOMPLETE_SOURCE_WINDOW",
   "phase1": {
-    "records": 16,
+    "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 4
+      "no_observable_competitive_prices": 10
     },
-    "resolved": 6,
-    "structurally_reconstructable": 12,
-    "with_observable_quote_totals": 2,
-    "with_purchase_order_indicator": 0
+    "resolved": 16,
+    "structurally_reconstructable": 10,
+    "with_observable_quote_totals": 6,
+    "with_purchase_order_indicator": 2
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-30T16:17:36Z"
+    "changed_to": "2026-12-30T22:13:50Z"
   }
 }
