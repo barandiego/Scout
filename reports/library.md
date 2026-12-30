@@ -1,6 +1,6 @@
 # Scout — opportunity library
 
-Generated: 2026-12-30T01:12:23.404264+00:00
+Generated: 2026-12-30T11:33:39.081352+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
@@ -1618,7 +1618,7 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Thesis: A narrowly scoped dataset that normalizes listings, tracks price changes, flags missing financial evidence, and links each record to its source could be a repeatable research asset for buyers, brokers, lenders, or operators evaluating small software acquisitions. The evidence supports a data gap, not guaranteed demand or revenue.
 - Value capture: Potential cash-flow sources are paid access, one-off diligence exports, or sponsorship/listing fees; none are established by the evidence. The defensible asset would be the normalized historical dataset, source lineage, and screening rules rather than generic acquisition consulting.
 - Participation hypothesis: Start with 100 publicly visible SaaS listings from two marketplaces. Record asking price, revenue/SDE disclosure, age, category, traffic or MRR evidence where available, and source URL; publish a free sample showing detected inconsistencies. Falsification test: ask 10 acquisition entrepreneurs, brokers, or searchers to score whether the sample would change a live deal decision; stop if fewer than two request the next update or offer to pay for a defined export. Do not claim verified financials where sellers have only self-reported them.
-- Critic/judge: deferred_by_review_cap
+- Critic/judge: critic_invalid_output
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://acquisitions.com/data/asking-multiples/; https://www.acquirescout.com/resources/finding-deals/tools-for-buying-a-business; https://appstock.com/comps/

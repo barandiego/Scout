@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-30T01:12:22.967927+00:00
+Generated: 2026-12-30T11:33:38.591568+00:00
 
-- outcome: SUCCESS
+- outcome: DEGRADED_SUCCESS
 - ok: True
-- lenses: ['energy_localization', 'wildcard', 'remote_paid_evaluation']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['inventoryless_product_validation', 'fixed_scope_paid_research_asset', 'geographic_arbitrage']
+- raw_candidates: 0
+- parseable_candidates: 0
+- normalized_candidates: 0
 - normalization_rejected: 0
-- grounded_sources: 4
+- grounded_sources: 0
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 1
+- judge_attempts: 0
 - critic_reviews: 1
-- judge_reviews: 1
+- judge_reviews: 0
 - survivors: 0
 - watches: 1
-- rejected: 2
-- errors_by_stage: {}
-- rejection_reasons: {'insufficient_unique_evidence': 2}
-- cost_usd: 0.04459665
+- rejected: 0
+- errors_by_stage: {'critic': 1}
+- rejection_reasons: {}
+- cost_usd: 0.02753615
 - cost_uncertain: False
-- budget_remaining_usd: 0.03540335
+- budget_remaining_usd: 0.05246385
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -56,8 +56,9 @@ No survivors. Scout does not manufacture a daily winner.
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
-    "research_queue_unreviewed=171"
+    "deep_review_lane=backlog",
+    "research_queue_unreviewed=170",
+    "critic:invalid_decision"
   ],
   "stages": [
     {
@@ -65,163 +66,71 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 17,
       "search_source_urls": [
-        "https://cdn.careers.sh/es/empresa/telus-digital-ai-community/trabajos/582272",
-        "https://cl.linkedin.com/jobs/view/audio-annotator-chilean-spanish-recording-wfh-remote-at-wizwiz-ai-4475949841",
-        "https://cl.linkedin.com/jobs/view/video-annotation-egocentric-video-segmentation-captioning-remote-jo-at-chemin-ai-4505144545",
-        "https://freelancer.ypai.ai/jobs/openings/text-annotator-cl",
-        "https://freelancer.ypai.ai/jobs/openings/text-annotator-cl",
-        "https://jobs.evolc.com/job/volga-partners-ai-performance-evaluator-film-theatre-and-animation-spanish-jem4v",
-        "https://jobs.lever.co/weloglobal/f1d3a94f-b3c4-47c2-b33b-55253a774375",
-        "https://jobs.lever.co/weloglobal/f1d3a94f-b3c4-47c2-b33b-55253a774375",
-        "https://projecthire.ai/jobs/telus-online-data-analyst-spanish/",
-        "https://www.diariooficial.interior.gob.cl/publicaciones/2025/04/21/44129/01/2633078.pdf",
-        "https://www.hirexlabs.com/jobs/ai-jobs-for-evaluators/",
-        "https://www.inferencejobs.com/jobs/skills/ai-evaluation",
-        "https://www.leychile.cl/navegar?idNorma=1212552",
-        "https://www.leychile.cl/navegar?idNorma=1212552",
-        "https://www.oneforma.com/wp-content/uploads/2024/11/Statement-of-Work-Email-Categorization.pdf",
-        "https://www.reddit.com/r/AIJobs/comments/1xyxwzy/hiring_ai_evaluation_rubric_auditors_6085hr/",
-        "https://www.sec.cl/GDA/?view_full_site=true",
-        "https://yoailabs.com/remote-jobs/chile/"
-      ]
-    },
-    {
-      "index": 0,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false",
-        "evidence:duplicate_removed"
-      ],
-      "grounded_sources": 1,
-      "retry_justified": false
-    },
-    {
-      "index": 2,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false",
-        "evidence:duplicate_removed"
-      ],
-      "grounded_sources": 1,
-      "retry_justified": false
-    },
-    {
-      "stage": "critic",
-      "candidate_id": "opp_3070337dd138ab4e4262",
-      "response_status": "completed",
-      "incomplete_reason": "",
-      "grounded_source_count": 18,
-      "search_source_urls": [
-        "https://acen.cl/wp-content/uploads/2024/11/NC-525-Informe-33-2024.pdf",
-        "https://centra.uai.cl/website/wp-content/uploads/G-2411-06687_Full_Technical_Report_VPP_Chile.pdf",
-        "https://unopuntocinco.org/publicaciones/estado-del-netbilling-y-la-generacion-distribuida-para-el-autoconsumo-en-chile-2026",
-        "https://web.gruposaesa.cl/sustentabilidad/energia-sustentable/net-billing",
-        "https://www.bcn.cl/leychile/navegar?idNorma=1212631",
-        "https://www.cne.cl/wp-content/uploads/2025/08/RMensual_ERNC_v202508.pdf",
-        "https://www.enel.cl/content/dam/enel-cl/inversionistas/enel-chile/proyectos/reorganizacion-corporativa/documentos_de_interes/2015/Information%20Statement%20Enersis%20Chile%20SA%20%28Ingl%C3%A9s%29.pdf",
-        "https://www.enel.cl/content/dam/enel-cl/inversionistas/enel-distribucion-chile/reportes/memorias/2025/Enel-Distribucion-Memoria-2025.pdf",
-        "https://www.energiafutura.cl/en/news/chile-electricity-peak-hours-food-industry-asks-to-shorten-them-and-government-reviews-the-charge-for-2027",
-        "https://www.ibanet.org/opportunities-challenges-distributed-energy-chile",
-        "https://www.leychile.cl/navegar?idNorma=1143198&idParte=10108015&idVersion=2020-08-01",
-        "https://www.leychile.cl/navegar?idNorma=1212552",
-        "https://www.pv-magazine-latam.com/2026/07/01/chile-supera-los-500-mw-en-autoconsumo-bajo-netbilling/",
-        "https://www.pv-magazine.com/2026/07/02/pv-capacity-under-chiles-net-billing-scheme-exceeds-500-mw/",
-        "https://www.sec.cl/GDA/",
-        "https://www.sec.gov/Archives/edgar/data/1659939/000110465926050251/enic-20251231x20f.htm",
-        "https://www.sec.gov/Archives/edgar/data/874761/000087476126000072/aes-2025annualreport.pdf",
-        "https://www.sec.gov/ixviewer/ix.html?doc=%2FArchives%2Fedgar%2Fdata%2F874761%2F000087476126000063%2Faes-20251231.htm"
+        "https://apipyme.cl/planes/",
+        "https://atharvabrands.com/markets/",
+        "https://cnc.cl/wp-content/uploads/2025/10/26.-YA-ENTRO-EN-VIGENCIA-ARANCEL-POR-COMPRAS-DESDE-EL-EXTRANJERO.pdf",
+        "https://crustdata.com/pricing",
+        "https://datacil.com/precios",
+        "https://datario.cl/precios/anual",
+        "https://global-selling.mercadolibre.com/landing/about?referral=BigCommerce",
+        "https://investors.grupofalabella.com/app/uploads/2024/07/Falabella_Memoria2023_CMF.pdf",
+        "https://investors.grupofalabella.com/app/uploads/sites/2/2025/01/Falabella_Annual_Report_2023_ENG.pdf",
+        "https://materials.proxyvote.com/Approved/58733R/20260414/AR_632194.PDF",
+        "https://qa-front.simpleapi.cl/Precios",
+        "https://www.correos.cl/lo-que-debes-saber?inheritRedirect=true",
+        "https://www.falabella.com/falabella-cl/page/compra-internacional",
+        "https://www.nocnocstore.com/resources/nocnoc-opens-new-cross-border-mega-stores-in-chile",
+        "https://www.sii.cl/destacados/iva_bienes/index.html",
+        "https://www.sii.cl/vat/general_instruction_39_2025.pdf",
+        "https://www.trade.gov/country-commercial-guides/chile-ecommerce"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_3070337dd138ab4e4262",
-      "coercions": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_3070337dd138ab4e4262",
+      "candidate_id": "opp_cae875df41755d92137e",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
       "search_source_urls": []
     },
     {
-      "stage": "judge",
-      "candidate_id": "opp_3070337dd138ab4e4262",
-      "coercions": []
+      "stage": "critic",
+      "candidate_id": "opp_cae875df41755d92137e",
+      "coercions": [
+        "contrary_evidence"
+      ]
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 266,
-      "cache_write_tokens": 5542,
+      "reasoning_tokens": 222,
+      "cache_write_tokens": 5320,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0150363,
+      "cumulative_cost_usd": 0.0132524,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13836,
+      "input_tokens": 13534,
       "cached_tokens": 0,
-      "output_tokens": 1660,
+      "output_tokens": 233,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0150363
+      "estimated_cost_usd": 0.0132524
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 137,
-      "cache_write_tokens": 5185,
+      "reasoning_tokens": 175,
+      "cache_write_tokens": 5295,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02958515,
+      "cumulative_cost_usd": 0.02753615,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13528,
+      "input_tokens": 13663,
       "cached_tokens": 0,
-      "output_tokens": 1320,
+      "output_tokens": 1072,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01454885
-    },
-    {
-      "stage": "judge",
-      "available": true,
-      "reasoning_tokens": 0,
-      "cache_write_tokens": 2887,
-      "accounting_notes": [],
-      "cumulative_cost_usd": 0.04459665,
-      "model": "gpt-5.6-terra",
-      "input_tokens": 2890,
-      "cached_tokens": 0,
-      "output_tokens": 649,
-      "web_search_calls": 0,
-      "estimated_cost_usd": 0.0150115
+      "estimated_cost_usd": 0.01428375
     }
   ]
 }
