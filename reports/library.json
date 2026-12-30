@@ -9216,6 +9216,92 @@
     {
       "ai_leverage": "",
       "authorized_for_execution": false,
+      "contrary_evidence": [
+        "The Form 10 became effective on December 2, 2026, the IRS issued a favorable private-letter ruling regarding tax treatment, and Trinzic received NYSE listing approval, reducing major execution and regulatory uncertainty. https://www.kbr.com/en-gb/node/11909",
+        "KBR's board approved the spin-off and declared the distribution, with an explicitly defined record date, distribution date, when-issued symbol, and ex-distribution market. https://investors.kbr.com/news-and-events/news/news-details/2026/KBR-Board-of-Directors-Approves-Spin-Off-of-Trinzic/default.aspx",
+        "The OCC independently confirms the 0.5 Trinzic-share-per-KBR-share ratio, December 28, 2026 record date, January 4, 2027 payable date, and December 29, 2026 start of TZIC WI trading. https://infomemo.theocc.com/infomemos?number=60608",
+        "The transaction could create genuine segmentation or forced-flow effects because two public companies will replace one conglomerate exposure, although no evidence currently establishes that such effects will be large enough to trade profitably."
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-12-30T19:02:16.799192+00:00",
+      "discovery_lens": "public_markets",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "KBR disclosed the $500 million Trinzic senior-notes offering and stated that the planned spin-off was anticipated to be completed on January 4, 2027, subject to final approval and customary conditions.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "KBR Announces Closing of Trinzic’s Senior Notes Offering",
+          "url": "https://www.sec.gov/Archives/edgar/data/1357615/000114036126047039/ef20087048_ex99-1.htm"
+        },
+        {
+          "claim": "The calendar lists Trinzic record-date, when-issued trading, ex-distribution, and January 2027 separation milestones, with references to public filings and company releases.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Spin-off calendar and research: Trinzic, Inc.",
+          "url": "https://everyspinoff.com/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [
+        "No measurable parent-plus-distribution mispricing remains after transaction costs, borrow, financing, taxes, and expected slippage.",
+        "A representative broker cannot support the required KBR WI, TZIC WI, short, options, or post-distribution settlement mechanics.",
+        "Borrow is unavailable, recalled, prohibitively expensive, or too unstable to support the proposed trade.",
+        "Trinzic's disclosed standalone costs, leverage, or contract and customer concentration eliminate the purported re-rating or create a valuation discount larger than any spin-off benefit.",
+        "KBR's retained-share monetization produces a persistent supply overhang that prevents the hypothesized dislocation from closing.",
+        "The distribution is delayed, modified, or completed under conditions that materially change the expected securities, ratio, tax treatment, or settlement.",
+        "Paper trading through January 4 and the following trading sessions shows no repeatable, risk-adjusted edge.",
+        "The thesis cannot specify an entry price, exit rule, hedge ratio, maximum loss, and quantified expected value before capital is committed."
+      ],
+      "geography": "United States",
+      "id": "opp_93de1f2c7179e8f493c0",
+      "judge_reviewed": true,
+      "judgment": "The January 4, 2027 Trinzic separation and $500 million notes financing are supported by primary SEC/company materials in the supplied provenance, and the named parent security (KBR) is an accessible listed company. This is therefore a legitimate, time-bounded research situation rather than a promotional-claim thesis. However, it does not yet establish an investable differentiation: the distribution ratio, dates, when-issued trading and financing are public; no risked intrinsic values, current parent/when-issued pricing relationship, liquidity data, borrow terms, or friction-adjusted expected value are supplied. The catalyst is imminent rather than stale, but much of the mechanical event is likely anticipated. Retained 19.9% Trinzic ownership and its possible monetization create a meaningful supply-overhang uncertainty, while standalone leverage, corporate costs, contract/customer concentration, and cash-flow economics remain insufficiently quantified. Survivor status is appropriate only as HQ-worthy pre-event and post-event research, not as an endorsement of a trade.",
+      "last_record_updated_at": "2026-12-30T19:02:38.781281+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Current and historical prices, spreads, volume, and implied valuation for KBR, KBR WI, and TZIC WI.",
+        "Whether the parent-plus-distribution relationship shows a material, persistent, and executable discount after commissions, slippage, borrow costs, financing, and settlement risk.",
+        "Broker-by-broker eligibility for when-issued trading, short sales, stock-loan availability, corporate-action processing, and receipt of Trinzic shares.",
+        "Trinzic's final pro forma net debt, standalone corporate costs, pension and tax obligations, working-capital requirements, and cash-flow conversion.",
+        "The magnitude and timing of KBR's eventual monetization of its retained 19.9% Trinzic stake."
+      ],
+      "participation_path": "Use the SEC filing and the company’s separation materials to build a one-page pro forma ownership, debt, and valuation worksheet. Confirm the record date, when-issued symbols, borrow availability, fees, and broker eligibility before any trade. Falsification test: paper-trade the parent/when-issued relationship through the separation and reject the opportunity if the mechanics, borrow, pricing, or tax treatment cannot be independently verified.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The event creates a concrete public-market participation point: track the when-issued/ex-distribution mechanics, compare KBR and Trinzic valuations after separation, and investigate whether forced selling, index exclusion, leverage changes, or business-segment re-rating creates a temporary dislocation. This is an event-driven research opportunity, not a claim that the securities are mispriced.",
+      "title": "KBR/Trinzic spin-off event with a defined January 4, 2027 separation catalyst",
+      "type": "corporate_action",
+      "unknowns": [
+        "Current and historical prices, spreads, volume, and implied valuation for KBR, KBR WI, and TZIC WI.",
+        "Whether the parent-plus-distribution relationship shows a material, persistent, and executable discount after commissions, slippage, borrow costs, financing, and settlement risk.",
+        "Broker-by-broker eligibility for when-issued trading, short sales, stock-loan availability, corporate-action processing, and receipt of Trinzic shares.",
+        "Trinzic's final pro forma net debt, standalone corporate costs, pension and tax obligations, working-capital requirements, and cash-flow conversion.",
+        "The magnitude and timing of KBR's eventual monetization of its retained 19.9% Trinzic stake.",
+        "Index inclusion or exclusion, passive ownership, institutional mandates, and likely forced selling after the separation.",
+        "Options listing, contract adjustments, liquidity, and whether any options structure offers positive risk-adjusted value.",
+        "The actual market reaction after January 4, 2027 and whether any dislocation survives beyond the opening sessions.",
+        "Current KBR, KBR when-issued, and TZIC when-issued quotes, volumes, bid-ask spreads, and price-implied valuations.",
+        "A segment-based pro forma model covering Trinzic revenue, margins, standalone costs, interest expense, capex, working capital, taxes, customer/contract concentration, and downside cases.",
+        "KBR standalone valuation and the market's implied allocation of value between KBR and Trinzic.",
+        "Availability, stability, and cost of borrow; broker support for when-issued trading and distribution processing; and any options contract adjustments.",
+        "Index/passive-fund treatment, ownership constraints, likely forced flows, and the timing/method of KBR's retained-stake monetization.",
+        "Whether observed dislocations after separation persist long enough and at enough capacity to exceed all implementation frictions."
+      ],
+      "value_capture_mechanism": "Potential value capture would come from trading or from selling event-specific research to an existing investment audience. No expected return, valuation gap, liquidity, or execution permission is asserted.",
+      "verified_sales": null,
+      "vertical": "public_markets",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": true,
       "discovered_at": "2026-10-18T16:18:42.624438+00:00",
@@ -15131,6 +15217,60 @@
       "value_capture_mechanism": "Hourly or task-based contractor payments if accepted, onboarded, and assigned available work. Rate, payment processor, payment timing, tax treatment, and minimum payout are unknown until the employer provides project terms.",
       "verified_sales": null,
       "vertical": "chile_localization",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2026-12-30T19:02:16.800242+00:00",
+      "discovery_lens": "physical_commerce",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "The SII states that remote foreign-goods sales up to USD 500 are subject to 19% VAT, that registered platforms collect the VAT, and that registered purchases receive more expedited import treatment.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "IVA Bienes: Chilean tax treatment for remote purchases up to USD 500",
+          "url": "https://www.sii.cl/destacados/iva_bienes/index.html"
+        },
+        {
+          "claim": "The report states that retailers including Falabella, Sodimac, Paris, and Adidas enabled Argentine DNI-based online transactions with store pickup and reported substantial Argentine cross-border traffic.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "“Golazo”: el cambio en la modalidad de compra online en Chile",
+          "url": "https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.84,
+      "falsification_conditions": [],
+      "geography": "Argentina-Chile border corridor, especially Mendoza–Santiago/Los Andes",
+      "id": "opp_d7aee00867ad03ce40df",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-30T19:02:16.940350+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Create a manual concierge test for one product category and one border route. Publish a simple form listing publicly available stock and pickup requirements, then recruit 10 Argentine travelers through existing local communities; do not collect payment or impersonate customers before confirming retailer terms. Measure completed inquiries, stock availability, pickup failures, and willingness to pay a disclosed fee. Falsification test: contact the retailers and one established logistics provider first; stop if third-party pickup, payment handling, returns, or customs responsibilities cannot be performed lawfully and transparently.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The concrete wedge is not generic import resale; it is a transaction-assistance and pickup-planning layer for travelers who already cross the border and want to reserve specific products before arrival. The mechanism could be a disclosed service fee, affiliate arrangement, or logistics fee only where the retailer and customer terms permit it.",
+      "title": "Argentina-to-Chile online purchase and pickup wedge for cross-border shoppers",
+      "type": "cross_border_pickup_service",
+      "unknowns": [],
+      "value_capture_mechanism": "Possible cash-flow sources include customer-paid purchase assistance, pickup coordination, or retailer/affiliate compensation. The evidence does not establish that any retailer will pay a commission, permit third-party purchasing, or allow resale, so those must be tested before launch.",
+      "verified_sales": null,
+      "vertical": "geographic_arbitrage",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -21942,13 +22082,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-30T11:33:39.081352+00:00",
+  "generated_at": "2026-12-30T19:02:39.554692+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 200,
-  "reviewed_cards": 129,
+  "rejected_excluded": 201,
+  "reviewed_cards": 130,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 517,
-  "watch": 317
+  "total_distinct_opportunities": 520,
+  "watch": 319
 }

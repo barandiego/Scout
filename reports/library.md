@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-30T11:33:39.081352+00:00
+Generated: 2026-12-30T19:02:39.554692+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 317 (0 HQ survivors, 317 watches)
-- Rejected opportunities excluded: 200
-- Critic-and-judge reviewed: 129
+- Active research: 319 (0 HQ survivors, 319 watches)
+- Rejected opportunities excluded: 201
+- Critic-and-judge reviewed: 130
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -1053,6 +1053,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://ifr.org/news/five-million-robots-now-operate-in-factories-globally/; https://ifr.org/ifr-press-releases/news/presidents-report-by-jane-heffner-3-2026
 
+### KBR/Trinzic spin-off event with a defined January 4, 2027 separation catalyst [opp_93de1f2c7179e8f493c0]
+- Status: WATCH_REQUIRES_VALIDATION | public_markets | United States
+- Thesis: The event creates a concrete public-market participation point: track the when-issued/ex-distribution mechanics, compare KBR and Trinzic valuations after separation, and investigate whether forced selling, index exclusion, leverage changes, or business-segment re-rating creates a temporary dislocation. This is an event-driven research opportunity, not a claim that the securities are mispriced.
+- Value capture: Potential value capture would come from trading or from selling event-specific research to an existing investment audience. No expected return, valuation gap, liquidity, or execution permission is asserted.
+- Participation hypothesis: Use the SEC filing and the company’s separation materials to build a one-page pro forma ownership, debt, and valuation worksheet. Confirm the record date, when-issued symbols, borrow availability, fees, and broker eligibility before any trade. Falsification test: paper-trade the parent/when-issued relationship through the separation and reject the opportunity if the mechanics, borrow, pricing, or tax treatment cannot be independently verified.
+- Critic/judge: The January 4, 2027 Trinzic separation and $500 million notes financing are supported by primary SEC/company materials in the supplied provenance, and the named parent security (KBR) is an accessible listed company. This is therefore a legitimate, time-bounded research situation rather than a promotional-claim thesis. However, it does not yet establish an investable differentiation: the distribution ratio, dates, when-issued trading and
+- Next evidence gaps: Current and historical prices, spreads, volume, and implied valuation for KBR, KBR WI, and TZIC WI.; Whether the parent-plus-distribution relationship shows a material, persistent, and executable discount after commissions, slippage, borrow costs, financing, and set; Broker-by-broker eligibility for when-issued trading, short sales, stock-loan availability, corporate-action processing, and receipt of Trinzic shares.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/1357615/000114036126047039/ef20087048_ex99-1.htm; https://everyspinoff.com/
+
 ### Low-cost orchard maturity and yield-scanning service using commercially available sensors [opp_9c53621ef496fb65470a]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States specialty-crop regions
 - Thesis: The narrow wedge is not selling a full harvesting robot. It is collecting orchard blocks' fruit-count, maturity or yield-estimate data before harvest so growers can improve harvest scheduling, labor allocation and packhouse planning. This can be tested with a rented or owner-operated camera/vehicle setup before any capital-intensive robotics deployment.
@@ -1922,6 +1932,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://jobs.telusdigital.com/jobs/18154786; https://jobs.telusdigital.com/search/jobs/in/country/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site
+
+### Argentina-to-Chile online purchase and pickup wedge for cross-border shoppers [opp_d7aee00867ad03ce40df]
+- Status: WATCH_REQUIRES_VALIDATION | geographic_arbitrage | Argentina-Chile border corridor, especially Mendoza–Santiago/Los Andes
+- Thesis: The concrete wedge is not generic import resale; it is a transaction-assistance and pickup-planning layer for travelers who already cross the border and want to reserve specific products before arrival. The mechanism could be a disclosed service fee, affiliate arrangement, or logistics fee only where the retailer and customer terms permit it.
+- Value capture: Possible cash-flow sources include customer-paid purchase assistance, pickup coordination, or retailer/affiliate compensation. The evidence does not establish that any retailer will pay a commission, permit third-party purchasing, or allow resale, so those must be tested before launch.
+- Participation hypothesis: Create a manual concierge test for one product category and one border route. Publish a simple form listing publicly available stock and pickup requirements, then recruit 10 Argentine travelers through existing local communities; do not collect payment or impersonate customers before confirming retailer terms. Measure completed inquiries, stock availability, pickup failures, and willingness to pay a disclosed fee. Falsification test: contact the retailers and one established logistics provider first; stop if third-party pickup, payment handling
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.sii.cl/destacados/iva_bienes/index.html; https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html
 
 ### Argentine tourist purchase-and-pickup coordination for Chilean retail [opp_74d23bca03a092c7dab5]
 - Status: WATCH_REQUIRES_VALIDATION | geographic_arbitrage | Argentina–Chile border, especially Mendoza–Santiago/Valparaíso

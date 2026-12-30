@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 317
+Candidates: 319
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1191,6 +1191,18 @@ Candidates: 317
 - Critical gaps: Chile-specific hourly or per-task rate; Probability of passing screening and receiving a project; Whether the advertised role remains open as of the applicant's submission date
 - Possible initial budget:
 - Source URLs: https://app.outlier.ai/login?job_post_id=4476998005; https://outlier.ai/
+
+## Argentina-to-Chile online purchase and pickup wedge for cross-border shoppers
+- Status: watch | geographic_arbitrage
+- Current idea: The concrete wedge is not generic import resale; it is a transaction-assistance and pickup-planning layer for travelers who already cross the border and want to reserve specific products before arrival. The mechanism could be a disclosed service fee, affiliate arrangement, or logistics fee only where the retailer and customer terms permit it.
+- Potential economic capture: Possible cash-flow sources include customer-paid purchase assistance, pickup coordination, or retailer/affiliate compensation. The evidence does not establish that any retailer will pay a commission, permit third-party purchasing, or allow resale, so those must be tested before launch.
+- **Research routes to test (NOT validated claims):**
+  - Test a foreign-proven product with verifiable Chilean competitor coverage and local price/feature comparisons.
+  - Localise distribution, after-sales support or financing rather than merely translating a product.
+  - Use an authorised small supplier quote and real buyer signal before import.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.sii.cl/destacados/iva_bienes/index.html; https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html
 
 ## Argentine tourist purchase-and-pickup coordination for Chilean retail
 - Status: watch | geographic_arbitrage
@@ -3207,6 +3219,18 @@ Candidates: 317
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.sec.gov/Archives/edgar/data/1839341/000119312526134881/d118783dars.pdf; https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/d-20251231.htm
+
+## KBR/Trinzic spin-off event with a defined January 4, 2027 separation catalyst
+- Status: watch | public_markets
+- Current idea: The event creates a concrete public-market participation point: track the when-issued/ex-distribution mechanics, compare KBR and Trinzic valuations after separation, and investigate whether forced selling, index exclusion, leverage changes, or business-segment re-rating creates a temporary dislocation. This is an event-driven research opportunity, not a claim that the securities are mispriced.
+- Potential economic capture: Potential value capture would come from trading or from selling event-specific research to an existing investment audience. No expected return, valuation gap, liquidity, or execution permission is asserted.
+- **Research routes to test (NOT validated claims):**
+  - Find overlooked fundamentals and a named accessible security with dated primary filings.
+  - Compare risked intrinsic value, market expectations and specific downside scenarios.
+  - Define catalysts and invalidation thresholds before any governed investment decision.
+- Critical gaps: Current and historical prices, spreads, volume, and implied valuation for KBR, KBR WI, and TZIC WI.; Whether the parent-plus-distribution relationship shows a material, persistent, and executable discount after commissions, slippage, borrow costs, financing, and settlement risk.; Broker-by-broker eligibility for when-issued trading, short sales, stock-loan availability, corporate-action processing, and receipt of Trinzic shares.
+- Possible initial budget:
+- Source URLs: https://www.sec.gov/Archives/edgar/data/1357615/000114036126047039/ef20087048_ex99-1.htm; https://everyspinoff.com/
 
 ## Merger-arbitrage screening around the Paramount-Warner Bros. Discovery transaction
 - Status: watch | public_markets
