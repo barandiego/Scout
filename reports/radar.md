@@ -1,6 +1,6 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-29T22:18:03.168738+00:00
+Generated: 2026-12-30T06:56:57.572025+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
@@ -8,9 +8,27 @@ Generated: 2026-12-29T22:18:03.168738+00:00
 - New this cycle: 178
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 710, ai 74, commerce 1, energy 639, robotics 376
+- Categories: agriculture 708, ai 79, commerce 1, energy 646, robotics 366
 
 ## Recently encountered signals
+
+### bennethoyinna/GridForming-PV-Battery-Hub-for-feeder-centric-electricity-supply
+- Source: https://github.com/bennethoyinna/GridForming-PV-Battery-Hub-for-feeder-centric-electricity-supply
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
+
+### chandanabathula002-art/Smart-Farming-Advisory-and-Crop-Management-Agent
+- Source: https://github.com/chandanabathula002-art/Smart-Farming-Advisory-and-Crop-Management-Agent
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### chandanabathula002-art/AI-Smart-Farming-Agent
+- Source: https://github.com/chandanabathula002-art/AI-Smart-Farming-Agent
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### vanimagadi4-alt/farmchat
 - Source: https://github.com/vanimagadi4-alt/farmchat
@@ -440,24 +458,6 @@ Generated: 2026-12-29T22:18:03.168738+00:00
 
 ### Bensonbora24/agro-doctor-ai
 - Source: https://github.com/Bensonbora24/agro-doctor-ai
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Response Time Separated Robust Predictive Control of Hydrogen and Battery Storage for Grid Supporting Renewable Microgrids
-- Source: https://doi.org/10.1109/repe71718.2026.11817570
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### peterojnn-ui/The-NJAZ-Agri-tech-solutions
-- Source: https://github.com/peterojnn-ui/The-NJAZ-Agri-tech-solutions
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### GAHANAPS7/Smart-Agricultural-Advisor
-- Source: https://github.com/GAHANAPS7/Smart-Agricultural-Advisor
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
