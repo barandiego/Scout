@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-29T19:51:53.714360+00:00",
+  "generated_at": "2026-12-30T01:12:23.404264+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -104,14 +104,14 @@
   "high_concentration": [
     {
       "cards": 129,
-      "share": 0.408,
+      "share": 0.407,
       "theme": "chile_open_finance"
     }
   ],
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 136,
+  "theme_count": 137,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -625,6 +625,15 @@
       "representative_id": "opp_3d4003f513432b6ac791",
       "reviewed_count": 0,
       "theme": "energy_infrastructure:behind_meter_solar"
+    },
+    {
+      "all_opportunity_ids": [
+        "opp_3070337dd138ab4e4262"
+      ],
+      "count": 1,
+      "representative_id": "opp_3070337dd138ab4e4262",
+      "reviewed_count": 1,
+      "theme": "energy_infrastructure:commercial_demand_charge"
     },
     {
       "all_opportunity_ids": [
@@ -1518,6 +1527,6 @@
       "theme": "robotics_agritech:water_efficiency_field"
     }
   ],
-  "total_original_cards": 316,
+  "total_original_cards": 317,
   "warning": "Shared themes may include genuinely distinct opportunities. Do not auto-delete, auto-reject, infer novelty, or infer buyers."
 }

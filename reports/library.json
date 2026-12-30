@@ -8443,6 +8443,97 @@
     {
       "ai_leverage": "",
       "authorized_for_execution": false,
+      "contrary_evidence": [
+        "The official tariff text supports the existence of demand-related charges and excess-capacity penalties, so the core regulatory signal is not fabricated: https://www.leychile.cl/navegar?idNorma=1212552",
+        "Chile had meaningful distributed-generation activity in 2025, including 2,419 new netbilling connections reported by Enel Distribución, indicating an active adjacent ecosystem of installers and energy-service providers that could also compete for customer relationships: https://www.enel.cl/content/dam/enel-cl/inversionistas/enel-distribucion-chile/reportes/memorias/2025/Enel-Distribucion-Memoria-2025.pdf",
+        "SEC guidance confirms that authorized installers are involved in distributed-generation projects, but this supports installation access rather than proving demand-audit demand: https://www.sec.cl/GDA/",
+        "A 2026 industry report described substantial accumulated netbilling capacity but also indicated that commercial capacity was a minority of the total, which weakens the assumption that the adjacent solar market maps cleanly onto small commercial demand-charge audits: https://www.pv-magazine-latam.com/2026/07/01/chile-supera-los-500-mw-en-autoconsumo-bajo-netbilling/",
+        "A Chilean industry report stated that smaller customers below 300 kW are generally served by distribution companies within their concessions, limiting the likely customer pool for sophisticated tariff optimization and third-party market participation: https://centra.uai.cl/website/wp-content/uploads/G-2411-06687_Full_Technical_Report_VPP_Chile.pdf"
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2026-12-30T01:11:51.519732+00:00",
+      "discovery_lens": "energy_localization",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Official Chilean tariff text describes peak and off-peak maximum-demand charges, treatment of excess connected capacity, and related billing rules.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Decreto 1T/2025 tariff provisions",
+          "url": "https://www.leychile.cl/navegar?idNorma=1212552"
+        },
+        {
+          "claim": "Chile’s SEC explains netbilling, regulated payment for surplus generation, connection requirements, and the need to use authorized installers.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Generación Distribuida para Autoconsumo",
+          "url": "https://www.sec.cl/GDA/?view_full_site=true"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.72,
+      "falsification_conditions": [
+        "Across at least 10 qualified prospects, fewer than 30% provide bills and usable demand or interval data within 30 days.",
+        "In a sample of at least 10 customers, the median modeled avoidable demand-related saving is below the proposed audit price plus the customer's internal implementation cost.",
+        "No customer signs a paid pilot after receiving a quantified, bill-reconciled audit.",
+        "More than half of target customers have demand charges below a commercially viable minimum, such as USD 100 per month, unless a higher-value implementation or recurring service is attached.",
+        "The proposed interventions generally require hardware, controls, engineering, or SEC-authorized installation, making the audit alone unable to capture the claimed value.",
+        "A distributor, retailer, installer, or incumbent consultant offers an equivalent audit at no charge or at a price that leaves insufficient margin.",
+        "Tariff or peak-hour changes during the pilot materially alter the savings calculation or invalidate the recommendation.",
+        "Measured operational constraints prevent customers from shifting or reducing the relevant peaks in at least 50% of audited cases.",
+        "The service cannot produce a defensible result without access to data that typical small customers cannot obtain."
+      ],
+      "geography": "Chile",
+      "id": "opp_3070337dd138ab4e4262",
+      "judge_reviewed": true,
+      "judgment": "The proposal is a pre-installation advisory service, not an asset-underwriting claim, and its core premise is grounded in official Chilean tariff provisions: demand/capacity charges can create a bill-reconciliation and operational-peak-management opportunity. It names a plausible payer (commercial or light-industrial electricity customer) and does not rely on netbilling revenues or vendor performance claims. However, it is not yet HQ-worthy as a differentiated energy-infrastructure opportunity: no named customer, distribution territory, tariff class, load profile, observed bill, quantified avoidable charge, paid pilot, or defensible pricing/margin exists. The regulatory sources establish that charges and interconnection rules exist, but do not establish addressable savings, willingness to pay, proprietary data access, or superiority over free audits from installers, retailers, distributors, ESCOs, or electrical contractors. The appropriate narrow wedge is bill-based diagnosis for a specifically selected tariff/customer segment before proposing any storage, solar, controls, or installation. Any subsequent hardware-led savings claim must separately clear full installed capex, O&M, degradation, warranty, financing, authorized-installer, custody, and interconnection requirements.",
+      "last_record_updated_at": "2026-12-30T01:12:22.686606+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Which Chilean distribution companies, tariff classes, and customer-size segments have sufficiently large demand charges to support a paid audit.",
+        "Typical monthly demand-charge spend and realistic avoidable percentage for small commercial and light-industrial customers.",
+        "Whether customers can readily obtain usable 15-minute interval data, or whether the audit would require new metering, distributor requests, or paid data access.",
+        "Whether tariff calculations are sufficiently stable and transparent for an independent provider to produce results without distributor-specific interpretation.",
+        "Customer willingness to pay for a standalone report rather than accepting a free assessment from a solar, battery, electrical, or energy-efficiency vendor."
+      ],
+      "participation_path": "Obtain three to twelve months of electricity bills plus, if available, interval-demand data from one local business through an explicitly authorized pilot. Recalculate peak and off-peak demand charges under the applicable tariff, identify the highest-demand operating loads, and produce a one-page intervention estimate using only observed data. Falsify if no customer can provide bills, the demand component is immaterial, or the modeled avoidable charge is too small to support a paid audit. Do not install equipment or claim savings before customer authorization and a qualified SEC-registered installer review.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A small commercial or light-industrial customer may have avoidable demand charges or capacity overruns that can be identified from bills and interval data before any battery or solar installation is proposed.",
+      "title": "Commercial demand-charge audit and peak-load reduction wedge",
+      "type": "service_offer",
+      "unknowns": [
+        "Which Chilean distribution companies, tariff classes, and customer-size segments have sufficiently large demand charges to support a paid audit.",
+        "Typical monthly demand-charge spend and realistic avoidable percentage for small commercial and light-industrial customers.",
+        "Whether customers can readily obtain usable 15-minute interval data, or whether the audit would require new metering, distributor requests, or paid data access.",
+        "Whether tariff calculations are sufficiently stable and transparent for an independent provider to produce results without distributor-specific interpretation.",
+        "Customer willingness to pay for a standalone report rather than accepting a free assessment from a solar, battery, electrical, or energy-efficiency vendor.",
+        "Competitive density among Chilean energy consultants, ESCOs, electrical contractors, distributors, retailers, and battery/solar installers.",
+        "Whether load scheduling can reduce billed demand without disrupting production, refrigeration, HVAC, safety systems, or contractual operating requirements.",
+        "Expected sales cycle, customer acquisition cost, pricing, gross margin, repeatability, and liability exposure.",
+        "Whether a non-SEC-registered auditor may legally perform the proposed analysis and recommendations without triggering regulated installation or engineering obligations.",
+        "Whether the relevant customer is regulated or unregulated, since customers with larger connected capacity can face materially different contracting and tariff conditions.",
+        "A named Chilean distribution concession, tariff class, and customer archetype with consistently material demand or excess-capacity charges.",
+        "At least 3–12 months of actual bills and interval data from a qualified customer, reconciled against the applicable tariff.",
+        "Median avoidable demand-charge savings, customer implementation costs, persistence of savings, and the fraction of prospects for whom a recommendation is operationally viable.",
+        "Customer acquisition cost, audit price, sales cycle, repeatability, gross margin, liability/insurance requirements, and paid-pilot conversion.",
+        "Whether customers can obtain the required meter data without new metering or distributor intervention.",
+        "Competitive offerings and whether equivalent assessments are routinely provided free.",
+        "For any proposed battery, solar, or controls implementation: asset ownership/custody, offtaker contract, interconnection pathway, authorized installer, installed economics, financing, degradation, warranty coverage, and conservative-payback case."
+      ],
+      "value_capture_mechanism": "A narrowly scoped bill-and-load audit, followed by a documented peak-shaving or load-scheduling recommendation. Hardware installation, financing, savings share, and customer willingness to pay are unverified and should not be assumed.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": true,
       "discovered_at": "2026-10-14T08:25:29.883985+00:00",
@@ -21851,13 +21942,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-29T19:51:53.714360+00:00",
+  "generated_at": "2026-12-30T01:12:23.404264+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 198,
-  "reviewed_cards": 128,
+  "rejected_excluded": 200,
+  "reviewed_cards": 129,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 514,
-  "watch": 316
+  "total_distinct_opportunities": 517,
+  "watch": 317
 }

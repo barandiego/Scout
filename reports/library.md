@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2026-12-29T19:51:53.714360+00:00
+Generated: 2026-12-30T01:12:23.404264+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 316 (0 HQ survivors, 316 watches)
-- Rejected opportunities excluded: 198
-- Critic-and-judge reviewed: 128
+- Active research: 317 (0 HQ survivors, 317 watches)
+- Rejected opportunities excluded: 200
+- Critic-and-judge reviewed: 129
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -962,6 +962,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether the cited 2026 proposed provisions will be finalized without delay, narrowing, or changed compliance dates.; Which payer segments are actually in scope and how many will outsource implementation rather than use incumbent vendors or internal teams.; Actual API utilization, provider adoption, and measurable reductions in prior-authorization labor after compliance.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://public-inspection.federalregister.gov/2026-07205.pdf; https://www.govinfo.gov/content/pkg/FR-2026-06-11/pdf/FR-2026-06-11.pdf
+
+### Commercial demand-charge audit and peak-load reduction wedge [opp_3070337dd138ab4e4262]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile
+- Thesis: A small commercial or light-industrial customer may have avoidable demand charges or capacity overruns that can be identified from bills and interval data before any battery or solar installation is proposed.
+- Value capture: A narrowly scoped bill-and-load audit, followed by a documented peak-shaving or load-scheduling recommendation. Hardware installation, financing, savings share, and customer willingness to pay are unverified and should not be assumed.
+- Participation hypothesis: Obtain three to twelve months of electricity bills plus, if available, interval-demand data from one local business through an explicitly authorized pilot. Recalculate peak and off-peak demand charges under the applicable tariff, identify the highest-demand operating loads, and produce a one-page intervention estimate using only observed data. Falsify if no customer can provide bills, the demand component is immaterial, or the modeled avoidable charge is too small to support a paid audit. Do not install equipment or claim savings before custome
+- Critic/judge: The proposal is a pre-installation advisory service, not an asset-underwriting claim, and its core premise is grounded in official Chilean tariff provisions: demand/capacity charges can create a bill-reconciliation and operational-peak-management opportunity. It names a plausible payer (commercial or light-industrial electricity customer) and does not rely on netbilling revenues or vendor performance claims. However, it is not yet HQ-wo
+- Next evidence gaps: Which Chilean distribution companies, tariff classes, and customer-size segments have sufficiently large demand charges to support a paid audit.; Typical monthly demand-charge spend and realistic avoidable percentage for small commercial and light-industrial customers.; Whether customers can readily obtain usable 15-minute interval data, or whether the audit would require new metering, distributor requests, or paid data access.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.leychile.cl/navegar?idNorma=1212552; https://www.sec.cl/GDA/?view_full_site=true
 
 ### Compliance-and-integration tooling for Chile's Open Finance implementation [opp_74aed61a008c4b4bb5a1]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

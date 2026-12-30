@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 316
+Candidates: 317
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -591,6 +591,18 @@ Candidates: 316
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://iea.blob.core.windows.net/assets/48eccb83-984c-45d2-bf78-67a61e88d241/Renewables2025.pdf; https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf; https://www.pv-magazine.com/2026/02/24/solar-curtailment-rises-in-chile-as-grid-constraints-persist/
+
+## Commercial demand-charge audit and peak-load reduction wedge
+- Status: watch | energy_infrastructure
+- Current idea: A small commercial or light-industrial customer may have avoidable demand charges or capacity overruns that can be identified from bills and interval data before any battery or solar installation is proposed.
+- Potential economic capture: A narrowly scoped bill-and-load audit, followed by a documented peak-shaving or load-scheduling recommendation. Hardware installation, financing, savings share, and customer willingness to pay are unverified and should not be assumed.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Which Chilean distribution companies, tariff classes, and customer-size segments have sufficiently large demand charges to support a paid audit.; Typical monthly demand-charge spend and realistic avoidable percentage for small commercial and light-industrial customers.; Whether customers can readily obtain usable 15-minute interval data, or whether the audit would require new metering, distributor requests, or paid data access.
+- Possible initial budget:
+- Source URLs: https://www.leychile.cl/navegar?idNorma=1212552; https://www.sec.cl/GDA/?view_full_site=true
 
 ## Compressed-air leak detection and control retrofit for small manufacturers
 - Status: watch | energy_infrastructure

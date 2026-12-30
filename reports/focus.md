@@ -2,11 +2,11 @@
 
 **Editorial theme grouping only; original opportunity records and gates are unchanged.**
 
-Canonical active cards: 316 | themes: 136 | headline cards: 12
+Canonical active cards: 317 | themes: 137 | headline cards: 12
 
 ## Saturated research themes
 
-- chile_open_finance: 129 cards (40.8%)
+- chile_open_finance: 129 cards (40.7%)
 
 ## One headline per theme
 

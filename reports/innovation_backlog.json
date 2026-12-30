@@ -1814,6 +1814,46 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Obtain three to twelve months of electricity bills plus, if available, interval-demand data from one local business through an explicitly authorized pilot. Recalculate peak and off-peak demand charges under the applicable tariff, identify the highest-demand operating loads, and produce a one-page intervention estimate using only observed data. Falsify if no customer can provide bills, the demand component is immaterial, or the modeled avoidable charge is too small to support a paid audit. Do not install equipment or claim savings before customer authorization and a qualified SEC-registered installer review.",
+      "current_thesis": "A small commercial or light-industrial customer may have avoidable demand charges or capacity overruns that can be identified from bills and interval data before any battery or solar installation is proposed.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Which Chilean distribution companies, tariff classes, and customer-size segments have sufficiently large demand charges to support a paid audit.",
+        "Typical monthly demand-charge spend and realistic avoidable percentage for small commercial and light-industrial customers.",
+        "Whether customers can readily obtain usable 15-minute interval data, or whether the audit would require new metering, distributor requests, or paid data access.",
+        "Whether tariff calculations are sufficiently stable and transparent for an independent provider to produce results without distributor-specific interpretation.",
+        "Customer willingness to pay for a standalone report rather than accepting a free assessment from a solar, battery, electrical, or energy-efficiency vendor.",
+        "Competitive density among Chilean energy consultants, ESCOs, electrical contractors, distributors, retailers, and battery/solar installers.",
+        "Whether load scheduling can reduce billed demand without disrupting production, refrigeration, HVAC, safety systems, or contractual operating requirements."
+      ],
+      "investment_authorized": false,
+      "name": "Commercial demand-charge audit and peak-load reduction wedge",
+      "opportunity_id": "opp_3070337dd138ab4e4262",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://www.leychile.cl/navegar?idNorma=1212552",
+        "https://www.sec.cl/GDA/?view_full_site=true"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A narrowly scoped bill-and-load audit, followed by a documented peak-shaving or load-scheduling recommendation. Hardware installation, financing, savings share, and customer willingness to pay are unverified and should not be assumed.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Start with one accessible small manufacturer or industrial facility and obtain permission to perform a non-invasive baseline using an ultrasonic leak detector and temporary power/pressure logging. Produce a one-page quantified findings report before proposing any paid work. Independently check the facility's utility and state incentive programs, including whether the manufacturer is eligible for ITAC-style implementation support. Do not assume access, savings, grant eligibility, or a success fee until confirmed in writing.",
       "current_thesis": "A small manufacturer may have a documented, measurable operating-cost reduction available from leak detection, pressure optimization, controls, or VFD installation, but the opportunity requires plant-specific measurement rather than a generic efficiency claim.",
       "founder_hours_initial_unverified_estimate": "",
@@ -11986,7 +12026,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-29T19:51:53.880191+00:00",
+  "generated_at": "2026-12-30T01:12:23.593890+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"
