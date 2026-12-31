@@ -748,42 +748,6 @@
       "category": "chile_localization",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Apply through the official TELUS Digital job page for ReqEG-798, submit a current résumé, and complete the job-specific assessments. Track whether the applicant is accepted, the final stated rate, payment terms, and the number of tasks offered during the first two weeks. Lowest-cost falsification: complete the free application and assessment only; do not pay for training, software, or access. Treat the opportunity as unvalidated income until a paid task is assigned and the payout conditions are disclosed. ([jobs.telusdigital.com](https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence&utm_source=openai))",
-      "current_thesis": "A Chile-based applicant with strong local geographic knowledge, Spanish and English comprehension, a computer, and stable internet can test a concrete paid data-validation route. The main uncertainty is qualification and task availability rather than an undefined market need.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Online Data Analyst—Chile through TELUS Digital AI Community",
-      "opportunity_id": "opp_bc125054da52bcfbf28b",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Find the smallest Chilean workflow whose economics differ from the original geography.",
-        "Secure lawful access, partners and after-sales support rather than copy protected technology.",
-        "Run a buyer interview or mock listing to falsify assumptions before capital commitment."
-      ],
-      "supporting_source_urls": [
-        "https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence",
-        "https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Estimated hourly contractor compensation for completed accepted tasks; TELUS explicitly labels USD 7.80/hour as an estimate and says participation depends on task availability and qualification. ([jobs.telusdigital.com](https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile?utm_source=openai))",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "chile_localization",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Reproducir primero una demo con 20–50 etiquetas NFC comerciales, una base de datos mínima y una página que muestre lote, origen y estado, sin afirmar certificación ni seguridad antifalsificación completa. Presentarla a productores o exportadores de vinos premium y pedir permiso para una prueba controlada en un solo SKU. La falsificación más barata es medir si al menos un operador acepta aportar botellas, datos de lote y acceso a un canal de venta para una prueba; si solo recibe interés general sin acceso a producto o canal, no avanzar.",
       "current_thesis": "La oportunidad concreta no es vender tarjetas NFC genéricas, ya ofrecidas en Chile, sino probar una unidad mínima de trazabilidad/autenticidad para una línea premium o de exportación donde una botella falsificada o desviada tenga valor económico suficiente. La evidencia confirma un piloto histórico, pero no confirma demanda actual, volumen ni presupuesto disponible.",
       "founder_hours_initial_unverified_estimate": "",
@@ -2142,6 +2106,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "Offer a small paid dataset, monitoring subscription, or one-off queue-screening report focused on a single ISO/RTO and technology. Do not assume access to proprietary project data or permission to redistribute source datasets.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Build a low-cost NYISO pilot from publicly available queue, tariff, cluster-study, and transmission data. Produce a fixed-format sample containing: project status, milestone dates, technology, capacity, withdrawal/queue-risk flags, nearby transmission constraints, and links to source filings. Offer the sample directly to a small list of identifiable developers or project-finance professionals only after confirming that the information is useful; do not enter an interconnection queue, represent customers, or provide engineering/legal opinions. Falsification test: spend no more than a few hours assembling 20-50 projects and ask prospective users whether they would pay for a dated refresh or whether the same information is already available internally. A failed test is no paid pilot, no request for a refresh, or no concrete decision the sample changes. The regulatory catalyst is verifiable through FERC's Order No. 2023 requirements and NYISO's effective compliance tariff date; no purchase price is publicly established in the consulted sources. ([ferc.gov](https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2024-03%2FRM22-14-001.pdf&utm_source=openai))",
+      "current_thesis": "Project developers must make higher-cost queue-entry and continuation decisions with more exposure to deposits, upgrade allocation, study timing, and withdrawal penalties. Public queue, cluster, site-control, milestone, and transmission-capacity information can therefore be converted into a narrow decision-support asset rather than a generic advisory service.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States, initially NYISO and other FERC-jurisdictional transmission regions",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Interconnection-queue readiness and withdrawal-risk data product for battery and generation developers",
+      "opportunity_id": "opp_ae15e8ccbf3960f71ed5",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://www.ferc.gov/news-events/news/fact-sheet-improvements-generator-interconnection-procedures-and-agreements",
+        "https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2025-10%2FER24-1915-002.pdf"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "A machine-readable queue-monitoring dataset plus project-level readiness and withdrawal-risk screens could be sold as a one-off diligence file, recurring data subscription, or licensed spreadsheet/API to developers, land aggregators, lenders, and energy-market participants. The economic mechanism is reducing avoidable queue deposits, identifying projects likely to withdraw, and prioritizing sites or technologies with better observable interconnection conditions. Actual willingness to pay, addressable project count, and pricing remain unverified.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -12102,7 +12102,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2026-12-30T19:02:39.762789+00:00",
+  "generated_at": "2026-12-31T00:53:53.984096+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

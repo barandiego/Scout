@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-30T19:02:39.554692+00:00
+Generated: 2026-12-31T00:53:53.802134+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 319 (0 HQ survivors, 319 watches)
-- Rejected opportunities excluded: 201
+- Rejected opportunities excluded: 202
 - Critic-and-judge reviewed: 130
 - Autonomous execution authorization: 0
 
@@ -2633,6 +2633,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/documents/craig-order-202-26-31-pios-exhibits-3-01-3-07-july-24-2026; https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-36
 
+### Interconnection-queue readiness and withdrawal-risk data product for battery and generation developers [opp_ae15e8ccbf3960f71ed5]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States, initially NYISO and other FERC-jurisdictional transmission regions
+- Thesis: Project developers must make higher-cost queue-entry and continuation decisions with more exposure to deposits, upgrade allocation, study timing, and withdrawal penalties. Public queue, cluster, site-control, milestone, and transmission-capacity information can therefore be converted into a narrow decision-support asset rather than a generic advisory service.
+- Value capture: A machine-readable queue-monitoring dataset plus project-level readiness and withdrawal-risk screens could be sold as a one-off diligence file, recurring data subscription, or licensed spreadsheet/API to developers, land aggregators, lenders, and energy-market participants. The economic mechanism is reducing avoidable queue deposits, identifying projects likely to withdraw, and prioritizing sites or technologies with better observable i
+- Participation hypothesis: Build a low-cost NYISO pilot from publicly available queue, tariff, cluster-study, and transmission data. Produce a fixed-format sample containing: project status, milestone dates, technology, capacity, withdrawal/queue-risk flags, nearby transmission constraints, and links to source filings. Offer the sample directly to a small list of identifiable developers or project-finance professionals only after confirming that the information is useful; do not enter an interconnection queue, represent customers, or provide engineering/legal opinions. F
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.ferc.gov/news-events/news/fact-sheet-improvements-generator-interconnection-procedures-and-agreements; https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2025-10%2FER24-1915-002.pdf
+
 ### Licensed AI-agent incident dataset with spend-control benchmark [opp_63db3fa3330ccbc1a03e]
 - Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Global
 - Thesis: The immediately testable asset is not a generic AI-governance consultancy. It is a versioned incident corpus plus a machine-readable rule/evaluation pack for procurement teams, insurers, security vendors, and agent-platform builders that need regression tests for spending, data-loss, and unintended-action controls. The public evidence supports the existence of the dataset and an advertised hosted product, not recurring demand or profitability.
@@ -2802,16 +2812,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://jobs.telusdigital.com/jobs/18154786-online-data-analyst-chile; https://jobs.telusdigital.com/search/cfm3/spanish/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site
-
-### Online Data Analyst—Chile through TELUS Digital AI Community [opp_bc125054da52bcfbf28b]
-- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
-- Thesis: A Chile-based applicant with strong local geographic knowledge, Spanish and English comprehension, a computer, and stable internet can test a concrete paid data-validation route. The main uncertainty is qualification and task availability rather than an undefined market need.
-- Value capture: Estimated hourly contractor compensation for completed accepted tasks; TELUS explicitly labels USD 7.80/hour as an estimate and says participation depends on task availability and qualification. ([jobs.telusdigital.com](https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile?utm_source=openai))
-- Participation hypothesis: Apply through the official TELUS Digital job page for ReqEG-798, submit a current résumé, and complete the job-specific assessments. Track whether the applicant is accepted, the final stated rate, payment terms, and the number of tasks offered during the first two weeks. Lowest-cost falsification: complete the free application and assessment only; do not pay for training, software, or access. Treat the opportunity as unvalidated income until a paid task is assigned and the payout conditions are disclosed. ([jobs.telusdigital.com](https://jobs.t
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence; https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile
 
 ### Open-finance implementation testing and data-quality tooling for Chilean fintechs [opp_7f0eea4a6457e50e7e72]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile

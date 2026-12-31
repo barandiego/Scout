@@ -244,18 +244,6 @@ Candidates: 319
 - Possible initial budget:
 - Source URLs: https://pymevisible.cl/productos/tarjeta-google; https://tarjetas-nfc.com/precios; https://www.ondda.cl/
 
-## Online Data Analyst—Chile through TELUS Digital AI Community
-- Status: watch | chile_localization
-- Current idea: A Chile-based applicant with strong local geographic knowledge, Spanish and English comprehension, a computer, and stable internet can test a concrete paid data-validation route. The main uncertainty is qualification and task availability rather than an undefined market need.
-- Potential economic capture: Estimated hourly contractor compensation for completed accepted tasks; TELUS explicitly labels USD 7.80/hour as an estimate and says participation depends on task availability and qualification. ([jobs.telusdigital.com](https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile?utm_source=openai))
-- **Research routes to test (NOT validated claims):**
-  - Find the smallest Chilean workflow whose economics differ from the original geography.
-  - Secure lawful access, partners and after-sales support rather than copy protected technology.
-  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence; https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile
-
 ## Piloto de autenticidad NFC para botellas de vino chileno
 - Status: watch | chile_localization
 - Current idea: La oportunidad concreta no es vender tarjetas NFC genéricas, ya ofrecidas en Chile, sino probar una unidad mínima de trazabilidad/autenticidad para una línea premium o de exportación donde una botella falsificada o desviada tenga valor económico suficiente. La evidencia confirma un piloto histórico, pero no confirma demanda actual, volumen ni presupuesto disponible.
@@ -699,6 +687,18 @@ Candidates: 319
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.energy.gov/documents/craig-order-202-26-31-pios-exhibits-3-01-3-07-july-24-2026; https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-36
+
+## Interconnection-queue readiness and withdrawal-risk data product for battery and generation developers
+- Status: watch | energy_infrastructure
+- Current idea: Project developers must make higher-cost queue-entry and continuation decisions with more exposure to deposits, upgrade allocation, study timing, and withdrawal penalties. Public queue, cluster, site-control, milestone, and transmission-capacity information can therefore be converted into a narrow decision-support asset rather than a generic advisory service.
+- Potential economic capture: A machine-readable queue-monitoring dataset plus project-level readiness and withdrawal-risk screens could be sold as a one-off diligence file, recurring data subscription, or licensed spreadsheet/API to developers, land aggregators, lenders, and energy-market participants. The economic mechanism is reducing avoidable queue deposits, identifying projects likely to withdraw, and prioritizing sites or technologies with better observable interconnection conditions. Actual willingness to pay, addressable project count, and pricing remain unverified.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.ferc.gov/news-events/news/fact-sheet-improvements-generator-interconnection-procedures-and-agreements; https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2025-10%2FER24-1915-002.pdf
 
 ## Narrow project-origination and qualification service for BESS at curtailment-constrained Chilean nodes
 - Status: watch | energy_infrastructure

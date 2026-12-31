@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-30T19:02:39.554692+00:00",
+  "generated_at": "2026-12-31T00:53:53.802134+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -21,7 +21,7 @@
     },
     {
       "opportunity_id": "opp_7ea6a495427da87c8c5c",
-      "other_cards_in_theme": 30,
+      "other_cards_in_theme": 31,
       "reviewed": true,
       "status": "watch",
       "theme": "energy_infrastructure",
@@ -111,7 +111,7 @@
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 139,
+  "theme_count": 138,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -282,9 +282,10 @@
         "opp_ea7c6177f803c409dc74",
         "opp_33e0b39937391ad67cf7",
         "opp_064728c73b2e66cc636a",
-        "opp_61fa0dff4d976d1bd9a4"
+        "opp_61fa0dff4d976d1bd9a4",
+        "opp_ae15e8ccbf3960f71ed5"
       ],
-      "count": 31,
+      "count": 32,
       "representative_id": "opp_7ea6a495427da87c8c5c",
       "reviewed_count": 10,
       "theme": "energy_infrastructure"
@@ -499,15 +500,6 @@
       "representative_id": "opp_dbcaa71e0ef84091dd80",
       "reviewed_count": 0,
       "theme": "chile_localization:marketplace_price_buy"
-    },
-    {
-      "all_opportunity_ids": [
-        "opp_bc125054da52bcfbf28b"
-      ],
-      "count": 1,
-      "representative_id": "opp_bc125054da52bcfbf28b",
-      "reviewed_count": 0,
-      "theme": "chile_localization:online_data_analyst"
     },
     {
       "all_opportunity_ids": [

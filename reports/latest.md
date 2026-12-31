@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-30T19:02:39.068517+00:00
+Generated: 2026-12-31T00:53:53.410803+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['ai_open_source', 'public_markets', 'physical_commerce']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['regulation_infrastructure', 'robotics_automation', 'energy_industrial']
+- raw_candidates: 1
+- parseable_candidates: 1
+- normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 5
+- grounded_sources: 2
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
 - critic_reviews: 1
 - judge_reviews: 1
 - survivors: 0
-- watches: 2
+- watches: 1
 - rejected: 1
 - errors_by_stage: {}
-- rejection_reasons: {'discarded_ungrounded_url': 1, 'insufficient_unique_evidence': 1}
-- cost_usd: 0.0561402
+- rejection_reasons: {}
+- cost_usd: 0.04405995
 - cost_uncertain: False
-- budget_remaining_usd: 0.0238598
+- budget_remaining_usd: 0.03594005
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Qualification and dispatch support for grid-connected battery storage projects in Chile: deferred_by_review_cap
 - Shared-use or rental deployment of small autonomous weeding robots for specialty-crop growers: deferred_by_review_cap
 - Low-cost crop-specific robotics integration for growers priced out of full autonomous systems: deferred_by_review_cap
 - ATENA interoperability test harness for Chilean financial institutions: deferred_by_review_cap
@@ -51,12 +50,13 @@ No survivors. Scout does not manufacture a daily winner.
 - Commercial demand-charge audit and peak-load reduction wedge: The proposal is a pre-installation advisory service, not an asset-underwriting claim, and its core premise is grounded in official Chilean tariff provisions: demand/capacity charges can create a bill-reconciliation and operational-peak-management opportunity. It names a plausible payer (commercial or light-industrial electricity customer) and does not rely on netbilling revenues or vendor performance claims. However, it is not yet HQ-worthy as a differentiated energy-infrastructure opportunity: no named customer, distribution territory, tariff class, load profile, observed bill, quantified avoidable charge, paid pilot, or defensible pricing/margin exists. The regulatory sources establish that charges and interconnection rules exist, but do not establish addressable savings, willingness to pay, proprietary data access, or superiority over free audits from installers, retailers, distributors, ESCOs, or electrical contractors. The appropriate narrow wedge is bill-based diagnosis for a specifically selected tariff/customer segment before proposing any storage, solar, controls, or installation. Any subsequent hardware-led savings claim must separately clear full installed capex, O&M, degradation, warranty, financing, authorized-installer, custody, and interconnection requirements.
 - Argentina-to-Chile online purchase and pickup wedge for cross-border shoppers: deferred_by_review_cap
 - KBR/Trinzic spin-off event with a defined January 4, 2027 separation catalyst: The January 4, 2027 Trinzic separation and $500 million notes financing are supported by primary SEC/company materials in the supplied provenance, and the named parent security (KBR) is an accessible listed company. This is therefore a legitimate, time-bounded research situation rather than a promotional-claim thesis. However, it does not yet establish an investable differentiation: the distribution ratio, dates, when-issued trading and financing are public; no risked intrinsic values, current parent/when-issued pricing relationship, liquidity data, borrow terms, or friction-adjusted expected value are supplied. The catalyst is imminent rather than stale, but much of the mechanical event is likely anticipated. Retained 19.9% Trinzic ownership and its possible monetization create a meaningful supply-overhang uncertainty, while standalone leverage, corporate costs, contract/customer concentration, and cash-flow economics remain insufficiently quantified. Survivor status is appropriate only as HQ-worthy pre-event and post-event research, not as an endorsement of a trade.
+- Interconnection-queue readiness and withdrawal-risk data product for battery and generation developers: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
+    "deep_review_lane=backlog",
     "research_queue_unreviewed=171"
   ],
   "stages": [
@@ -65,76 +65,31 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 30,
+      "grounded_source_count": 17,
       "search_source_urls": [
-        "https://ayuda.alaslatinas.com/support/solutions/articles/80001027602-envios-courier-ecommerce-a-chile",
-        "https://everyspinoff.com/",
-        "https://github.com/ArkNill/docpick",
-        "https://github.com/angelstreet/openinvoice",
-        "https://github.com/codingteam80/AI-Invoice-OCR",
-        "https://github.com/facturaIA/invoice-ocr-service",
-        "https://github.com/invoice-x/invoice2data/blob/master/README.md?plain=1",
-        "https://github.com/maticijus/hexprocure",
-        "https://github.com/shravanveeravali-lab/offline-invoice",
-        "https://ir.aquametals.com/all-sec-filings/content/0001437749-26-040093/0001437749-26-040093.pdf",
-        "https://nextcure.gcs-web.com/node/9966/pdf",
-        "https://takenos.com/blog/compras-en-chile-todo-lo-que-debes-saber",
-        "https://www.adnsur.com.ar/sociedad/comprar-en-chile-desde-argentina-ahora-es-mas-facil--como-hacerlo-solo-con-el-dni-y-el-celular_a68569ab58cbbc9e2a1247df5",
-        "https://www.argentina.gob.ar/sites/default/files/turismo_internacional_servicios.pdf",
-        "https://www.chileatiende.gob.cl/fichas/4201/1/pdf",
-        "https://www.correos.cl/lo-que-debes-saber",
-        "https://www.correos.cl/proceso-de-internacion-e-impuestos",
-        "https://www.delex.cl/faq.do",
-        "https://www.elpatagonico.com/comprar-chile-argentina-cambio-que-reactiva-las-compras-online-n6167661",
-        "https://www.emol.com/noticias/Economia/2025/07/23/1172870/tiendas-chilenas-retail.html",
-        "https://www.kiplinger.com/investing/stocks/upcoming-ipos",
-        "https://www.losandes.com.ar/economia/comprar-chile-manera-online-como-funcionan-los-envios-la-argentina-n5955924",
-        "https://www.losandes.com.ar/economia/comprar-chile-online-argentina-es-posible-saltearse-las-largas-colas-n5938659",
-        "https://www.sec.gov/Archives/edgar/data/1357615/000114036126047039/ef20087048_ex99-1.htm",
-        "https://www.sec.gov/Archives/edgar/data/866374/000130817926000368/flex015484-ars.pdf",
-        "https://www.sec.gov/file/cvr-incoming-letter-120226",
-        "https://www.sii.cl/destacados/iva_bienes/index.html",
-        "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso103.pdf",
-        "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso77.pdf",
-        "https://www.sii.cl/noticias/2026/270126noti01pcr.htm?share=print"
+        "https://ferc.gov/explainer-interconnection-final-rule",
+        "https://ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fferc.gov%2Fsites%2Fdefault%2Ffiles%2F2023-07%2F20230728-3060.PDF",
+        "https://ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fferc.gov%2Fsites%2Fdefault%2Ffiles%2F2026-08%2Fcadc%252023-1282%2520Order%25202023%2520opinion%2520%25287.31.26%2529.pdf",
+        "https://www.ferc.gov/explainer-interconnection-final-rule",
+        "https://www.ferc.gov/explainer-interconnection-final-rule-2023-A",
+        "https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2024-03%2FRM22-14-001.pdf",
+        "https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2024-03%2FRM22-14-001.pdf",
+        "https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2025-04%2FE-1-ER24-1915-000.pdf",
+        "https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2025-10%2FER24-1915-002.pdf",
+        "https://www.ferc.gov/news-events/news/e-1-commissioner-christies-concurrence-order-no-2023-rm22-1",
+        "https://www.ferc.gov/news-events/news/fact-sheet-improvements-generator-interconnection-procedures-and-agreements",
+        "https://www.ferc.gov/news-events/news/fact-sheet-improvements-generator-interconnection-procedures-and-agreements",
+        "https://www.ferc.gov/news-events/news/ferc-affirms-generator-interconnection-rule-acts-compliance-filings",
+        "https://www.ferc.gov/news-events/news/fercs-grid-work-continues-amid-order-no-2023-compliance",
+        "https://www.ferc.gov/sites/default/files/2025-03/25_State-of-the-Market_0320_1200.pdf",
+        "https://www.ferc.gov/sites/default/files/2025-06/ER24-2046-000.pdf",
+        "https://www.ferc.gov/sites/default/files/2025-06/ER24-2046-000.pdf"
       ]
     },
     {
       "index": 0,
       "stage": "normalization",
       "outcome": "accepted",
-      "reasons": [
-        "discarded_ungrounded_url"
-      ],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 1,
-      "retry_justified": false
-    },
-    {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
-      "index": 2,
-      "stage": "normalization",
-      "outcome": "accepted",
       "reasons": [],
       "changes": [
         "contrary_evidence:list_sanitized",
@@ -148,44 +103,53 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_93de1f2c7179e8f493c0",
+      "candidate_id": "opp_bc125054da52bcfbf28b",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 21,
+      "grounded_source_count": 30,
       "search_source_urls": [
-        "https://docs.publicnow.com/viewDoc?filename=68721%5CEXT%5C972C10821B16D1924510F7DF478EF535C878943C_0ECA5B206E304FB5A84A50B60C8AAA6CFC1DB3BB.PDF",
-        "https://infomemo.theocc.com/infomemos?number=60608",
-        "https://investors.kbr.com/news-and-events/news/news-details/2026/KBR-Board-of-Directors-Approves-Spin-Off-of-Trinzic/default.aspx",
-        "https://investors.kbr.com/news-and-events/news/news-details/2026/KBR-Board-of-Directors-Approves-Spin-Off-of-Trinzic/default.aspx",
-        "https://s23.q4cdn.com/238351756/files/doc_financials/2026/q2/Q2-26-Earnings-Presentation-vFINAL_PDF-Updated.pdf",
-        "https://s23.q4cdn.com/238351756/files/doc_financials/2026/q2/Q2-26-Earnings-Presentation-vFINAL_PDF-Updated.pdf",
-        "https://s23.q4cdn.com/238351756/files/doc_financials/2026/q2/v2/KBR-US-CORRECTED-TRANSCRIPT-KBR-IncKBRUS-Q2-2026-Earnings-Call-30July2026-830-ET-AM-29-07-2026-2026-07-29-0.pdf",
-        "https://s6y.io/c/kbr/8-K-20261216/ef20087755_8k.htm",
-        "https://www.bmv.com.mx/docs-pub/sicderec/sicderec_1613252_1.pdf",
-        "https://www.kbr.com/en-gb/node/11909",
-        "https://www.kbr.com/en/insights-news/press-release/kbr-publicly-files-form-10-registration-statement-planned-spin-company-trinzic",
-        "https://www.sec.gov/Archives/edgar/data/1357615/000135761526000141/kbr-20260403.htm",
-        "https://www.sec.gov/Archives/edgar/data/1357615/000135761526000170/q226kbr-exhibit991x07032026.htm",
-        "https://www.sec.gov/Archives/edgar/data/1357615/000135761526000194/q326kbr-exhibit991x10022026.htm",
-        "https://www.sec.gov/Archives/edgar/data/1357615/000135761526000196/kbr-20261002.htm",
-        "https://www.sec.gov/Archives/edgar/data/2101664/000114036126048341/ny20061458x14_8k.htm",
-        "https://www.sec.gov/Archives/edgar/data/2101664/000114036126048341/ny20061458x14_8k.htm",
-        "https://www.sec.gov/Archives/edgar/data/2101664/000114036126048341/ny20061458x14_ex99-1.htm",
-        "https://www.sec.gov/Archives/edgar/data/2101664/999999999726001850/filename1.pdf",
-        "https://www.stocktitan.net/news/KBR/kbr-board-of-directors-approves-spin-off-of-bme4qh8fz3kh.html",
-        "https://www.stocktitan.net/sec-filings/KBR/8-k-kbr-inc-reports-material-event-46f218f420b8.html"
+        "https://assets.ctfassets.net/3viuren4us1n/1xfP6qPsFNhQZHyoGzC64u/09888b4f1764a93d7df83dcee5a94e43/TIXT_2024_Sustainability___ESG_Report.pdf?INTCMP=ti_financials_link_view-the-report_card-content",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-chile-at-telus-digital-4458161707",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-cl-at-telus-digital-ai-community-4494481797",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-cl-at-telus-digital-ai-community-4499238179",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-cl-at-telus-digital-ai-community-4507008833",
+        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-speakers-in-chile-at-telus-digital-ai-community-4507019355",
+        "https://humanswanted.io/jobs/online-data-analyst-chile-at-telus-digital-530a90bc9bc6",
+        "https://jobs.telusdigital.com/jobs/18154786",
+        "https://jobs.telusdigital.com/jobs/18154786-online-data-analyst-chile",
+        "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20241119/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_166666.pdf",
+        "https://www.cascade.ninja/jobs/telus-ai-digital/online-data-analyst-chile--k17b3xgh6e1b0bd5s9ncx2yadx8hp1r7",
+        "https://www.kartilink.com/jobs/fc44a55b-2dde-49c7-b79d-89947d6096c6",
+        "https://www.reddit.com/r/MLjobs/comments/1ttu1bl",
+        "https://www.reddit.com/r/TELUSDigital/comments/1rl7ix6",
+        "https://www.reddit.com/r/TELUSinternational/comments/1e0bhgb",
+        "https://www.reddit.com/r/TELUSinternational/comments/1ugdgnw/pay/",
+        "https://www.reddit.com/r/TELUSinternational/comments/1vuqnry",
+        "https://www.reddit.com/r/TELUSinternational/comments/1wmdnny/nta_no_tasks_available_weekly_thread_create_all/",
+        "https://www.reddit.com/r/TELUSinternational/comments/1x2cw4g/i_just_started_after_2_days_and_4_hours_of_rating/",
+        "https://www.reddit.com/r/TELUSinternational/comments/1y9a8ed/nta_no_tasks_available_weekly_thread_create_all/",
+        "https://www.reddit.com/r/TELUSinternational/comments/1yab4wd/independent_contractor_position_new_pay/",
+        "https://www.reddit.com/r/TELUSinternational/comments/1yb6cs4/how_are_they_doing_the_math/",
+        "https://www.reddit.com/r/TelusSafetyRaters/comments/1yc1gea/fri_tue_and_wed_tasks_not_recorded_yet/",
+        "https://www.reddit.com/r/WFHJobs/comments/1mkngyp/does_anyone_have_experience_with_telus/",
+        "https://www.telusdigital.com/media/ai-data-solutions-brochure.pdf",
+        "https://www.telusdigital.com/media/data-collection.pdf",
+        "https://www.telusdigital.com/media/nelsonhall-neat-evaluation-content-moderation.pdf",
+        "https://www.thebotfaculty.com/jobs/online-data-analyst-chile-telus-digital-jc8ecfgn54",
+        "https://www.wahojobs.com/job/telus-digital-online-data-analyst-chile-jc8ecfgn54",
+        "https://www.youtube.com/watch?v=hgDqiYPUDrc"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_93de1f2c7179e8f493c0",
+      "candidate_id": "opp_bc125054da52bcfbf28b",
       "coercions": [
-        "critic_case"
+        "contrary_evidence"
       ]
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_93de1f2c7179e8f493c0",
+      "candidate_id": "opp_bc125054da52bcfbf28b",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -193,7 +157,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_93de1f2c7179e8f493c0",
+      "candidate_id": "opp_bc125054da52bcfbf28b",
       "coercions": []
     }
   ],
@@ -201,44 +165,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 422,
-      "cache_write_tokens": 5753,
+      "reasoning_tokens": 239,
+      "cache_write_tokens": 5508,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02715245,
+      "cumulative_cost_usd": 0.0142428,
       "model": "gpt-5.6-luna",
-      "input_tokens": 22420,
+      "input_tokens": 13807,
       "cached_tokens": 0,
-      "output_tokens": 1984,
-      "web_search_calls": 2,
-      "estimated_cost_usd": 0.02715245
+      "output_tokens": 1005,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.0142428
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 133,
-      "cache_write_tokens": 5249,
+      "reasoning_tokens": 134,
+      "cache_write_tokens": 5387,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0415757,
+      "cumulative_cost_usd": 0.02837595,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13436,
+      "input_tokens": 13769,
       "cached_tokens": 0,
-      "output_tokens": 1228,
+      "output_tokens": 925,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01442325
+      "estimated_cost_usd": 0.01413315
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 0,
-      "cache_write_tokens": 3049,
+      "reasoning_tokens": 239,
+      "cache_write_tokens": 3108,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0561402,
+      "cumulative_cost_usd": 0.04405995,
       "model": "gpt-5.6-terra",
-      "input_tokens": 3052,
+      "input_tokens": 3111,
       "cached_tokens": 0,
-      "output_tokens": 578,
+      "output_tokens": 659,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.0145645
+      "estimated_cost_usd": 0.015684
     }
   ]
 }

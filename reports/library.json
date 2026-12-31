@@ -19005,6 +19005,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-31T00:53:27.722433+00:00",
+      "discovery_lens": "regulation_infrastructure",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "FERC Order No. 2023 establishes cluster studies, readiness requirements, deposits, site-control conditions, and storage charging assumptions for interconnection studies.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Fact Sheet | Improvements to Generator Interconnection Procedures and Agreements",
+          "url": "https://www.ferc.gov/news-events/news/fact-sheet-improvements-generator-interconnection-procedures-and-agreements"
+        },
+        {
+          "claim": "FERC's order states that NYISO's revised tariff provisions were effective in part on May 2, 2025, and addresses NYISO's implementation of Order No. 2023 requirements.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "NYISO Order No. 2023 compliance filing, ER24-1915-002",
+          "url": "https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2025-10%2FER24-1915-002.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.88,
+      "falsification_conditions": [],
+      "geography": "United States, initially NYISO and other FERC-jurisdictional transmission regions",
+      "id": "opp_ae15e8ccbf3960f71ed5",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-31T00:53:27.799292+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Build a low-cost NYISO pilot from publicly available queue, tariff, cluster-study, and transmission data. Produce a fixed-format sample containing: project status, milestone dates, technology, capacity, withdrawal/queue-risk flags, nearby transmission constraints, and links to source filings. Offer the sample directly to a small list of identifiable developers or project-finance professionals only after confirming that the information is useful; do not enter an interconnection queue, represent customers, or provide engineering/legal opinions. Falsification test: spend no more than a few hours assembling 20-50 projects and ask prospective users whether they would pay for a dated refresh or whether the same information is already available internally. A failed test is no paid pilot, no request for a refresh, or no concrete decision the sample changes. The regulatory catalyst is verifiable through FERC's Order No. 2023 requirements and NYISO's effective compliance tariff date; no purchase price is publicly established in the consulted sources. ([ferc.gov](https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2024-03%2FRM22-14-001.pdf&utm_source=openai))",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Project developers must make higher-cost queue-entry and continuation decisions with more exposure to deposits, upgrade allocation, study timing, and withdrawal penalties. Public queue, cluster, site-control, milestone, and transmission-capacity information can therefore be converted into a narrow decision-support asset rather than a generic advisory service.",
+      "title": "Interconnection-queue readiness and withdrawal-risk data product for battery and generation developers",
+      "type": "data_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "A machine-readable queue-monitoring dataset plus project-level readiness and withdrawal-risk screens could be sold as a one-off diligence file, recurring data subscription, or licensed spreadsheet/API to developers, land aggregators, lenders, and energy-market participants. The economic mechanism is reducing avoidable queue deposits, identifying projects likely to withdraw, and prioritizing sites or technologies with better observable interconnection conditions. Actual willingness to pay, addressable project count, and pricing remain unverified.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-10-20T08:26:16.030729+00:00",
       "discovery_lens": "asset_ownership",
       "estimated_capital": "",
@@ -19915,60 +19969,6 @@
       "value_capture_mechanism": "Potential hourly or task-based contractor compensation from TELUS Digital if selected and assigned work; rate, volume and payout conditions remain unknown from the public page.",
       "verified_sales": null,
       "vertical": "general",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
-      "discovered_at": "2026-11-02T04:26:20.167740+00:00",
-      "discovery_lens": "remote_paid_evaluation",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "Official TELUS search page currently shows one remote, part-time Online Data Analyst opening in Chile for Spanish speakers and describes application and assessment steps.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Online Data Analyst - Chile",
-          "url": "https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence"
-        },
-        {
-          "claim": "Official TELUS posting describes the evaluation duties, computer and internet requirements, independent-contractor structure, task availability caveat, and an estimated hourly equivalent of USD 7.80.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Online Data Analyst - Chile",
-          "url": "https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.93,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_bc125054da52bcfbf28b",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-11-02T04:26:20.240206+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Apply through the official TELUS Digital job page for ReqEG-798, submit a current résumé, and complete the job-specific assessments. Track whether the applicant is accepted, the final stated rate, payment terms, and the number of tasks offered during the first two weeks. Lowest-cost falsification: complete the free application and assessment only; do not pay for training, software, or access. Treat the opportunity as unvalidated income until a paid task is assigned and the payout conditions are disclosed. ([jobs.telusdigital.com](https://jobs.telusdigital.com/search/cfm3/russian-spanish/cfm5/ai-community/jobs/in/country/chile?ns_category=artificial-intelligence&utm_source=openai))",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A Chile-based applicant with strong local geographic knowledge, Spanish and English comprehension, a computer, and stable internet can test a concrete paid data-validation route. The main uncertainty is qualification and task availability rather than an undefined market need.",
-      "title": "Online Data Analyst—Chile through TELUS Digital AI Community",
-      "type": "remote_paid_evaluation",
-      "unknowns": [],
-      "value_capture_mechanism": "Estimated hourly contractor compensation for completed accepted tasks; TELUS explicitly labels USD 7.80/hour as an estimate and says participation depends on task availability and qualification. ([jobs.telusdigital.com](https://jobs.telusdigital.com/fr/jobs/18154785-online-data-analyst-chile?utm_source=openai))",
-      "verified_sales": null,
-      "vertical": "chile_localization",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -22082,13 +22082,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-30T19:02:39.554692+00:00",
+  "generated_at": "2026-12-31T00:53:53.802134+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 201,
+  "rejected_excluded": 202,
   "reviewed_cards": 130,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 520,
+  "total_distinct_opportunities": 521,
   "watch": 319
 }
