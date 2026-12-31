@@ -1,47 +1,17 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 1.0,
-      "buyer": "DELEGACIÓN PRESIDENCIAL REGIONAL DE LOS RÍOS",
-      "closes_at": "2026-12-31T19:14:00",
-      "code": "5472-50-COT26",
-      "estimated_budget": 1.0,
-      "name": "ADQUISICIÓN SERVICIO DE CORRESPONDENCIA Y PAQUETERÍA INSTITUCIONAL 2027.",
+      "available_budget_clp": 3030000.0,
+      "buyer": "LST Chacabuco",
+      "closes_at": "2027-01-01T08:00:00",
+      "code": "3055-63-COT26",
+      "estimated_budget": 3030000.0,
+      "name": "ADQUISICION ARTICULOS PARA MANTENIMIENTO BAÑOS Y DUCHAS",
       "products": 1,
-      "region": "Región de Los Ríos"
-    },
-    {
-      "available_budget_clp": 520000.0,
-      "buyer": "I MUNICIPALIDAD DE MALLOA",
-      "closes_at": "2026-12-31T18:52:00",
-      "code": "3635-246-COT26",
-      "estimated_budget": 520000.0,
-      "name": "Compra DAEM",
-      "products": 3,
-      "region": "Región del Libertador General Bernardo O´Higgins"
-    },
-    {
-      "available_budget_clp": 2500000.0,
-      "buyer": "AP Aquiles",
-      "closes_at": "2026-12-31T19:00:00",
-      "code": "3067-113-COT26",
-      "estimated_budget": 2500000.0,
-      "name": "CÁMARA FRIGORÍFICA",
-      "products": 1,
-      "region": "Región de Valparaíso"
-    },
-    {
-      "available_budget_clp": 1591689.0,
-      "buyer": "ILUSTRE MUNICIPALIDAD DE HUARA",
-      "closes_at": "2027-01-05T15:00:00",
-      "code": "1058345-109-COT26",
-      "estimated_budget": 1591689.0,
-      "name": "Adquisición de filtros de mantención y repuesto para generador JCB modelo Q33QS",
-      "products": 5,
-      "region": "Región de Tarapacá"
+      "region": "Región del Biobío"
     }
   ],
-  "active_structurally_reconstructable_count": 4,
+  "active_structurally_reconstructable_count": 1,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -59,7 +29,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2026-12-30T22:13:50Z",
+  "generated_at": "2026-12-31T06:51:11Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -67,16 +37,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 10
+      "no_observable_competitive_prices": 2
     },
-    "resolved": 16,
-    "structurally_reconstructable": 10,
-    "with_observable_quote_totals": 6,
-    "with_purchase_order_indicator": 2
+    "resolved": 19,
+    "structurally_reconstructable": 18,
+    "with_observable_quote_totals": 17,
+    "with_purchase_order_indicator": 7
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2026-12-30T22:13:50Z"
+    "changed_to": "2026-12-31T06:51:11Z"
   }
 }
