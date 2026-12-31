@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2026-12-31T11:56:34.898582+00:00
+Generated: 2026-12-31T19:31:30.695560+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 319 (0 HQ survivors, 319 watches)
-- Rejected opportunities excluded: 203
+- Rejected opportunities excluded: 205
 - Critic-and-judge reviewed: 130
 - Autonomous execution authorization: 0
 
@@ -2073,6 +2073,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.energy.gov/documents/formula-grant-program-infographic; https://www.energy.gov/oe/funding-opportunities-and-requests-information
 
+### Brokered robotic weeding trial for high-value vegetable farms [opp_a4497f8fcce3b09f1161]
+- Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | United States specialty-crop regions
+- Thesis: The capital cost creates a gap between proven capability and practical adoption by smaller farms. A narrower, testable wedge is arranging a paid or quoted per-acre robotic-weeding trial rather than selling hardware or claiming ownership economics.
+- Value capture: Potential cash flow would come from a documented trial, field-service fee, equipment-rental markup, or referral/distribution fee only if an equipment owner, vendor, or farm independently agrees to those terms. No fee, margin, or buyer commitment is established by the evidence.
+- Participation hypothesis: Lowest-cost falsification: identify one vendor or distributor with a service, lease, or demonstration route; request a written price, service territory, crop eligibility, insurance/operation requirements, and minimum acreage; then approach three specialty-crop farms that publicly report high hand-weeding costs and ask whether they would authorize a paid or no-cost comparison on a defined block. Proceed only if a vendor confirms availability and at least one farm agrees to evaluate a written proposal. Do not purchase equipment before obtaining t
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://ag-alert.production.brws.cloud/california-ag-news/archives/november-19-2025/farm-tech-focuses-on-robotic-weeding-in-vegetables/
+
 ### Chile agricultural-drone deployment and service partner wedge [opp_3f984e65cfffe41a110e]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile
 - Thesis: The import-and-resell thesis is already occupied by established distributors. A narrower executable wedge is independent deployment support for farms or contractors that already have a drone: pilot training coordination, mission-template setup, maintenance-log handling and harvest-season scheduling. The evidence supports equipment availability, not demand, margins or legal permission to operate.
@@ -3112,16 +3122,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://job-boards.greenhouse.io/agency/jobs/4655007101; https://cl.linkedin.com/jobs/view/bilingual-translation-quality-rater-at-oneforma-4487896570
-
-### Spanish (Chile) AI-training evaluation work through Outlier [opp_4112cb1232648624dc0b]
-- Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
-- Thesis: A qualified Chilean Spanish writer, editor, translator, journalist, technical writer, or relevant humanities graduate can test access to paid evaluation work without purchasing equipment beyond a computer and internet connection. The opportunity is an application route, not evidence of earned income.
-- Value capture: Hourly freelance compensation for accepted project tasks; the listing indicates an average of USD 10/hour for core work, while onboarding, non-core work, project availability, and individual rates may differ. ([app.outlier.ai](https://app.outlier.ai/opportunities/4481627005?utm_source=openai))
-- Participation hypothesis: Apply through Outlier's official Spanish (Chile) opportunity page, complete identity verification and the required skills validation, then record whether the applicant receives project access, the offered rate, and available task hours. Lowest-cost falsification: submit one application using an existing CV and complete only the required screening; reject the opportunity if the application is unavailable to Chile residents, requires any fee or deposit, or offers no paid project terms after qualification. Outlier states that applications involve
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://app.outlier.ai/opportunities/4481627005; https://app.outlier.ai/login?job_post_id=4476998005
 
 ### Spanish (Chile) freelance AI-response evaluation and writing [opp_c8f5589a51402a2c1ca8]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile

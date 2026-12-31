@@ -268,18 +268,6 @@ Candidates: 319
 - Possible initial budget:
 - Source URLs: https://www.odepa.gob.cl/publicaciones/boletines/boletin-de-hortalizas-enero-2026; https://www.odepa.gob.cl/publicaciones/boletines/boletin-de-hortalizas-septiembre-2026
 
-## Spanish (Chile) AI-training evaluation work through Outlier
-- Status: watch | chile_localization
-- Current idea: A qualified Chilean Spanish writer, editor, translator, journalist, technical writer, or relevant humanities graduate can test access to paid evaluation work without purchasing equipment beyond a computer and internet connection. The opportunity is an application route, not evidence of earned income.
-- Potential economic capture: Hourly freelance compensation for accepted project tasks; the listing indicates an average of USD 10/hour for core work, while onboarding, non-core work, project availability, and individual rates may differ. ([app.outlier.ai](https://app.outlier.ai/opportunities/4481627005?utm_source=openai))
-- **Research routes to test (NOT validated claims):**
-  - Find the smallest Chilean workflow whose economics differ from the original geography.
-  - Secure lawful access, partners and after-sales support rather than copy protected technology.
-  - Run a buyer interview or mock listing to falsify assumptions before capital commitment.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://app.outlier.ai/opportunities/4481627005; https://app.outlier.ai/login?job_post_id=4476998005
-
 ## Spanish (Chile) freelance AI-response evaluation and writing
 - Status: watch | chile_localization
 - Current idea: A qualified Chilean Spanish writer, translator, editor, journalist, or humanities student can test access to paid AI-evaluation work without purchasing inventory or paying an application fee. This is an application opportunity, not guaranteed income: availability, qualification, project assignment, location, quality, and payment terms remain conditional.
@@ -3387,6 +3375,18 @@ Candidates: 319
 - Critical gaps: Whether Maule agroprocessors will pay directly for a feasibility assessment rather than request a free quote from an integrator.; The achievable price, gross margin, and delivery time for the assessment.; Whether suppliers will offer referral fees, white-label delivery, or non-exclusive permission.
 - Possible initial budget:
 - Source URLs: https://fairino.cl/; https://thunderrobotics.cl/
+
+## Brokered robotic weeding trial for high-value vegetable farms
+- Status: watch | robotics_agritech
+- Current idea: The capital cost creates a gap between proven capability and practical adoption by smaller farms. A narrower, testable wedge is arranging a paid or quoted per-acre robotic-weeding trial rather than selling hardware or claiming ownership economics.
+- Potential economic capture: Potential cash flow would come from a documented trial, field-service fee, equipment-rental markup, or referral/distribution fee only if an equipment owner, vendor, or farm independently agrees to those terms. No fee, margin, or buyer commitment is established by the evidence.
+- **Research routes to test (NOT validated claims):**
+  - Explore robotic equipment leasing versus local distribution versus managed equipment operation.
+  - Model local labor savings, duty cycles, repair/parts logistics and farm-scale constraints.
+  - Arrange a bounded field validation with an actual farm operator before scaling.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/; https://ag-alert.production.brws.cloud/california-ag-news/archives/november-19-2025/farm-tech-focuses-on-robotic-weeding-in-vegetables/
 
 ## Chile agricultural-drone deployment and service partner wedge
 - Status: watch | robotics_agritech

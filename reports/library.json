@@ -15981,6 +15981,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2026-12-31T19:31:04.872825+00:00",
+      "discovery_lens": "adoption_lag",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "University of Georgia field report describes commercial agricultural-robot applications and prices ranging from approximately $20,000 to more than $400,000, while noting that high prices limit adoption by small and medium-sized growers.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Agribots: Autonomous Ground Robots for Specialty Crops",
+          "url": "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/"
+        },
+        {
+          "claim": "Reports SharpShooter pricing around $350,000, lease availability, more than 20 units operating in California, and farmer-reported hand-weeding costs as high as $14,000 per acre in extreme conditions.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Farm tech focuses on robotic weeding in vegetables",
+          "url": "https://ag-alert.production.brws.cloud/california-ag-news/archives/november-19-2025/farm-tech-focuses-on-robotic-weeding-in-vegetables/"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.82,
+      "falsification_conditions": [],
+      "geography": "United States specialty-crop regions",
+      "id": "opp_a4497f8fcce3b09f1161",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2026-12-31T19:31:04.959546+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Lowest-cost falsification: identify one vendor or distributor with a service, lease, or demonstration route; request a written price, service territory, crop eligibility, insurance/operation requirements, and minimum acreage; then approach three specialty-crop farms that publicly report high hand-weeding costs and ask whether they would authorize a paid or no-cost comparison on a defined block. Proceed only if a vendor confirms availability and at least one farm agrees to evaluate a written proposal. Do not purchase equipment before obtaining those confirmations.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "The capital cost creates a gap between proven capability and practical adoption by smaller farms. A narrower, testable wedge is arranging a paid or quoted per-acre robotic-weeding trial rather than selling hardware or claiming ownership economics.",
+      "title": "Brokered robotic weeding trial for high-value vegetable farms",
+      "type": "service_offer",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential cash flow would come from a documented trial, field-service fee, equipment-rental markup, or referral/distribution fee only if an equipment owner, vendor, or farm independently agrees to those terms. No fee, margin, or buyer commitment is established by the evidence.",
+      "verified_sales": null,
+      "vertical": "robotics_agritech",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-20T23:03:32.613343+00:00",
       "discovery_lens": "chile_technology_import",
       "estimated_capital": "",
@@ -21597,60 +21651,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-11-02T04:26:20.166711+00:00",
-      "discovery_lens": "remote_paid_evaluation",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "Official Outlier listing names Chile as an eligible remote location, describes Spanish (Chile) evaluation tasks, states an average core-project rate of USD 10/hour, and identifies PayPal and AirTM as payout methods.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Spanish (Chile) Freelance Writer",
-          "url": "https://app.outlier.ai/opportunities/4481627005"
-        },
-        {
-          "claim": "Official Outlier application page confirms a Spanish-Chile remote AI-training application and states that compensation is delivered weekly, while not specifying a guaranteed rate.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Coding Expertise for AI Training (Spanish - Chile)",
-          "url": "https://app.outlier.ai/login?job_post_id=4476998005"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.88,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_4112cb1232648624dc0b",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-11-02T04:26:20.240487+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Apply through Outlier's official Spanish (Chile) opportunity page, complete identity verification and the required skills validation, then record whether the applicant receives project access, the offered rate, and available task hours. Lowest-cost falsification: submit one application using an existing CV and complete only the required screening; reject the opportunity if the application is unavailable to Chile residents, requires any fee or deposit, or offers no paid project terms after qualification. Outlier states that applications involve profile creation, identity confirmation, and skills validation, and that payouts use PayPal or AirTM. ([app.outlier.ai](https://app.outlier.ai/opportunities/4481627005?utm_source=openai))",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A qualified Chilean Spanish writer, editor, translator, journalist, technical writer, or relevant humanities graduate can test access to paid evaluation work without purchasing equipment beyond a computer and internet connection. The opportunity is an application route, not evidence of earned income.",
-      "title": "Spanish (Chile) AI-training evaluation work through Outlier",
-      "type": "remote_paid_evaluation",
-      "unknowns": [],
-      "value_capture_mechanism": "Hourly freelance compensation for accepted project tasks; the listing indicates an average of USD 10/hour for core work, while onboarding, non-core work, project availability, and individual rates may differ. ([app.outlier.ai](https://app.outlier.ai/opportunities/4481627005?utm_source=openai))",
-      "verified_sales": null,
-      "vertical": "chile_localization",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-20T05:43:25.096218+00:00",
       "discovery_lens": "remote_paid_evaluation",
       "estimated_capital": "",
@@ -22082,13 +22082,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2026-12-31T11:56:34.898582+00:00",
+  "generated_at": "2026-12-31T19:31:30.695560+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 203,
+  "rejected_excluded": 205,
   "reviewed_cards": 130,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 522,
+  "total_distinct_opportunities": 524,
   "watch": 319
 }

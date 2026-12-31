@@ -2,7 +2,7 @@
 
 **Editorial theme grouping only; original opportunity records and gates are unchanged.**
 
-Canonical active cards: 319 | themes: 138 | headline cards: 12
+Canonical active cards: 319 | themes: 137 | headline cards: 12
 
 ## Saturated research themes
 

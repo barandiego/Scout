@@ -1,7 +1,7 @@
 {
   "buyers_verified": false,
   "commercial_execution_authorized": false,
-  "generated_at": "2026-12-31T11:56:34.898582+00:00",
+  "generated_at": "2026-12-31T19:31:30.695560+00:00",
   "headline_candidates": [
     {
       "opportunity_id": "opp_def87ec156069bf156db",
@@ -111,7 +111,7 @@
   "purpose": "Editorial diversity and review focus, NOT duplicate identity or economic qualification",
   "schema_version": 1,
   "source": "DERIVED_FROM_CANONICAL_SCOUT_LIBRARY",
-  "theme_count": 138,
+  "theme_count": 137,
   "themes": [
     {
       "all_opportunity_ids": [
@@ -318,9 +318,10 @@
         "opp_b8237dc109cf362e77c0",
         "opp_19b4f359e3a003ce3058",
         "opp_4c867bb6e2a52712c785",
-        "opp_79ddbeaedb03b47de0f0"
+        "opp_79ddbeaedb03b47de0f0",
+        "opp_a4497f8fcce3b09f1161"
       ],
-      "count": 4,
+      "count": 5,
       "representative_id": "opp_b8237dc109cf362e77c0",
       "reviewed_count": 0,
       "theme": "agricultural_weeding_robots"
@@ -509,15 +510,6 @@
       "representative_id": "opp_28a28a78d13e47dc25c3",
       "reviewed_count": 0,
       "theme": "chile_localization:processed_vegetable_or"
-    },
-    {
-      "all_opportunity_ids": [
-        "opp_4112cb1232648624dc0b"
-      ],
-      "count": 1,
-      "representative_id": "opp_4112cb1232648624dc0b",
-      "reviewed_count": 0,
-      "theme": "chile_localization:spanish_ai_training"
     },
     {
       "all_opportunity_ids": [

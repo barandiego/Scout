@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-31T11:56:34.529645+00:00
+Generated: 2026-12-31T19:31:30.192688+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['mining_materials', 'tokenization_finance', 'business_model_migration']
-- raw_candidates: 1
-- parseable_candidates: 1
-- normalized_candidates: 1
+- lenses: ['cost_curve', 'open_finance_chile', 'adoption_lag']
+- raw_candidates: 2
+- parseable_candidates: 2
+- normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 3
+- grounded_sources: 4
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 0
+- judge_attempts: 1
 - critic_reviews: 1
-- judge_reviews: 0
+- judge_reviews: 1
 - survivors: 0
-- watches: 0
-- rejected: 1
+- watches: 1
+- rejected: 2
 - errors_by_stage: {}
-- rejection_reasons: {}
-- cost_usd: 0.02870465
+- rejection_reasons: {'not_actionable': 1}
+- cost_usd: 0.0439145
 - cost_uncertain: False
-- budget_remaining_usd: 0.05129535
+- budget_remaining_usd: 0.0360855
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Shared-use or rental deployment of small autonomous weeding robots for specialty-crop growers: deferred_by_review_cap
 - Low-cost crop-specific robotics integration for growers priced out of full autonomous systems: deferred_by_review_cap
 - ATENA interoperability test harness for Chilean financial institutions: deferred_by_review_cap
 - Semiconductor-test exposure through Teradyne with a dated AI-driven demand inflection: deferred_by_review_cap
@@ -51,12 +50,13 @@ No survivors. Scout does not manufacture a daily winner.
 - Argentina-to-Chile online purchase and pickup wedge for cross-border shoppers: deferred_by_review_cap
 - KBR/Trinzic spin-off event with a defined January 4, 2027 separation catalyst: The January 4, 2027 Trinzic separation and $500 million notes financing are supported by primary SEC/company materials in the supplied provenance, and the named parent security (KBR) is an accessible listed company. This is therefore a legitimate, time-bounded research situation rather than a promotional-claim thesis. However, it does not yet establish an investable differentiation: the distribution ratio, dates, when-issued trading and financing are public; no risked intrinsic values, current parent/when-issued pricing relationship, liquidity data, borrow terms, or friction-adjusted expected value are supplied. The catalyst is imminent rather than stale, but much of the mechanical event is likely anticipated. Retained 19.9% Trinzic ownership and its possible monetization create a meaningful supply-overhang uncertainty, while standalone leverage, corporate costs, contract/customer concentration, and cash-flow economics remain insufficiently quantified. Survivor status is appropriate only as HQ-worthy pre-event and post-event research, not as an endorsement of a trade.
 - Interconnection-queue readiness and withdrawal-risk data product for battery and generation developers: deferred_by_review_cap
+- Brokered robotic weeding trial for high-value vegetable farms: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
+    "deep_review_lane=backlog",
     "research_queue_unreviewed=171"
   ],
   "stages": [
@@ -65,30 +65,49 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 21,
       "search_source_urls": [
-        "https://tradeweb.gcs-web.com/news-releases/news-release-details/tradeweb-facilitates-landmark-chain-us-treasuries-transaction",
-        "https://wholesale.banking.societegenerale.com/fileadmin/user_upload/groupe_AMER/pdf/Societe_Generale_Completes_Tokenized_US_Treasury_Collateral_Transaction_on_Canton.pdf",
-        "https://www.bny.com/corporate/global/en/about-us/newsroom/press-release/bny-completes-tokenized-us-treasury-triparty-repo-workflow-with-citadel-securities.html?asset_id=ADVOCACY_205_6acff21877a8897ace0f20ba&cid=CH02_PL02_CT94_CA01_P999_C912_2118845_2026-C002477_X04_A004_&cpost_id=6ad77831f808c481eba27172&post_id=100011479970426&sn_type=LINKEDIN&user_id=68c857125f9c9316a4011f07",
-        "https://www.broadridge.com/press-release/2026/broadridge-to-enable-institutional-trading-of-dtcc-tokenized-securities",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://ag-alert.production.brws.cloud/california-ag-news/archives/november-19-2025/farm-tech-focuses-on-robotic-weeding-in-vegetables/",
+        "https://agronewstoday.com/article/ocealia-cooperative-stake-cyclair-weeding-robot",
+        "https://apnews.com/article/46ec590b882188ee6d7428df8f04bb9e",
+        "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/",
+        "https://grf-smartfarm.dpi.qld.gov.au/2025-AgtechShowcase-Booklet-WEB.pdf",
+        "https://link.springer.com/article/10.1007/s11119-023-10015-x",
+        "https://protmed.uoradea.ro/nou/images/Publicatii/Ecotox/2024A/Agroturism/14._Donca.pdf",
+        "https://registry.deploy.report/deployments/aigen-element-bowles-farm-los-banos",
+        "https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/index_API_sec1_es.htm",
+        "https://workingrobots.org/prices/",
+        "https://www.agricultural-robotics.com/robot/robot-one",
         "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-115800_doc_pdf.pdf?ts=1797967053",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-82778_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.cmfchile.cl/portal/principal/623/articles-115601_doc_pdf.pdf?ts=1797017913",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
-        "https://www.dtcc.com/products-and-services/digital-assets/tokenization?trk=public_profile__reactions-text",
-        "https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.invesco.com/us-rest/contentdetail?contentId=e17441a5-aca9-4e00-a063-8ca1f74afef3&dnsName=us&title=invesco-and-superstate-advance-institutional-tokenization-through-ustb-partnership",
-        "https://www.prnewswire.com/news-releases/ondo-kinexys-by-jp-morgan-mastercard-and-ripple-complete-first-cross-border-cross-bank-redemption-of-tokenized-us-treasuries-302764324.html?trk=public_post_comment-text",
-        "https://www.publicnow.com/view/D601BD6339CD3AD88D81B63F47C40C45F42DFD55"
+        "https://www.cne.cl/wp-content/uploads/2026/10/RT_Financiero_v20263T.pdf",
+        "https://www.edge-ai-vision.com/wp-content/uploads/2025/09/BW07_Chang_Tensorfield_2025.pdf",
+        "https://www.futurefarming.com/tech-in-focus/autonomous-semiauto-steering/autonomous-vehicles/caterra-launches-fully-autonomous-laser-weeding-robot-honeybee/",
+        "https://www.isdb.org/sites/default/files/media/documents/2022-02/HIGHRES_IsDB_agrifood_online.pdf",
+        "https://www.mordorintelligence.com/industry-reports/agricultural-robots-market",
+        "https://www.mordorintelligence.com/industry-reports/north-america-agricultural-robots-and-mechatronics-market",
+        "https://www.opico.co.uk/media/360982/robots-take-on-the-tasks-cpm-may-2022.pdf",
+        "https://www.youtube.com/watch?v=o9JWDaHR3cE",
+        "https://www.youtube.com/watch?v=qfByu7AUjDc"
       ]
     },
     {
       "index": 0,
+      "stage": "normalization",
+      "outcome": "accepted",
+      "reasons": [],
+      "changes": [
+        "signal:sanitized",
+        "contrary_evidence:list_sanitized",
+        "major_risks:list_sanitized",
+        "unknowns:list_sanitized",
+        "falsification_conditions:list_sanitized",
+        "material_update:unknown_false"
+      ],
+      "grounded_sources": 2,
+      "retry_justified": false
+    },
+    {
+      "index": 1,
       "stage": "normalization",
       "outcome": "accepted",
       "reasons": [],
@@ -99,42 +118,66 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 3,
+      "grounded_sources": 2,
       "retry_justified": false
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_292bbb224040899bf6c2",
+      "candidate_id": "opp_4112cb1232648624dc0b",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 31,
       "search_source_urls": [
-        "https://abes.org.br/en/sensedia-se-une-a-comissao-para-o-mercado-financeiro-do-chile-para-o-desenvolvimento-do-diretorio-de-participantes-do-open-finance-do-pais/",
-        "https://centrocompetencia.com/sistema-de-finanzas-abiertas-el-informe-de-la-fne-a-la-cmf/",
-        "https://ncfacanada.org/chile-open-finance-rule-514-consultation/",
-        "https://platform.regxplora.com/updates/125733/chiles-cmf-consults-on-open-finance-rule-changes-keeps-july-2027-launch",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-115800_doc_pdf.pdf?ts=1797967053",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-82752.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.globallegalinsights.com/practice-areas/banking-and-finance-laws-and-regulations/chile/",
-        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000098/managementcommentary2q2026.pdf",
-        "https://www.sensedia.com.es/customer-story/open-finance-chile-directorio-participantes-cmf-sensedia",
-        "https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia"
+        "https://aitrainerguide.com/outlier-review/",
+        "https://app.outlier.ai/login?job_post_id=4476998005",
+        "https://app.outlier.ai/opportunities/4481627005",
+        "https://elpais.com/tecnologia/2026-10-15/los-trabajadores-europeos-que-entrenan-las-ia-ya-sabia-que-me-metia-en-unas-condiciones-que-no-eran-las-mejores.html",
+        "https://escribr.com/outlier-ai-review/",
+        "https://findaitrainingjobs.com/guides/outlier-pay/",
+        "https://lakhasly.com/ar/download/y9g5wBcuQK/PDF",
+        "https://outlier.ai/faq?ajs=9f394286-2cb7-47ca-bd52-72c1e800e7c2",
+        "https://outlier.ai/faq?ajs=9f394286-2cb7-47ca-bd52-72c1e800e7c2%29",
+        "https://outlier.ai/faq?ajs=9f394286-2cb7-47ca-bd52-72c1e800e7c2%29",
+        "https://outlier.ai/legal/terms-of-use",
+        "https://outlier.ai/legal/terms-of-use",
+        "https://outlier.ai/legal/terms-of-use?ajs=b42e9491-519f-4634-985b-f061530171fd",
+        "https://remotejobpass.com/is-outlier-ai-legit/",
+        "https://tollbit.forbes.com/sites/rachelwells/2025/12/18/how-to-get-paid-up-to-150hr-training-ai-without-any-tech-background/",
+        "https://www.reddit.com/r/Btechtards/comments/1uddkn0",
+        "https://www.reddit.com/r/WFHJobs/comments/1rx2ebo/my_first_paycheck_from_outlier/",
+        "https://www.reddit.com/r/WFHJobs/comments/1syvsik",
+        "https://www.reddit.com/r/outlier_ai/comments/1jaijds",
+        "https://www.reddit.com/r/outlier_ai/comments/1jaijds",
+        "https://www.reddit.com/r/outlier_ai/comments/1pqbu2a/platform_tier_list/",
+        "https://www.reddit.com/r/outlier_ai/comments/1t453d5",
+        "https://www.reddit.com/r/outlier_ai/comments/1tchnhe",
+        "https://www.reddit.com/r/outlier_ai/comments/1tobpt5/positive_outlier_experiences_not_just_aether/",
+        "https://www.reddit.com/r/outlier_ai/comments/1w1qoru/yes_outlier_can_be_rewarding/",
+        "https://www.reddit.com/r/outlier_ai/comments/1w6fsj8",
+        "https://www.reddit.com/r/outlier_ai/comments/1wfw581",
+        "https://www.reddit.com/r/outlier_ai/comments/1xg84t2/im_deleting_my_outlier_account_this_is_the_worst/",
+        "https://www.terminal.io/engineers/outlier-faqs",
+        "https://www.themodernwallet.com/guides/is-outlier-ai-legit/",
+        "https://www.trustpilot.com/review/outlier.ai"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_292bbb224040899bf6c2",
-      "coercions": [
-        "contrary_evidence"
-      ]
+      "candidate_id": "opp_4112cb1232648624dc0b",
+      "coercions": []
+    },
+    {
+      "stage": "judge",
+      "candidate_id": "opp_4112cb1232648624dc0b",
+      "response_status": "completed",
+      "incomplete_reason": "",
+      "grounded_source_count": 0,
+      "search_source_urls": []
+    },
+    {
+      "stage": "judge",
+      "candidate_id": "opp_4112cb1232648624dc0b",
+      "coercions": []
     }
   ],
   "usage": [
@@ -142,29 +185,43 @@ No survivors. Scout does not manufacture a daily winner.
       "stage": "discovery",
       "available": true,
       "reasoning_tokens": 282,
-      "cache_write_tokens": 5718,
+      "cache_write_tokens": 5436,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0142699,
+      "cumulative_cost_usd": 0.0146302,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13998,
+      "input_tokens": 13932,
       "cached_tokens": 0,
-      "output_tokens": 987,
+      "output_tokens": 1310,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0142699
+      "estimated_cost_usd": 0.0146302
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 125,
-      "cache_write_tokens": 5567,
+      "reasoning_tokens": 165,
+      "cache_write_tokens": 5300,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02870465,
+      "cumulative_cost_usd": 0.029006,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13948,
+      "input_tokens": 13726,
       "cached_tokens": 0,
-      "output_tokens": 1139,
+      "output_tokens": 1138,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01443475
+      "estimated_cost_usd": 0.0143758
+    },
+    {
+      "stage": "judge",
+      "available": true,
+      "reasoning_tokens": 164,
+      "cache_write_tokens": 2985,
+      "accounting_notes": [],
+      "cumulative_cost_usd": 0.0439145,
+      "model": "gpt-5.6-terra",
+      "input_tokens": 2988,
+      "cached_tokens": 0,
+      "output_tokens": 620,
+      "web_search_calls": 0,
+      "estimated_cost_usd": 0.0149085
     }
   ]
 }
