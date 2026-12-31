@@ -1,16 +1,34 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-31T06:59:17.714910+00:00
+Generated: 2026-12-31T16:36:21.506910+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 162
+- New this cycle: 170
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 702, ai 75, commerce 1, energy 664, robotics 358
+- Categories: agriculture 707, ai 75, commerce 1, energy 666, robotics 351
 
 ## Recently encountered signals
+
+### aveshbaryekar/Smart-Farming-Advisory-and-Crop-Management-Agent
+- Source: https://github.com/aveshbaryekar/Smart-Farming-Advisory-and-Crop-Management-Agent
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### ayushambilduke1/Agrovision-AI
+- Source: https://github.com/ayushambilduke1/Agrovision-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### muhammadnajeebullah645-crypto/Smart-Agriculture-and-Future-Farming
+- Source: https://github.com/muhammadnajeebullah645-crypto/Smart-Agriculture-and-Future-Farming
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### Jayantydav20-glitch/AgroSense-AI-Project
 - Source: https://github.com/Jayantydav20-glitch/AgroSense-AI-Project
@@ -440,24 +458,6 @@ Generated: 2026-12-31T06:59:17.714910+00:00
 
 ### venky143-tech/Cloud-Hosted-AI-Decision-Support-System-for-Precision-Agriculture-and-Fertilizer-Recommendation
 - Source: https://github.com/venky143-tech/Cloud-Hosted-AI-Decision-Support-System-for-Precision-Agriculture-and-Fertilizer-Recommendation
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### Cybersenki/Ai-fog-to-farm
-- Source: https://github.com/Cybersenki/Ai-fog-to-farm
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### yadavakash33133-pixel/airbots-smart-farming
-- Source: https://github.com/yadavakash33133-pixel/airbots-smart-farming
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### shwetapawar272006/AGROMIND-AI
-- Source: https://github.com/shwetapawar272006/AGROMIND-AI
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
