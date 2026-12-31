@@ -1,16 +1,34 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2026-12-30T22:15:59.677211+00:00
+Generated: 2026-12-31T06:59:17.714910+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 165
+- New this cycle: 162
 - API/model spending: $0.00; sales and invested capital: none
 - Feed failures (fail-open for public intake only): none
-- Categories: agriculture 702, ai 75, commerce 1, energy 663, robotics 359
+- Categories: agriculture 702, ai 75, commerce 1, energy 664, robotics 358
 
 ## Recently encountered signals
+
+### Jayantydav20-glitch/AgroSense-AI-Project
+- Source: https://github.com/Jayantydav20-glitch/AgroSense-AI-Project
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### kasturi3513/Farm-to-market-climate-Resilience-
+- Source: https://github.com/kasturi3513/Farm-to-market-climate-Resilience-
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### harshalkanaskar71-tech/Smart-Farming-AI
+- Source: https://github.com/harshalkanaskar71-tech/Smart-Farming-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### bennethoyinna/GridForming-PV-Battery-Hub-for-feeder-centric-electricity-supply
 - Source: https://github.com/bennethoyinna/GridForming-PV-Battery-Hub-for-feeder-centric-electricity-supply
@@ -440,24 +458,6 @@ Generated: 2026-12-30T22:15:59.677211+00:00
 
 ### shwetapawar272006/AGROMIND-AI
 - Source: https://github.com/shwetapawar272006/AGROMIND-AI
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### KARTHIK122635/Rythu-Krishi
-- Source: https://github.com/KARTHIK122635/Rythu-Krishi
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### The role of battery energy storage systems in power grids: A systematic review of control strategies, functional applications, and system configurations
-- Source: https://doi.org/10.1016/j.jer.2026.12.009
-- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
-- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
-- Status: **unverified research lead**
-
-### Bensonbora24/agro-doctor-ai
-- Source: https://github.com/Bensonbora24/agro-doctor-ai
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
