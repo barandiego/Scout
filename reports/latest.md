@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-31T00:53:53.410803+00:00
+Generated: 2026-12-31T11:56:34.529645+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['regulation_infrastructure', 'robotics_automation', 'energy_industrial']
+- lenses: ['mining_materials', 'tokenization_finance', 'business_model_migration']
 - raw_candidates: 1
 - parseable_candidates: 1
 - normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 2
+- grounded_sources: 3
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 1
+- judge_attempts: 0
 - critic_reviews: 1
-- judge_reviews: 1
+- judge_reviews: 0
 - survivors: 0
-- watches: 1
+- watches: 0
 - rejected: 1
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.04405995
+- cost_usd: 0.02870465
 - cost_uncertain: False
-- budget_remaining_usd: 0.03594005
+- budget_remaining_usd: 0.05129535
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -56,7 +56,7 @@ No survivors. Scout does not manufacture a daily winner.
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
+    "deep_review_lane=fresh",
     "research_queue_unreviewed=171"
   ],
   "stages": [
@@ -65,25 +65,26 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 17,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://ferc.gov/explainer-interconnection-final-rule",
-        "https://ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fferc.gov%2Fsites%2Fdefault%2Ffiles%2F2023-07%2F20230728-3060.PDF",
-        "https://ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fferc.gov%2Fsites%2Fdefault%2Ffiles%2F2026-08%2Fcadc%252023-1282%2520Order%25202023%2520opinion%2520%25287.31.26%2529.pdf",
-        "https://www.ferc.gov/explainer-interconnection-final-rule",
-        "https://www.ferc.gov/explainer-interconnection-final-rule-2023-A",
-        "https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2024-03%2FRM22-14-001.pdf",
-        "https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2024-03%2FRM22-14-001.pdf",
-        "https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2025-04%2FE-1-ER24-1915-000.pdf",
-        "https://www.ferc.gov/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.ferc.gov%2Fsites%2Fdefault%2Ffiles%2F2025-10%2FER24-1915-002.pdf",
-        "https://www.ferc.gov/news-events/news/e-1-commissioner-christies-concurrence-order-no-2023-rm22-1",
-        "https://www.ferc.gov/news-events/news/fact-sheet-improvements-generator-interconnection-procedures-and-agreements",
-        "https://www.ferc.gov/news-events/news/fact-sheet-improvements-generator-interconnection-procedures-and-agreements",
-        "https://www.ferc.gov/news-events/news/ferc-affirms-generator-interconnection-rule-acts-compliance-filings",
-        "https://www.ferc.gov/news-events/news/fercs-grid-work-continues-amid-order-no-2023-compliance",
-        "https://www.ferc.gov/sites/default/files/2025-03/25_State-of-the-Market_0320_1200.pdf",
-        "https://www.ferc.gov/sites/default/files/2025-06/ER24-2046-000.pdf",
-        "https://www.ferc.gov/sites/default/files/2025-06/ER24-2046-000.pdf"
+        "https://tradeweb.gcs-web.com/news-releases/news-release-details/tradeweb-facilitates-landmark-chain-us-treasuries-transaction",
+        "https://wholesale.banking.societegenerale.com/fileadmin/user_upload/groupe_AMER/pdf/Societe_Generale_Completes_Tokenized_US_Treasury_Collateral_Transaction_on_Canton.pdf",
+        "https://www.bny.com/corporate/global/en/about-us/newsroom/press-release/bny-completes-tokenized-us-treasury-triparty-repo-workflow-with-citadel-securities.html?asset_id=ADVOCACY_205_6acff21877a8897ace0f20ba&cid=CH02_PL02_CT94_CA01_P999_C912_2118845_2026-C002477_X04_A004_&cpost_id=6ad77831f808c481eba27172&post_id=100011479970426&sn_type=LINKEDIN&user_id=68c857125f9c9316a4011f07",
+        "https://www.broadridge.com/press-release/2026/broadridge-to-enable-institutional-trading-of-dtcc-tokenized-securities",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-115800_doc_pdf.pdf?ts=1797967053",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-82778_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/portal/principal/623/articles-115601_doc_pdf.pdf?ts=1797017913",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
+        "https://www.dtcc.com/products-and-services/digital-assets/tokenization?trk=public_profile__reactions-text",
+        "https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.invesco.com/us-rest/contentdetail?contentId=e17441a5-aca9-4e00-a063-8ca1f74afef3&dnsName=us&title=invesco-and-superstate-advance-institutional-tokenization-through-ustb-partnership",
+        "https://www.prnewswire.com/news-releases/ondo-kinexys-by-jp-morgan-mastercard-and-ripple-complete-first-cross-border-cross-bank-redemption-of-tokenized-us-treasuries-302764324.html?trk=public_post_comment-text",
+        "https://www.publicnow.com/view/D601BD6339CD3AD88D81B63F47C40C45F42DFD55"
       ]
     },
     {
@@ -98,111 +99,72 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_bc125054da52bcfbf28b",
+      "candidate_id": "opp_292bbb224040899bf6c2",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 30,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://assets.ctfassets.net/3viuren4us1n/1xfP6qPsFNhQZHyoGzC64u/09888b4f1764a93d7df83dcee5a94e43/TIXT_2024_Sustainability___ESG_Report.pdf?INTCMP=ti_financials_link_view-the-report_card-content",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-chile-at-telus-digital-4458161707",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-cl-at-telus-digital-ai-community-4494481797",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-cl-at-telus-digital-ai-community-4499238179",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-cl-at-telus-digital-ai-community-4507008833",
-        "https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-speakers-in-chile-at-telus-digital-ai-community-4507019355",
-        "https://humanswanted.io/jobs/online-data-analyst-chile-at-telus-digital-530a90bc9bc6",
-        "https://jobs.telusdigital.com/jobs/18154786",
-        "https://jobs.telusdigital.com/jobs/18154786-online-data-analyst-chile",
-        "https://newsfile.futunn.com/public/NN-PersistNoticeAttachment/7781/20241119/SEDAR_PLUS/CSA_SEDAR_PLUS_NOTICE_RECORD_ID_166666.pdf",
-        "https://www.cascade.ninja/jobs/telus-ai-digital/online-data-analyst-chile--k17b3xgh6e1b0bd5s9ncx2yadx8hp1r7",
-        "https://www.kartilink.com/jobs/fc44a55b-2dde-49c7-b79d-89947d6096c6",
-        "https://www.reddit.com/r/MLjobs/comments/1ttu1bl",
-        "https://www.reddit.com/r/TELUSDigital/comments/1rl7ix6",
-        "https://www.reddit.com/r/TELUSinternational/comments/1e0bhgb",
-        "https://www.reddit.com/r/TELUSinternational/comments/1ugdgnw/pay/",
-        "https://www.reddit.com/r/TELUSinternational/comments/1vuqnry",
-        "https://www.reddit.com/r/TELUSinternational/comments/1wmdnny/nta_no_tasks_available_weekly_thread_create_all/",
-        "https://www.reddit.com/r/TELUSinternational/comments/1x2cw4g/i_just_started_after_2_days_and_4_hours_of_rating/",
-        "https://www.reddit.com/r/TELUSinternational/comments/1y9a8ed/nta_no_tasks_available_weekly_thread_create_all/",
-        "https://www.reddit.com/r/TELUSinternational/comments/1yab4wd/independent_contractor_position_new_pay/",
-        "https://www.reddit.com/r/TELUSinternational/comments/1yb6cs4/how_are_they_doing_the_math/",
-        "https://www.reddit.com/r/TelusSafetyRaters/comments/1yc1gea/fri_tue_and_wed_tasks_not_recorded_yet/",
-        "https://www.reddit.com/r/WFHJobs/comments/1mkngyp/does_anyone_have_experience_with_telus/",
-        "https://www.telusdigital.com/media/ai-data-solutions-brochure.pdf",
-        "https://www.telusdigital.com/media/data-collection.pdf",
-        "https://www.telusdigital.com/media/nelsonhall-neat-evaluation-content-moderation.pdf",
-        "https://www.thebotfaculty.com/jobs/online-data-analyst-chile-telus-digital-jc8ecfgn54",
-        "https://www.wahojobs.com/job/telus-digital-online-data-analyst-chile-jc8ecfgn54",
-        "https://www.youtube.com/watch?v=hgDqiYPUDrc"
+        "https://abes.org.br/en/sensedia-se-une-a-comissao-para-o-mercado-financeiro-do-chile-para-o-desenvolvimento-do-diretorio-de-participantes-do-open-finance-do-pais/",
+        "https://centrocompetencia.com/sistema-de-finanzas-abiertas-el-informe-de-la-fne-a-la-cmf/",
+        "https://ncfacanada.org/chile-open-finance-rule-514-consultation/",
+        "https://platform.regxplora.com/updates/125733/chiles-cmf-consults-on-open-finance-rule-changes-keeps-july-2027-launch",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/113897%3ACMF-lanza-Sandbox-Tecnologico-ATENA-para-la-implementacion-del-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-115800_doc_pdf.pdf?ts=1797967053",
+        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-82752.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.globallegalinsights.com/practice-areas/banking-and-finance-laws-and-regulations/chile/",
+        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000098/managementcommentary2q2026.pdf",
+        "https://www.sensedia.com.es/customer-story/open-finance-chile-directorio-participantes-cmf-sensedia",
+        "https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_bc125054da52bcfbf28b",
+      "candidate_id": "opp_292bbb224040899bf6c2",
       "coercions": [
         "contrary_evidence"
       ]
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_bc125054da52bcfbf28b",
-      "response_status": "completed",
-      "incomplete_reason": "",
-      "grounded_source_count": 0,
-      "search_source_urls": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_bc125054da52bcfbf28b",
-      "coercions": []
     }
   ],
   "usage": [
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 239,
-      "cache_write_tokens": 5508,
+      "reasoning_tokens": 282,
+      "cache_write_tokens": 5718,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0142428,
+      "cumulative_cost_usd": 0.0142699,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13807,
+      "input_tokens": 13998,
       "cached_tokens": 0,
-      "output_tokens": 1005,
+      "output_tokens": 987,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0142428
+      "estimated_cost_usd": 0.0142699
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 134,
-      "cache_write_tokens": 5387,
+      "reasoning_tokens": 125,
+      "cache_write_tokens": 5567,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02837595,
+      "cumulative_cost_usd": 0.02870465,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13769,
+      "input_tokens": 13948,
       "cached_tokens": 0,
-      "output_tokens": 925,
+      "output_tokens": 1139,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01413315
-    },
-    {
-      "stage": "judge",
-      "available": true,
-      "reasoning_tokens": 239,
-      "cache_write_tokens": 3108,
-      "accounting_notes": [],
-      "cumulative_cost_usd": 0.04405995,
-      "model": "gpt-5.6-terra",
-      "input_tokens": 3111,
-      "cached_tokens": 0,
-      "output_tokens": 659,
-      "web_search_calls": 0,
-      "estimated_cost_usd": 0.015684
+      "estimated_cost_usd": 0.01443475
     }
   ]
 }
