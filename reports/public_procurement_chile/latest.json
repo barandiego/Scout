@@ -1,14 +1,14 @@
 {
   "active_candidates": [
     {
-      "available_budget_clp": 370000.0,
-      "buyer": "I MUNICIPALIDAD DE COLTAUCO",
-      "closes_at": "2027-01-03T09:41:00",
-      "code": "3997-302-COT26",
-      "estimated_budget": 370000.0,
-      "name": "SERVICIO DE MONITOR/A TALLERES DE NATACIÓN E HIDROGIMNASIA",
-      "products": 2,
-      "region": "Región del Libertador General Bernardo O´Higgins"
+      "available_budget_clp": 1350000.0,
+      "buyer": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE GENERAL CARRERA",
+      "closes_at": "2027-01-02T19:00:00",
+      "code": "620956-3-COT27",
+      "estimated_budget": 1350000.0,
+      "name": "SERVICIO DE AUXILIAR DE CALDERA Y MANETNCION AREAS VERDES COMPLEJO FRONTERIZO JEINIMENI",
+      "products": 1,
+      "region": "Región Aysén del General Carlos Ibáñez del Campo"
     }
   ],
   "active_structurally_reconstructable_count": 1,
@@ -29,7 +29,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2027-01-01T12:57:21Z",
+  "generated_at": "2027-01-01T22:20:24Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -37,16 +37,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 7
+      "no_observable_competitive_prices": 10
     },
     "resolved": 19,
-    "structurally_reconstructable": 13,
-    "with_observable_quote_totals": 12,
-    "with_purchase_order_indicator": 0
+    "structurally_reconstructable": 10,
+    "with_observable_quote_totals": 9,
+    "with_purchase_order_indicator": 3
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2027-01-01T12:57:21Z"
+    "changed_to": "2027-01-01T22:20:24Z"
   }
 }
