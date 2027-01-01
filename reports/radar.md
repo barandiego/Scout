@@ -1,16 +1,22 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2027-01-01T01:29:40.159230+00:00
+Generated: 2027-01-01T13:01:33.737011+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 149
+- New this cycle: 158
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): crossref_energy:unavailable_or_invalid
-- Categories: agriculture 702, ai 76, commerce 1, energy 663, robotics 358
+- Feed failures (fail-open for public intake only): none
+- Categories: agriculture 699, ai 75, commerce 1, energy 664, robotics 361
 
 ## Recently encountered signals
+
+### Battery Energy Storage-Assisted Grid Integration of Solar Photovoltaic System
+- Source: https://doi.org/10.1109/jestie.2026.3769283
+- Domain: energy | Suggested angle: Energy hardware, efficiency, financing or infrastructure
+- First test: Check Chilean regulation, grid rules, procurement, installed cost and verified payback.
+- Status: **unverified research lead**
 
 ### aveshbaryekar/Smart-Farming-Advisory-and-Crop-Management-Agent
 - Source: https://github.com/aveshbaryekar/Smart-Farming-Advisory-and-Crop-Management-Agent
@@ -452,12 +458,6 @@ Generated: 2027-01-01T01:29:40.159230+00:00
 
 ### StoneRangerHoist/smart-farming-iot-system
 - Source: https://github.com/StoneRangerHoist/smart-farming-iot-system
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### venky143-tech/Cloud-Hosted-AI-Decision-Support-System-for-Precision-Agriculture-and-Fertilizer-Recommendation
-- Source: https://github.com/venky143-tech/Cloud-Hosted-AI-Decision-Support-System-for-Precision-Agriculture-and-Fertilizer-Recommendation
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
