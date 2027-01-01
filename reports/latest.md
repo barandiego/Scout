@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2026-12-31T19:31:30.192688+00:00
+Generated: 2027-01-01T01:12:42.433096+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['cost_curve', 'open_finance_chile', 'adoption_lag']
-- raw_candidates: 2
-- parseable_candidates: 2
-- normalized_candidates: 2
+- lenses: ['underserved_buyers', 'seller_supply_gap', 'chile_technology_import']
+- raw_candidates: 1
+- parseable_candidates: 1
+- normalized_candidates: 1
 - normalization_rejected: 0
-- grounded_sources: 4
+- grounded_sources: 2
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
 - critic_reviews: 1
 - judge_reviews: 1
 - survivors: 0
-- watches: 1
-- rejected: 2
+- watches: 0
+- rejected: 1
 - errors_by_stage: {}
-- rejection_reasons: {'not_actionable': 1}
-- cost_usd: 0.0439145
+- rejection_reasons: {}
+- cost_usd: 0.0443305
 - cost_uncertain: False
-- budget_remaining_usd: 0.0360855
+- budget_remaining_usd: 0.0356695
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -56,7 +56,7 @@ No survivors. Scout does not manufacture a daily winner.
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
+    "deep_review_lane=fresh",
     "research_queue_unreviewed=171"
   ],
   "stages": [
@@ -65,29 +65,28 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 21,
+      "grounded_source_count": 20,
       "search_source_urls": [
-        "https://ag-alert.production.brws.cloud/california-ag-news/archives/november-19-2025/farm-tech-focuses-on-robotic-weeding-in-vegetables/",
-        "https://agronewstoday.com/article/ocealia-cooperative-stake-cyclair-weeding-robot",
-        "https://apnews.com/article/46ec590b882188ee6d7428df8f04bb9e",
-        "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/",
-        "https://grf-smartfarm.dpi.qld.gov.au/2025-AgtechShowcase-Booklet-WEB.pdf",
-        "https://link.springer.com/article/10.1007/s11119-023-10015-x",
-        "https://protmed.uoradea.ro/nou/images/Publicatii/Ecotox/2024A/Agroturism/14._Donca.pdf",
-        "https://registry.deploy.report/deployments/aigen-element-bowles-farm-los-banos",
-        "https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/index_API_sec1_es.htm",
-        "https://workingrobots.org/prices/",
-        "https://www.agricultural-robotics.com/robot/robot-one",
+        "https://3dimestudio.cl/catalogo/coleccion-corporativa",
+        "https://cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9c4909e02f8531edb9eae4566db8bf50VFdwQmVVNUVRVE5OUkUwd1QwUlpORTFSUFQwPQ%3D%3D&secuencia=-1&t=1775290234",
+        "https://flowstatechile.com/",
+        "https://pymevisible.cl/productos",
+        "https://vextro.cl/pages/llaveros-nfc",
+        "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2025/07/26/falabella-dejo-argentina-pero-los-argentinos-no-se-van-de-ella-la-estrategia-para-atraerlos-a-chile.shtml",
+        "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2025/07/26/falabella-dejo-argentina-pero-los-argentinos-no-se-van-de-ella-la-estrategia-para-atraerlos-a-chile.shtml",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
         "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
-        "https://www.cne.cl/wp-content/uploads/2026/10/RT_Financiero_v20263T.pdf",
-        "https://www.edge-ai-vision.com/wp-content/uploads/2025/09/BW07_Chang_Tensorfield_2025.pdf",
-        "https://www.futurefarming.com/tech-in-focus/autonomous-semiauto-steering/autonomous-vehicles/caterra-launches-fully-autonomous-laser-weeding-robot-honeybee/",
-        "https://www.isdb.org/sites/default/files/media/documents/2022-02/HIGHRES_IsDB_agrifood_online.pdf",
-        "https://www.mordorintelligence.com/industry-reports/agricultural-robots-market",
-        "https://www.mordorintelligence.com/industry-reports/north-america-agricultural-robots-and-mechatronics-market",
-        "https://www.opico.co.uk/media/360982/robots-take-on-the-tasks-cpm-may-2022.pdf",
-        "https://www.youtube.com/watch?v=o9JWDaHR3cE",
-        "https://www.youtube.com/watch?v=qfByu7AUjDc"
+        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-115800_doc_pdf.pdf?ts=1797967053",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-86336_doc_pdf.pdf?ts=1729632042",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9c4909e02f8531edb9eae4566db8bf50VFdwQmVVNUVRVE5OUkUwd1QwUlpORTFSUFQwPQ%3D%3D&secuencia=-1&t=1774405444",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.emol.com/noticias/Economia/2025/07/27/1173181/chile-argentina-comercio.html",
+        "https://www.emol.com/noticias/Economia/2025/07/27/1173181/chile-argentina-comercio.html",
+        "https://www.tuk.cl/es-cl"
       ]
     },
     {
@@ -96,22 +95,6 @@ No survivors. Scout does not manufacture a daily winner.
       "outcome": "accepted",
       "reasons": [],
       "changes": [
-        "signal:sanitized",
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
-      "index": 1,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
         "contrary_evidence:list_sanitized",
         "major_risks:list_sanitized",
         "unknowns:list_sanitized",
@@ -123,52 +106,48 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_4112cb1232648624dc0b",
+      "candidate_id": "opp_1bcbe479e83827192040",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 31,
+      "grounded_source_count": 24,
       "search_source_urls": [
-        "https://aitrainerguide.com/outlier-review/",
-        "https://app.outlier.ai/login?job_post_id=4476998005",
-        "https://app.outlier.ai/opportunities/4481627005",
-        "https://elpais.com/tecnologia/2026-10-15/los-trabajadores-europeos-que-entrenan-las-ia-ya-sabia-que-me-metia-en-unas-condiciones-que-no-eran-las-mejores.html",
-        "https://escribr.com/outlier-ai-review/",
-        "https://findaitrainingjobs.com/guides/outlier-pay/",
-        "https://lakhasly.com/ar/download/y9g5wBcuQK/PDF",
-        "https://outlier.ai/faq?ajs=9f394286-2cb7-47ca-bd52-72c1e800e7c2",
-        "https://outlier.ai/faq?ajs=9f394286-2cb7-47ca-bd52-72c1e800e7c2%29",
-        "https://outlier.ai/faq?ajs=9f394286-2cb7-47ca-bd52-72c1e800e7c2%29",
-        "https://outlier.ai/legal/terms-of-use",
-        "https://outlier.ai/legal/terms-of-use",
-        "https://outlier.ai/legal/terms-of-use?ajs=b42e9491-519f-4634-985b-f061530171fd",
-        "https://remotejobpass.com/is-outlier-ai-legit/",
-        "https://tollbit.forbes.com/sites/rachelwells/2025/12/18/how-to-get-paid-up-to-150hr-training-ai-without-any-tech-background/",
-        "https://www.reddit.com/r/Btechtards/comments/1uddkn0",
-        "https://www.reddit.com/r/WFHJobs/comments/1rx2ebo/my_first_paycheck_from_outlier/",
-        "https://www.reddit.com/r/WFHJobs/comments/1syvsik",
-        "https://www.reddit.com/r/outlier_ai/comments/1jaijds",
-        "https://www.reddit.com/r/outlier_ai/comments/1jaijds",
-        "https://www.reddit.com/r/outlier_ai/comments/1pqbu2a/platform_tier_list/",
-        "https://www.reddit.com/r/outlier_ai/comments/1t453d5",
-        "https://www.reddit.com/r/outlier_ai/comments/1tchnhe",
-        "https://www.reddit.com/r/outlier_ai/comments/1tobpt5/positive_outlier_experiences_not_just_aether/",
-        "https://www.reddit.com/r/outlier_ai/comments/1w1qoru/yes_outlier_can_be_rewarding/",
-        "https://www.reddit.com/r/outlier_ai/comments/1w6fsj8",
-        "https://www.reddit.com/r/outlier_ai/comments/1wfw581",
-        "https://www.reddit.com/r/outlier_ai/comments/1xg84t2/im_deleting_my_outlier_account_this_is_the_worst/",
-        "https://www.terminal.io/engineers/outlier-faqs",
-        "https://www.themodernwallet.com/guides/is-outlier-ai-legit/",
-        "https://www.trustpilot.com/review/outlier.ai"
+        "https://apnews.com/article/9cd572008bff9a1d9198d48a73550023",
+        "https://cdn.modyo.cloud/uploads/bbb9df4a-50a0-4572-8a43-45f127c16cda/original/Integrated_Report_2025.pdf",
+        "https://elpais.com/chile/2025-03-10/el-turismo-de-compras-de-los-argentinos-da-una-bocanada-de-aire-al-comercio-chileno.html",
+        "https://nuevomundosj.com.ar/wp-content/uploads/2025/01/1081-NUEVO-MUNDO-29-01-2025.pdf",
+        "https://www.anda.cl/wp-content/uploads/2025/03/revista-marzo-abril-2025.pdf",
+        "https://www.clarin.com/newsletter/template/0HNroCyh6",
+        "https://www.larepublica.net/noticia/como-chile-se-convirtio-en-el-shopping-de-cada-vez-mas-compradores-argentinos",
+        "https://www.latercera.com/pulso-pm/noticia/el-comercio-en-los-andes-sube-en-torno-a-30-impulsado-por-la-visita-de-argentinos/UQGVVGG6OZATNLXSVV7MNRA56Y/",
+        "https://www.litoralpress.cl/SimbiuPDF/2025/01/11/5629790.pdf",
+        "https://www.litoralpress.cl/SimbiuPDF/2025/02/03/5683891.pdf",
+        "https://www.litoralpress.cl/SimbiuPDF/2025/04/18/5850845.pdf",
+        "https://www.losandes.com.ar/economia/la-nueva-apertura-el-outlet-chileno-que-esta-cerca-mendoza-y-es-buscado-sus-marcas-y-precios-bajos-n5950474",
+        "https://www.losandes.com.ar/sociedad/fin-semana-xl-cual-es-el-mall-chileno-mas-cercano-mendoza-ir-comprar-y-que-negocios-hay-n5941819",
+        "https://www.losandes.com.ar/sociedad/repuntan-los-tours-compras-chile-las-fiestas-pero-mas-tibieza-que-otros-anos-cuanto-cuestan-n6017478",
+        "https://www.losandes.com.ar/turismo/arranco-el-verano-vina-y-renaca-viaje-bus-clima-ideal-y-oportunidades-compra-mendocinos-n6017963",
+        "https://www.mdzol.com/sociedad/2024/5/11/tour-de-compras-como-es-la-modalidad-que-cada-vez-crece-mas-cuanto-cuesta-viajar-chile-426730.html/amp",
+        "https://www.reddit.com/r/Mendoza/comments/1berzva",
+        "https://www.reddit.com/r/Mendoza/comments/1fi1ix2",
+        "https://www.reddit.com/r/Santiago/comments/1cvcsgd",
+        "https://www.sii.cl/preguntas_frecuentes/impuestos_mensuales/001_130_5638.htm",
+        "https://www.sitioandino.com.ar/economia/chile-impulsa-dos-mega-centros-comerciales-cerca-mendoza-y-apunta-al-turismo-argentino-n5724218",
+        "https://www.welcomeargentina.com/mendoza/cross-shopping-chile.html",
+        "https://www.youtube.com/watch?v=7wxAyB7JYOQ",
+        "https://www.youtube.com/watch?v=xFJZRMyWCA4"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_4112cb1232648624dc0b",
-      "coercions": []
+      "candidate_id": "opp_1bcbe479e83827192040",
+      "coercions": [
+        "critic_case",
+        "contrary_evidence"
+      ]
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_4112cb1232648624dc0b",
+      "candidate_id": "opp_1bcbe479e83827192040",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -176,7 +155,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_4112cb1232648624dc0b",
+      "candidate_id": "opp_1bcbe479e83827192040",
       "coercions": []
     }
   ],
@@ -184,44 +163,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 282,
-      "cache_write_tokens": 5436,
+      "reasoning_tokens": 294,
+      "cache_write_tokens": 5265,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0146302,
+      "cumulative_cost_usd": 0.01410165,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13932,
+      "input_tokens": 13330,
       "cached_tokens": 0,
-      "output_tokens": 1310,
+      "output_tokens": 977,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0146302
+      "estimated_cost_usd": 0.01410165
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 165,
-      "cache_write_tokens": 5300,
+      "reasoning_tokens": 132,
+      "cache_write_tokens": 5597,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.029006,
+      "cumulative_cost_usd": 0.0293935,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13726,
+      "input_tokens": 14008,
       "cached_tokens": 0,
-      "output_tokens": 1138,
+      "output_tokens": 1842,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0143758
+      "estimated_cost_usd": 0.01529185
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 164,
-      "cache_write_tokens": 2985,
+      "reasoning_tokens": 104,
+      "cache_write_tokens": 3462,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0439145,
+      "cumulative_cost_usd": 0.0443305,
       "model": "gpt-5.6-terra",
-      "input_tokens": 2988,
+      "input_tokens": 3465,
       "cached_tokens": 0,
-      "output_tokens": 620,
+      "output_tokens": 523,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.0149085
+      "estimated_cost_usd": 0.014937
     }
   ]
 }
