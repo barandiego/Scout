@@ -2336,6 +2336,42 @@
       "category": "energy_infrastructure",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Select one public PMGD or solar project from Chilean permitting, company or grid records; build a 5–10 page screening memo using public connection, generation, tariff and regulatory data; then send it to 10 identifiable project owners, engineering firms or storage developers asking whether the memo resolves a current diligence task and whether they would pay for one more site. Do not claim authorization to broker electricity or sell securities. Falsify if public data cannot produce a decision-useful site list, if recipients will not validate the identified constraint, or if no party requests a paid follow-up. Before any commercial transaction, confirm licensing, confidentiality and referral terms with qualified Chilean counsel.",
+      "current_thesis": "A small operator can test a narrow information-and-deal-flow asset rather than finance or own batteries: a verified screening pack identifying existing PMGD/solar sites, connection constraints, storage eligibility questions, hourly-price exposure and required engineering/regulatory diligence. The possible cash-flow source is a documented paid feasibility or referral/transaction-support engagement from an existing asset owner or developer, but no buyer, fee or success probability is established by the evidence.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile, especially northern solar regions and distribution-constrained nodes",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Site-screening and transaction diligence for solar-plus-storage at Chilean congestion nodes",
+      "opportunity_id": "opp_956d322562eeee07a37b",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf",
+        "https://energia.gob.cl/consultas-publicas/modificaciones-al-reglamento-ds-88-para-medios-de-generacion-de-pequena-escala"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Potentially sell a fixed-scope site-screening/data-room preparation service or obtain a disclosed referral fee only if a counterparty independently agrees in writing. The evidence supports a real regulatory and grid problem, not a guaranteed battery arbitrage return, project approval or investment yield.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Select one site with accessible interval-meter data and a documented demand-charge or time-of-use tariff. Model a battery against the site's last 12 months of load data, obtain two actual equipment quotes, and compare modeled savings with financing, interconnection, controls, and maintenance costs. Falsify if the modeled payback fails the site's hurdle rate, interconnection is unavailable, or no equipment supplier will quote a small system.",
       "current_thesis": "Lower-cost, cycle-tolerant LFP systems make a narrowly scoped measurement-and-dispatch pilot more testable at commercial sites, but the evidence does not establish a specific local tariff, arbitrage spread, or customer payback.",
       "founder_hours_initial_unverified_estimate": "",
@@ -12138,7 +12174,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2027-01-01T12:11:03.935647+00:00",
+  "generated_at": "2027-01-01T21:57:55.860566+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

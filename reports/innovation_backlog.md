@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 320
+Candidates: 321
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -759,6 +759,18 @@ Candidates: 320
 - Critical gaps: Whether small Chilean businesses will pay directly for a pre-feasibility report rather than obtain a free installer quote.; Whether authorized installers experience enough wasted sales and engineering effort to justify outsourcing lead qualification.; The number, geographic distribution, and commercial accessibility of SEC-listed installers willing to participate.
 - Possible initial budget:
 - Source URLs: https://www.sec.cl/gda/; https://www.sec.cl/plataformas-ernc/; https://energia.gob.cl/sites/default/files/documentos/sistemas-de-almacenamiento_web.pdf
+
+## Site-screening and transaction diligence for solar-plus-storage at Chilean congestion nodes
+- Status: watch | energy_infrastructure
+- Current idea: A small operator can test a narrow information-and-deal-flow asset rather than finance or own batteries: a verified screening pack identifying existing PMGD/solar sites, connection constraints, storage eligibility questions, hourly-price exposure and required engineering/regulatory diligence. The possible cash-flow source is a documented paid feasibility or referral/transaction-support engagement from an existing asset owner or developer, but no buyer, fee or success probability is established by the evidence.
+- Potential economic capture: Potentially sell a fixed-scope site-screening/data-room preparation service or obtain a disclosed referral fee only if a counterparty independently agrees in writing. The evidence supports a real regulatory and grid problem, not a guaranteed battery arbitrage return, project approval or investment yield.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf; https://energia.gob.cl/consultas-publicas/modificaciones-al-reglamento-ds-88-para-medios-de-generacion-de-pequena-escala
 
 ## Small commercial battery dispatch and savings-validation pilot using lower-cost LFP storage
 - Status: watch | energy_infrastructure

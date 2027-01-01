@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2027-01-01T12:11:03.679287+00:00
+Generated: 2027-01-01T21:57:55.695680+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 320 (0 HQ survivors, 320 watches)
-- Rejected opportunities excluded: 207
+- Active research: 321 (0 HQ survivors, 321 watches)
+- Rejected opportunities excluded: 209
 - Critic-and-judge reviewed: 130
 - Autonomous execution authorization: 0
 
@@ -3052,6 +3052,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://roxver.com/?order=pilot; https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/
+
+### Site-screening and transaction diligence for solar-plus-storage at Chilean congestion nodes [opp_956d322562eeee07a37b]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | Chile, especially northern solar regions and distribution-constrained nodes
+- Thesis: A small operator can test a narrow information-and-deal-flow asset rather than finance or own batteries: a verified screening pack identifying existing PMGD/solar sites, connection constraints, storage eligibility questions, hourly-price exposure and required engineering/regulatory diligence. The possible cash-flow source is a documented paid feasibility or referral/transaction-support engagement from an existing asset owner or developer, but no buyer, fee or success probability is established by the evidence.
+- Value capture: Potentially sell a fixed-scope site-screening/data-room preparation service or obtain a disclosed referral fee only if a counterparty independently agrees in writing. The evidence supports a real regulatory and grid problem, not a guaranteed battery arbitrage return, project approval or investment yield.
+- Participation hypothesis: Select one public PMGD or solar project from Chilean permitting, company or grid records; build a 5–10 page screening memo using public connection, generation, tariff and regulatory data; then send it to 10 identifiable project owners, engineering firms or storage developers asking whether the memo resolves a current diligence task and whether they would pay for one more site. Do not claim authorization to broker electricity or sell securities. Falsify if public data cannot produce a decision-useful site list, if recipients will not validate th
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf; https://energia.gob.cl/consultas-publicas/modificaciones-al-reglamento-ds-88-para-medios-de-generacion-de-pequena-escala
 
 ### Small commercial battery dispatch and savings-validation pilot using lower-cost LFP storage [opp_2238894712733ab551db]
 - Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States

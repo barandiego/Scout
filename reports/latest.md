@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2027-01-01T12:11:03.141964+00:00
+Generated: 2027-01-01T21:57:55.268237+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['early_adoption_investing', 'market_positioning', 'asset_ownership']
-- raw_candidates: 2
-- parseable_candidates: 2
-- normalized_candidates: 2
+- lenses: ['nfc_smart_commerce', 'vertical_farming_economics', 'energy_localization']
+- raw_candidates: 3
+- parseable_candidates: 3
+- normalized_candidates: 3
 - normalization_rejected: 0
-- grounded_sources: 4
+- grounded_sources: 6
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 0
 - critic_reviews: 1
 - judge_reviews: 0
 - survivors: 0
-- watches: 2
-- rejected: 1
+- watches: 1
+- rejected: 2
 - errors_by_stage: {}
-- rejection_reasons: {}
-- cost_usd: 0.0287336
+- rejection_reasons: {'underlying_not_verified_real': 1, 'no_plausible_value_capture': 1, 'not_actionable': 1}
+- cost_usd: 0.04172015
 - cost_uncertain: False
-- budget_remaining_usd: 0.0512664
+- budget_remaining_usd: 0.03827985
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,7 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Semiconductor-test exposure through Teradyne with a dated AI-driven demand inflection: deferred_by_review_cap
 - Independent technical integration around Chilean agricultural robotics and automation deployments: deferred_by_review_cap
 - Open-finance implementation testing and data-quality tooling for Chilean fintechs: deferred_by_review_cap
 - Chile BESS congestion-and-curtailment screening service for renewable and industrial sites: deferred_by_review_cap
@@ -51,13 +50,14 @@ No survivors. Scout does not manufacture a daily winner.
 - Brokered robotic weeding trial for high-value vegetable farms: deferred_by_review_cap
 - Transformer specification and interchangeability intelligence for small utilities and electrical distributors: deferred_by_review_cap
 - Chile Open Finance API conformance and test harness for early participants: deferred_by_review_cap
+- Site-screening and transaction diligence for solar-plus-storage at Chilean congestion nodes: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
-    "research_queue_unreviewed=172"
+    "deep_review_lane=fresh",
+    "research_queue_unreviewed=173"
   ],
   "stages": [
     {
@@ -65,26 +65,41 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 33,
       "search_source_urls": [
-        "https://arpa-e.energy.gov/sites/default/files/2026-02/Andre%20Pereira%20-%20cleared%20for%20posting.pdf",
-        "https://exchange.energy.gov/FileContent.aspx?FileID=58b15a3d-6019-4be2-88a1-f4bad58f7af3",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
-        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-115800_doc_pdf.pdf?ts=1797967053",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-115601_doc_pdf.pdf?ts=1797017913",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
-        "https://www.energy.gov/cmei/articles/doe-issues-request-information-rfi-energy-conservation-standards-distribution",
-        "https://www.energy.gov/oe/articles/insights-secure-distribution-transformer-supply-chains",
-        "https://www.energy.gov/oe/articles/strengthening-americas-grid-supply-chain",
-        "https://www.energy.gov/oe/distribution-transformer-webinar-text-alternative",
-        "https://www.energy.gov/oe/distribution-transformer-webinar-text-alternative?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.energy.gov/oe/distribution-transformers",
-        "https://www.energy.gov/oe/supply-chain-and-market-analysis",
-        "https://www.energy.gov/sites/default/files/2026-03/Distribution-Transformer-Convening-Webinar-Transcript.pdf"
+        "https://agbasolutions.cl/nfc/",
+        "https://agbasolutions.cl/nfc/?c=5102DF&e=malla&m=perla&t=Institucional",
+        "https://bibliotecadigital.odepa.gob.cl/items/952682a5-358a-4a4d-84b9-a043b32e41ad/full",
+        "https://economiacircular.mma.gob.cl/wp-content/uploads/2024/11/18.-SP-Global-Commodity-Insights-2023-Chile-advances-regulation-to-support-storage-goals.pdf",
+        "https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf",
+        "https://energia.gob.cl/consultas-publicas/modificaciones-al-reglamento-ds-88-para-medios-de-generacion-de-pequena-escala",
+        "https://energia.gob.cl/node/27232",
+        "https://energia.gob.cl/sites/default/files/20240813_-_sesion_4_-_presentacion_acesol_a.g.pdf",
+        "https://energia.gob.cl/sites/default/files/documentos/observaciones_del_reglamento_ds_125.pdf",
+        "https://energia.gob.cl/sites/default/files/documentos/observaciones_del_reglamento_ds_125.pdf",
+        "https://energia.gob.cl/sites/default/files/documentos/opiniones_y_comentarios_recibidos.pdf",
+        "https://energia.gob.cl/sites/default/files/documentos/opiniones_y_comentarios_recibidos.pdf",
+        "https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF",
+        "https://imperionfc.cl/collections/tarjetas/products/tarjeta-nfc-metalica-white-ntag-215-1356-mhz",
+        "https://linkin.cl/catalogo",
+        "https://tarjetas-nfc.com/",
+        "https://tarjetas-nfc.com/precios",
+        "https://tnfc.cl/",
+        "https://www.apec.org/docs/default-source/publications/2025/8/225_ewg_apec-urban-energy-report.pdf?sfvrsn=f9e08006_1",
+        "https://www.citytap.cl/pdf/CITYTAP_TARJETAYDOMO_LEADNET.pdf",
+        "https://www.cne.cl/en/tarificacion/electrica/valor-agregado-de-distribucion/opciones-tarifarias-a-usuarios-finales/",
+        "https://www.cne.cl/wp-content/uploads/2025/08/Decreto-5T-2024-Toma-de-razon.pdf",
+        "https://www.fersontec.cl/tarjeta-llavero-nfc-1356mhz-rfid",
+        "https://www.indap.gob.cl/noticias/implementan-innovador-sistema-de-cultivo-hidroponico-que-optimiza-el-agua-para-riego",
+        "https://www.indap.gob.cl/noticias?amp%252525252525252525253bpropertyName=category&amp%252525252525252525253btaxon=%2Fmedio-ambiente&page=110&propertyName=category&taxon=%2Fconvenio-indap-sence&taxonomy=categories",
+        "https://www.indap.gob.cl/noticias?page=422&taxon=%2Fpdi",
+        "https://www.mercadolibre.cl/nfc-tag-215-10uni-1356-mhz-a-25mm-adhesivo-tarjeta-set/p/MLC2098562674",
+        "https://www.odepa.gob.cl/category/contenidos-rubro/fichas-de-costo-contenidos-rubro",
+        "https://www.odepa.gob.cl/contenidos-rubro/fichas-de-costo-contenidos-rubro/ficha-costo-lechuga-region-coquimbo",
+        "https://www.sernac.cl/portal/604/articles-86552_archivo_01.pdf",
+        "https://www.smartnfc.cl/",
+        "https://www.temu.com/cl-en/nfc-215-s.html",
+        "https://www.tuk.cl/es-cl/collections/todos-los-productos"
       ]
     },
     {
@@ -118,39 +133,45 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
+      "index": 2,
+      "stage": "normalization",
+      "outcome": "accepted",
+      "reasons": [],
+      "changes": [
+        "contrary_evidence:list_sanitized",
+        "major_risks:list_sanitized",
+        "unknowns:list_sanitized",
+        "falsification_conditions:list_sanitized",
+        "material_update:unknown_false"
+      ],
+      "grounded_sources": 2,
+      "retry_justified": false
+    },
+    {
       "stage": "critic",
-      "candidate_id": "opp_b5b7cce5448f80487092",
+      "candidate_id": "opp_01fd6e180cea78835f71",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 22,
+      "grounded_source_count": 13,
       "search_source_urls": [
-        "https://aipchile.dgac.gob.cl/dasa/aip_chile_con_contenido/ais/AIP-CHILE%20VOL%20I/AIP%20CHILE%20VOL%20I%20-%20Edicion%20Completa%20Incluye%20AMDT%2068%20con%20SUP%20S02-26%20S18-26.pdf",
-        "https://docsapi.co/resources/blogs/paddleocr-vs-tesseract-vs-docsapi",
-        "https://docuocr.com/ocr-accuracy-comparison",
-        "https://github.com/megemini/PaddleOCR-VL-KIE/blob/main/README.md",
-        "https://levelup.gitconnected.com/the-ocr-benchmarking-saga-of-17-engines-85c3ef7fac06",
-        "https://ocrrank.com/benchmark",
-        "https://planet-ai.com/wp-content/uploads/2025/03/Update-Whitepaper_OCR-Benchmark_PLANET-AI_EN_final.pdf",
-        "https://sxf.si/research/invoice-ocr-benchmark/",
-        "https://sxf.si/research/invoice-ocr-benchmark/",
-        "https://vantegrate.com/en/comparisons/intelligent-document-processing-software",
-        "https://virtualfile.cl/En/productos/web%20DC%20English/imagenes/Informativo%20DC-en.pdf",
-        "https://www.sii.cl/factura_electronica/factura_mercado/modelo_operacion.pdf",
-        "https://www.sii.cl/home_factura/fasciculo_factura_completa.pdf",
-        "https://www.sii.cl/mipyme/index.html",
-        "https://www.sii.cl/normativa_legislacion/resoluciones/2020/reso163.pdf",
-        "https://www.sii.cl/portales/facturaelectronica_inf/preparacion_fe016.html",
-        "https://www.sii.cl/portales/facturaelectronica_inf/preparacion_fe016.html",
-        "https://www.sii.cl/preguntas_frecuentes/factura_electronica/001_003_6625.htm",
-        "https://www.sii.cl/servicios_online/1039-emp_prov_fe-1184.html",
-        "https://www.tecnologix.com/solutions/invoice-automation",
-        "https://www.youtube.com/watch?v=VqsjQYXqSHM",
-        "https://www.youtube.com/watch?v=XDdWvXH-eVo"
+        "https://nfctech.cl/",
+        "https://nfctech.cl/preguntas-frecuentes.html",
+        "https://nfctech.cl/tarjetas-nfc-resenas-google",
+        "https://puntua.cl/guias/tarjeta-nfc-google-reviews-chile",
+        "https://reviewstandapp.com/",
+        "https://support.google.com/business/answer/14114287?hl=en-US-1",
+        "https://support.google.com/business/answer/7400114?hl=en-11",
+        "https://tucalificacion.cl/",
+        "https://vluetechservices.cl/catalogo/tarjetas-nfc-resenas/",
+        "https://www.comecomida.cl/",
+        "https://www.larefactoria.cl/placas-nfc",
+        "https://www.pluspoint.io/blog/how-restaurant-groups-get-more-google-reviews",
+        "https://www.societyformarketingadvances.org/_files/ugd/080efa_4fa6a9c43b2a4e05b6892d48c0c7e7b4.pdf"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_b5b7cce5448f80487092",
+      "candidate_id": "opp_01fd6e180cea78835f71",
       "coercions": []
     }
   ],
@@ -158,30 +179,30 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 149,
-      "cache_write_tokens": 5428,
+      "reasoning_tokens": 256,
+      "cache_write_tokens": 5753,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0144172,
+      "cumulative_cost_usd": 0.02727285,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13589,
+      "input_tokens": 22356,
       "cached_tokens": 0,
-      "output_tokens": 1190,
-      "web_search_calls": 1,
-      "estimated_cost_usd": 0.0144172
+      "output_tokens": 2095,
+      "web_search_calls": 2,
+      "estimated_cost_usd": 0.02727285
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 112,
-      "cache_write_tokens": 5148,
+      "reasoning_tokens": 97,
+      "cache_write_tokens": 5318,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0287336,
+      "cumulative_cost_usd": 0.04172015,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13521,
+      "input_tokens": 13533,
       "cached_tokens": 0,
-      "output_tokens": 1129,
+      "output_tokens": 1229,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0143164
+      "estimated_cost_usd": 0.0144473
     }
   ]
 }

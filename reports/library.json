@@ -21273,6 +21273,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2027-01-01T21:57:42.340737+00:00",
+      "discovery_lens": "energy_localization",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Reports 19% electricity curtailment in 2024 and 1,355 MW/5,162 MWh of battery storage operating in Chile by May 2025, supporting a concrete congestion/storage diligence problem.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "Reducing curtailment in Chile: key to unlocking the full potential of renewable energy",
+          "url": "https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf"
+        },
+        {
+          "claim": "Chile's Ministry of Energy describes the regulatory harmonization process for PMGD connection, injection valuation, stabilization mechanisms, operation and storage following the 2022 storage law.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Modificaciones al Reglamento D.S. 88 para Medios de Generación de Pequeña Escala",
+          "url": "https://energia.gob.cl/consultas-publicas/modificaciones-al-reglamento-ds-88-para-medios-de-generacion-de-pequena-escala"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.79,
+      "falsification_conditions": [],
+      "geography": "Chile, especially northern solar regions and distribution-constrained nodes",
+      "id": "opp_956d322562eeee07a37b",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2027-01-01T21:57:42.446426+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Select one public PMGD or solar project from Chilean permitting, company or grid records; build a 5–10 page screening memo using public connection, generation, tariff and regulatory data; then send it to 10 identifiable project owners, engineering firms or storage developers asking whether the memo resolves a current diligence task and whether they would pay for one more site. Do not claim authorization to broker electricity or sell securities. Falsify if public data cannot produce a decision-useful site list, if recipients will not validate the identified constraint, or if no party requests a paid follow-up. Before any commercial transaction, confirm licensing, confidentiality and referral terms with qualified Chilean counsel.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A small operator can test a narrow information-and-deal-flow asset rather than finance or own batteries: a verified screening pack identifying existing PMGD/solar sites, connection constraints, storage eligibility questions, hourly-price exposure and required engineering/regulatory diligence. The possible cash-flow source is a documented paid feasibility or referral/transaction-support engagement from an existing asset owner or developer, but no buyer, fee or success probability is established by the evidence.",
+      "title": "Site-screening and transaction diligence for solar-plus-storage at Chilean congestion nodes",
+      "type": "service_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Potentially sell a fixed-scope site-screening/data-room preparation service or obtain a disclosed referral fee only if a counterparty independently agrees in writing. The evidence supports a real regulatory and grid problem, not a guaranteed battery arbitrage return, project approval or investment yield.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-12T05:45:27.083099+00:00",
       "discovery_lens": "cost_curve",
       "estimated_capital": "",
@@ -22136,13 +22190,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2027-01-01T12:11:03.679287+00:00",
+  "generated_at": "2027-01-01T21:57:55.695680+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 207,
+  "rejected_excluded": 209,
   "reviewed_cards": 130,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 527,
-  "watch": 320
+  "total_distinct_opportunities": 530,
+  "watch": 321
 }
