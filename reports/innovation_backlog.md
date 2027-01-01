@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 319
+Candidates: 320
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -820,6 +820,18 @@ Candidates: 319
 - Possible initial budget:
 - Source URLs: https://www.energy.gov/articles/energy-department-announces-500-million-strengthen-domestic-critical-materials-processing; https://www.energy.gov/cmei/manufacturing/battery-manufacturing-and-recycling-grants
 
+## Transformer specification and interchangeability intelligence for small utilities and electrical distributors
+- Status: watch | energy_infrastructure
+- Current idea: A narrowly scoped, continuously maintained catalog mapping utility specifications, transformer families, acceptable substitutes, lead times, and supplier availability could reduce procurement search time and identify feasible alternatives during shortages. The evidence supports a procurement-information wedge, not an assumption that utilities will buy a new software product.
+- Potential economic capture: Sell a paid pilot or data subscription to an electrical distributor, engineering-procurement contractor, or small utility for a specific equipment class and geography; alternatively license structured specification mappings to an existing industrial procurement platform. Price, conversion rate, and buyer willingness are unknown and must be tested.
+- **Research routes to test (NOT validated claims):**
+  - Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.
+  - Compare owned asset, installer/distributor and project-finance participation.
+  - Verify permits and installed net payback under conservative power price scenarios.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.energy.gov/oe/articles/insights-secure-distribution-transformer-supply-chains; https://www.energy.gov/oe/distribution-transformers
+
 ## AI and data-center growth are making electricity and grid access a binding cost constraint
 - Status: watch | general
 - Current idea: The scarce input for AI and digital infrastructure is increasingly not only compute hardware but also reliable, rapidly connectable power and transmission capacity. This changes site selection, financing, project timelines and the economics of flexible or distributed generation.
@@ -1527,6 +1539,18 @@ Candidates: 319
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
+
+## Chile Open Finance API conformance and test harness for early participants
+- Status: watch | open_finance_chile
+- Current idea: A tightly defined test harness and evidence pack could help prospective participants test API integrations, consent flows, directory interoperability, uptime measurement, and required operational documentation before the system enters force. The regulatory timetable is a catalyst, but no buyer, fee, or purchasing obligation is established by the evidence.
+- Potential economic capture: Offer a fixed-scope pre-compliance test engagement or reusable automated test suite to a prospective PSBI, PSIP, or financial institution. The defensible asset would be versioned test cases, synthetic fixtures, implementation checklists, and audit-ready test evidence—not generic consulting.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System
 
 ## Chile Open Finance API conformance test harness for regulated participants
 - Status: watch | open_finance_chile
@@ -2691,18 +2715,6 @@ Candidates: 319
 - Critical gaps: Whether Chilean fintechs, banks, payment institutions, software vendors, or external certifiers will pay for a third-party harness rather than use ATENA, internal QA, or consultants.; The number of entities expected to participate and the proportion that will buy external tooling.; Whether ATENA exposes sufficient APIs, test cases, test data, reports, or automation interfaces for a private harness to integrate usefully.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/prensa/615/articles-99098_doc_pdf.pdf; https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2025071034&seq=1
-
-## On-premise Spanish document-to-structured-data pack for Chilean invoices and import records
-- Status: watch | open_finance_chile
-- Current idea: A small operator can assemble a reproducible, locally hosted extraction pack for Spanish invoices, customs documents, bank statements, or supplier quotes, reducing manual transcription in a narrowly defined workflow. The evidence supports technical feasibility and licensing, but does not prove extraction accuracy on Chilean documents or willingness to pay.
-- Potential economic capture: Fixed-price installation, a reusable template/schema, or a downloadable document-processing package for one document class. This is not evidence for a generic AI agency or ongoing manual data-entry service; payment and buyer identity remain to be validated.
-- **Research routes to test (NOT validated claims):**
-  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
-  - Check license perimeter, API access, legal compliance and competitor pricing.
-  - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://github.com/PaddlePaddle/PaddleOCR; https://github.com/apache/tika
 
 ## Open-finance conformance test asset for Chilean participants
 - Status: watch | open_finance_chile

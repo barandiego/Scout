@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2027-01-01T01:12:42.433096+00:00
+Generated: 2027-01-01T12:11:03.141964+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['underserved_buyers', 'seller_supply_gap', 'chile_technology_import']
-- raw_candidates: 1
-- parseable_candidates: 1
-- normalized_candidates: 1
+- lenses: ['early_adoption_investing', 'market_positioning', 'asset_ownership']
+- raw_candidates: 2
+- parseable_candidates: 2
+- normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 2
+- grounded_sources: 4
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 1
+- judge_attempts: 0
 - critic_reviews: 1
-- judge_reviews: 1
+- judge_reviews: 0
 - survivors: 0
-- watches: 0
+- watches: 2
 - rejected: 1
 - errors_by_stage: {}
 - rejection_reasons: {}
-- cost_usd: 0.0443305
+- cost_usd: 0.0287336
 - cost_uncertain: False
-- budget_remaining_usd: 0.0356695
+- budget_remaining_usd: 0.0512664
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,8 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Low-cost crop-specific robotics integration for growers priced out of full autonomous systems: deferred_by_review_cap
-- ATENA interoperability test harness for Chilean financial institutions: deferred_by_review_cap
 - Semiconductor-test exposure through Teradyne with a dated AI-driven demand inflection: deferred_by_review_cap
 - Independent technical integration around Chilean agricultural robotics and automation deployments: deferred_by_review_cap
 - Open-finance implementation testing and data-quality tooling for Chilean fintechs: deferred_by_review_cap
@@ -51,13 +49,15 @@ No survivors. Scout does not manufacture a daily winner.
 - KBR/Trinzic spin-off event with a defined January 4, 2027 separation catalyst: The January 4, 2027 Trinzic separation and $500 million notes financing are supported by primary SEC/company materials in the supplied provenance, and the named parent security (KBR) is an accessible listed company. This is therefore a legitimate, time-bounded research situation rather than a promotional-claim thesis. However, it does not yet establish an investable differentiation: the distribution ratio, dates, when-issued trading and financing are public; no risked intrinsic values, current parent/when-issued pricing relationship, liquidity data, borrow terms, or friction-adjusted expected value are supplied. The catalyst is imminent rather than stale, but much of the mechanical event is likely anticipated. Retained 19.9% Trinzic ownership and its possible monetization create a meaningful supply-overhang uncertainty, while standalone leverage, corporate costs, contract/customer concentration, and cash-flow economics remain insufficiently quantified. Survivor status is appropriate only as HQ-worthy pre-event and post-event research, not as an endorsement of a trade.
 - Interconnection-queue readiness and withdrawal-risk data product for battery and generation developers: deferred_by_review_cap
 - Brokered robotic weeding trial for high-value vegetable farms: deferred_by_review_cap
+- Transformer specification and interchangeability intelligence for small utilities and electrical distributors: deferred_by_review_cap
+- Chile Open Finance API conformance and test harness for early participants: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
-    "research_queue_unreviewed=171"
+    "deep_review_lane=backlog",
+    "research_queue_unreviewed=172"
   ],
   "stages": [
     {
@@ -65,28 +65,26 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 20,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://3dimestudio.cl/catalogo/coleccion-corporativa",
-        "https://cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9c4909e02f8531edb9eae4566db8bf50VFdwQmVVNUVRVE5OUkUwd1QwUlpORTFSUFQwPQ%3D%3D&secuencia=-1&t=1775290234",
-        "https://flowstatechile.com/",
-        "https://pymevisible.cl/productos",
-        "https://vextro.cl/pages/llaveros-nfc",
-        "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2025/07/26/falabella-dejo-argentina-pero-los-argentinos-no-se-van-de-ella-la-estrategia-para-atraerlos-a-chile.shtml",
-        "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2025/07/26/falabella-dejo-argentina-pero-los-argentinos-no-se-van-de-ella-la-estrategia-para-atraerlos-a-chile.shtml",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
+        "https://arpa-e.energy.gov/sites/default/files/2026-02/Andre%20Pereira%20-%20cleared%20for%20posting.pdf",
+        "https://exchange.energy.gov/FileContent.aspx?FileID=58b15a3d-6019-4be2-88a1-f4bad58f7af3",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
         "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
-        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
         "https://www.cmfchile.cl/portal/prensa/625/articles-115800_doc_pdf.pdf?ts=1797967053",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-86336_doc_pdf.pdf?ts=1729632042",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-115601_doc_pdf.pdf?ts=1797017913",
         "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9c4909e02f8531edb9eae4566db8bf50VFdwQmVVNUVRVE5OUkUwd1QwUlpORTFSUFQwPQ%3D%3D&secuencia=-1&t=1774405444",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
-        "https://www.emol.com/noticias/Economia/2025/07/27/1173181/chile-argentina-comercio.html",
-        "https://www.emol.com/noticias/Economia/2025/07/27/1173181/chile-argentina-comercio.html",
-        "https://www.tuk.cl/es-cl"
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-92466.html",
+        "https://www.energy.gov/cmei/articles/doe-issues-request-information-rfi-energy-conservation-standards-distribution",
+        "https://www.energy.gov/oe/articles/insights-secure-distribution-transformer-supply-chains",
+        "https://www.energy.gov/oe/articles/strengthening-americas-grid-supply-chain",
+        "https://www.energy.gov/oe/distribution-transformer-webinar-text-alternative",
+        "https://www.energy.gov/oe/distribution-transformer-webinar-text-alternative?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.energy.gov/oe/distribution-transformers",
+        "https://www.energy.gov/oe/supply-chain-and-market-analysis",
+        "https://www.energy.gov/sites/default/files/2026-03/Distribution-Transformer-Convening-Webinar-Transcript.pdf"
       ]
     },
     {
@@ -105,57 +103,54 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
+      "index": 1,
+      "stage": "normalization",
+      "outcome": "accepted",
+      "reasons": [],
+      "changes": [
+        "contrary_evidence:list_sanitized",
+        "major_risks:list_sanitized",
+        "unknowns:list_sanitized",
+        "falsification_conditions:list_sanitized",
+        "material_update:unknown_false"
+      ],
+      "grounded_sources": 2,
+      "retry_justified": false
+    },
+    {
       "stage": "critic",
-      "candidate_id": "opp_1bcbe479e83827192040",
+      "candidate_id": "opp_b5b7cce5448f80487092",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 24,
+      "grounded_source_count": 22,
       "search_source_urls": [
-        "https://apnews.com/article/9cd572008bff9a1d9198d48a73550023",
-        "https://cdn.modyo.cloud/uploads/bbb9df4a-50a0-4572-8a43-45f127c16cda/original/Integrated_Report_2025.pdf",
-        "https://elpais.com/chile/2025-03-10/el-turismo-de-compras-de-los-argentinos-da-una-bocanada-de-aire-al-comercio-chileno.html",
-        "https://nuevomundosj.com.ar/wp-content/uploads/2025/01/1081-NUEVO-MUNDO-29-01-2025.pdf",
-        "https://www.anda.cl/wp-content/uploads/2025/03/revista-marzo-abril-2025.pdf",
-        "https://www.clarin.com/newsletter/template/0HNroCyh6",
-        "https://www.larepublica.net/noticia/como-chile-se-convirtio-en-el-shopping-de-cada-vez-mas-compradores-argentinos",
-        "https://www.latercera.com/pulso-pm/noticia/el-comercio-en-los-andes-sube-en-torno-a-30-impulsado-por-la-visita-de-argentinos/UQGVVGG6OZATNLXSVV7MNRA56Y/",
-        "https://www.litoralpress.cl/SimbiuPDF/2025/01/11/5629790.pdf",
-        "https://www.litoralpress.cl/SimbiuPDF/2025/02/03/5683891.pdf",
-        "https://www.litoralpress.cl/SimbiuPDF/2025/04/18/5850845.pdf",
-        "https://www.losandes.com.ar/economia/la-nueva-apertura-el-outlet-chileno-que-esta-cerca-mendoza-y-es-buscado-sus-marcas-y-precios-bajos-n5950474",
-        "https://www.losandes.com.ar/sociedad/fin-semana-xl-cual-es-el-mall-chileno-mas-cercano-mendoza-ir-comprar-y-que-negocios-hay-n5941819",
-        "https://www.losandes.com.ar/sociedad/repuntan-los-tours-compras-chile-las-fiestas-pero-mas-tibieza-que-otros-anos-cuanto-cuestan-n6017478",
-        "https://www.losandes.com.ar/turismo/arranco-el-verano-vina-y-renaca-viaje-bus-clima-ideal-y-oportunidades-compra-mendocinos-n6017963",
-        "https://www.mdzol.com/sociedad/2024/5/11/tour-de-compras-como-es-la-modalidad-que-cada-vez-crece-mas-cuanto-cuesta-viajar-chile-426730.html/amp",
-        "https://www.reddit.com/r/Mendoza/comments/1berzva",
-        "https://www.reddit.com/r/Mendoza/comments/1fi1ix2",
-        "https://www.reddit.com/r/Santiago/comments/1cvcsgd",
-        "https://www.sii.cl/preguntas_frecuentes/impuestos_mensuales/001_130_5638.htm",
-        "https://www.sitioandino.com.ar/economia/chile-impulsa-dos-mega-centros-comerciales-cerca-mendoza-y-apunta-al-turismo-argentino-n5724218",
-        "https://www.welcomeargentina.com/mendoza/cross-shopping-chile.html",
-        "https://www.youtube.com/watch?v=7wxAyB7JYOQ",
-        "https://www.youtube.com/watch?v=xFJZRMyWCA4"
+        "https://aipchile.dgac.gob.cl/dasa/aip_chile_con_contenido/ais/AIP-CHILE%20VOL%20I/AIP%20CHILE%20VOL%20I%20-%20Edicion%20Completa%20Incluye%20AMDT%2068%20con%20SUP%20S02-26%20S18-26.pdf",
+        "https://docsapi.co/resources/blogs/paddleocr-vs-tesseract-vs-docsapi",
+        "https://docuocr.com/ocr-accuracy-comparison",
+        "https://github.com/megemini/PaddleOCR-VL-KIE/blob/main/README.md",
+        "https://levelup.gitconnected.com/the-ocr-benchmarking-saga-of-17-engines-85c3ef7fac06",
+        "https://ocrrank.com/benchmark",
+        "https://planet-ai.com/wp-content/uploads/2025/03/Update-Whitepaper_OCR-Benchmark_PLANET-AI_EN_final.pdf",
+        "https://sxf.si/research/invoice-ocr-benchmark/",
+        "https://sxf.si/research/invoice-ocr-benchmark/",
+        "https://vantegrate.com/en/comparisons/intelligent-document-processing-software",
+        "https://virtualfile.cl/En/productos/web%20DC%20English/imagenes/Informativo%20DC-en.pdf",
+        "https://www.sii.cl/factura_electronica/factura_mercado/modelo_operacion.pdf",
+        "https://www.sii.cl/home_factura/fasciculo_factura_completa.pdf",
+        "https://www.sii.cl/mipyme/index.html",
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2020/reso163.pdf",
+        "https://www.sii.cl/portales/facturaelectronica_inf/preparacion_fe016.html",
+        "https://www.sii.cl/portales/facturaelectronica_inf/preparacion_fe016.html",
+        "https://www.sii.cl/preguntas_frecuentes/factura_electronica/001_003_6625.htm",
+        "https://www.sii.cl/servicios_online/1039-emp_prov_fe-1184.html",
+        "https://www.tecnologix.com/solutions/invoice-automation",
+        "https://www.youtube.com/watch?v=VqsjQYXqSHM",
+        "https://www.youtube.com/watch?v=XDdWvXH-eVo"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_1bcbe479e83827192040",
-      "coercions": [
-        "critic_case",
-        "contrary_evidence"
-      ]
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_1bcbe479e83827192040",
-      "response_status": "completed",
-      "incomplete_reason": "",
-      "grounded_source_count": 0,
-      "search_source_urls": []
-    },
-    {
-      "stage": "judge",
-      "candidate_id": "opp_1bcbe479e83827192040",
+      "candidate_id": "opp_b5b7cce5448f80487092",
       "coercions": []
     }
   ],
@@ -163,44 +158,30 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 294,
-      "cache_write_tokens": 5265,
+      "reasoning_tokens": 149,
+      "cache_write_tokens": 5428,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.01410165,
+      "cumulative_cost_usd": 0.0144172,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13330,
+      "input_tokens": 13589,
       "cached_tokens": 0,
-      "output_tokens": 977,
+      "output_tokens": 1190,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01410165
+      "estimated_cost_usd": 0.0144172
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 132,
-      "cache_write_tokens": 5597,
+      "reasoning_tokens": 112,
+      "cache_write_tokens": 5148,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0293935,
+      "cumulative_cost_usd": 0.0287336,
       "model": "gpt-5.6-luna",
-      "input_tokens": 14008,
+      "input_tokens": 13521,
       "cached_tokens": 0,
-      "output_tokens": 1842,
+      "output_tokens": 1129,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.01529185
-    },
-    {
-      "stage": "judge",
-      "available": true,
-      "reasoning_tokens": 104,
-      "cache_write_tokens": 3462,
-      "accounting_notes": [],
-      "cumulative_cost_usd": 0.0443305,
-      "model": "gpt-5.6-terra",
-      "input_tokens": 3465,
-      "cached_tokens": 0,
-      "output_tokens": 523,
-      "web_search_calls": 0,
-      "estimated_cost_usd": 0.014937
+      "estimated_cost_usd": 0.0143164
     }
   ]
 }

@@ -16305,6 +16305,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2027-01-01T12:10:49.170468+00:00",
+      "discovery_lens": "market_positioning",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF says ATENA enables institutions to test technical standards, directory interoperability, and business models before the Open Finance System enters into force.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox for the implementation of the Open Finance System",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html"
+        },
+        {
+          "claim": "CMF describes proposed NCG 514 changes, including API-field simplification, availability and uptime disclosures, risk-management reporting, and the unchanged July 3, 2027 starting date.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF publishes for consultation regulation on technical, regulatory adjustments to Open Finance System",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.84,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_dfd85f4a852dce8211c4",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2027-01-01T12:10:49.324960+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use only CMF-published specifications and ATENA-accessible materials. Build a minimal local harness for one API flow using synthetic data, then run it against publicly available documentation or the sandbox if access is available. Send a short demonstration to named prospective participant organizations or their technical vendors and ask for a paid discovery or permission to run a controlled test. Verify current NCG 514 requirements and sandbox access conditions before claiming compliance. If no organization agrees to a paid pilot or provides access, stop.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A tightly defined test harness and evidence pack could help prospective participants test API integrations, consent flows, directory interoperability, uptime measurement, and required operational documentation before the system enters force. The regulatory timetable is a catalyst, but no buyer, fee, or purchasing obligation is established by the evidence.",
+      "title": "Chile Open Finance API conformance and test harness for early participants",
+      "type": "compliance_asset_and_test_harness",
+      "unknowns": [],
+      "value_capture_mechanism": "Offer a fixed-scope pre-compliance test engagement or reusable automated test suite to a prospective PSBI, PSIP, or financial institution. The defensible asset would be versioned test cases, synthetic fixtures, implementation checklists, and audit-ready test evidence—not generic consulting.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-22T15:55:36.008008+00:00",
       "discovery_lens": "chile_technology_import",
       "estimated_capital": "",
@@ -19923,60 +19977,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-11-02T17:48:27.013875+00:00",
-      "discovery_lens": "ai_open_source",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "The repository describes PDF/image-to-structured-data extraction, multilingual support, and an Apache-2.0 license.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "PaddleOCR GitHub repository",
-          "url": "https://github.com/PaddlePaddle/PaddleOCR"
-        },
-        {
-          "claim": "Apache Tika extracts metadata and text from more than a thousand file types and supports structured recursive extraction and Markdown output for document-processing pipelines.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "Apache Tika GitHub repository",
-          "url": "https://github.com/apache/tika"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.82,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_b5b7cce5448f80487092",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-11-02T17:48:27.100421+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Select one document class, such as Chilean supplier invoices or import declarations. Test 50 legally obtained sample documents using PaddleOCR and Tika, record field-level accuracy and processing cost, and publish the schema plus error report. Offer a fixed-scope pilot to publicly identifiable accounting, import, or procurement software vendors or small firms only after confirming that the open-source licenses and any model/data terms permit the intended distribution. Falsify if fewer than 90% of required fields can be extracted without manual correction, or if three target operators will not provide sample documents or a paid pilot commitment.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A small operator can assemble a reproducible, locally hosted extraction pack for Spanish invoices, customs documents, bank statements, or supplier quotes, reducing manual transcription in a narrowly defined workflow. The evidence supports technical feasibility and licensing, but does not prove extraction accuracy on Chilean documents or willingness to pay.",
-      "title": "On-premise Spanish document-to-structured-data pack for Chilean invoices and import records",
-      "type": "reusable_software_tool",
-      "unknowns": [],
-      "value_capture_mechanism": "Fixed-price installation, a reusable template/schema, or a downloadable document-processing package for one document class. This is not evidence for a generic AI agency or ongoing manual data-entry service; payment and buyer identity remain to be validated.",
-      "verified_sales": null,
-      "vertical": "open_finance_chile",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-16T17:56:28.058530+00:00",
       "discovery_lens": "remote_paid_evaluation",
       "estimated_capital": "",
@@ -22029,6 +22029,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2027-01-01T12:10:49.169559+00:00",
+      "discovery_lens": "asset_ownership",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "DOE describes transformer shortages, import dependence, many design variants, and the need for common configurations and clearer demand signals.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Insights to Secure Distribution Transformer Supply Chains",
+          "url": "https://www.energy.gov/oe/articles/insights-secure-distribution-transformer-supply-chains"
+        },
+        {
+          "claim": "DOE documents an industry working group and resources intended to identify component-family interchangeability and reduce utility transformer SKUs.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Distribution Transformers",
+          "url": "https://www.energy.gov/oe/distribution-transformers"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [],
+      "geography": "United States",
+      "id": "opp_df3b01727f39bc75444c",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2027-01-01T12:10:49.324737+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Start with one transformer class and one state or utility territory. Manually collect public utility specifications, DOE interchangeability resources, distributor catalogs, and manufacturer datasheets into a normalized spreadsheet. Contact a small number of publicly listed utility procurement or distributor contacts with a sample showing one specification and documented substitute options. Ask whether they would pay for a bounded procurement search or data export before building software. Do not hold inventory or represent substitutes as approved until the buyer or utility confirms acceptability.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrowly scoped, continuously maintained catalog mapping utility specifications, transformer families, acceptable substitutes, lead times, and supplier availability could reduce procurement search time and identify feasible alternatives during shortages. The evidence supports a procurement-information wedge, not an assumption that utilities will buy a new software product.",
+      "title": "Transformer specification and interchangeability intelligence for small utilities and electrical distributors",
+      "type": "dataset_and_procurement_workflow",
+      "unknowns": [],
+      "value_capture_mechanism": "Sell a paid pilot or data subscription to an electrical distributor, engineering-procurement contractor, or small utility for a specific equipment class and geography; alternatively license structured specification mappings to an existing industrial procurement platform. Price, conversion rate, and buyer willingness are unknown and must be tested.",
+      "verified_sales": null,
+      "vertical": "energy_infrastructure",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-14T11:13:44.576089+00:00",
       "discovery_lens": "ai_open_source",
       "estimated_capital": "",
@@ -22082,13 +22136,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2027-01-01T01:12:42.919506+00:00",
+  "generated_at": "2027-01-01T12:11:03.679287+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 206,
+  "rejected_excluded": 207,
   "reviewed_cards": 130,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 525,
-  "watch": 319
+  "total_distinct_opportunities": 527,
+  "watch": 320
 }

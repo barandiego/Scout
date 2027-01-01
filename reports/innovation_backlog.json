@@ -2520,6 +2520,42 @@
     },
     {
       "capital_required_unverified_estimate": "",
+      "category": "energy_infrastructure",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Start with one transformer class and one state or utility territory. Manually collect public utility specifications, DOE interchangeability resources, distributor catalogs, and manufacturer datasheets into a normalized spreadsheet. Contact a small number of publicly listed utility procurement or distributor contacts with a sample showing one specification and documented substitute options. Ask whether they would pay for a bounded procurement search or data export before building software. Do not hold inventory or represent substitutes as approved until the buyer or utility confirms acceptability.",
+      "current_thesis": "A narrowly scoped, continuously maintained catalog mapping utility specifications, transformer families, acceptable substitutes, lead times, and supplier availability could reduce procurement search time and identify feasible alternatives during shortages. The evidence supports a procurement-information wedge, not an assumption that utilities will buy a new software product.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "United States",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Transformer specification and interchangeability intelligence for small utilities and electrical distributors",
+      "opportunity_id": "opp_df3b01727f39bc75444c",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Identify a specific off-taker, grid bottleneck or paying industrial load in Chile.",
+        "Compare owned asset, installer/distributor and project-finance participation.",
+        "Verify permits and installed net payback under conservative power price scenarios."
+      ],
+      "supporting_source_urls": [
+        "https://www.energy.gov/oe/articles/insights-secure-distribution-transformer-supply-chains",
+        "https://www.energy.gov/oe/distribution-transformers"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Sell a paid pilot or data subscription to an electrical distributor, engineering-procurement contractor, or small utility for a specific equipment class and geography; alternatively license structured specification mappings to an existing industrial procurement platform. Price, conversion rate, and buyer willingness are unknown and must be tested.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
       "category": "general",
       "commercially_validated": false,
       "competition_confirmed": false,
@@ -4760,6 +4796,42 @@
       ],
       "time_horizon_unverified_estimate": "",
       "value_capture_claim": "A small operator could sell a narrowly defined implementation artifact—such as automated contract tests for account, balance and transaction endpoints plus consent and error-path evidence—to an identified prospective participant or integration vendor. No buyer, price or recurring revenue is established by the evidence.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
+      "current_participation_path": "Use only CMF-published specifications and ATENA-accessible materials. Build a minimal local harness for one API flow using synthetic data, then run it against publicly available documentation or the sandbox if access is available. Send a short demonstration to named prospective participant organizations or their technical vendors and ask for a paid discovery or permission to run a controlled test. Verify current NCG 514 requirements and sandbox access conditions before claiming compliance. If no organization agrees to a paid pilot or provides access, stop.",
+      "current_thesis": "A tightly defined test harness and evidence pack could help prospective participants test API integrations, consent flows, directory interoperability, uptime measurement, and required operational documentation before the system enters force. The regulatory timetable is a catalyst, but no buyer, fee, or purchasing obligation is established by the evidence.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance API conformance and test harness for early participants",
+      "opportunity_id": "opp_dfd85f4a852dce8211c4",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Offer a fixed-scope pre-compliance test engagement or reusable automated test suite to a prospective PSBI, PSIP, or financial institution. The defensible asset would be versioned test cases, synthetic fixtures, implementation checklists, and audit-ready test evidence—not generic consulting.",
       "willingness_to_pay_confirmed": false
     },
     {
@@ -8529,42 +8601,6 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Select one document class, such as Chilean supplier invoices or import declarations. Test 50 legally obtained sample documents using PaddleOCR and Tika, record field-level accuracy and processing cost, and publish the schema plus error report. Offer a fixed-scope pilot to publicly identifiable accounting, import, or procurement software vendors or small firms only after confirming that the open-source licenses and any model/data terms permit the intended distribution. Falsify if fewer than 90% of required fields can be extracted without manual correction, or if three target operators will not provide sample documents or a paid pilot commitment.",
-      "current_thesis": "A small operator can assemble a reproducible, locally hosted extraction pack for Spanish invoices, customs documents, bank statements, or supplier quotes, reducing manual transcription in a narrowly defined workflow. The evidence supports technical feasibility and licensing, but does not prove extraction accuracy on Chilean documents or willingness to pay.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "Chile",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "On-premise Spanish document-to-structured-data pack for Chilean invoices and import records",
-      "opportunity_id": "opp_b5b7cce5448f80487092",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
-        "Check license perimeter, API access, legal compliance and competitor pricing.",
-        "Test buyer procurement and technical access before writing integration infrastructure."
-      ],
-      "supporting_source_urls": [
-        "https://github.com/PaddlePaddle/PaddleOCR",
-        "https://github.com/apache/tika"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Fixed-price installation, a reusable template/schema, or a downloadable document-processing package for one document class. This is not evidence for a generic AI agency or ongoing manual data-entry service; payment and buyer identity remain to be validated.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "open_finance_chile",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Lowest-cost falsification: use only the CMF-published technical material and developer-portal information to build a small local validator for one documented message flow; publish a technical demo and contact named implementation teams or vendors identified through public company materials, asking whether they would pay for a $0-to-low-cost pilot or provide a sample conformance problem. Do not represent the tool as CMF-approved, certification, legal advice, or access to regulated data. Kill the test if the specifications are inaccessible, unstable, insufficiently detailed for automated validation, or no implementation team agrees to evaluate a pilot.",
       "current_thesis": "A small operator could test demand for a narrowly defined automated conformance harness: request/response fixtures, schema validation, consent-flow checks, payment-initiation test cases, and evidence export for internal engineering or vendor acceptance. This is not evidence that regulated entities will buy it or that certification authority exists.",
       "founder_hours_initial_unverified_estimate": "",
@@ -12102,7 +12138,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2027-01-01T01:12:43.152925+00:00",
+  "generated_at": "2027-01-01T12:11:03.935647+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

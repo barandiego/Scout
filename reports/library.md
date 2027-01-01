@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2027-01-01T01:12:42.919506+00:00
+Generated: 2027-01-01T12:11:03.679287+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 319 (0 HQ survivors, 319 watches)
-- Rejected opportunities excluded: 206
+- Active research: 320 (0 HQ survivors, 320 watches)
+- Rejected opportunities excluded: 207
 - Critic-and-judge reviewed: 130
 - Autonomous execution authorization: 0
 
@@ -2133,6 +2133,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
 
+### Chile Open Finance API conformance and test harness for early participants [opp_dfd85f4a852dce8211c4]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A tightly defined test harness and evidence pack could help prospective participants test API integrations, consent flows, directory interoperability, uptime measurement, and required operational documentation before the system enters force. The regulatory timetable is a catalyst, but no buyer, fee, or purchasing obligation is established by the evidence.
+- Value capture: Offer a fixed-scope pre-compliance test engagement or reusable automated test suite to a prospective PSBI, PSIP, or financial institution. The defensible asset would be versioned test cases, synthetic fixtures, implementation checklists, and audit-ready test evidence—not generic consulting.
+- Participation hypothesis: Use only CMF-published specifications and ATENA-accessible materials. Build a minimal local harness for one API flow using synthetic data, then run it against publicly available documentation or the sandbox if access is available. Send a short demonstration to named prospective participant organizations or their technical vendors and ask for a paid discovery or permission to run a controlled test. Verify current NCG 514 requirements and sandbox access conditions before claiming compliance. If no organization agrees to a paid pilot or provides a
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finan
+
 ### Chile Open Finance API conformance test harness for regulated participants [opp_d07e5129079383327c52]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
 - Thesis: Entities preparing to exchange financial data or initiate payments will need to validate API interoperability, consent handling, authentication, security controls and conformance before production participation.
@@ -2803,16 +2813,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.iea.org/reports/rare-earth-elements/executive-summary; https://www.iea.org/reports/critical-mineral-traceability-for-energy-and-economic-security/executive-summary
 
-### On-premise Spanish document-to-structured-data pack for Chilean invoices and import records [opp_b5b7cce5448f80487092]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: A small operator can assemble a reproducible, locally hosted extraction pack for Spanish invoices, customs documents, bank statements, or supplier quotes, reducing manual transcription in a narrowly defined workflow. The evidence supports technical feasibility and licensing, but does not prove extraction accuracy on Chilean documents or willingness to pay.
-- Value capture: Fixed-price installation, a reusable template/schema, or a downloadable document-processing package for one document class. This is not evidence for a generic AI agency or ongoing manual data-entry service; payment and buyer identity remain to be validated.
-- Participation hypothesis: Select one document class, such as Chilean supplier invoices or import declarations. Test 50 legally obtained sample documents using PaddleOCR and Tika, record field-level accuracy and processing cost, and publish the schema plus error report. Offer a fixed-scope pilot to publicly identifiable accounting, import, or procurement software vendors or small firms only after confirming that the open-source licenses and any model/data terms permit the intended distribution. Falsify if fewer than 90% of required fields can be extracted without manual
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://github.com/PaddlePaddle/PaddleOCR; https://github.com/apache/tika
-
 ### Online Data Analyst — Chile [opp_06ad2764bb9e96c3ccf8]
 - Status: WATCH_REQUIRES_VALIDATION | general | Chile
 - Thesis: This is a concrete application route for Chile-based local-knowledge and bilingual search-quality work, but the absence of public compensation and workload terms makes expected income unverified.
@@ -3192,6 +3192,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.bis.org/media-releases/20250624-next-generation-monetary-and-financial-system-takes-shape-based-tokenised-unified-ledger-bis; https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system
+
+### Transformer specification and interchangeability intelligence for small utilities and electrical distributors [opp_df3b01727f39bc75444c]
+- Status: WATCH_REQUIRES_VALIDATION | energy_infrastructure | United States
+- Thesis: A narrowly scoped, continuously maintained catalog mapping utility specifications, transformer families, acceptable substitutes, lead times, and supplier availability could reduce procurement search time and identify feasible alternatives during shortages. The evidence supports a procurement-information wedge, not an assumption that utilities will buy a new software product.
+- Value capture: Sell a paid pilot or data subscription to an electrical distributor, engineering-procurement contractor, or small utility for a specific equipment class and geography; alternatively license structured specification mappings to an existing industrial procurement platform. Price, conversion rate, and buyer willingness are unknown and must be tested.
+- Participation hypothesis: Start with one transformer class and one state or utility territory. Manually collect public utility specifications, DOE interchangeability resources, distributor catalogs, and manufacturer datasheets into a normalized spreadsheet. Contact a small number of publicly listed utility procurement or distributor contacts with a sample showing one specification and documented substitute options. Ask whether they would pay for a bounded procurement search or data export before building software. Do not hold inventory or represent substitutes as approv
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.energy.gov/oe/articles/insights-secure-distribution-transformer-supply-chains; https://www.energy.gov/oe/distribution-transformers
 
 ### Uncertainty-gated compute allocation benchmark for agentic workloads [opp_e11d955a445b8052f051]
 - Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Global, initially cloud-native software teams
