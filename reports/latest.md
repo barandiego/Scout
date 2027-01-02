@@ -1,28 +1,28 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2027-01-02T04:52:34.955583+00:00
+Generated: 2027-01-02T15:05:44.314054+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['wildcard', 'remote_paid_evaluation', 'inventoryless_product_validation']
-- raw_candidates: 3
-- parseable_candidates: 3
-- normalized_candidates: 3
+- lenses: ['fixed_scope_paid_research_asset', 'geographic_arbitrage', 'ai_open_source']
+- raw_candidates: 2
+- parseable_candidates: 2
+- normalized_candidates: 2
 - normalization_rejected: 0
-- grounded_sources: 6
+- grounded_sources: 5
 - duplicates_skipped: 0
 - critic_attempts: 1
 - judge_attempts: 1
 - critic_reviews: 1
 - judge_reviews: 1
 - survivors: 0
-- watches: 3
-- rejected: 1
+- watches: 2
+- rejected: 0
 - errors_by_stage: {}
-- rejection_reasons: {'not_actionable': 1}
-- cost_usd: 0.0439723
+- rejection_reasons: {}
+- cost_usd: 0.0453314
 - cost_uncertain: False
-- budget_remaining_usd: 0.0360277
+- budget_remaining_usd: 0.0346686
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,8 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Chile BESS congestion-and-curtailment screening service for renewable and industrial sites: deferred_by_review_cap
-- Chile SFA API conformance and consent-flow test harness for small participants: deferred_by_review_cap
 - Battery participation-readiness audit for small commercial demand-response assets: deferred_by_review_cap
 - Chile SFA payment-initiation integration adapter for recurring transfers: deferred_by_review_cap
 - Chile SFA API conformance harness for PSBI/PSIP integrations: The regulatory premise is adequately grounded in CMF primary materials: published technical specifications/developer tooling, ATENA testing activity, and a July 2027 effective date support a real pre-production integration need. A non-production conformance, regression, and audit-evidence tool does not inherently require access to customer financial data or operation as a regulated financial provider, so required API/data access is not yet a fatal blocker. However, the proposed generic harness has not established a defensible paid wedge because ATENA may already cover much of the same functional validation, final standards remain in consultation, and there is no evidence of a buyer, budget, procurement path, paid pilot, or willingness to pay for capabilities beyond the regulator sandbox and incumbent/internal teams. It survives only as a narrowly differentiated research hypothesis—not as a validated software opportunity. The viable wedge would need to be explicitly outside ATENA's native value, such as CI/CD release gating, version-diff monitoring, reusable negative-test packs, institution-specific regression suites, and exportable audit/release evidence for a named participant class.
@@ -51,13 +49,15 @@ No survivors. Scout does not manufacture a daily winner.
 - Site-screening and transaction diligence for solar-plus-storage at Chilean congestion nodes: deferred_by_review_cap
 - Chile-eligible Outlier AI evaluation application for software engineers: deferred_by_review_cap
 - Pre-production Open Finance integration testing wedge for Chilean fintech vendors: deferred_by_review_cap
+- Open-source AI inference cost-and-quality benchmark for narrow production workflows: deferred_by_review_cap
+- Chile Open Finance API conformance and consent-test harness: The regulatory premise is sufficiently grounded: CMF primary materials support that Chile’s Open Finance System has technical standards, a developer/testing environment, and a planned July 2027 start, so this is not rejected for an unverified regulatory change. A synthetic-data conformance tool can plausibly remain outside the regulated financial-service perimeter if it does not access live customer data, credentials, or operate payment/data-initiation functions. However, the proposed standalone asset has not established economic value capture or a defensible access advantage. CMF’s ATENA environment appears explicitly designed for interoperability and readiness testing, while Sensedia and a Chile-specific SFA-Sandbox offering may already cover much of the proposed functionality. Specification changes remain under consultation, creating rework risk before buyers procure. This survives only as narrow validation research: identify a specific automation/reporting/CI gap that ATENA and incumbents do not address, and secure paid demand before building broad infrastructure.
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=backlog",
-    "research_queue_unreviewed=174"
+    "deep_review_lane=fresh",
+    "research_queue_unreviewed=175"
   ],
   "stages": [
     {
@@ -65,26 +65,30 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 18,
+      "grounded_source_count": 22,
       "search_source_urls": [
-        "https://app.outlier.ai/opportunities/4647151005",
-        "https://outlier.ai/",
-        "https://outlier.ai/legal/flexible-working-guidelines",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/92449%3AComision-para-el-Mercado-Financiero-firma-convenio-con-la-CAF-para-construir-el-sitio-web-del-Sistema-de-Finanzas-Abiertas",
+        "https://arxiv.org/abs/2511.23455",
+        "https://atlas.pimlicosolutions.com/news/chile-s-cmf-opens-ncg-514-consultation-keeps-3-july-2027-launch-my0n64xp",
+        "https://huggingface.co/docs/inference-providers/en/pricing",
+        "https://openfinancechile.atlassian.net/wiki/spaces/OFAC/pages/435749300",
+        "https://ozoneapi.com/the-open-finance-tracker/library/open-finance-system-sistema-de-finanzas-abiertas-sfa-chile/",
+        "https://regalert.today/document/general-rule-no-514-regulating-the-open-finance-system-15176334-bdfa-4ce7-8b76-bda8666bbc49",
+        "https://www.anguitaosorio.cl/es/open-finance-chile/",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
         "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
-        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
-        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-82778_doc_pdf.pdf",
+        "https://www.cmfchile.cl/normativa/ncg_514_2024.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-115800_doc_pdf.pdf?ts=1797967053",
         "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-99076_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-99378_doc_pdf.pdf",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9c4909e02f8531edb9eae4566db8bf50VFdwQmVVNUVRVE5OUkUwd1QwUlpORTFSUFQwPQ%3D%3D&secuencia=-1&t=1774405444",
-        "https://www.lockerhaus.com/blog/impuestos-compras-internet-chile",
-        "https://www.sii.cl/noticias/2026/270126noti01pcr.htm?share=print",
-        "https://www.subrei.gob.cl/docs/default-source/cuentas-p%C3%BAblicas-participativas/cpp2025_8_julio_2026.pdf"
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640",
+        "https://www.gov.uk/government/calls-for-evidence/smart-data-opportunities-in-digital-markets/outcome/smart-data-opportunities-in-digital-markets-government-response",
+        "https://www.gov.uk/government/consultations/commercial-credit-data-sharing-and-bank-referral-scheme-consultation-and-call-for-evidence/commercial-credit-data-sharing-consultation-and-call-for-evidence",
+        "https://www.gov.uk/government/consultations/modernising-payment-services-regulation/modernising-payment-services-regulation-consultation",
+        "https://www.gov.uk/government/publications/national-payments-vision/national-payments-vision",
+        "https://www.sec.gov/Archives/edgar/data/1027552/000102755226000098/managementcommentary2q2026.pdf",
+        "https://www.techradar.com/pro/deepseeks-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-but-13-frontier-models-refused-to-attack",
+        "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+        "https://www.youtube.com/watch?v=a9T9kWwpaNg"
       ]
     },
     {
@@ -99,7 +103,7 @@ No survivors. Scout does not manufacture a daily winner.
         "falsification_conditions:list_sanitized",
         "material_update:unknown_false"
       ],
-      "grounded_sources": 2,
+      "grounded_sources": 3,
       "retry_justified": false
     },
     {
@@ -118,57 +122,42 @@ No survivors. Scout does not manufacture a daily winner.
       "retry_justified": false
     },
     {
-      "index": 2,
-      "stage": "normalization",
-      "outcome": "accepted",
-      "reasons": [],
-      "changes": [
-        "contrary_evidence:list_sanitized",
-        "major_risks:list_sanitized",
-        "unknowns:list_sanitized",
-        "falsification_conditions:list_sanitized",
-        "material_update:unknown_false"
-      ],
-      "grounded_sources": 2,
-      "retry_justified": false
-    },
-    {
       "stage": "critic",
-      "candidate_id": "opp_5c497caf7391eed68402",
+      "candidate_id": "opp_3a7ff975274b6c068119",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 18,
       "search_source_urls": [
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
-        "https://www.cmfchile.cl/cmf/prensa/Comunicados/92449%3AComision-para-el-Mercado-Financiero-firma-convenio-con-la-CAF-para-construir-el-sitio-web-del-Sistema-de-Finanzas-Abiertas",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://aws.amazon.com/financial-services/security-compliance/compliance-center/cl/",
+        "https://banky.cl/",
+        "https://ozoneapi.com/the-open-finance-tracker/library/",
+        "https://sfasandbox.cl/",
+        "https://www.3htp.com/open-banking-en-chile-implementacion-tecnica-del-sfa-con-apis/",
+        "https://www.carey.cl/en/cmf-amends-ncg-no-514-and-incorporates-technical-standards-for-the-implementation-of-the-open-finance-system",
+        "https://www.cmfchile.cl/cmf/normativa/Normativa-en-consulta/",
         "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/60741%3ACMF-advances-in-its-implementation-of-the-Fintech-Act",
-        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/82752%3ACMF-issues-regulation-governing-the-Open-Finance-System-as-part-of-the-Fintech-Act",
-        "https://www.cmfchile.cl/portal/prensa/625/articles-86336_doc_pdf.pdf?ts=1729632042",
-        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
-        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-100816_recurso_1.pdf?ts=1763666628",
+        "https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-111067_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-115800_doc_pdf.pdf?ts=1797967053",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
         "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
-        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
         "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
-        "https://www.cmfchile.cl/portal/principal/623/w4-article-77242.html",
-        "https://www.globallegalinsights.com/practice-areas/banking-and-finance-laws-and-regulations/chile/"
+        "https://www.legal500.com/guides/chapter/chile-fintech/?export-pdf=",
+        "https://www.sensedia.com.es/customer-story/open-finance-chile-directorio-participantes-cmf-sensedia",
+        "https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_5c497caf7391eed68402",
+      "candidate_id": "opp_3a7ff975274b6c068119",
       "coercions": [
-        "contrary_evidence"
+        "critic_case"
       ]
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_5c497caf7391eed68402",
+      "candidate_id": "opp_3a7ff975274b6c068119",
       "response_status": "completed",
       "incomplete_reason": "",
       "grounded_source_count": 0,
@@ -176,7 +165,7 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "judge",
-      "candidate_id": "opp_5c497caf7391eed68402",
+      "candidate_id": "opp_3a7ff975274b6c068119",
       "coercions": []
     }
   ],
@@ -184,44 +173,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 141,
-      "cache_write_tokens": 5328,
+      "reasoning_tokens": 181,
+      "cache_write_tokens": 5475,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0150056,
+      "cumulative_cost_usd": 0.01467815,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13550,
+      "input_tokens": 13832,
       "cached_tokens": 0,
-      "output_tokens": 1691,
+      "output_tokens": 1365,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0150056
+      "estimated_cost_usd": 0.01467815
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 164,
-      "cache_write_tokens": 5240,
+      "reasoning_tokens": 137,
+      "cache_write_tokens": 5537,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0297428,
+      "cumulative_cost_usd": 0.0294524,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13670,
+      "input_tokens": 13997,
       "cached_tokens": 0,
-      "output_tokens": 1451,
+      "output_tokens": 1415,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0147372
+      "estimated_cost_usd": 0.01477425
     },
     {
       "stage": "judge",
       "available": true,
-      "reasoning_tokens": 64,
-      "cache_write_tokens": 2603,
+      "reasoning_tokens": 31,
+      "cache_write_tokens": 3234,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.0439723,
+      "cumulative_cost_usd": 0.0453314,
       "model": "gpt-5.6-terra",
-      "input_tokens": 2606,
+      "input_tokens": 3237,
       "cached_tokens": 0,
-      "output_tokens": 643,
+      "output_tokens": 649,
       "web_search_calls": 0,
-      "estimated_cost_usd": 0.0142295
+      "estimated_cost_usd": 0.015879
     }
   ]
 }

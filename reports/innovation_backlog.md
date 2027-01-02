@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 323
+Candidates: 325
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -1552,6 +1552,18 @@ Candidates: 323
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf
 
+## Chile Open Finance API conformance and consent-test harness
+- Status: watch | open_finance_chile
+- Current idea: A reusable test harness that validates API schemas, consent flows, security profiles, error handling, audit records, and interoperability against the published specifications could replace repeated manual pre-compliance testing for fintechs and technology vendors preparing for participation.
+- Potential economic capture: Sell a fixed-scope downloadable test suite or hosted validation run: API contract tests, sample payloads, consent-flow fixtures, report generation, and versioned change detection. The economic mechanism is repeatable software delivery rather than bespoke implementation labor. A buyer or payer is plausible but unverified: prospective PSBI/PSIP applicants, regulated institutions, or their integration vendors. Do not assume authorization to provide regulated financial services; the test asset itself should avoid handling live customer data.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Whether ATENA exposes enough automated assertions, negative tests, fixtures, reports, and CI-compatible interfaces to leave a meaningful gap for a third-party product.; Whether ATENA is free, restricted, operationally difficult, incomplete, or insufficient for pre-production certification.; The final text and effective dates of the proposed NCG 514 and technical-annex amendments after the consultation closes on January 19, 2027.
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/normativa/ncg_514_2024.pdf; https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260
+
 ## Chile Open Finance API conformance and sandbox testing for prospective PSBI/PSIP participants
 - Status: watch | open_finance_chile
 - Current idea: Banks, fintechs and other prospective SFA participants will need repeatable technical evidence that their consent, authentication, API, security, availability and contingency flows work before production participation. The executable wedge is not generic consulting; it is a fixed-scope test harness, conformance report and remediation backlog for a narrow API or participant workflow.
@@ -2799,6 +2811,18 @@ Candidates: 323
 - Critical gaps: Which specific Chilean entities are obligated, eligible, or commercially motivated to participate in the SFA.; Whether the intended customers are regulated participants, technology vendors serving participants, or consulting firms.; Number of addressable buyers and their implementation budgets.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.cl/portal/principal/613/w3-article-92556.html
+
+## Open-source AI inference cost-and-quality benchmark for narrow production workflows
+- Status: watch | open_finance_chile
+- Current idea: A reproducible benchmark asset can identify whether a narrow workflow—such as document classification, invoice extraction, support triage, or financial-data normalization—can run acceptably on a lower-cost open model rather than an expensive frontier API. The value is a quantified model-selection decision, not generic AI consulting.
+- Potential economic capture: Package a fixed-scope benchmark: customer-supplied redacted examples or public data, fixed task definition, accuracy/error taxonomy, latency, throughput, and cost-per-1,000-items comparison across selected models. The payer is unverified and should not be presumed; plausible routes are model vendors, software companies, or internal engineering teams evaluating a specific workload. Any dataset license and customer-data processing permission must be confirmed before use.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://huggingface.co/docs/inference-providers/en/pricing; https://arxiv.org/abs/2511.23455
 
 ## Operational access layer for tokenized money-market funds
 - Status: watch | open_finance_chile

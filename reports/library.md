@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2027-01-02T04:52:35.344174+00:00
+Generated: 2027-01-02T15:05:44.817872+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 323 (0 HQ survivors, 323 watches)
+- Active research: 325 (0 HQ survivors, 325 watches)
 - Rejected opportunities excluded: 210
-- Critic-and-judge reviewed: 131
+- Critic-and-judge reviewed: 132
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -62,6 +62,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Whether ATENA already provides automated conformance reports, negative testing, consent-state coverage, payment-initiation testing, uptime testing, and exportable ev; Whether ATENA, APIBox, or CMF materials permit commercial reuse, redistribution, or derivative test suites.; The number of obligated or prospective Chilean participants, segmented by banks, fintechs, PSBIs, PSIPs, and other participant categories.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex
+
+### Chile Open Finance API conformance and consent-test harness [opp_3a7ff975274b6c068119]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A reusable test harness that validates API schemas, consent flows, security profiles, error handling, audit records, and interoperability against the published specifications could replace repeated manual pre-compliance testing for fintechs and technology vendors preparing for participation.
+- Value capture: Sell a fixed-scope downloadable test suite or hosted validation run: API contract tests, sample payloads, consent-flow fixtures, report generation, and versioned change detection. The economic mechanism is repeatable software delivery rather than bespoke implementation labor. A buyer or payer is plausible but unverified: prospective PSBI/PSIP applicants, regulated institutions, or their integration vendors. Do not assume authorization t
+- Participation hypothesis: Lowest-cost falsification: download the CMF technical materials and build a narrow local validator for one public API domain, such as account data, using only synthetic payloads. Publish a sample conformance report and contact 10 publicly identifiable Chilean fintechs, banks, or integration firms with a request for paid evaluation—not a claimed sale. Success requires at least one organization to provide a real specification mismatch, request additional test coverage, or agree to pay for a limited validation run. Before commercialization, verify
+- Critic/judge: The regulatory premise is sufficiently grounded: CMF primary materials support that Chile’s Open Finance System has technical standards, a developer/testing environment, and a planned July 2027 start, so this is not rejected for an unverified regulatory change. A synthetic-data conformance tool can plausibly remain outside the regulated financial-service perimeter if it does not access live customer data, credentials, or operate payment
+- Next evidence gaps: Whether ATENA exposes enough automated assertions, negative tests, fixtures, reports, and CI-compatible interfaces to leave a meaningful gap for a third-party produc; Whether ATENA is free, restricted, operationally difficult, incomplete, or insufficient for pre-production certification.; The final text and effective dates of the proposed NCG 514 and technical-annex amendments after the consultation closes on January 19, 2027.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/normativa/ncg_514_2024.pdf; https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260
 
 ### Chile Open Finance conformance-testing harness for participant integrations [opp_6a4b728dc1deec492d30]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -2842,6 +2852,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas
+
+### Open-source AI inference cost-and-quality benchmark for narrow production workflows [opp_52ed05e489224d381156]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Global, with a possible Chile/LatAm localization wedge
+- Thesis: A reproducible benchmark asset can identify whether a narrow workflow—such as document classification, invoice extraction, support triage, or financial-data normalization—can run acceptably on a lower-cost open model rather than an expensive frontier API. The value is a quantified model-selection decision, not generic AI consulting.
+- Value capture: Package a fixed-scope benchmark: customer-supplied redacted examples or public data, fixed task definition, accuracy/error taxonomy, latency, throughput, and cost-per-1,000-items comparison across selected models. The payer is unverified and should not be presumed; plausible routes are model vendors, software companies, or internal engineering teams evaluating a specific workload. Any dataset license and customer-data processing permiss
+- Participation hypothesis: Lowest-cost falsification: choose one public, permissively licensed dataset and one narrow task; run three open models through a local or pay-as-you-go inference endpoint; publish the evaluation protocol, cost calculation, and failure examples. Then ask 10 software companies or data-heavy operators whether the benchmark would change a current model choice and whether they would pay for a version using their redacted sample. Stop if no respondent supplies a concrete workload, evaluation data, or paid pilot interest.
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://huggingface.co/docs/inference-providers/en/pricing; https://arxiv.org/abs/2511.23455
 
 ### Open-source LLM serving cost-and-capacity benchmark for a fixed workload [opp_7e19766fa1454a220574]
 - Status: WATCH_REQUIRES_VALIDATION | innovation_adoption | Global, initially deployable from the United States or Chile

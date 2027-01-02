@@ -485,6 +485,103 @@
       "ai_leverage": "",
       "authorized_for_execution": false,
       "contrary_evidence": [
+        "The CMF states that ATENA allows institutions to verify conformity with technical standards, test interoperability with the participant directory, and prepare compliance before the July 2027 launch, directly overlapping with the proposed product. https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "The CMF's December 22, 2026 consultation keeps July 3, 2027 as the planned start date but proposes changes to API fields, historical coverage, availability times, consent instructions, maintenance windows, and developer-portal specifications. https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
+        "Sensedia states that it developed the participant directory with the CMF and provides technical documentation, end-to-end testing, certificate validation, and Postman collections, indicating an incumbent or partner-led competitive route. https://www.sensedia.com/customer-story/open-finance-participant-directory-chile-cmf-sensedia",
+        "A commercial product called SFA-Sandbox already advertises Chile-specific conformance functionality, including consent lifecycle simulation, FAPI validation, failure injection, asynchronous flows, and compliance testing. https://sfasandbox.cl/",
+        "The CMF regulation itself contemplates testing environments using fictitious data for API and conformity testing, reducing the uniqueness of a separate synthetic test harness. https://www.cmfchile.cl/institucional/mercados/ver_archivo.php?archivo=%2Fweb%2Fcompendio%2Fncg%2Fncg_514_2024.pdf"
+      ],
+      "critic_reviewed": true,
+      "discovered_at": "2027-01-02T15:05:11.461980+00:00",
+      "discovery_lens": "fixed_scope_paid_research_asset",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF states that the amendment incorporates technical specifications, a Developers’ Portal, and postpones entry into force until July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System, incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex"
+        },
+        {
+          "claim": "The regulation specifies API-based data exchange, technical documentation, endpoints, participant access, and the possibility of outsourcing components while retaining participant responsibility.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "NCG 514: Funcionamiento del Sistema",
+          "url": "https://www.cmfchile.cl/normativa/ncg_514_2024.pdf"
+        },
+        {
+          "claim": "CMF describes ATENA as a controlled environment for testing integrations, interoperability, and readiness for SFA participation before the planned July 2027 start.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox",
+          "url": "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [
+        "No target organization agrees to a paid pilot, provides a specification mismatch, or requests additional coverage after outreach to at least 10 qualified Chilean institutions or integration firms.",
+        "ATENA provides materially equivalent automated conformance tests, reports, fixtures, and workflows at no meaningful incremental cost to prospective buyers.",
+        "The final technical specifications change enough that a narrow harness built before finalization requires substantial redevelopment or cannot be maintained economically.",
+        "Prospective buyers state that conformance testing is bundled into existing implementation, certification, API-management, or consulting contracts and will not be purchased separately.",
+        "A credible incumbent offers broader certification, security evidence, support, and production integration at a price that makes a standalone fixed-scope asset unattractive.",
+        "The product cannot obtain permission to reproduce or transform required CMF schemas, examples, documentation, or test cases.",
+        "The minimum viable test suite requires handling live credentials, regulated operational evidence, or customer data, eliminating the low-compliance-burden premise.",
+        "The buyer pool is too small or too concentrated for expected revenue to justify ongoing specification monitoring and support."
+      ],
+      "geography": "Chile",
+      "id": "opp_3a7ff975274b6c068119",
+      "judge_reviewed": true,
+      "judgment": "The regulatory premise is sufficiently grounded: CMF primary materials support that Chile’s Open Finance System has technical standards, a developer/testing environment, and a planned July 2027 start, so this is not rejected for an unverified regulatory change. A synthetic-data conformance tool can plausibly remain outside the regulated financial-service perimeter if it does not access live customer data, credentials, or operate payment/data-initiation functions. However, the proposed standalone asset has not established economic value capture or a defensible access advantage. CMF’s ATENA environment appears explicitly designed for interoperability and readiness testing, while Sensedia and a Chile-specific SFA-Sandbox offering may already cover much of the proposed functionality. Specification changes remain under consultation, creating rework risk before buyers procure. This survives only as narrow validation research: identify a specific automation/reporting/CI gap that ATENA and incumbents do not address, and secure paid demand before building broad infrastructure.",
+      "last_record_updated_at": "2027-01-02T15:05:43.958597+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether ATENA exposes enough automated assertions, negative tests, fixtures, reports, and CI-compatible interfaces to leave a meaningful gap for a third-party product.",
+        "Whether ATENA is free, restricted, operationally difficult, incomplete, or insufficient for pre-production certification.",
+        "The final text and effective dates of the proposed NCG 514 and technical-annex amendments after the consultation closes on January 19, 2027.",
+        "Whether the CMF requires or recognizes independent certification, and whether a downloadable or hosted harness could produce evidence acceptable to regulated participants or certifiers.",
+        "The number of likely PSBI, PSIP, IPI, IPC, bank, cooperative, and vendor buyers and their actual testing budgets."
+      ],
+      "participation_path": "Lowest-cost falsification: download the CMF technical materials and build a narrow local validator for one public API domain, such as account data, using only synthetic payloads. Publish a sample conformance report and contact 10 publicly identifiable Chilean fintechs, banks, or integration firms with a request for paid evaluation—not a claimed sale. Success requires at least one organization to provide a real specification mismatch, request additional test coverage, or agree to pay for a limited validation run. Before commercialization, verify licensing, redistribution rights, security obligations, and whether any service would require CMF registration.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A reusable test harness that validates API schemas, consent flows, security profiles, error handling, audit records, and interoperability against the published specifications could replace repeated manual pre-compliance testing for fintechs and technology vendors preparing for participation.",
+      "title": "Chile Open Finance API conformance and consent-test harness",
+      "type": "fixed_scope_paid_research_asset",
+      "unknowns": [
+        "Whether ATENA exposes enough automated assertions, negative tests, fixtures, reports, and CI-compatible interfaces to leave a meaningful gap for a third-party product.",
+        "Whether ATENA is free, restricted, operationally difficult, incomplete, or insufficient for pre-production certification.",
+        "The final text and effective dates of the proposed NCG 514 and technical-annex amendments after the consultation closes on January 19, 2027.",
+        "Whether the CMF requires or recognizes independent certification, and whether a downloadable or hosted harness could produce evidence acceptable to regulated participants or certifiers.",
+        "The number of likely PSBI, PSIP, IPI, IPC, bank, cooperative, and vendor buyers and their actual testing budgets.",
+        "Whether buyers would purchase a fixed-scope asset rather than use ATENA, implementation consultants, API-management vendors, external certifiers, or internal engineering teams.",
+        "Licensing and redistribution rights for CMF specifications, schemas, examples, documentation, and test artifacts.",
+        "The cost and liability of maintaining security-sensitive OAuth, OIDC, mTLS, FAPI, consent, directory, and payment-initiation test logic as specifications evolve.",
+        "Whether Chilean customers require Spanish-language support, local legal interpretation, procurement registration, or in-country delivery.",
+        "Whether the apparent SFA-Sandbox competitor is commercially active, credible, differentiated, and targeting the same customer segment.",
+        "Whether ATENA offers automated assertions, machine-readable reports, CI/CD interfaces, reusable fixtures, negative/failure-path tests, and adequate local-development workflows.",
+        "Whether CMF or market participants require, recognize, or value independent conformance evidence beyond use of the official environment.",
+        "Final technical requirements and effective implementation timetable after the referenced consultation and any subsequent CMF revisions.",
+        "Whether CMF materials, schemas, examples, and test artifacts can be reproduced, transformed, or redistributed commercially.",
+        "Which payer has an urgent, separately funded problem: regulated participant, applicant fintech, bank, integration vendor, API-management vendor, or certification/advisory firm.",
+        "Whether at least one prospective customer will pay for a narrowly scoped validation run rather than use ATENA, an incumbent vendor, or internal engineering resources.",
+        "The actual commercial maturity, pricing, customer base, and feature coverage of the identified SFA-Sandbox competitor."
+      ],
+      "value_capture_mechanism": "Sell a fixed-scope downloadable test suite or hosted validation run: API contract tests, sample payloads, consent-flow fixtures, report generation, and versioned change detection. The economic mechanism is repeatable software delivery rather than bespoke implementation labor. A buyer or payer is plausible but unverified: prospective PSBI/PSIP applicants, regulated institutions, or their integration vendors. Do not assume authorization to provide regulated financial services; the test asset itself should avoid handling live customer data.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [
         "The timing signal is genuine: CMF published technical specifications and a developer portal in June 2026, launched ATENA on September 30, 2026, and explicitly invited ecosystem institutions to test integrations and validate business models before July 2027. ([cmfchile.cl](https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html?utm_source=openai)) The sandbox documentation describes multiple test surfaces, including directory APIs, functional tests, data APIs, payment-initiation APIs, mock data, and participant testing, which could create demand for independent debugging, trace analysis, regression tooling, or implementation support around—not instead of—the official environment. ([cmfchile.cl](https://www.cmfchile.cl/portal/prensa/625/articles-113925_doc_pdf.pdf?utm_source=openai)) The regulatory framework covers API functionality, consent, security, certification, and participant-directory operations, creating technically complex failure modes that institutions may not solve efficiently with documentation alone. ([carey.cl](https://www.carey.cl/en/cmf-amends-ncg-no-514-and-incorporates-technical-standards-for-the-implementation-of-the-open-finance-system?utm_source=openai))"
       ],
       "critic_reviewed": true,
@@ -20168,6 +20265,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2027-01-02T15:05:11.462808+00:00",
+      "discovery_lens": "ai_open_source",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Hugging Face documents centralized pay-as-you-go access to multiple inference providers and billing based on provider hardware usage, enabling direct cost measurement.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Pricing and Billing — Hugging Face Inference Providers",
+          "url": "https://huggingface.co/docs/inference-providers/en/pricing"
+        },
+        {
+          "claim": "The paper reports rapid declines in the price required to reach a given benchmark level for frontier-model capabilities, attributing reductions to hardware and algorithmic efficiency.",
+          "grounded_in_provider_search": true,
+          "source_type": "independent",
+          "title": "The Price of Progress: Algorithmic Efficiency and the Falling Cost of AI Inference",
+          "url": "https://arxiv.org/abs/2511.23455"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.7,
+      "falsification_conditions": [],
+      "geography": "Global, with a possible Chile/LatAm localization wedge",
+      "id": "opp_52ed05e489224d381156",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2027-01-02T15:05:11.575571+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Lowest-cost falsification: choose one public, permissively licensed dataset and one narrow task; run three open models through a local or pay-as-you-go inference endpoint; publish the evaluation protocol, cost calculation, and failure examples. Then ask 10 software companies or data-heavy operators whether the benchmark would change a current model choice and whether they would pay for a version using their redacted sample. Stop if no respondent supplies a concrete workload, evaluation data, or paid pilot interest.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A reproducible benchmark asset can identify whether a narrow workflow—such as document classification, invoice extraction, support triage, or financial-data normalization—can run acceptably on a lower-cost open model rather than an expensive frontier API. The value is a quantified model-selection decision, not generic AI consulting.",
+      "title": "Open-source AI inference cost-and-quality benchmark for narrow production workflows",
+      "type": "fixed_scope_paid_research_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Package a fixed-scope benchmark: customer-supplied redacted examples or public data, fixed task definition, accuracy/error taxonomy, latency, throughput, and cost-per-1,000-items comparison across selected models. The payer is unverified and should not be presumed; plausible routes are model vendors, software companies, or internal engineering teams evaluating a specific workload. Any dataset license and customer-data processing permission must be confirmed before use.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-11T04:42:42.012999+00:00",
       "discovery_lens": "ai_open_source",
       "estimated_capital": "",
@@ -22327,13 +22478,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2027-01-02T04:52:35.344174+00:00",
+  "generated_at": "2027-01-02T15:05:44.817872+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
   "rejected_excluded": 210,
-  "reviewed_cards": 131,
+  "reviewed_cards": 132,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 533,
-  "watch": 323
+  "total_distinct_opportunities": 535,
+  "watch": 325
 }
