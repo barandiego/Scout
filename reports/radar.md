@@ -1,16 +1,28 @@
 # Scout V1 — Public-source opportunity radar
 
-Generated: 2027-01-02T15:36:36.776083+00:00
+Generated: 2027-01-02T20:57:51.772680+00:00
 
 **Unreviewed technology/market signals, NOT verified businesses or investments.**
 
 - Rolling leads: 1800
-- New this cycle: 177
+- New this cycle: 165
 - API/model spending: $0.00; sales and invested capital: none
-- Feed failures (fail-open for public intake only): none
-- Categories: agriculture 700, ai 82, energy 661, robotics 357
+- Feed failures (fail-open for public intake only): chile_nfc_commerce_news:unavailable_or_invalid, chile_vertical_farming_news:unavailable_or_invalid, chile_robotics_news:unavailable_or_invalid, chile_energy_news:unavailable_or_invalid, global_robotic_farming_news:unavailable_or_invalid, chile_online_retail_news:unavailable_or_invalid
+- Categories: agriculture 690, ai 84, energy 662, robotics 364
 
 ## Recently encountered signals
+
+### yakkalaanusai/AI-Crop-Recommendation
+- Source: https://github.com/yakkalaanusai/AI-Crop-Recommendation
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
+
+### yakkalaanusai/AgriSense-AI
+- Source: https://github.com/yakkalaanusai/AgriSense-AI
+- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
+- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
+- Status: **unverified research lead**
 
 ### scale-org-C/AgriPro
 - Source: https://github.com/scale-org-C/AgriPro
@@ -446,18 +458,6 @@ Generated: 2027-01-02T15:36:36.776083+00:00
 
 ### gedelarohithkumar/SMART-IRRIGATION
 - Source: https://github.com/gedelarohithkumar/SMART-IRRIGATION
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### piramanayagam-web/Smart-farming-
-- Source: https://github.com/piramanayagam-web/Smart-farming-
-- Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
-- First test: Interview farming operators; test operating savings against crop economics, climate and financing.
-- Status: **unverified research lead**
-
-### aayushivasoya-jpg/AgriSmart-AI-Intelligent-Agriculture-Precision-Farming-System
-- Source: https://github.com/aayushivasoya-jpg/AgriSmart-AI-Intelligent-Agriculture-Precision-Farming-System
 - Domain: agriculture | Suggested angle: Chile-specific farm productivity or equipment distribution
 - First test: Interview farming operators; test operating savings against crop economics, climate and financing.
 - Status: **unverified research lead**
