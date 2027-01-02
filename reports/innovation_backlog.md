@@ -1528,6 +1528,18 @@ Candidates: 325
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/113974%3ACMF-launches-ATENA-Technological-Sandbox-for-the-implementation-of-the-Open-Finance-System; https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://openfinancechile.atlassian.net/wiki/spaces/OFAC/overview?homepageId=12222466
 
+## Chile Open Finance API conformance and audit-evidence harness
+- Status: watch | open_finance_chile
+- Current idea: Financial institutions and prospective Open Finance participants will need repeatable evidence that their APIs, consent flows, uptime, logging, security controls, and interoperability tests meet the final technical requirements. A narrowly scoped testing and evidence product can be built before the regulatory start date, but the final requirements remain subject to consultation.
+- Potential economic capture: Build a low-cost, self-hosted or hosted test harness that runs against ATENA/test endpoints and produces timestamped conformance results, API-performance reports, uptime evidence, consent-flow checks, and five-year-log-retention configuration evidence. Charge only after a target participant confirms that the generated evidence replaces a real internal testing or audit task; do not assume regulatory approval or mandated procurement.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block; https://www.cmfchile.cl/portal/principal/623/w4-article-102557.html
+
 ## Chile Open Finance API conformance and consent-flow test harness
 - Status: watch | open_finance_chile
 - Current idea: Financial institutions and prospective SFA participants have a finite pre-launch period in which API interoperability, security, consent, uptime, and payment-initiation behavior must be tested before production participation. The immediately testable economic wedge is not generic consulting, but a reusable automated conformance and evidence package for specific SFA API flows.
@@ -2955,18 +2967,6 @@ Candidates: 325
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html; https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=d8a8944e8462648aaeca28f28112e23aVFdwQmVVNXFRVEpOUkUweVRtcEJlRTVCUFQwPQ%3D%3D&secuencia=-1&t=1782112640
-
-## Prior-authorization FHIR API conformance harness for payer and health-IT vendors
-- Status: watch | open_finance_chile
-- Current idea: Payers and their technology vendors face a dated interoperability implementation requirement plus version-specific testing risk. A narrowly scoped validator, synthetic-data test suite, or implementation-readiness artifact could reduce integration and certification friction.
-- Potential economic capture: Sell a fixed-scope API conformance test package, synthetic test fixtures, or hosted validation endpoint to payer technology vendors, provider EHR vendors, and implementation partners. No buyer, price, or conversion rate is assumed.
-- **Research routes to test (NOT validated claims):**
-  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
-  - Check license perimeter, API access, legal compliance and competitor pricing.
-  - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
-- Possible initial budget:
-- Source URLs: https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f; https://healthit.gov/resources/onc-finalizes-the-adoption-of-certain-health-it-standards-in-the-fy2027-cms-ipps-final-rule/
 
 ## SFA implementation moved from rulemaking toward interoperability testing
 - Status: watch | open_finance_chile

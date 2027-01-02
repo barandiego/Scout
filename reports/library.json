@@ -12390,6 +12390,67 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2027-01-02T20:30:23.005753+00:00",
+      "discovery_lens": "regulation_infrastructure",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF announced a public consultation on NCG 514 amendments, including API simplification, reduced historical data, API performance reporting, uptime and quality disclosure, risk-management reporting, maintenance windows, payment-initiation clarifications, and Developer Portal changes; the planned start remains July 3, 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF inicia consulta pública sobre ajustes normativos y técnicos al Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas"
+        },
+        {
+          "claim": "CMF launched ATENA as a controlled environment for institutions to test integrations, interoperability with the participant directory, and early preparation for Open Finance participation before the planned July 2027 entry into force.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF lanza Sandbox Tecnológico ATENA para la implementación del Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "claim": "CMF’s technical-annex consultation added or revised Developer Portal, client-registration, versioning, logging, and payment-initiation specifications, confirming that implementation work is being expressed through concrete technical artifacts.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF publishes for consultation amendments to Technical Annex of regulation on Open Finance System",
+          "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-102557.html"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.88,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_6c1d0611515ecdd2a547",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2027-01-02T20:30:23.079615+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Use the public CMF Developer Portal, NCG 514 consultation materials, and ATENA access route to implement a minimal test covering one account-data API, consent capture, error handling, uptime measurement, and immutable event logging. Contact five identifiable Chilean fintechs, payment providers, or regulated institutions through publicly listed channels with a working demo and ask whether they would run it against a non-production endpoint or provide a paid discovery engagement. Lowest-cost falsification: spend one weekend reproducing the published API schemas and attempt to generate a useful conformance report from ATENA or available test materials. Kill the idea if the endpoints are inaccessible, the output does not map to a stated requirement, or none of five targets agrees to test it. No buyer, price, margin, permission, or procurement route is assumed.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "Financial institutions and prospective Open Finance participants will need repeatable evidence that their APIs, consent flows, uptime, logging, security controls, and interoperability tests meet the final technical requirements. A narrowly scoped testing and evidence product can be built before the regulatory start date, but the final requirements remain subject to consultation.",
+      "title": "Chile Open Finance API conformance and audit-evidence harness",
+      "type": "regulatory_compliance_asset",
+      "unknowns": [],
+      "value_capture_mechanism": "Build a low-cost, self-hosted or hosted test harness that runs against ATENA/test endpoints and produces timestamped conformance results, API-performance reports, uptime evidence, consent-flow checks, and five-year-log-retention configuration evidence. Charge only after a target participant confirms that the generated evidence replaces a real internal testing or audit task; do not assume regulatory approval or mandated procurement.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-12-25T21:06:46.632127+00:00",
       "discovery_lens": "business_model_migration",
       "estimated_capital": "",
@@ -21021,60 +21082,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-11-03T02:00:44.804194+00:00",
-      "discovery_lens": "regulation_infrastructure",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "CMS states that impacted payers must implement Prior Authorization APIs and Payer-to-Payer APIs by January 1, 2027.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMS Interoperability and Prior Authorization Final Rule CMS-0057-F",
-          "url": "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f"
-        },
-        {
-          "claim": "ONC identifies updated HL7 FHIR Da Vinci standards for prior authorization and payer/provider API exchange, effective with the FY2027 IPPS rule.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "ONC Finalizes the Adoption of Certain Health IT Standards in the FY2027 CMS IPPS Final Rule",
-          "url": "https://healthit.gov/resources/onc-finalizes-the-adoption-of-certain-health-it-standards-in-the-fy2027-cms-ipps-final-rule/"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.9,
-      "falsification_conditions": [],
-      "geography": "United States",
-      "id": "opp_90206688faf7a9c3c21f",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-11-03T02:00:44.877154+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Build a minimal validator for one workflow—such as PAS FHIR prior-authorization request/response validation—using the published CMS and ONC requirements. Test it against publicly documented payer or vendor sandbox endpoints where available, then send the reproducible test results to 10 identifiable health-IT implementation contacts and ask whether they would pay for a pre-production conformance report. Lowest-cost falsification: create a 3–5 page report and validator covering one endpoint and seek three paid pilot commitments before building a broader product.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "Payers and their technology vendors face a dated interoperability implementation requirement plus version-specific testing risk. A narrowly scoped validator, synthetic-data test suite, or implementation-readiness artifact could reduce integration and certification friction.",
-      "title": "Prior-authorization FHIR API conformance harness for payer and health-IT vendors",
-      "type": "compliance_software_wedge",
-      "unknowns": [],
-      "value_capture_mechanism": "Sell a fixed-scope API conformance test package, synthetic test fixtures, or hosted validation endpoint to payer technology vendors, provider EHR vendors, and implementation partners. No buyer, price, or conversion rate is assumed.",
-      "verified_sales": null,
-      "vertical": "open_finance_chile",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-23T05:46:29.574977+00:00",
       "discovery_lens": "wildcard",
       "estimated_capital": "",
@@ -22478,13 +22485,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2027-01-02T15:05:44.817872+00:00",
+  "generated_at": "2027-01-02T20:30:35.394124+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 210,
+  "rejected_excluded": 211,
   "reviewed_cards": 132,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 535,
+  "total_distinct_opportunities": 536,
   "watch": 325
 }

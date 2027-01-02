@@ -4761,6 +4761,43 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
+      "current_participation_path": "Use the public CMF Developer Portal, NCG 514 consultation materials, and ATENA access route to implement a minimal test covering one account-data API, consent capture, error handling, uptime measurement, and immutable event logging. Contact five identifiable Chilean fintechs, payment providers, or regulated institutions through publicly listed channels with a working demo and ask whether they would run it against a non-production endpoint or provide a paid discovery engagement. Lowest-cost falsification: spend one weekend reproducing the published API schemas and attempt to generate a useful conformance report from ATENA or available test materials. Kill the idea if the endpoints are inaccessible, the output does not map to a stated requirement, or none of five targets agrees to test it. No buyer, price, margin, permission, or procurement route is assumed.",
+      "current_thesis": "Financial institutions and prospective Open Finance participants will need repeatable evidence that their APIs, consent flows, uptime, logging, security controls, and interoperability tests meet the final technical requirements. A narrowly scoped testing and evidence product can be built before the regulatory start date, but the final requirements remain subject to consultation.",
+      "founder_hours_initial_unverified_estimate": "",
+      "founder_hours_ongoing_unverified_estimate": "",
+      "geography": "Chile",
+      "hypothesis_evaluation_questions": [
+        "Who is the actual payer and what evidence establishes demand?",
+        "What existing alternative already solves this job?",
+        "What is net contribution after fulfillment, fees, support and acquisition?"
+      ],
+      "investment_authorized": false,
+      "name": "Chile Open Finance API conformance and audit-evidence harness",
+      "opportunity_id": "opp_6c1d0611515ecdd2a547",
+      "pricing_confirmed": false,
+      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
+      "regulatory_access_confirmed": false,
+      "research_only": true,
+      "status": "watch",
+      "strategy_hypotheses_not_facts": [
+        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
+        "Check license perimeter, API access, legal compliance and competitor pricing.",
+        "Test buyer procurement and technical access before writing integration infrastructure."
+      ],
+      "supporting_source_urls": [
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-102557.html"
+      ],
+      "time_horizon_unverified_estimate": "",
+      "value_capture_claim": "Build a low-cost, self-hosted or hosted test harness that runs against ATENA/test endpoints and produces timestamped conformance results, API-performance reports, uptime evidence, consent-flow checks, and five-year-log-retention configuration evidence. Charge only after a target participant confirms that the generated evidence replaces a real internal testing or audit task; do not assume regulatory approval or mandated procurement.",
+      "willingness_to_pay_confirmed": false
+    },
+    {
+      "capital_required_unverified_estimate": "",
+      "category": "open_finance_chile",
+      "commercially_validated": false,
+      "competition_confirmed": false,
       "current_participation_path": "Build a minimal open-source or local test harness against the CMF-published API specifications. Select one narrow flow, such as account data retrieval or payment initiation. Run it against a consenting fintech or institution's sandbox integration, or use publicly available mock endpoints if access is unavailable. Produce a sample conformance report mapped to the published requirements. Falsification test: contact 10 listed or identifiable Chilean fintech/financial-infrastructure participants with the report and ask whether they already have equivalent automated coverage and whether they would pay for a fixed-scope gap assessment; treat no qualified response, no access to a test environment, or no stated compliance pain as failure. Do not represent the operator as an approved SFA participant or provide regulated financial services.",
       "current_thesis": "Financial institutions and prospective SFA participants have a finite pre-launch period in which API interoperability, security, consent, uptime, and payment-initiation behavior must be tested before production participation. The immediately testable economic wedge is not generic consulting, but a reusable automated conformance and evidence package for specific SFA API flows.",
       "founder_hours_initial_unverified_estimate": "",
@@ -9371,42 +9408,6 @@
       "category": "open_finance_chile",
       "commercially_validated": false,
       "competition_confirmed": false,
-      "current_participation_path": "Build a minimal validator for one workflow—such as PAS FHIR prior-authorization request/response validation—using the published CMS and ONC requirements. Test it against publicly documented payer or vendor sandbox endpoints where available, then send the reproducible test results to 10 identifiable health-IT implementation contacts and ask whether they would pay for a pre-production conformance report. Lowest-cost falsification: create a 3–5 page report and validator covering one endpoint and seek three paid pilot commitments before building a broader product.",
-      "current_thesis": "Payers and their technology vendors face a dated interoperability implementation requirement plus version-specific testing risk. A narrowly scoped validator, synthetic-data test suite, or implementation-readiness artifact could reduce integration and certification friction.",
-      "founder_hours_initial_unverified_estimate": "",
-      "founder_hours_ongoing_unverified_estimate": "",
-      "geography": "United States",
-      "hypothesis_evaluation_questions": [
-        "Who is the actual payer and what evidence establishes demand?",
-        "What existing alternative already solves this job?",
-        "What is net contribution after fulfillment, fees, support and acquisition?"
-      ],
-      "investment_authorized": false,
-      "name": "Prior-authorization FHIR API conformance harness for payer and health-IT vendors",
-      "opportunity_id": "opp_90206688faf7a9c3c21f",
-      "pricing_confirmed": false,
-      "proposed_first_action": "Independently confirm sources and validate one real customer or market participant without economic commitments.",
-      "regulatory_access_confirmed": false,
-      "research_only": true,
-      "status": "watch",
-      "strategy_hypotheses_not_facts": [
-        "Choose an exact consented-data workflow and regulated payer, not general fintech implementation.",
-        "Check license perimeter, API access, legal compliance and competitor pricing.",
-        "Test buyer procurement and technical access before writing integration infrastructure."
-      ],
-      "supporting_source_urls": [
-        "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f",
-        "https://healthit.gov/resources/onc-finalizes-the-adoption-of-certain-health-it-standards-in-the-fy2027-cms-ipps-final-rule/"
-      ],
-      "time_horizon_unverified_estimate": "",
-      "value_capture_claim": "Sell a fixed-scope API conformance test package, synthetic test fixtures, or hosted validation endpoint to payer technology vendors, provider EHR vendors, and implementation partners. No buyer, price, or conversion rate is assumed.",
-      "willingness_to_pay_confirmed": false
-    },
-    {
-      "capital_required_unverified_estimate": "",
-      "category": "open_finance_chile",
-      "commercially_validated": false,
-      "competition_confirmed": false,
       "current_participation_path": "Build or sell SFA conformance testing, consent-management, API monitoring, data normalization, fraud controls, or integration middleware; participate in ATENA testing; partner with regulated institutions or prospective SFA providers.",
       "current_thesis": "The near-term bottleneck is shifting from legal authorization to implementation capacity: consent management, API interoperability, security testing, participant-directory integration, and compliance tooling. This lowers uncertainty for firms that can build infrastructure before mandatory participation begins.",
       "founder_hours_initial_unverified_estimate": "",
@@ -12327,7 +12328,7 @@
     }
   ],
   "commercially_validated_count": 0,
-  "generated_at": "2027-01-02T15:05:45.070165+00:00",
+  "generated_at": "2027-01-02T20:30:35.586092+00:00",
   "purpose": "Falsifiable business differentiation, innovation, investment and Chilean localisation research assignments.",
   "schema_version": 1,
   "source": "CANONICAL_SCOUT_WATCH_AND_SURVIVOR_RESEARCH"

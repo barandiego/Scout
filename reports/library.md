@@ -1,11 +1,11 @@
 # Scout — opportunity library
 
-Generated: 2027-01-02T15:05:44.817872+00:00
+Generated: 2027-01-02T20:30:35.394124+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
 - Active research: 325 (0 HQ survivors, 325 watches)
-- Rejected opportunities excluded: 210
+- Rejected opportunities excluded: 211
 - Critic-and-judge reviewed: 132
 - Autonomous execution authorization: 0
 
@@ -1452,6 +1452,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://teclazo.com/blog/que-vender-en-mercado-libre-chile-2026; https://developers.mercadolibre.cl/en_us/manage-project-apps/trends; https://www.fne.gob.cl/wp-content/uploads/2026/04/FNE_Informe_Preliminar_EM_Comercio_Electronico_EM10_2024.pdf
+
+### Chile Open Finance API conformance and audit-evidence harness [opp_6c1d0611515ecdd2a547]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: Financial institutions and prospective Open Finance participants will need repeatable evidence that their APIs, consent flows, uptime, logging, security controls, and interoperability tests meet the final technical requirements. A narrowly scoped testing and evidence product can be built before the regulatory start date, but the final requirements remain subject to consultation.
+- Value capture: Build a low-cost, self-hosted or hosted test harness that runs against ATENA/test endpoints and produces timestamped conformance results, API-performance reports, uptime evidence, consent-flow checks, and five-year-log-retention configuration evidence. Charge only after a target participant confirms that the generated evidence replaces a real internal testing or audit task; do not assume regulatory approval or mandated procurement.
+- Participation hypothesis: Use the public CMF Developer Portal, NCG 514 consultation materials, and ATENA access route to implement a minimal test covering one account-data API, consent capture, error handling, uptime measurement, and immutable event logging. Contact five identifiable Chilean fintechs, payment providers, or regulated institutions through publicly listed channels with a working demo and ask whether they would run it against a non-production endpoint or provide a paid discovery engagement. Lowest-cost falsification: spend one weekend reproducing the publis
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block; https://www.cmfchile.cl/portal/principal/623/w4-article-102557.html
 
 ### Chile Open Finance API conformance and sandbox testing for prospective PSBI/PSIP participants [opp_f1a27575c5bf7e5ae3de]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -2992,16 +3002,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.sec.gov/Archives/edgar/data/866374/000119312526308088/d81863ddefa14a.htm; https://www.sec.gov/Archives/edgar/data/866374/000119312526421059/d147467ddefa14a.htm
-
-### Prior-authorization FHIR API conformance harness for payer and health-IT vendors [opp_90206688faf7a9c3c21f]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | United States
-- Thesis: Payers and their technology vendors face a dated interoperability implementation requirement plus version-specific testing risk. A narrowly scoped validator, synthetic-data test suite, or implementation-readiness artifact could reduce integration and certification friction.
-- Value capture: Sell a fixed-scope API conformance test package, synthetic test fixtures, or hosted validation endpoint to payer technology vendors, provider EHR vendors, and implementation partners. No buyer, price, or conversion rate is assumed.
-- Participation hypothesis: Build a minimal validator for one workflow—such as PAS FHIR prior-authorization request/response validation—using the published CMS and ONC requirements. Test it against publicly documented payer or vendor sandbox endpoints where available, then send the reproducible test results to 10 identifiable health-IT implementation contacts and ask whether they would pay for a pre-production conformance report. Lowest-cost falsification: create a 3–5 page report and validator covering one endpoint and seek three paid pilot commitments before building a
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f; https://healthit.gov/resources/onc-finalizes-the-adoption-of-certain-health-it-standards-in-the-fy2027-cms-ipps-final-rule/
 
 ### Processed-vegetable or seed import-substitution screening in Chile [opp_28a28a78d13e47dc25c3]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
