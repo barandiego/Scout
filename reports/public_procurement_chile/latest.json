@@ -1,6 +1,67 @@
 {
-  "active_candidates": [],
-  "active_structurally_reconstructable_count": 0,
+  "active_candidates": [
+    {
+      "available_budget_clp": 7280200.0,
+      "buyer": "SERVICIO SALUD OCCIDENTE HOSPITAL DR FELIX BULNES CERDA",
+      "closes_at": "2027-01-04T09:41:00",
+      "code": "1559-674-COT26",
+      "estimated_budget": 7280200.0,
+      "name": "Isavuconazol 200 mg IV",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 2000000.0,
+      "buyer": "I MUNICIPALIDAD DE TALAGANTE",
+      "closes_at": "2027-01-05T10:00:00",
+      "code": "2701-1-COT27",
+      "estimated_budget": 2000000.0,
+      "name": "Servicio de banquetería para 150 personas, según Instructivo N°0534 de Dirección Administración y RRHH",
+      "products": 1,
+      "region": "Región Metropolitana de Santiago"
+    },
+    {
+      "available_budget_clp": 72000.0,
+      "buyer": "I. Municipalidad Sagrada Familia",
+      "closes_at": "2027-01-03T11:55:00",
+      "code": "439-545-COT26",
+      "estimated_budget": 72000.0,
+      "name": "CONTRATACION SERVICIOS DE INTERNET MÓVIL PARA ESCUELA EL DURAZNO",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 120000.0,
+      "buyer": "I. Municipalidad Sagrada Familia",
+      "closes_at": "2027-01-03T11:44:00",
+      "code": "439-546-COT26",
+      "estimated_budget": 120000.0,
+      "name": "Contratación de servicio de telefonía IP para Daem",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 1000000.0,
+      "buyer": "I. Municipalidad Sagrada Familia",
+      "closes_at": "2027-01-04T09:26:00",
+      "code": "439-547-COT26",
+      "estimated_budget": 1000000.0,
+      "name": "CONTRATACIÓN SERVICIO DE AMPLIFICACIÓN PARA CEREMONIA JARDINES INFANTILES",
+      "products": 1,
+      "region": "Región del Maule"
+    },
+    {
+      "available_budget_clp": 7238781.0,
+      "buyer": "Clínica Reproducción Humana UV",
+      "closes_at": "2027-01-03T12:00:00",
+      "code": "1359575-188-COT26",
+      "estimated_budget": 7238781.0,
+      "name": "Insumos de Micromanipulación, Kits de Vitrificación y Desvitrificación, Aceite de Cultivo y Kit de Fragmentación de ADN Espermático",
+      "products": 1,
+      "region": "Región de Valparaíso"
+    }
+  ],
+  "active_structurally_reconstructable_count": 6,
   "diagnostics": {
     "api_failures": {},
     "budget_exhausted": false,
@@ -18,7 +79,7 @@
     "requests_used": 21,
     "transient_retries": 0
   },
-  "generated_at": "2027-01-02T06:47:13Z",
+  "generated_at": "2027-01-02T15:30:18Z",
   "inserted_history": 20,
   "note": "Research/watch output only. No sourcing-cost or profitability claim is made.",
   "ok": false,
@@ -26,16 +87,16 @@
   "phase1": {
     "records": 20,
     "rejection_reasons": {
-      "no_observable_competitive_prices": 2
+      "no_observable_competitive_prices": 9
     },
-    "resolved": 20,
-    "structurally_reconstructable": 18,
-    "with_observable_quote_totals": 18,
-    "with_purchase_order_indicator": 0
+    "resolved": 14,
+    "structurally_reconstructable": 11,
+    "with_observable_quote_totals": 5,
+    "with_purchase_order_indicator": 1
   },
   "schema_version": 1,
   "window": {
     "changed_from": "2026-10-11T00:47:15+00:00",
-    "changed_to": "2027-01-02T06:47:13Z"
+    "changed_to": "2027-01-02T15:30:18Z"
   }
 }
