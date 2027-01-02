@@ -5968,6 +5968,89 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": true,
+      "discovered_at": "2026-11-02T17:48:27.014806+00:00",
+      "discovery_lens": "fixed_scope_paid_research_asset",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF describes the SFA, its user-consent data-sharing purpose, and gradual implementation under Chile's Fintech Law.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF publica norma que regula el Sistema de Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html"
+        },
+        {
+          "claim": "CMF materials describe requirements concerning consent, purpose limitation, security, confidentiality, and participant responsibilities in the open-finance system.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF: Fintech, Regulación y Finanzas Abiertas",
+          "url": "https://www.cmfchile.cl/portal/principal/613/articles-50600_doc_pdf.pdf"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.78,
+      "falsification_conditions": [
+        "Fatal if five or more target participants confirm they already have an equivalent or superior internal, vendor, association, or CMF-provided artifact and would not pay for an external version.",
+        "Fatal if no qualified target buyer agrees to a paid pilot, letter of intent, or concrete procurement conversation within 30 days of targeted outreach.",
+        "Fatal if final CMF technical materials or ATENA make the proposed checklist and test corpus substantially redundant.",
+        "Fatal if the deliverable cannot be kept accurate without providing legal or regulatory advice outside the operator's competence.",
+        "Fatal if a competent Chilean reviewer identifies material inaccuracies in consent, security, privacy, participant, or interoperability requirements.",
+        "Falsified as a standalone research-asset opportunity if buyers only value hands-on integration, certification, audit support, or legal advice rather than a document.",
+        "Falsified as a time-sensitive opportunity if the July 2027 implementation schedule is delayed again or materially redesigned.",
+        "Falsified as a scalable product if each buyer requires extensive customization, confidential architecture review, or regulated professional sign-off."
+      ],
+      "geography": "Chile",
+      "id": "opp_5c497caf7391eed68402",
+      "judge_reviewed": true,
+      "judgment": "The regulatory premise is sufficiently grounded: CMF primary materials in the provenance confirm that Chile has an Open Finance System under the Fintech Law, with consent, security, confidentiality, interoperability, and phased implementation requirements. The opportunity is framed as a research/readiness asset using public material and synthetic data, not as unauthorized data access or operation of an SFA participant; therefore the API/data-access fatal condition is not triggered. However, there is no evidence that a regulated buyer lacks equivalent CMF, ATENA, internal, vendor, legal, or systems-integrator materials, or that any buyer will pay for a standalone checklist/test-corpus specification. The plausible differentiated wedge must be much narrower than a generic compliance summary and cannot purport to substitute for legal advice, certification, or hands-on integration support. This merits a buyer-validation gate, not a positive HQ conclusion yet.",
+      "last_record_updated_at": "2027-01-02T04:52:34.724916+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Whether any Chilean regulated or prospective participant has explicitly requested this deliverable.",
+        "The target price, expected gross margin, delivery hours, and opportunity cost.",
+        "Whether the operator has Spanish-language Chilean regulatory, privacy, cybersecurity, and API implementation expertise.",
+        "Whether the checklist would be reviewed or endorsed by qualified Chilean counsel, a compliance officer, or an engineering expert.",
+        "The exact technical scope after the 2026 amendments, including the final status of consultation proposals expected to evolve before July 2027."
+      ],
+      "participation_path": "Use only CMF-published material and synthetic data to create a 10-page checklist mapping consent, privacy, security, and data-flow requirements to test cases. Distribute it through Chilean fintech associations, developer communities, and public company contact channels; ask five regulated or prospective participants to review it and state whether it replaces work they currently budget for. Falsify if reviewers cannot identify a concrete internal use, or if the work requires legal/regulatory advice beyond the operator's competence. Do not request production financial data or represent oneself as an SFA participant without authorization.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A narrow compliance/readiness checklist and test-data specification could be useful to software providers preparing consent, data-security, and interoperability workflows. This is an implementation-readiness asset, not evidence that an independent operator may access bank data or act as a regulated participant.",
+      "title": "Chile open-finance implementation-readiness test for a consented data-use wedge",
+      "type": "fixed_scope_paid_research_asset",
+      "unknowns": [
+        "Whether any Chilean regulated or prospective participant has explicitly requested this deliverable.",
+        "The target price, expected gross margin, delivery hours, and opportunity cost.",
+        "Whether the operator has Spanish-language Chilean regulatory, privacy, cybersecurity, and API implementation expertise.",
+        "Whether the checklist would be reviewed or endorsed by qualified Chilean counsel, a compliance officer, or an engineering expert.",
+        "The exact technical scope after the 2026 amendments, including the final status of consultation proposals expected to evolve before July 2027.",
+        "Whether target firms already possess equivalent internal matrices, vendor deliverables, association materials, or CMF-derived implementation plans.",
+        "Whether the proposed synthetic corpus would match official ATENA test cases or participant certification requirements.",
+        "Whether public outreach can reach budget owners rather than generating unpaid feedback.",
+        "Whether selling to regulated entities requires local contracting, tax, procurement, data-protection, or professional-advice compliance.",
+        "The number and quality of competing consultants, systems integrators, law firms, industry associations, and API vendors serving this implementation.",
+        "Whether the cited July 2027 operating-start/timing characterization and all subsequent phased milestones are final and applicable to the precise target participant category.",
+        "The exact license/registration perimeter of each intended buyer and whether the proposed artifact can be sold without creating regulated-advice, local contracting, tax, privacy, or procurement obligations.",
+        "Whether CMF/ATENA official test cases, developer documentation, or certification materials already cover the proposed test-corpus and requirements-mapping use case.",
+        "Whether five specifically selected prospective buyers identify an unmet workflow, name a budget owner, and engage in a concrete paid-pilot or procurement discussion.",
+        "Whether a narrowly defined artifact—for example, an engineering-to-compliance traceability matrix for one consented-data workflow and one regulated payer type—has differentiated value after review by qualified Chilean legal, compliance, and technical practitioners.",
+        "Expected delivery effort, update burden, liability controls, pricing, gross margin, and whether customization destroys product-like economics."
+      ],
+      "value_capture_mechanism": "Sell a fixed-scope technical requirements matrix, test corpus specification, or gap-assessment template to an already regulated or authorized fintech/software provider. No purchaser, price, authorization, or market access is established.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": true,
       "discovered_at": "2026-10-26T03:13:17.687461+00:00",
       "discovery_lens": "fixed_scope_paid_research_asset",
       "estimated_capital": "",
@@ -16899,60 +16982,6 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
-      "discovered_at": "2026-11-02T17:48:27.014806+00:00",
-      "discovery_lens": "fixed_scope_paid_research_asset",
-      "estimated_capital": "",
-      "estimated_founder_hours_initial": "",
-      "estimated_founder_hours_ongoing": "",
-      "evidence": [
-        {
-          "claim": "CMF describes the SFA, its user-consent data-sharing purpose, and gradual implementation under Chile's Fintech Law.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF publica norma que regula el Sistema de Finanzas Abiertas",
-          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html"
-        },
-        {
-          "claim": "CMF materials describe requirements concerning consent, purpose limitation, security, confidentiality, and participant responsibilities in the open-finance system.",
-          "grounded_in_provider_search": true,
-          "source_type": "primary",
-          "title": "CMF: Fintech, Regulación y Finanzas Abiertas",
-          "url": "https://www.cmfchile.cl/portal/principal/613/articles-50600_doc_pdf.pdf"
-        }
-      ],
-      "evidence_confidence_model_estimate": 0.78,
-      "falsification_conditions": [],
-      "geography": "Chile",
-      "id": "opp_5c497caf7391eed68402",
-      "judge_reviewed": false,
-      "judgment": "deferred_by_review_cap",
-      "last_record_updated_at": "2026-11-02T17:48:27.100643+00:00",
-      "material_update": false,
-      "missing_execution_proof": [
-        "independent_critic_and_judge",
-        "external_buyer_and_unit_economics_validation"
-      ],
-      "next_validation_questions": [
-        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
-      ],
-      "participation_path": "Use only CMF-published material and synthetic data to create a 10-page checklist mapping consent, privacy, security, and data-flow requirements to test cases. Distribute it through Chilean fintech associations, developer communities, and public company contact channels; ask five regulated or prospective participants to review it and state whether it replaces work they currently budget for. Falsify if reviewers cannot identify a concrete internal use, or if the work requires legal/regulatory advice beyond the operator's competence. Do not request production financial data or represent oneself as an SFA participant without authorization.",
-      "research_status": "WATCH_REQUIRES_VALIDATION",
-      "status": "watch",
-      "thesis": "A narrow compliance/readiness checklist and test-data specification could be useful to software providers preparing consent, data-security, and interoperability workflows. This is an implementation-readiness asset, not evidence that an independent operator may access bank data or act as a regulated participant.",
-      "title": "Chile open-finance implementation-readiness test for a consented data-use wedge",
-      "type": "fixed_scope_paid_research_asset",
-      "unknowns": [],
-      "value_capture_mechanism": "Sell a fixed-scope technical requirements matrix, test corpus specification, or gap-assessment template to an already regulated or authorized fintech/software provider. No purchaser, price, authorization, or market access is established.",
-      "verified_sales": null,
-      "vertical": "open_finance_chile",
-      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
-      "why_now": ""
-    },
-    {
-      "ai_leverage": "",
-      "authorized_for_execution": false,
-      "contrary_evidence": [],
-      "critic_reviewed": false,
       "discovered_at": "2026-11-13T00:54:14.466280+00:00",
       "discovery_lens": "chile_technology_import",
       "estimated_capital": "",
@@ -17755,6 +17784,60 @@
       "value_capture_mechanism": "Sell a reusable software package or fixed-scope implementation that validates consent, data-exchange, directory, and payment-initiation flows against the published CMF specifications. Payer would plausibly be a Chilean financial or fintech entity preparing for ATENA testing; no price or purchase commitment was found.",
       "verified_sales": null,
       "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
+      "discovered_at": "2027-01-02T04:52:07.072560+00:00",
+      "discovery_lens": "remote_paid_evaluation",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "Outlier lists Chile among eligible remote locations for the opportunity, describes software-language qualifications, states LATAM main-project rates average USD 22–32/hour, and notes that rates vary and lower rates may apply to onboarding or non-core work.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Define the Future of AI — software-engineering opportunity",
+          "url": "https://app.outlier.ai/opportunities/4647151005"
+        },
+        {
+          "claim": "Outlier's policy lists Chile as a country where contributors may work and says location verification and project-specific country limitations apply.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "Flexible Working Guidelines",
+          "url": "https://outlier.ai/legal/flexible-working-guidelines"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.92,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_9bb5eeeab4ee41080df1",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2027-01-02T04:52:07.188701+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Apply through the cited Outlier opportunity using truthful Chile residence, identity and qualification information; complete the skills assessment and inspect the project-specific payment terms before doing work. Lowest-cost falsification: spend only the application and assessment time, record whether Chile eligibility is accepted, whether a project is offered, the actual onboarding/core rate, minimum payout threshold, payment method and first completed payout. Do not pay fees, use a VPN, misstate location or treat application approval as income. The cited evidence does not establish age rules or a guaranteed number of hours.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "A qualified Chile-based software engineer can test a direct application route to paid model-evaluation work without paying an application fee, but application acceptance, task allocation, onboarding rates and continuity of work remain unverified.",
+      "title": "Chile-eligible Outlier AI evaluation application for software engineers",
+      "type": "remote_paid_evaluation",
+      "unknowns": [],
+      "value_capture_mechanism": "Hourly contractor compensation for accepted AI-training, code-evaluation or related tasks; not guaranteed income and not equivalent to the advertised average rate until the applicant receives project-specific terms.",
+      "verified_sales": null,
+      "vertical": "general",
       "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
       "why_now": ""
     },
@@ -20679,6 +20762,60 @@
       "authorized_for_execution": false,
       "contrary_evidence": [],
       "critic_reviewed": false,
+      "discovered_at": "2027-01-02T04:52:07.073136+00:00",
+      "discovery_lens": "wildcard",
+      "estimated_capital": "",
+      "estimated_founder_hours_initial": "",
+      "estimated_founder_hours_ongoing": "",
+      "evidence": [
+        {
+          "claim": "CMF says the amendment includes technical specifications, a Developers' Portal, and postpones entry into force until July 2027.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF amends regulation on Open Finance System and incorporates Technical Annex",
+          "url": "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex"
+        },
+        {
+          "claim": "CMF describes ATENA as a controlled environment for institutions to test integrations, interoperability with the participant directory and business models before SFA operation.",
+          "grounded_in_provider_search": true,
+          "source_type": "primary",
+          "title": "CMF launches ATENA Technological Sandbox",
+          "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block"
+        }
+      ],
+      "evidence_confidence_model_estimate": 0.86,
+      "falsification_conditions": [],
+      "geography": "Chile",
+      "id": "opp_f2b4a8bb06b84020c62f",
+      "judge_reviewed": false,
+      "judgment": "deferred_by_review_cap",
+      "last_record_updated_at": "2027-01-02T04:52:07.188843+00:00",
+      "material_update": false,
+      "missing_execution_proof": [
+        "independent_critic_and_judge",
+        "external_buyer_and_unit_economics_validation"
+      ],
+      "next_validation_questions": [
+        "Identify a real buyer, purchasing trigger, distribution route and net unit economics."
+      ],
+      "participation_path": "Build a small, standards-based demonstration against the publicly described SFA technical materials and ATENA process, without claiming to be a regulated participant or accessing customer data. Contact prospective participants only after producing a concrete artifact: for example, a checklist that maps published API requirements to automated tests. Lowest-cost falsification: download the public specifications, implement one consent/data-flow test or mock interoperability check, and ask three identifiable Chilean fintech or financial-software teams whether the artifact addresses an active July 2027 readiness task. Stop if the specifications are inaccessible, sandbox access requires unavailable permissions, or no team confirms a current problem. No buyer, permission, sale or price is asserted.",
+      "research_status": "WATCH_REQUIRES_VALIDATION",
+      "status": "watch",
+      "thesis": "There is a time-bounded, testable need for implementation artifacts such as API conformance checks, consent-flow test scripts, data-mapping documentation and sandbox interoperability test reports. This is an execution wedge for a technically capable independent operator, not evidence of a guaranteed buyer or contract.",
+      "title": "Pre-production Open Finance integration testing wedge for Chilean fintech vendors",
+      "type": "regulatory_infrastructure_wedge",
+      "unknowns": [],
+      "value_capture_mechanism": "Potential fixed-fee technical validation, documentation or testing work for a fintech, software vendor or regulated participant preparing for SFA participation. No buyer, fee or margin is established by the cited evidence.",
+      "verified_sales": null,
+      "vertical": "open_finance_chile",
+      "warning": "Model-authored thesis; grounded URLs do not prove buyers, access, affordability, sales or profit.",
+      "why_now": ""
+    },
+    {
+      "ai_leverage": "",
+      "authorized_for_execution": false,
+      "contrary_evidence": [],
+      "critic_reviewed": false,
       "discovered_at": "2026-11-11T15:52:01.647928+00:00",
       "discovery_lens": "public_markets",
       "estimated_capital": "",
@@ -22190,13 +22327,13 @@
   "execution_authorized": 0,
   "external_customer_validation_proven": false,
   "external_revenue_verified": false,
-  "generated_at": "2027-01-01T21:57:55.695680+00:00",
+  "generated_at": "2027-01-02T04:52:35.344174+00:00",
   "interpretation": "Research backlog only; a survived Scout candidate is HQ-worthy research, not a validated business.",
-  "rejected_excluded": 209,
-  "reviewed_cards": 130,
+  "rejected_excluded": 210,
+  "reviewed_cards": 131,
   "schema_version": 1,
   "source": "SCOUT_CANONICAL_PERSISTED_STATE",
   "survived": 0,
-  "total_distinct_opportunities": 530,
-  "watch": 321
+  "total_distinct_opportunities": 533,
+  "watch": 323
 }

@@ -1,10 +1,10 @@
 # SCOUT V0 — Latest Report
 
-Generated: 2027-01-01T21:57:55.268237+00:00
+Generated: 2027-01-02T04:52:34.955583+00:00
 
 - outcome: SUCCESS
 - ok: True
-- lenses: ['nfc_smart_commerce', 'vertical_farming_economics', 'energy_localization']
+- lenses: ['wildcard', 'remote_paid_evaluation', 'inventoryless_product_validation']
 - raw_candidates: 3
 - parseable_candidates: 3
 - normalized_candidates: 3
@@ -12,17 +12,17 @@ Generated: 2027-01-01T21:57:55.268237+00:00
 - grounded_sources: 6
 - duplicates_skipped: 0
 - critic_attempts: 1
-- judge_attempts: 0
+- judge_attempts: 1
 - critic_reviews: 1
-- judge_reviews: 0
+- judge_reviews: 1
 - survivors: 0
-- watches: 1
-- rejected: 2
+- watches: 3
+- rejected: 1
 - errors_by_stage: {}
-- rejection_reasons: {'underlying_not_verified_real': 1, 'no_plausible_value_capture': 1, 'not_actionable': 1}
-- cost_usd: 0.04172015
+- rejection_reasons: {'not_actionable': 1}
+- cost_usd: 0.0439723
 - cost_uncertain: False
-- budget_remaining_usd: 0.03827985
+- budget_remaining_usd: 0.0360277
 - stop_reason: 
 
 Costs are estimates from returned usage, not billing reconciliation.
@@ -31,8 +31,6 @@ Costs are estimates from returned usage, not billing reconciliation.
 No survivors. Scout does not manufacture a daily winner.
 
 ## Watch / unresolved
-- Independent technical integration around Chilean agricultural robotics and automation deployments: deferred_by_review_cap
-- Open-finance implementation testing and data-quality tooling for Chilean fintechs: deferred_by_review_cap
 - Chile BESS congestion-and-curtailment screening service for renewable and industrial sites: deferred_by_review_cap
 - Chile SFA API conformance and consent-flow test harness for small participants: deferred_by_review_cap
 - Battery participation-readiness audit for small commercial demand-response assets: deferred_by_review_cap
@@ -51,13 +49,15 @@ No survivors. Scout does not manufacture a daily winner.
 - Transformer specification and interchangeability intelligence for small utilities and electrical distributors: deferred_by_review_cap
 - Chile Open Finance API conformance and test harness for early participants: deferred_by_review_cap
 - Site-screening and transaction diligence for solar-plus-storage at Chilean congestion nodes: deferred_by_review_cap
+- Chile-eligible Outlier AI evaluation application for software engineers: deferred_by_review_cap
+- Pre-production Open Finance integration testing wedge for Chilean fintech vendors: deferred_by_review_cap
 
 ## Sanitized diagnostics
 ```json
 {
   "notes": [
-    "deep_review_lane=fresh",
-    "research_queue_unreviewed=173"
+    "deep_review_lane=backlog",
+    "research_queue_unreviewed=174"
   ],
   "stages": [
     {
@@ -65,41 +65,26 @@ No survivors. Scout does not manufacture a daily winner.
       "candidate_id": "",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 33,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://agbasolutions.cl/nfc/",
-        "https://agbasolutions.cl/nfc/?c=5102DF&e=malla&m=perla&t=Institucional",
-        "https://bibliotecadigital.odepa.gob.cl/items/952682a5-358a-4a4d-84b9-a043b32e41ad/full",
-        "https://economiacircular.mma.gob.cl/wp-content/uploads/2024/11/18.-SP-Global-Commodity-Insights-2023-Chile-advances-regulation-to-support-storage-goals.pdf",
-        "https://ember-energy.org/app/uploads/2025/09/EN-Report-Reducing-curtailment-in-Chile-key-to-unlocking-the-full-potential-of-renewable-energy.pdf",
-        "https://energia.gob.cl/consultas-publicas/modificaciones-al-reglamento-ds-88-para-medios-de-generacion-de-pequena-escala",
-        "https://energia.gob.cl/node/27232",
-        "https://energia.gob.cl/sites/default/files/20240813_-_sesion_4_-_presentacion_acesol_a.g.pdf",
-        "https://energia.gob.cl/sites/default/files/documentos/observaciones_del_reglamento_ds_125.pdf",
-        "https://energia.gob.cl/sites/default/files/documentos/observaciones_del_reglamento_ds_125.pdf",
-        "https://energia.gob.cl/sites/default/files/documentos/opiniones_y_comentarios_recibidos.pdf",
-        "https://energia.gob.cl/sites/default/files/documentos/opiniones_y_comentarios_recibidos.pdf",
-        "https://energypartnership.cl/fileadmin/chile/media_elements/Studies/2025_Manual_para_el_Desarrollo_de_Proyectos_Agrivoltaicos_en_Chile.PDF",
-        "https://imperionfc.cl/collections/tarjetas/products/tarjeta-nfc-metalica-white-ntag-215-1356-mhz",
-        "https://linkin.cl/catalogo",
-        "https://tarjetas-nfc.com/",
-        "https://tarjetas-nfc.com/precios",
-        "https://tnfc.cl/",
-        "https://www.apec.org/docs/default-source/publications/2025/8/225_ewg_apec-urban-energy-report.pdf?sfvrsn=f9e08006_1",
-        "https://www.citytap.cl/pdf/CITYTAP_TARJETAYDOMO_LEADNET.pdf",
-        "https://www.cne.cl/en/tarificacion/electrica/valor-agregado-de-distribucion/opciones-tarifarias-a-usuarios-finales/",
-        "https://www.cne.cl/wp-content/uploads/2025/08/Decreto-5T-2024-Toma-de-razon.pdf",
-        "https://www.fersontec.cl/tarjeta-llavero-nfc-1356mhz-rfid",
-        "https://www.indap.gob.cl/noticias/implementan-innovador-sistema-de-cultivo-hidroponico-que-optimiza-el-agua-para-riego",
-        "https://www.indap.gob.cl/noticias?amp%252525252525252525253bpropertyName=category&amp%252525252525252525253btaxon=%2Fmedio-ambiente&page=110&propertyName=category&taxon=%2Fconvenio-indap-sence&taxonomy=categories",
-        "https://www.indap.gob.cl/noticias?page=422&taxon=%2Fpdi",
-        "https://www.mercadolibre.cl/nfc-tag-215-10uni-1356-mhz-a-25mm-adhesivo-tarjeta-set/p/MLC2098562674",
-        "https://www.odepa.gob.cl/category/contenidos-rubro/fichas-de-costo-contenidos-rubro",
-        "https://www.odepa.gob.cl/contenidos-rubro/fichas-de-costo-contenidos-rubro/ficha-costo-lechuga-region-coquimbo",
-        "https://www.sernac.cl/portal/604/articles-86552_archivo_01.pdf",
-        "https://www.smartnfc.cl/",
-        "https://www.temu.com/cl-en/nfc-215-s.html",
-        "https://www.tuk.cl/es-cl/collections/todos-los-productos"
+        "https://app.outlier.ai/opportunities/4647151005",
+        "https://outlier.ai/",
+        "https://outlier.ai/legal/flexible-working-guidelines",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/92449%3AComision-para-el-Mercado-Financiero-firma-convenio-con-la-CAF-para-construir-el-sitio-web-del-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Informacion-supervisados/Informacion-del-mercado/Foro-Sistema-de-Finanzas-Abiertas/",
+        "https://www.cmfchile.cl/educa/621/w3-article-85051.html",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-82778_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-97684_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-99076_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-99378_doc_pdf.pdf",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=9c4909e02f8531edb9eae4566db8bf50VFdwQmVVNUVRVE5OUkUwd1QwUlpORTFSUFQwPQ%3D%3D&secuencia=-1&t=1774405444",
+        "https://www.lockerhaus.com/blog/impuestos-compras-internet-chile",
+        "https://www.sii.cl/noticias/2026/270126noti01pcr.htm?share=print",
+        "https://www.subrei.gob.cl/docs/default-source/cuentas-p%C3%BAblicas-participativas/cpp2025_8_julio_2026.pdf"
       ]
     },
     {
@@ -149,29 +134,49 @@ No survivors. Scout does not manufacture a daily winner.
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_01fd6e180cea78835f71",
+      "candidate_id": "opp_5c497caf7391eed68402",
       "response_status": "completed",
       "incomplete_reason": "",
-      "grounded_source_count": 13,
+      "grounded_source_count": 18,
       "search_source_urls": [
-        "https://nfctech.cl/",
-        "https://nfctech.cl/preguntas-frecuentes.html",
-        "https://nfctech.cl/tarjetas-nfc-resenas-google",
-        "https://puntua.cl/guias/tarjeta-nfc-google-reviews-chile",
-        "https://reviewstandapp.com/",
-        "https://support.google.com/business/answer/14114287?hl=en-US-1",
-        "https://support.google.com/business/answer/7400114?hl=en-11",
-        "https://tucalificacion.cl/",
-        "https://vluetechservices.cl/catalogo/tarjetas-nfc-resenas/",
-        "https://www.comecomida.cl/",
-        "https://www.larefactoria.cl/placas-nfc",
-        "https://www.pluspoint.io/blog/how-restaurant-groups-get-more-google-reviews",
-        "https://www.societyformarketingadvances.org/_files/ugd/080efa_4fa6a9c43b2a4e05b6892d48c0c7e7b4.pdf"
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/82737%3ACMF-publica-norma-que-regula-el-Sistema-de-Finanzas-Abiertas-en-el-marco-de-la-Ley-Fintec",
+        "https://www.cmfchile.cl/cmf/prensa/Comunicados/92449%3AComision-para-el-Mercado-Financiero-firma-convenio-con-la-CAF-para-construir-el-sitio-web-del-Sistema-de-Finanzas-Abiertas",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/115809%3ACMF-publishes-for-consultation-regulation-on-technical-regulatory-adjustments-to-Open-Finance-System",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/60741%3ACMF-advances-in-its-implementation-of-the-Fintech-Act",
+        "https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/82752%3ACMF-issues-regulation-governing-the-Open-Finance-System-as-part-of-the-Fintech-Act",
+        "https://www.cmfchile.cl/portal/prensa/625/articles-86336_doc_pdf.pdf?ts=1729632042",
+        "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.cmfchile.cl/portal/principal/613/articles-92466_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-100816_recurso_1.pdf?ts=1763666628",
+        "https://www.cmfchile.cl/portal/principal/623/articles-113974_recurso_1.pdf?ts=1790970260",
+        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/articles-82752_recurso_1.pdf",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-100816.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html",
+        "https://www.cmfchile.cl/portal/principal/623/w4-article-77242.html",
+        "https://www.globallegalinsights.com/practice-areas/banking-and-finance-laws-and-regulations/chile/"
       ]
     },
     {
       "stage": "critic",
-      "candidate_id": "opp_01fd6e180cea78835f71",
+      "candidate_id": "opp_5c497caf7391eed68402",
+      "coercions": [
+        "contrary_evidence"
+      ]
+    },
+    {
+      "stage": "judge",
+      "candidate_id": "opp_5c497caf7391eed68402",
+      "response_status": "completed",
+      "incomplete_reason": "",
+      "grounded_source_count": 0,
+      "search_source_urls": []
+    },
+    {
+      "stage": "judge",
+      "candidate_id": "opp_5c497caf7391eed68402",
       "coercions": []
     }
   ],
@@ -179,30 +184,44 @@ No survivors. Scout does not manufacture a daily winner.
     {
       "stage": "discovery",
       "available": true,
-      "reasoning_tokens": 256,
-      "cache_write_tokens": 5753,
+      "reasoning_tokens": 141,
+      "cache_write_tokens": 5328,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.02727285,
+      "cumulative_cost_usd": 0.0150056,
       "model": "gpt-5.6-luna",
-      "input_tokens": 22356,
+      "input_tokens": 13550,
       "cached_tokens": 0,
-      "output_tokens": 2095,
-      "web_search_calls": 2,
-      "estimated_cost_usd": 0.02727285
+      "output_tokens": 1691,
+      "web_search_calls": 1,
+      "estimated_cost_usd": 0.0150056
     },
     {
       "stage": "critic",
       "available": true,
-      "reasoning_tokens": 97,
-      "cache_write_tokens": 5318,
+      "reasoning_tokens": 164,
+      "cache_write_tokens": 5240,
       "accounting_notes": [],
-      "cumulative_cost_usd": 0.04172015,
+      "cumulative_cost_usd": 0.0297428,
       "model": "gpt-5.6-luna",
-      "input_tokens": 13533,
+      "input_tokens": 13670,
       "cached_tokens": 0,
-      "output_tokens": 1229,
+      "output_tokens": 1451,
       "web_search_calls": 1,
-      "estimated_cost_usd": 0.0144473
+      "estimated_cost_usd": 0.0147372
+    },
+    {
+      "stage": "judge",
+      "available": true,
+      "reasoning_tokens": 64,
+      "cache_write_tokens": 2603,
+      "accounting_notes": [],
+      "cumulative_cost_usd": 0.0439723,
+      "model": "gpt-5.6-terra",
+      "input_tokens": 2606,
+      "cached_tokens": 0,
+      "output_tokens": 643,
+      "web_search_calls": 0,
+      "estimated_cost_usd": 0.0142295
     }
   ]
 }

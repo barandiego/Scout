@@ -2,7 +2,7 @@
 
 Not evidence of buyers, a priced offer, regulatory access or a profitable asset.
 
-Candidates: 321
+Candidates: 323
 
 ## Public-market exposure to behind-the-meter power equipment for data centers
 - Status: watch | asymmetric_investing
@@ -951,6 +951,18 @@ Candidates: 321
 - Critical gaps: Whether the applicant will pass qualification and identity verification.; Whether TELUS will assign the applicant to a live project after qualification.; Actual weekly task volume and the percentage of available tasks the operator can access.
 - Possible initial budget:
 - Source URLs: https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in/chile?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site; https://cl.linkedin.com/jobs/view/online-data-analyst-spanish-speakers-in-chile-at-telus-digital-ai-community-4503952647
+
+## Chile-eligible Outlier AI evaluation application for software engineers
+- Status: watch | general
+- Current idea: A qualified Chile-based software engineer can test a direct application route to paid model-evaluation work without paying an application fee, but application acceptance, task allocation, onboarding rates and continuity of work remain unverified.
+- Potential economic capture: Hourly contractor compensation for accepted AI-training, code-evaluation or related tasks; not guaranteed income and not equivalent to the advertised average rate until the applicant receives project-specific terms.
+- **Research routes to test (NOT validated claims):**
+  - Name a specific payer, customer job and credible reason existing alternatives fail.
+  - Choose a low-cost differentiation wedge (availability, price, experience, distribution or technology).
+  - Test channel, willingness to pay, ownership and contribution margin before building.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://app.outlier.ai/opportunities/4647151005; https://outlier.ai/legal/flexible-working-guidelines
 
 ## Chile-eligible Spanish AI evaluation and coding-review applications
 - Status: watch | general
@@ -2028,7 +2040,7 @@ Candidates: 321
   - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
   - Check license perimeter, API access, legal compliance and competitor pricing.
   - Test buyer procurement and technical access before writing integration infrastructure.
-- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Critical gaps: Whether any Chilean regulated or prospective participant has explicitly requested this deliverable.; The target price, expected gross margin, delivery hours, and opportunity cost.; Whether the operator has Spanish-language Chilean regulatory, privacy, cybersecurity, and API implementation expertise.
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html; https://www.cmfchile.cl/portal/principal/613/articles-50600_doc_pdf.pdf
 
@@ -2895,6 +2907,18 @@ Candidates: 321
 - Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
 - Possible initial budget:
 - Source URLs: https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf
+
+## Pre-production Open Finance integration testing wedge for Chilean fintech vendors
+- Status: watch | open_finance_chile
+- Current idea: There is a time-bounded, testable need for implementation artifacts such as API conformance checks, consent-flow test scripts, data-mapping documentation and sandbox interoperability test reports. This is an execution wedge for a technically capable independent operator, not evidence of a guaranteed buyer or contract.
+- Potential economic capture: Potential fixed-fee technical validation, documentation or testing work for a fintech, software vendor or regulated participant preparing for SFA participation. No buyer, fee or margin is established by the cited evidence.
+- **Research routes to test (NOT validated claims):**
+  - Choose an exact consented-data workflow and regulated payer, not general fintech implementation.
+  - Check license perimeter, API access, legal compliance and competitor pricing.
+  - Test buyer procurement and technical access before writing integration infrastructure.
+- Critical gaps: Who is the actual payer and what evidence establishes demand?; What existing alternative already solves this job?; What is net contribution after fulfillment, fees, support and acquisition?
+- Possible initial budget:
+- Source URLs: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block
 
 ## Pre-registration and interoperability testing kit for Chilean Open Finance participants
 - Status: watch | open_finance_chile

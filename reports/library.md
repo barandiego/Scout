@@ -1,12 +1,12 @@
 # Scout — opportunity library
 
-Generated: 2027-01-01T21:57:55.695680+00:00
+Generated: 2027-01-02T04:52:35.344174+00:00
 
 **Research inventory, not verified ready-to-launch businesses.**
 
-- Active research: 321 (0 HQ survivors, 321 watches)
-- Rejected opportunities excluded: 209
-- Critic-and-judge reviewed: 130
+- Active research: 323 (0 HQ survivors, 323 watches)
+- Rejected opportunities excluded: 210
+- Critic-and-judge reviewed: 131
 - Autonomous execution authorization: 0
 
 ## How to use
@@ -672,6 +672,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Number of regulated and prospective small participants that must implement the relevant flows.; Whether ATENA is fully accessible to independent software vendors or only to registered/prospective participants.; Whether ATENA exposes automated APIs, reusable test fixtures, CI/CD integration, bulk testing, historical regression testing, or exportable audit evidence.
 - Missing execution proof: external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://www.cmfchile.cl/portal/principal/613/w3-article-82752.html
+
+### Chile open-finance implementation-readiness test for a consented data-use wedge [opp_5c497caf7391eed68402]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: A narrow compliance/readiness checklist and test-data specification could be useful to software providers preparing consent, data-security, and interoperability workflows. This is an implementation-readiness asset, not evidence that an independent operator may access bank data or act as a regulated participant.
+- Value capture: Sell a fixed-scope technical requirements matrix, test corpus specification, or gap-assessment template to an already regulated or authorized fintech/software provider. No purchaser, price, authorization, or market access is established.
+- Participation hypothesis: Use only CMF-published material and synthetic data to create a 10-page checklist mapping consent, privacy, security, and data-flow requirements to test cases. Distribute it through Chilean fintech associations, developer communities, and public company contact channels; ask five regulated or prospective participants to review it and state whether it replaces work they currently budget for. Falsify if reviewers cannot identify a concrete internal use, or if the work requires legal/regulatory advice beyond the operator's competence. Do not reques
+- Critic/judge: The regulatory premise is sufficiently grounded: CMF primary materials in the provenance confirm that Chile has an Open Finance System under the Fintech Law, with consent, security, confidentiality, interoperability, and phased implementation requirements. The opportunity is framed as a research/readiness asset using public material and synthetic data, not as unauthorized data access or operation of an SFA participant; therefore the API
+- Next evidence gaps: Whether any Chilean regulated or prospective participant has explicitly requested this deliverable.; The target price, expected gross margin, delivery hours, and opportunity cost.; Whether the operator has Spanish-language Chilean regulatory, privacy, cybersecurity, and API implementation expertise.
+- Missing execution proof: external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html; https://www.cmfchile.cl/portal/principal/613/articles-50600_doc_pdf.pdf
 
 ### Chile Open-Finance sandbox conformance kit for small participants [opp_6815e39c170199386f97]
 - Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
@@ -2243,16 +2253,6 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html; https://cmfchile.atlassian.net/wiki/spaces/OFAC?search_id=c54ed06f-f96a-4839-bdf4-62b50617d812
 
-### Chile open-finance implementation-readiness test for a consented data-use wedge [opp_5c497caf7391eed68402]
-- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
-- Thesis: A narrow compliance/readiness checklist and test-data specification could be useful to software providers preparing consent, data-security, and interoperability workflows. This is an implementation-readiness asset, not evidence that an independent operator may access bank data or act as a regulated participant.
-- Value capture: Sell a fixed-scope technical requirements matrix, test corpus specification, or gap-assessment template to an already regulated or authorized fintech/software provider. No purchaser, price, authorization, or market access is established.
-- Participation hypothesis: Use only CMF-published material and synthetic data to create a 10-page checklist mapping consent, privacy, security, and data-flow requirements to test cases. Distribute it through Chilean fintech associations, developer communities, and public company contact channels; ask five regulated or prospective participants to review it and state whether it replaces work they currently budget for. Falsify if reviewers cannot identify a concrete internal use, or if the work requires legal/regulatory advice beyond the operator's competence. Do not reques
-- Critic/judge: deferred_by_review_cap
-- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
-- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
-- Grounded and model-supplied sources: https://www.cmfchile.cl/portal/prensa/625/w4-article-82737.html; https://www.cmfchile.cl/portal/principal/613/articles-50600_doc_pdf.pdf
-
 ### Chile robot-import commissioning and aftermarket wedge for mid-priced industrial robots [opp_9e88a06db8d9140657f4]
 - Status: WATCH_REQUIRES_VALIDATION | robotics_agritech | Chile
 - Thesis: The existing import flow creates a concrete installed-equipment base that may require commissioning, operator training, preventive maintenance, spare-parts sourcing and application-specific integration. The opportunity is service revenue around imported equipment, not speculative robot resale.
@@ -2402,6 +2402,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/portal/principal/623/w4-article-113974.html; https://www.cmfchile.cl/portal/principal/623/w4-article-110883.html
+
+### Chile-eligible Outlier AI evaluation application for software engineers [opp_9bb5eeeab4ee41080df1]
+- Status: WATCH_REQUIRES_VALIDATION | general | Chile
+- Thesis: A qualified Chile-based software engineer can test a direct application route to paid model-evaluation work without paying an application fee, but application acceptance, task allocation, onboarding rates and continuity of work remain unverified.
+- Value capture: Hourly contractor compensation for accepted AI-training, code-evaluation or related tasks; not guaranteed income and not equivalent to the advertised average rate until the applicant receives project-specific terms.
+- Participation hypothesis: Apply through the cited Outlier opportunity using truthful Chile residence, identity and qualification information; complete the skills assessment and inspect the project-specific payment terms before doing work. Lowest-cost falsification: spend only the application and assessment time, record whether Chile eligibility is accepted, whether a project is offered, the actual onboarding/core rate, minimum payout threshold, payment method and first completed payout. Do not pay fees, use a VPN, misstate location or treat application approval as incom
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://app.outlier.ai/opportunities/4647151005; https://outlier.ai/legal/flexible-working-guidelines
 
 ### Chile-localized field-robot pilot brokerage rather than robot resale [opp_5dd3b8c27ee35027c8fc]
 - Status: WATCH_REQUIRES_VALIDATION | chile_localization | Chile
@@ -2942,6 +2952,16 @@ Choose a candidate, independently verify current sources and a paying buyer, tes
 - Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
 - Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
 - Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/prensa/Comunicados/115800%3ACMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas; https://www.cmfchile.cl/portal/prensa/625/articles-113897_doc_pdf.pdf
+
+### Pre-production Open Finance integration testing wedge for Chilean fintech vendors [opp_f2b4a8bb06b84020c62f]
+- Status: WATCH_REQUIRES_VALIDATION | open_finance_chile | Chile
+- Thesis: There is a time-bounded, testable need for implementation artifacts such as API conformance checks, consent-flow test scripts, data-mapping documentation and sandbox interoperability test reports. This is an execution wedge for a technically capable independent operator, not evidence of a guaranteed buyer or contract.
+- Value capture: Potential fixed-fee technical validation, documentation or testing work for a fintech, software vendor or regulated participant preparing for SFA participation. No buyer, fee or margin is established by the cited evidence.
+- Participation hypothesis: Build a small, standards-based demonstration against the publicly described SFA technical materials and ATENA process, without claiming to be a regulated participant or accessing customer data. Contact prospective participants only after producing a concrete artifact: for example, a checklist that maps published API requirements to automated tests. Lowest-cost falsification: download the public specifications, implement one consent/data-flow test or mock interoperability check, and ask three identifiable Chilean fintech or financial-software te
+- Critic/judge: deferred_by_review_cap
+- Next evidence gaps: Identify a real buyer, purchasing trigger, distribution route and net unit economics.
+- Missing execution proof: independent_critic_and_judge, external_buyer_and_unit_economics_validation
+- Grounded and model-supplied sources: https://www.cmfchile.cl/cmf/principal/Financial-Market-Comission/Press-Releases/110883%3ACMF-amends-regulation-on-Open-Finance-System-incorporates-Technical-Annex; https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html?trk=article-ssr-frontend-pulse_little-text-block
 
 ### Pre-spin-off event-driven position in Flex’s Cloud and Power Infrastructure separation [opp_ec860c3b7cc73965afb4]
 - Status: WATCH_REQUIRES_VALIDATION | public_markets | United States
